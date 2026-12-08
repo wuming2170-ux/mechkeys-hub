@@ -6,6 +6,24 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-08 - Leopold V1 Product Trust and Selection Guidance
+
+Type: Brand page credibility and selection guidance fix
+
+Completed Items:
+
+- Replaced the original 15 product cards with four static model introduction cards: FC660MBT, FC750R PD, FC750RBT, and FC730MBT.
+- Removed incorrect products, accessories, unsupported ratings, and unsupported specifications; removed unsubstantiated brand endorsements.
+- Added model selection guidance and official reference materials, with Japanese JIS references identified and the FC730MBT description limited to the verified US ANSI version.
+- Preserved the existing Title, production Canonical, and page URL.
+- Synchronized the Leopold brand directory card to 4 models.
+- Temporarily removed all unverified Amazon purchase CTAs; V2 will restore Amazon product recommendations only after verification.
+- Completed all 16 SEO and code static checks with PASS results.
+- Local actual-browser testing was BLOCKED by the browser environment; it was not passed. With the approved acceptance-order adjustment, actual-browser validation remains pending for the Vercel Preview stage.
+- No branch push, Preview deployment, main merge, or Production release was performed for this record.
+
+Preview or Production: Preview pending (not deployed; actual-browser validation pending)
+
 ### 2026-10-09 - 65% Editorial Recommendation Production Release
 
 Type: Production release
