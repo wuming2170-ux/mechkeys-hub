@@ -6,6 +6,22 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-08 - Leopold Brand Trust V1 Production Confirmation and Operating Rules
+
+Type: Production release record / project operating rules and follow-up update
+
+Completed Items:
+
+- 根据用户提供的发布和最终审核结果，记录 Leopold V1 Production 已上线；Commit `46b3c4bad4105c180170c0a03a3c42bf81d99756`。
+- ChatGPT 最终审核为 PASS WITH FOLLOW-UP；核心验收通过，浏览器错误 0；保留当前 Production，无需回滚。
+- `/brand/` 缺失于 sitemap 为历史遗留问题；官方参考链接 Production HTTP 未复测；Leopold V2 真实联盟商品恢复待处理。
+- 在现有 PROJECT_RULES.md 中固化网络故障处理和实际浏览器验收规范；本机代理 127.0.0.1:7897 为当日已验证配置，未来使用前需确认。
+- 在 PROJECT_CONTEXT.md 中记录全站商品数据可信度只读审计、品牌目录 SEO 关系、Sitemap 生成机制及 URL 完整性、重复分类及商品数量审计，以及 Leopold V2 后续待办。
+- 本轮仅更新文档，未重新执行浏览器或 Production HTTP 验证；未 Commit、Push、部署或回滚，等待 ChatGPT 审核。历史 Preview 记录保持原样。
+
+Preview or Production: Production（既有发布结果记录；本轮无部署）
+
+
 ### 2026-12-08 - Leopold V1 Product Trust and Selection Guidance
 
 Type: Brand page credibility and selection guidance fix

@@ -1,5 +1,9 @@
 # MechKeys Hub 建站规则
 
+最后更新: 2026-12-09
+
+AGENTS.md 为项目操作规范最高依据；本文件中的操作指引必须遵循 AGENTS.md。
+
 ## 项目信息
 - **网站**: https://mechkeyshub.com/
 - **GitHub**: https://github.com/wuming2170-ux/mechkeys-hub
@@ -256,22 +260,26 @@ Compare → /compare.html
 ### 7.3 推送前检查
 1. `git status` - 确认修改的文件
 2. `git diff --stat` - 确认修改内容
-3. `git push` - 推送到 GitHub
-4. Vercel 会自动部署
+3. 更新 `CHANGELOG_AI.md` 并完成 Git Commit，确认推送目标为开发分支。
+4. 推送开发分支到 GitHub，触发 Vercel Preview；后续按第八节完成验收与发布审批。
 
 ---
 
 ## 八、Vercel 部署规则
 
-### 8.1 自动部署
-- GitHub push 后自动触发
-- 无需手动部署
+### 8.1 Git 自动发布流程
+1. 推送开发分支，触发 Vercel Preview。
+2. 完成 Preview 验收，包括实际浏览器验证。
+3. 完成 ChatGPT 审核。
+4. 获得用户明确授权 Production。
+5. 合并并推送 `main`。
+6. Git 自动触发 Vercel Production。
+7. 完成 Production 上线复核，并按 AGENTS.md 记录发布结果。
 
-### 8.2 手动部署
-```bash
-cd ~/Desktop/mechkeys-hub
-vercel --prod
-```
+### 8.2 发布约束
+- 未获得用户明确授权前，不得合并或推送发布变更到 `main`，不得发布 Production。
+- 禁止使用 `vercel --prod` 绕过 Git 发布流程。
+- 不得通过直接部署、提升或别名操作绕过 Preview 验收、ChatGPT 审核及用户 Production 授权。
 
 ### 8.3 常见问题
 - 如遇推送失败，检查网络连接
@@ -310,8 +318,24 @@ vercel --prod
 - [ ] 图片使用Amazon CDN
 - [ ] 产品数据文件已更新
 - [ ] Git提交信息清晰
-- [ ] 推送到GitHub
+- [ ] 推送开发分支到 GitHub，并按第八节完成 Preview 验收及后续发布流程
 
 ---
 
-*最后更新: 2026-04-03*
+## 十一、网络故障处理规范（2026-12-08）
+
+- Mac 系统代理不一定被 Codex 执行进程继承；网络连接失败时，先检查 `HTTP_PROXY`、`HTTPS_PROXY`、`ALL_PROXY` 及对应小写环境变量和 `NO_PROXY` 配置。
+- 2026-12-08 当前本机已验证代理为 `127.0.0.1:7897`。该端口属于当前机器配置，未来使用前必须确认，不应视为永久固定配置。
+- curl 可显式指定 HTTP 代理，例如确认端口后使用 `curl --proxy http://127.0.0.1:7897 https://mechkeyshub.com/`。
+- Git 可使用仅对单次命令生效的代理环境变量，或 `git -c http.proxy=http://127.0.0.1:7897 <子命令>`；不要因此写入永久代理配置。
+- 如受沙箱限制，按正常权限流程申请网络访问；代理配置不替代权限审批。
+- 禁止关闭 TLS 验证（包括 curl `-k`、Git `http.sslVerify=false`），禁止擅自修改系统代理。
+
+## 十二、实际浏览器验收规范（2026-12-08）
+
+- 原浏览器工具超时后，不反复重试；优先使用已有的 Chrome + Puppeteer Core。
+- 必要时在确认当前代理可用后，显式配置 Chrome 代理。
+- 标准验证视口：Mobile `390×844`、Tablet `768×1024`、Desktop `1440×900`。
+- 各视口检查 Console、runtime 错误、响应式布局、实际链接交互，并保存截图；记录验证对象、结果和未完成项目。
+- 截图前等待必要字体加载完成（例如 `document.fonts.ready`），并确认页面所需内容已渲染。
+- 不得以静态检查代替实际浏览器验证；未执行或被阻塞的项目必须如实记录。
