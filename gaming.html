@@ -196,6 +196,37 @@
         ]
     }
     </script>
+    <script>
+    // Fail closed even when the shared quarantine configuration cannot load.
+    window.ProductTrust = {
+        failed: false,
+        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function'); },
+        allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
+        filter: function (products) { return Array.isArray(products) ? products.filter(product => this.allowed(product)) : []; },
+        notice: function () {
+            if (this.ready()) return;
+            if (!document.getElementById('product-trust-notice')) {
+                const message = document.createElement('p');
+                message.id = 'product-trust-notice'; message.setAttribute('role', 'status');
+                message.className = 'mx-4 my-4 rounded-xl border border-white/10 bg-white/5 p-6 text-slate-300';
+                message.textContent = 'Product listings are temporarily unavailable. Please try again later.';
+                (document.querySelector('main') || document.body).prepend(message);
+            }
+            for (const id of ['keyboard-grid', 'products', 'featured-products', 'more-products', 'productSelector', 'results-container']) {
+                const element = document.getElementById(id);
+                if (element) { element.classList.remove('hidden'); element.innerHTML = '<p role="status" class="col-span-full rounded-xl border border-white/10 bg-white/5 p-6 text-slate-300">Product listings are temporarily unavailable. Please try again later.</p>'; }
+            }
+            const summary = document.getElementById('search-summary');
+            if (summary) summary.textContent = 'Product search is temporarily unavailable.';
+            for (const id of ['compareSection', 'emptyState', 'no-results', 'no-products']) document.getElementById(id)?.classList.add('hidden');
+        }
+    };
+    window.addEventListener('error', function (event) {
+        if ((event.filename || '').includes('/product-quarantine.js')) { ProductTrust.failed = true; event.preventDefault(); }
+    });
+    document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
+    </script>
+    <script src="/product-quarantine.js"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -9044,6 +9075,7 @@
         "updated": "2026-04-03"
     }
 ];
+    topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts));
 document.addEventListener('click', function(e) {
         const nav = document.getElementById('mobile-nav');
         const btn = document.querySelector('.mobile-menu-btn');

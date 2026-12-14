@@ -834,3 +834,49 @@ Completed Items:
 - Production was not published and browser automation was not run.
 
 Preview or Production: Preview
+
+
+### 2026-12-14 - Product Trust R1-A1 Local Quarantine
+
+Type: Product trust remediation — local implementation only
+
+Completed Items:
+
+- Added shared `product-quarantine.js` configuration for B08TVN6M4K, B07QXVCNZZ and B0B3SDTHC8 only, recording status, reason, 2026-12-14 verification date, PARTIAL/BLOCKED results and explicit restoration conditions.
+- Filtered the actual topProducts arrays in homepage, layout, category, use-case and Compare pages, and filtered the separate search-index consumers in homepage and Search. Original records, prices, ratings, URLs and historical collection files remain intact.
+- Added Compare selection and comparison-render guards against quarantined products. No query-string or persisted selection restoration exists in the current Compare implementation.
+- Confirmed no target ASIN occurs in static brand cards, Silent recommendations or static Compare recommendations; no changes to those pages were needed.
+- Local Chrome/Puppeteer checks across 13 affected routes found no target purchase links. Homepage retained 30 cards; Search retained 286 records, removed exactly the three targets, and rendered 243 tagged Amazon links for the keyboard query. Normal Compare selection worked; legacy target IDs and injected target selection were rejected.
+- Parsed all changed inline JavaScript; confirmed title, H1, canonical, metadata and JSON-LD unchanged and existing Amazon URL literals unchanged. Master data remains 625 records; shared predicate excludes exactly the three authorized ASINs. Explicit ASIN, URL and encoded-URL checks passed.
+- Switches still reports the pre-existing `renderProducts is not defined` runtime error; reproduced against HEAD baseline and deliberately left outside scope. No new runtime errors observed on the affected routes.
+
+Pending / Limitations:
+
+- Preview and Production verification not performed or authorized. Browser external resource requests were blocked during local checks; visual/external asset verification is not claimed.
+- A/B1/B2/B3 and C1 follow-ups remain pending. No other governance ASINs were remediated.
+- Shared script must be served with the affected HTML; raw JSON/JS source records deliberately retain quarantined evidence. Restoration requires evidence and separate approval.
+- No commit, push, merge or deployment performed.
+
+Preview or Production: Neither — local only, awaiting ChatGPT review
+
+
+### 2026-12-14 - Product Trust R1-A1.1 Fail-Closed Hardening
+
+Type: Quarantine stability — local only
+
+Completed Items:
+
+- Preserved R1-A1 uncommitted changes and the same three QUARANTINED ASINs. Configuration now permits configured VERIFIED records, rejects QUARANTINED/unknown states and leaves unconfigured ASINs unchanged; restoration still requires external evidence and separate authorization.
+- Added identical fail-closed adapters to 13 integrated pages, with no duplicate ASIN lists. Unavailable configuration/methods produce empty dynamic product data and English status notices; static content/navigation remain. Compare selection/results use the adapter. Search ends its unavailable state without an unhandled rejection.
+- Ran 65 local Chrome/Puppeteer scenarios: 13 routes each under normal loading, configuration 404, injected script exception, missing object and missing method. All completed with no target purchase links and no new uncaught runtime errors; all 52 failure scenarios showed notices and retained headers. Normal homepage retained 30 cards, Search retained 286 records, and normal Compare selected two products.
+- Temporary in-memory configuration tests passed: QUARANTINED rejects, VERIFIED permits, unconfigured permits and unknown state rejects. Real records were not changed to VERIFIED.
+- Confirmed SEO title/H1/meta/canonical/JSON-LD unchanged. Switches pre-existing renderProducts error remains deliberately unfixed.
+
+Pending / Limitations:
+
+- Tests blocked external resources; no external asset/visual or deployment verification claimed. Transport-abort failure was not separately injected (404 and missing-object behavior were tested).
+- Navigation presence was checked; full navigation interaction and responsive layout were not retested. Existing A/B/C follow-ups remain pending.
+- Browser script exceptions from product-quarantine.js are deliberately prevented from becoming uncaught errors and mark the adapter failed; no unfiltered fallback is used. Raw evidence remains accessible as source data.
+- No commit, push, merge, Preview or Production deployment.
+
+Preview or Production: Neither — local only, awaiting final code review
