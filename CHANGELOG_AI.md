@@ -891,3 +891,14 @@ Type: Quarantine and search error handling
 - Tested the 13 deployed baseline files with the patch applied in an isolated JavaScript harness. All 104 filter cases and 10 search loading cases passed. Browser and deployment validation remain separate.
 
 Preview or Production: Development branch, pending Preview verification.
+
+### 2026-12-16 - Product Trust R1-A1.2 Production verification
+
+Type: Production release and smoke tests
+
+- After user approval, main fast-forwarded from 46b3c4b to 469b42539a87a953919fc69481fa34de3127de20. Vercel Git deployment dpl_3vKkYMkm9V647Exd4PsjHtnzYtJ9 was READY on mechkeyshub.com.
+- Root, 13 HTML files, product-quarantine.js and search-index.json returned HTTP 200 with the expected bytes. Search retained its existing noindex,follow directive.
+- Chrome checks across 13 pages found no purchase links for B08TVN6M4K, B07QXVCNZZ or B0B3SDTHC8. Verified homepage at 1440 and 390 px, mobile search and tablet comparison selection and removal. Script harness passed 104 filter and 10 search cases.
+- Known issues remain outside this release, including the Switches renderProducts ReferenceError, missing homepage H1 and further product identity reviews. No live Amazon revalidation.
+
+Preview or Production: Production
