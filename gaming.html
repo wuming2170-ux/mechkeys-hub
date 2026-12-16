@@ -202,7 +202,12 @@
         failed: false,
         ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function'); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
-        filter: function (products) { return Array.isArray(products) ? products.filter(product => this.allowed(product)) : []; },
+        filter: function (products) {
+            if (!Array.isArray(products) || !this.ready()) return [];
+            const filtered = products.filter(product => this.allowed(product));
+            // Discard the entire batch if any check failed during filtering.
+            return this.ready() ? filtered : [];
+        },
         notice: function () {
             if (this.ready()) return;
             if (!document.getElementById('product-trust-notice')) {

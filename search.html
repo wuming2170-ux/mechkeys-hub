@@ -148,7 +148,12 @@
         failed: false,
         ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function'); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
-        filter: function (products) { return Array.isArray(products) ? products.filter(product => this.allowed(product)) : []; },
+        filter: function (products) {
+            if (!Array.isArray(products) || !this.ready()) return [];
+            const filtered = products.filter(product => this.allowed(product));
+            // Discard the entire batch if any check failed during filtering.
+            return this.ready() ? filtered : [];
+        },
         notice: function () {
             if (this.ready()) return;
             if (!document.getElementById('product-trust-notice')) {
@@ -233,7 +238,7 @@
     <section class="py-8 px-4">
         <div class="max-w-7xl mx-auto">
             <h1 class="text-3xl font-bold mb-2">Search Results</h1>
-            <p class="text-gray-400 mb-8" id="search-summary">Searching...</p>
+            <p class="text-gray-400 mb-8" id="search-summary" role="status">Searching...</p>
 
             <!-- Search box -->
             <form action="/search.html" method="get" id="search-page-form" class="mb-8 max-w-3xl">
@@ -292,13 +297,27 @@
     }
 
     // Load search index
-    fetch('/search-index.json')
-        .then(r => r.json())
-        .then(data => {
+    async function loadSearchIndex() {
+        try {
+            const response = await fetch('/search-index.json');
+            if (!response.ok) throw new Error('Search index HTTP error');
+            const data = await response.json();
+            if (!Array.isArray(data)) throw new Error('Invalid search index');
             searchIndex = ProductTrust.filter(data);
-            searchIndexLoaded = true;
-            performSearch();
-        }).catch(function () { searchIndex = []; searchIndexLoaded = true; ProductTrust.notice(); });
+        } catch (error) {
+            searchIndex = [];
+            searchIndexLoaded = false;
+            document.getElementById('results-container').replaceChildren();
+            document.getElementById('results-container').classList.add('hidden');
+            document.getElementById('no-results').classList.add('hidden');
+            document.getElementById('search-summary').textContent =
+                'Product search is temporarily unavailable. Please reload the page to try again.';
+            return;
+        }
+        searchIndexLoaded = true;
+        performSearch();
+    }
+    loadSearchIndex();
 
     function formatProductPrice(price) {
         if (price === null || price === undefined) return "Check current price";

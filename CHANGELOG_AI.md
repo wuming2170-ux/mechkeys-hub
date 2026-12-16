@@ -880,3 +880,14 @@ Pending / Limitations:
 - No commit, push, merge, Preview or Production deployment.
 
 Preview or Production: Neither — local only, awaiting final code review
+
+### 2026-12-16 - Product Trust R1-A1.2
+
+Type: Quarantine and search error handling
+
+- Discard the entire filtered batch if a quarantine check fails, including after earlier records passed. Applied to the same 13 HTML pages.
+- Handle network errors, HTTP errors, invalid JSON and non-array search indexes. Search shows a reload message and hides stale results. The homepage keeps its recommendations when only the index request fails.
+- No changes to the quarantine list, product records, URLs or SEO metadata.
+- Tested the 13 deployed baseline files with the patch applied in an isolated JavaScript harness. All 104 filter cases and 10 search loading cases passed. Browser and deployment validation remain separate.
+
+Preview or Production: Development branch, pending Preview verification.
