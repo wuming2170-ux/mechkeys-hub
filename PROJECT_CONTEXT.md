@@ -11,6 +11,12 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-D1 热插拔与 RGB 三态治理（2026-12-17）
+
+- 分支 codex/product-trust-r2-d1，基于 R2-C4-E 正式版和上线记录，当前仅 Preview，未获正式发布批准。
+- product-quarantine.js 在原隔离与纠偏后按 ASIN 统一输出 true / false / null。467 个在用 ASIN 的判断依据为同一商品的现有展示标题、GMMK 2 编辑说明及 Filco 明确 No。旧抓取的 false、普通背光和可换键帽不能单独证明功能。新增或变更商品需复核对应 ASIN 和静态卡片。未逐一核验厂商 SKU。
+- Compare 显示 Yes / No / Unknown，品牌卡只保留有依据的正向标签，热插拔专题只列明确支持的商品。未调整原始商品、隔离名单、链接、SEO 或搜索覆盖。
+
 ### R2-C4-E 正式上线（2026-12-17）
 
 正式提交 97b24665fb103ca8b3f80cf0b74829af79cb8118，Vercel dpl_75fC5yQNTLZFSDN8GZ586sjN3eHf READY。30 个正式站文件通过，226 个搜索结果在四种视口实测无标题截断、按钮错位或横向溢出。目录 420 条及 4 个导购型号，417 个独立购买 ASIN，Compare 439，搜索 232 条（194 个购买入口）。两款 B75 指向各自变体，静音导购暂停 RK84 链接。保留 9 个冲突隔离。K108 Pro、黑色 KJ1、小鸭键盘及编码跳转链接仍待核实。未核实 Amazon 实时变体。

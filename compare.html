@@ -12804,11 +12804,10 @@
                 <td class="p-4 text-slate-400 font-medium">${spec.label}</td>
                 ${selectedProducts.map(p => {
                     let val = p[spec.key];
-                    if (spec.bool && val == null) return '<td class="p-4 text-center">—</td>';
                     if (spec.bool) {
-                        const cls = val ? 'compare-check' : 'compare-x';
-                        const icon = val ? '<i class="fas fa-check"></i>' : '<i class="fas fa-times"></i>';
-                        return `<td class="p-4 text-center ${cls} text-xl">${icon}</td>`;
+                        if (val === true) return '<td class="p-4 text-center compare-check">Yes</td>';
+                        if (val === false) return '<td class="p-4 text-center compare-x">No</td>';
+                        return '<td class="p-4 text-center text-slate-400">Unknown</td>';
                     }
                     return `<td class="p-4 text-center">${val || '-'}</td>`;
                 }).join('')}

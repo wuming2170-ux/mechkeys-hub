@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-D1 hot-swap and RGB trust
+
+Type: Product display corrections, Preview only. Production approval pending.
+
+- Normalized imported feature values by listing and made Compare distinguish Yes, No and Unknown. Corrected Filco negatives, K673 Pro hot-swap and Matcha no RGB. Suppressed unsupported feature pros.
+- Updated 365 legacy cards on 21 brand pages, three layout badge conditions and hot-swap eligibility. Removed the unrelated fallback from the hot-swap grid.
+- Checked 12 embedded product lists and search against the previous display identities. Compare retains 439 items. No source inventory, quarantine policy, affiliate destinations or metadata edits.
+
 ### 2026-12-17 - R2-C4-E Production confirmation
 
 Type: User-approved independent release

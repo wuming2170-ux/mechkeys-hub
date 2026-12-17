@@ -15494,8 +15494,12 @@ document.addEventListener('click', function(e) {
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-        const filteredProducts = topProducts.filter(p => (p.name || '').toLowerCase().includes('hot-swap') || (p.name || '').toLowerCase().includes('swappable') || (p.name || '').toLowerCase().includes('热插拔')).slice(0, 30);
-        renderProducts(filteredProducts.length > 0 ? filteredProducts : topProducts.slice(0, 30));
+        const filteredProducts = topProducts.filter(p => p.hot_swap === true).slice(0, 30);
+        renderProducts(filteredProducts);
+        if (!filteredProducts.length && ProductTrust.ready()) {
+            const grid = document.getElementById('keyboard-grid');
+            if (grid) grid.textContent = 'No confirmed hot-swappable keyboards available.';
+        }
     });
     </script>
 

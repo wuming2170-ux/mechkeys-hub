@@ -12684,7 +12684,7 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size');
                 <div class="flex flex-wrap gap-2 mb-4">
                     <span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.switch_type || '—'}</span>
                     <span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.connectivity || '—'}</span>
-                    ${p.hot_swap ? '<span class="text-xs bg-indigo-600 px-2 py-1 rounded">Hot-swap</span>' : ''}
+                    ${p.hot_swap === true ? '<span class="text-xs bg-indigo-600 px-2 py-1 rounded">Hot-swap</span>' : ''}
                 </div>
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition mb-2">
