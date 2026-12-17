@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-A Production confirmation
+
+Type: Authorized standalone release
+
+Completed Items:
+
+- Fast-forwarded main from 52cb489ae4bda35b849df8f55fac62af8963abe1 to 528fb142c7fd1cab1139744b8a96de99d78736a6. Git deployment dpl_HG1JSyToRcpYvNaoByfJk86ysnUZ reached READY for Production.
+- Verified 23 production responses including the home and directory routes. All returned HTTP 200 with no noindex restriction and matched Preview after excluding its injected feedback script.
+- Production browser checks confirmed 30 homepage cards, 509 Compare options, mobile comparison of two products, 270 keyboard search results and zero carrying case results. Verified directory and page counts for all five brands. No target purchase links or console errors observed in the sampled views.
+- External identity of B0DGPJQV3Z remains unresolved. Directory-wide reconciliation remains separate.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R2-A accessory exclusions and identity quarantine
 
 Type: Product trust update
