@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A2 Production confirmation
+
+Type: Authorized standalone release
+
+Completed Items:
+
+- Fast-forwarded main from 469b42539a87a953919fc69481fa34de3127de20 to b9be6c6bd87fd0e2c74859482441646198bff16b after Preview checks. Git deployment dpl_54eN7cSsYg31znyN1kDq9d8MfNBK READY. No later remediation included.
+- Preview included phone and tablet checks of Gaming, Full Size, Compare, Search, TKL, Glorious and home. Mobile menu toggled, and the renewed Cherry listing had no purchase link in the comparison with the white Glorious board.
+- Checked 22 production responses against Preview excluding its feedback script. Search retained its original noindex,follow. Browser checked mobile home (30 links), Search, Gaming and TKL, desktop Full Size and interactive Compare. No purchase links for the three R1-A1 targets or the paused Cherry target in those checks.
+- Direct Amazon requests returned 503 for all five. Current offers and variants remain unconfirmed. Existing Switches issue and R1-A3 remain open. This documentation follows the release on the development branch only.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R1-A2 keyboard identity corrections
 
 Type: Product trust remediation on codex/product-trust-r1-a2
