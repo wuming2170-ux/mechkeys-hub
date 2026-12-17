@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-B Production confirmation
+
+Type: Authorized standalone release
+
+Completed Items:
+
+- Fast-forwarded main from 22c8b45734602df64777ad6d5a6e52a817de7c4f to 52cb489ae4bda35b849df8f55fac62af8963abe1. Vercel Git deployment dpl_HR38FeR8uSfkY6AJ2vk4vcsnZNYv READY.
+- Confirmed 39 production HTML files plus the homepage root matched the approved Preview excluding the Vercel feedback script. The static check covered 542 literal Amazon anchors.
+- Browser checks covered home at 390, 768 and 1440 px, Search, Compare, Best Value, Switches, 60%, 75%, TKL, Cherry, Other and the TKL vs 75% guide. No console errors observed. Home retained 30 cards and disclosed commissions before its first purchase link. Compare showed eight rows without a price tier. Cherry Renewed remained informational.
+- Historical source data was retained. Live Amazon offers and affiliate account attribution were not tested. Follow up on stale metadata and legacy generators. Documentation recorded on the development branch only.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R1-B price, rating and affiliate presentation
 
 Type: Product data trust / recommendations and affiliate links
