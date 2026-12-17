@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A3 Production confirmation
+
+Type: Authorized standalone production release
+
+Completed Items:
+
+- After Preview acceptance, fast-forwarded main from b9be6c6bd87fd0e2c74859482441646198bff16b to 6dd785c15a339396e091d2223213c504713b12c0. Vercel Git deployment dpl_2o4ZZY3FLR6Drd7F8AYchEi5bTDa READY.
+- Checked 22 production responses against Preview excluding the Vercel feedback script. Confirmed 30 homepage cards, zero results for Hard Case Replacement, 516 comparison options, and a working mobile comparison of HyperX and Glorious.
+- Checked TKL, Full Size, mobile keyboard search and brand counts against directory entries (Akko 11, Cherry 58, Other 168, Razer 18). No purchase links for the twelve accessory targets, three quarantined identities or paused renewed item in checked results.
+- Preserved original records. Existing Switches runtime issue remains pending R1-A4. This follow-up record is on the development branch only.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R1-A3 complete keyboard eligibility
 
 Type: Product trust / accessory exclusions

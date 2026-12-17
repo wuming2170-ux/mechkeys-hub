@@ -15,7 +15,7 @@ Current Phase: Product Data Trust Audit & Remediation
 
 2026-12-17 R1-A2 已独立发布，main 和 Production 均为 b9be6c6bd87fd0e2c74859482441646198bff16b，Vercel dpl_54eN7cSsYg31znyN1kDq9d8MfNBK READY。五项修订已上线。Amazon 直接请求均返回 503，当前变体与在售情况未确认。Cherry 翻新品暂停购买，其余四款保留链接。
 
-2026-12-17 R1-A3 开发分支 `codex/product-trust-r1-a3` 已启动，待 Preview 验收。整机列表排除 12 个已识别的配件 ASIN，保留原数据，另撤下四个品牌页的对应卡片。此批未发布正式站。品牌目录历史总数及重复分组另行审计，Switches 既有错误留给 R1-A4。
+2026-12-17 R1-A3 已独立发布，main 和 Production 均为 6dd785c15a339396e091d2223213c504713b12c0，Vercel dpl_2o4ZZY3FLR6Drd7F8AYchEi5bTDa READY。整机列表排除 12 个已识别的配件 ASIN，保留原数据，另撤下四个品牌页的对应卡片。正式站首页 30 张推荐卡，Compare 516 个可选项，保护壳搜索未命中。品牌目录历史总数及重复分组另行审计，Switches 既有错误留给 R1-A4。
 
 1. **R1-A2 五个错配 ASIN**。2026-12-14 C1 基于历史抓取，以下为历史身份依据。B09LJWWX4Y 对应 Logitech MX Mechanical 全尺寸 Clicky，B07YMHGP86 对应 HyperX Alloy Origins Core TKL Red，B0D1DN9GR2 对应 Logitech G515 LIGHTSPEED TKL 白色段落轴，B0D82LCXWP 对应 Cherry KC 200 MX Brown 翻新品，B09YZ4L8SJ 对应 Glorious GMMK 2 65% 白色线性轴。不要与 65% 页黑色推荐 B09YZ48RQH 混用。
 2. 复核时列出每个入口的可见标题、链接、图片、规格及购买页实际选中 ASIN。记录证据、日期、版本和新旧状况。保留已正确的 Gaming 推荐。无法核实时建议暂停错误入口，不猜测替换，不沿用冲突商品的价格或评分。按入口验收搜索、比较、分类、品牌和静态推荐，检查联盟 tag、手机和平板交互。
