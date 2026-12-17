@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C4-D 正式上线（2026-12-17）
+
+正式提交 fcaf92db39e9a89561d706d8a03dacc97c8cfc81，Vercel dpl_2y6bQCaLyDfjEA3evpn17Fe88CdC READY。30 个正式站文件通过核对。目录 434 条展示，另有 4 个 Leopold 导购型号。431 个购买 ASIN 无重复，Compare 453、搜索 247。三款比较及移除、Geeky 命中、K503 隔离、75% 页 8 个补充推荐位均通过。黑色 KJ1 和小鸭键盘仍待品牌核实，B08CFPXPB7 与 B0B3RJML38 保持隔离。未核实 Amazon 实时变体。
+
 ### R2-C4-D 独立预览（2026-12-17）
 
 分支 codex/product-trust-r2-c4-d，基于正式版 aff3da2 和验收记录 72e2157。合并两组 Keychron 重复。排除 19 个键鼠套装和 17 个非机械或仅标明机械手感的商品，另隔离 B08CFPXPB7、B0B3RJML38 两处型号冲突。目录 434 条展示及 4 个导购型号，431 个购买 ASIN 无重复，Keychron 81、Other 54、Compare 453、搜索 247。黑色 KJ1 和小鸭键盘待核实。保留原始记录，未核实 Amazon 实时变体。待预览验收及单独上线授权。

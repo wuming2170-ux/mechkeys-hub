@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-D Production confirmation
+
+Type: User-approved independent release
+Completed items:
+- Fast-forwarded main from aff3da22eba962c9af7a72097b50970da5f35705 to fcaf92db39e9a89561d706d8a03dacc97c8cfc81. Vercel dpl_2y6bQCaLyDfjEA3evpn17Fe88CdC READY on mechkeyshub.com.
+- Verified 30 HTTP 200 responses. All 15 Preview files matched after excluding feedback injection. The remaining 15 brand pages matched unchanged source. All 23 brand counts were reconciled including the separate Leopold guide. Directory has 434 listings plus four guide models. All 431 purchase ASINs are distinct and retain the affiliate tag, sponsored attribute and paid disclosure.
+- Confirmed Compare 453, search 247 and separate red and brown C2 variants. Selected C2, V3 and white KJ1 in production and removed the KJ1. Geeky resolved to B0C77GZYP6, K503 returned zero results and the 75% page retained eight additional recommendations without DK75. Checked Compare and 75% at 390 and 768 px.
+- Black KJ1 B0FYDFJGHK and duck keyboard B0GMLLY8FK remain unresolved. B08CFPXPB7 and B0B3RJML38 remain quarantined. No live Amazon variant, stock or price verification.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C4-D Standalone mechanical keyboard listings
 
 Type: Display eligibility, duplicate removal and listing brand review
