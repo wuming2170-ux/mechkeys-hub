@@ -19,7 +19,11 @@ Current Phase: Product Data Trust Audit & Remediation
 
 2026-12-17 R1-A4 已独立上线，main 与 Production 为 22c8b45734602df64777ad6d5a6e52a817de7c4f，Vercel dpl_B5Hor8npycY7HfThKfGoWMwYYaUT READY。已移除 Switches 失效回调，三种视口与三个直达链接均复测通过。商品记录及分类规则未修改，516 条中有 279 条未匹配三个轴体筛选，后续另查。
 
-2026-12-17 R1-B 价格、评分与联盟链接治理已独立上线，main 和 Production 均为 52cb489ae4bda35b849df8f55fac62af8963abe1，Vercel dpl_HR38FeR8uSfkY6AJ2vk4vcsnZNYv READY。原始数据保留，移除购买区旧星级、商品价格、评论数及自动档位。首页按固定 ASIN 清单展示 30 个选项，展示顺序不依据价格或评分。保留编辑选购建议与独立指南中的通用预算说明。购买链接前增加佣金说明，购买按钮旁标注 Paid link。39 个 HTML 文件及根路径已与 Preview 核对。正式站抽查首页、搜索、比较、轴体、布局、品牌与专题入口通过。下一步建议 R2 品牌目录与 SEO 只读审计，尚未启动。
+2026-12-17 R1-B 价格、评分与联盟链接治理已独立上线，main 和 Production 均为 52cb489ae4bda35b849df8f55fac62af8963abe1，Vercel dpl_HR38FeR8uSfkY6AJ2vk4vcsnZNYv READY。原始数据保留，移除购买区旧星级、商品价格、评论数及自动档位。首页按固定 ASIN 清单展示 30 个选项，展示顺序不依据价格或评分。保留编辑选购建议与独立指南中的通用预算说明。购买链接前增加佣金说明，购买按钮旁标注 Paid link。39 个 HTML 文件及根路径已与 Preview 核对。正式站抽查首页、搜索、比较、轴体、布局、品牌与专题入口通过。
+
+R2 品牌目录与 SEO 只读初审已完成。R2-A 开发分支候选版本增加 7 条配件排除（含 1 条仅在主数据出现的收纳包），另隔离 B0DGPJQV3Z 的整机与保护膜身份冲突。移除 5 个品牌页的 7 张静态卡片，同步目录分项。未核实 Amazon 实时商品，不得据此恢复冲突商品。待 Preview 验收与独立发布授权。
+
+后续建议分开处理目录重复名称和总数、品牌误归类、目录路由与 sitemap、SEO 文案及生成器保护。
 
 后续另查旧生成脚本、Compare 和 Best Value 元数据中对价格或评分的描述、未识别的配件与未归类轴体。未来若恢复数值，须有逐字段来源和可核查时效，不从存量快照直接恢复。
 

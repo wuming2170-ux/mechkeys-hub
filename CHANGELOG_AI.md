@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-A accessory exclusions and identity quarantine
+
+Type: Product trust update
+
+Completed Items:
+
+- Excluded pouches and cases B0FRFNG9BB, B0CDC1NCK7, B0G5G329G4 and catalog-only B0F9P27YWQ, cover B0CC8ZRR1L, feet B09L524SVK and battery B0F8YTDHPH from keyboard lists by ASIN.
+- Separately quarantined B0DGPJQV3Z due to conflicting GT61 keyboard and silicone cover descriptions. Catalog evidence only. No Amazon identity or availability verification.
+- Removed seven static cards across Keychron, Logitech, Razer, RK Royal Kludge and NuPhy. Adjusted each affected page and directory count. Preserved raw snapshots, editorial recommendations and directory-wide totals pending a separate count audit.
+- Compared the predicate on the master, search index and twelve page arrays. Only targeted records changed eligibility. Eligible master rows 610 to 602, search 282 to 275 and Compare 516 to 509. Tested both explicit ASIN fields, direct and encoded URLs and internal ID independence.
+
+Preview or Production: Preview candidate only. Production approval pending.
+
 ### 2026-12-17 - R1-B Production confirmation
 
 Type: Authorized standalone release

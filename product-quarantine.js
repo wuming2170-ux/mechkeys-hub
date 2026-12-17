@@ -2,6 +2,7 @@
 (function (root) {
     'use strict';
     const records = Object.freeze({
+        B0DGPJQV3Z: Object.freeze({status: 'QUARANTINED', reason: 'Catalog and brand card describe a surmen GT61 keyboard while search and use-case records describe a Razer-compatible silicone cover.', verifiedAt: '2026-12-17', externalResult: 'NOT_CHECKED', restoreWhen: 'Confirm the exact ASIN and variant externally, reconcile all conflicting records and explicitly approve restoration.'}),
         B08TVN6M4K: Object.freeze({status: 'QUARANTINED', reason: 'Local M98/Leopold identity conflict; Amazon response selected a different ASIN.', verifiedAt: '2026-12-14', externalResult: 'PARTIAL', restoreWhen: 'Confirm this exact ASIN and variant using sufficient external evidence; explicitly approve restoration.'}),
         B07QXVCNZZ: Object.freeze({status: 'QUARANTINED', reason: 'Local Flow2/title versus keycap URL identity conflict; external access blocked.', verifiedAt: '2026-12-14', externalResult: 'BLOCKED', restoreWhen: 'Confirm this exact ASIN and variant using sufficient external evidence; explicitly approve restoration.'}),
         B0B3SDTHC8: Object.freeze({status: 'QUARANTINED', reason: 'Local Logitech title, Leopold brand and FC660MBT URL identity conflict; external access blocked.', verifiedAt: '2026-12-14', externalResult: 'BLOCKED', restoreWhen: 'Confirm this exact ASIN and variant using sufficient external evidence; explicitly approve restoration.'})
@@ -20,7 +21,15 @@
         B0CBK74L29: 'switch',
         B0FCS4J3JH: 'switch',
         B09Z2SJJQ8: 'carrying-case',
-        B07GCGX8Q1: 'keyboard-case'
+        B07GCGX8Q1: 'keyboard-case',
+        // R2-A: explicit accessory listings, including one catalog-only case.
+        B0FRFNG9BB: 'carrying-case',
+        B0CDC1NCK7: 'carrying-case',
+        B0CC8ZRR1L: 'keyboard-skin',
+        B09L524SVK: 'replacement-feet',
+        B0F8YTDHPH: 'replacement-battery',
+        B0G5G329G4: 'carrying-case',
+        B0F9P27YWQ: 'carrying-case'
     });
     function getAsin(product) {
         if (!product) return '';
