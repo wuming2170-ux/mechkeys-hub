@@ -24,6 +24,7 @@
     // R1-A3: explicit product types, separate from unresolved identities.
     // These ASINs describe parts or cases, not complete keyboards.
     const accessoryTypes = Object.freeze({
+        B0GJRT6JWR: 'macro-keypad',
         B07R39F66J: 'keycap',
         B07XDXFSBP: 'keycap',
         B096SW9S7P: 'keycap',
@@ -200,9 +201,66 @@
         B0F2MNWCB6: {"brand":"AULA","layout":"Full Size","switch_type":null,"connectivity":"Wireless"},
         B0FFG49DGP: {"brand":"NuPhy","layout":"75%","switch_type":null,"connectivity":"Wireless"}
     });
+    // R2-C4-B: keyboard brands, independent of switch maker and keycap profile.
+    const keyboardListings = Object.freeze({
+        B0CXY7Q7F1: {"brand":"Ducky","name":"Ducky Origin Black Double Shot PBT (Cherry MX Red)"},
+        B0D8R1GGFS: {"brand":"Ducky","name":"Ducky One 2 Pro Mini White Edition, RGB LED - Cherry Silver (US)"},
+        B0BSP1Y7L4: {"brand":"Ducky","name":"Ducky One 3 Mini Aura 60% – Black, Silent Red"},
+        B0BGKS273R: {"brand":"Filco","name":"Filco Majestouch 3 Ninja TKL Laser Engraved PBT (Cherry MX Brown)"},
+        B07MNNC2VJ: {"brand":"Filco","name":"Filco Stingray Ninja Low Profile Cherry MX Low Profile Red"},
+        B0DTG6KXDB: {"brand":"HITIME x XVX","name":"HITIME x XVX H61 60% – Wired, Kanagawa"},
+        B0CXYB18QT: {"brand":"Ducky","name":"Ducky Origin Black Double Shot PBT (Cherry MX Blue)"},
+        B0BSP3HV18: {"brand":"Ducky","name":"Ducky One 3 Mini Aura 60% – White, Red"},
+        B0D437TXFM: {"brand":"Leopold","name":"Leopold FC630MBT Blue/Grey 60% Bluetooth (Cherry MX2A Brown)"},
+        B0CXYBHG24: {"brand":"Ducky","name":"Ducky Origin Black Double Shot PBT (Cherry MX Silent Red)"},
+        B0BSNZPB6V: {"brand":"Ducky","name":"Ducky One 3 SF Aura 65% – Black, Silent Red"},
+        B0BSP35VRY: {"brand":"Ducky","name":"Ducky One 3 Mini Aura 60% – Black, Red"},
+        B0BDMLY69R: {"brand":"Corsair","name":"Corsair K100 AIR Wireless RGB – Black"},
+        B09GTRMJXY: {"brand":"Corsair","name":"Corsair K65 RGB MINI 60% – White, MX Speed"},
+        B09RYS2BCB: {"brand":"Ducky","name":"Ducky One 3 TKL Matcha Hotswap Double Shot PBT Quack (Cherry MX Silent Red)"},
+        B09Y36RQF1: {"brand":"Ducky","name":"Ducky One 3 White 60% – Silent Red"},
+        B09RYYLRDQ: {"brand":"Ducky","name":"Ducky One 3 Matcha Full-Size Keyboard (Cherry MX Silent Red)"},
+        B0BBV4625G: {"brand":"Filco","name":"Filco Majestouch 3 Full Size Double Shot PBT Cherry MX Brown"},
+        B08HR68MQZ: {"brand":"Corsair","name":"Corsair K100 RGB – Black, MX Speed Silver","layout":"Full Size"},
+        B0CYCMKGXZ: {"brand":"Ducky","name":"Ducky Origin Vintage Double Shot PBT (Cherry MX Brown)"},
+        B0CYCPSVN2: {"brand":"Ducky","name":"Ducky Origin Vintage Double Shot PBT (Cherry MX Blue)"},
+        B0CYCNP4GZ: {"brand":"Ducky","name":"Ducky Origin Vintage Double Shot PBT (Cherry MX Silent Red)"},
+        B0BWJPHNMF: {"brand":"Ducky","name":"Ducky One 2 Pro Mini, RGB LED - Cherry Silver (US)"},
+        B0DHW4GW5V: {"brand":"Ducky","name":"Ducky Zero 6108 Classic Black Hotswap Bluetooth RGB - Cherry MX2A Red"},
+        B0BBV2HY6F: {"brand":"Filco","name":"Filco Majestouch 3 TKL Double Shot PBT Cherry MX Red"},
+        B0BBV1SSW8: {"brand":"Filco","name":"Filco Majestouch 3 TKL Double Shot PBT Cherry MX Brown"},
+        B09Y2GGNFN: {"brand":"Ducky","name":"Ducky One 3 TKL Pure White Hotswap RGB (Cherry MX Red)"},
+        B0D9XGS2CF: {"brand":"Leopold","name":"Leopold FC630MBT Coral/Blue 60% Bluetooth (Cherry MX2A Silent Red)"},
+        B0DHW5D8LM: {"brand":"Ducky","name":"Ducky Zero 6108 Pure White Hotswap Bluetooth RGB - Cherry MX2A Brown"},
+        B0DZ23N8C2: {"brand":"Ducky","name":"Ducky One 2 Pro RGB Pudding - Cherry MX2A Blue Switch"},
+        B0BSNYZ9CH: {"brand":"Ducky","name":"Ducky One 3 Aura 100% – Black, Blue switches"},
+        B0CXY9B7Y5: {"brand":"Ducky","name":"Ducky Origin Black Double Shot PBT (Cherry MX Brown)"},
+        B0D47V71DS: {"brand":"Ducky","name":"Ducky One 3 Pro Nazca 8K Hotswap RGB Triple Shot PBT - Cherry MX2A Speed Silver"},
+        B0C7C34Y6F: {"brand":"Ducky","name":"Ducky One 3 Pro Nazca 8K – MX2A Brown"},
+        B0CXY7ZKSG: {"brand":"Ducky","name":"Ducky Origin Black Double Shot PBT (Cherry MX Silver)"},
+        B0B3SB6RSC: {"brand":"Leopold","name":"Leopold x MK FC660MBT Vapor 65% Double Shot PBT Wireless/Bluetooth (Cherry MX Brown)"},
+        B0B3Y99WSZ: {"brand":"Leopold","name":"Leopold x MK FC660M Vapor 65% Double Shot PBT (Cherry MX Brown)"},
+        B0B8JZCMJG: {"brand":"Leopold","name":"Leopold FC650MDS Blue/Grey PD 65% Double Shot PBT (Cherry MX Blue)"},
+        B0B8JZ43XX: {"brand":"Leopold","name":"Leopold FC650MDSBT Bluetooth Blue/Grey PD 65% Double Shot PBT (Cherry MX Blue)"},
+        B0BW25LPV6: {"brand":"Leopold","name":"Leopold FC750RBT Navy Blue TKL Bluetooth PD Double Shot PBT Cherry MX Brown"},
+        B0B8FTS1WW: {"brand":"Leopold","name":"Leopold FC650MDS White/Pink PD 65% Double Shot PBT (Cherry MX Brown)"},
+        B0FDW2GSDD: {"brand":"Filco","name":"Filco Majestouch 3 HAKUA TKL Keyboard (Cherry MX Brown)"},
+        B0BGKR52NX: {"brand":"Filco","name":"Filco Majestouch 3 Ninja Laser Engraved PBT (Cherry MX Red)"}
+    });
     function forDisplay(product, index, rows) {
         const targets = listingTargets(product);
         const asin = targets[0];
+        const keyboard = targets.find(key => Object.prototype.hasOwnProperty.call(keyboardListings, key));
+        if (keyboard) {
+            if (targets.some(target => target !== keyboard)) return null;
+            const fields = keyboardListings[keyboard];
+            // Retain full search terms where the index has a more detailed title.
+            const title = product.name || '';
+            const name = !product.amazon_asin && !product.asin && title
+                ? (title.startsWith(fields.brand + ' ') ? title : fields.brand + ' ' + title)
+                : fields.name;
+            product = {...product, ...fields, name};
+        }
         const matched = targets.find(key => Object.prototype.hasOwnProperty.call(reconciledListings, key));
         if (matched) {
             if (targets.some(target => target !== matched)) return null;

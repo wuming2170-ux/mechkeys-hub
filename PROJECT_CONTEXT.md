@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C4-B Cherry 品牌归属（2026-12-17）
+
+开发分支 codex/product-trust-r2-c4-b，基于正式版 8249c34 及其验收记录。Cherry 56→12，35 张移至相应品牌或 Other，8 张 FC 卡撤出 Cherry，仅在动态展示纠正 Leopold 归属，五键宏键盘停止参与整机展示。目录 477 条及四个导购型号。待 Preview 验收及独立上线授权。未核实 Amazon 实时变体，未修改原始证据。Other 其余重复、搜索标题截断留待后续。
+
 ### R2-C4-A 独立发布（2026-12-17）
 
 正式提交 8249c3448a9308a20bc8683e8af75c2cad8106db，Vercel dpl_CFdwxMMLmGPVck85wpJyFEWKxHVK READY。仅处理 M98、A99 Pro、R98 Pro、Flow2、F108 PRO、Air75 V3 六个指定 ASIN 的跨品牌冲突。四款移入对应品牌页，Keymatic 与 LOFREE 署名保留在 Other。合并 F108 PRO 重复展示，保留历史数据和既有链接。Amazon US 直接请求均为 503，当前变体未核实。正式站 22 个文件与预览一致，Leopold 搜索 2 条，Compare 496 条，目录 486 条商品展示。Cherry 归属、其余 Other 重复及搜索标题截断留待后续。

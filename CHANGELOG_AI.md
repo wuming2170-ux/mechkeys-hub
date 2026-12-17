@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-B Cherry keyboard attribution
+
+Type: Manufacturer correction on display surfaces
+Completed items:
+- Reviewed 44 non-Cherry candidates by title, model family and ASIN. Cherry MX switches and Cherry profile keycaps do not establish the keyboard maker. Live Amazon US variants, prices and stock were not verified. Sources include https://ducky.global/products/one-3-matcha, https://ducky.global/products/ducky-origin-vintage, https://store.leopold.co.jp/ and https://www.corsair.com/us/en/p/keyboards/ch-912a014-na/k100-rgb-mechanical-gaming-keyboard-cherry-mx-speed-black-ch-912a014-na.
+- Moved 24 cards to Ducky, seven to Filco, three to Corsair and the HITIME x XVX H61 to Other. Kept existing images and paid links on moved cards. Removed eight FC cards from Cherry without adding shopping links to the Leopold editorial guide. Excluded five-key macro pad B0GJRT6JWR from keyboard lists.
+- Shared display rules map 43 ASINs and correct the K100 RGB layout. Retained search keywords, previous quarantine and switch corrections, original archives and all page metadata. Directory now counts 477 listings plus four editorial models.
+- Tested 14 datasets and 23 brand pages. Compare 495, search 266. Unrelated rows and links unchanged. Further Other cleanup and search title wrapping remain separate.
+Preview or Production: Preview requested, Production unchanged
+
 ### 2026-12-17 - R2-C4-A Production confirmation
 
 Type: Standalone Git release after user approval
