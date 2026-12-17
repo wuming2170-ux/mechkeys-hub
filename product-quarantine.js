@@ -190,9 +190,31 @@
         B0G4TFGJC3: {"switch_type":"Hall Effect"},
         B0G4TZN7NJ: {"switch_type":"Hall Effect"}
     });
-    function forDisplay(product) {
+    // R2-C4-A: only the six reconciled ASINs. Keep original titles searchable
+    // and leave the source URLs (including non-purchasable search rows) untouched.
+    const reconciledListings = Object.freeze({
+        B0FVDVR1PC: {"brand":"Keymatic","layout":"96%","switch_type":null,"connectivity":"Wireless"},
+        B0FZSYY892: {"brand":"SOLAKAKA","layout":null,"switch_type":null,"connectivity":"Wireless"},
+        B0F1XS3JCQ: {"brand":"RK Royal Kludge","layout":"Compact with numpad","switch_type":"Linear","connectivity":"Wireless"},
+        B0FKLTZL13: {"brand":"LOFREE","layout":"100-key","switch_type":"Void Linear","connectivity":"Wireless"},
+        B0F2MNWCB6: {"brand":"AULA","layout":"Full Size","switch_type":null,"connectivity":"Wireless"},
+        B0FFG49DGP: {"brand":"NuPhy","layout":"75%","switch_type":null,"connectivity":"Wireless"}
+    });
+    function forDisplay(product, index, rows) {
         const targets = listingTargets(product);
         const asin = targets[0];
+        const matched = targets.find(key => Object.prototype.hasOwnProperty.call(reconciledListings, key));
+        if (matched) {
+            if (targets.some(target => target !== matched)) return null;
+            // Only F108 PRO has an identical second row. Never match by internal ID.
+            if (matched === 'B0F2MNWCB6' && Array.isArray(rows) &&
+                rows.slice(0, index).some(row => getAsin(row) === matched && row.url === product.url &&
+                    row.image === product.image && row.name === product.name)) return null;
+            const fields = reconciledListings[matched];
+            const title = product.name || '';
+            const name = title.startsWith(fields.brand + ' ') ? title : fields.brand + ' ' + title;
+            return {...product, ...fields, name, switch: fields.switch_type, hot_swap: null, rgb: null};
+        }
         const corrected = targets.find(key => Object.prototype.hasOwnProperty.call(listingCorrections, key));
         if (corrected) {
             if (targets.some(target => target !== corrected)) return null;

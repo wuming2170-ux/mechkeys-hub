@@ -6,6 +6,21 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-A cross-brand identity corrections
+
+Type: Scoped product display reconciliation
+Completed items:
+- Corrected six brand labels after matching the local title and decoded Amazon link to external ASIN references. No use of internal IDs. The six Amazon US detail requests returned HTTP 503. Live selected variants, current offers and availability remain unverified.
+- B0FVDVR1PC Keymatic M98 — https://www.tiendamia.cr/p/amz/b0fvdvr1pc/keymatic-teclado-mecanico-inalambrico-m98-con-pantalla-y-perilla-96
+- B0FZSYY892 SOLAKAKA A99 Pro — https://www.basketprice.com/p/solakaka-a99-pro-mechanical-keyboard-with-lcd-screen-metal-b0fzsyy892
+- B0F1XS3JCQ RK Royal Kludge R98 Pro — https://trackpin.co/p/B0F1XS3JCQ
+- B0FKLTZL13 LOFREE Flow2 — https://trackpin.co/p/B0FKLTZL13
+- B0F2MNWCB6 AULA F108 PRO — https://www.basketprice.com/p/aula-f108-pro-wireless-mechanical-keyboard-with-screen-knob
+- B0FFG49DGP NuPhy Air75 V3 — https://www.xydc.com/opendata/asin-research/US/B0FFG49DGP
+- Moved four existing cards to SOLAKAKA, RK Royal Kludge, AULA and NuPhy. Keymatic and LOFREE remain named in Other. Merged the identical duplicate F108 PRO display row. Existing ASIN destinations retained, no new Search purchase links.
+- Checked 14 data sets, prior exclusions and 23 directory counts. Other 155 cards, 486 listings plus four guide models, 496 Compare choices, 266 Search records. Raw data, historic URLs and SEO headers unchanged.
+Preview or Production: Preview candidate only. No main change.
+
 ### 2026-12-17 - R2-C3 Production confirmation
 
 Type: Standalone Git release after user approval
