@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-D2 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main from 487beb1f8bbb9bb181cc5188752d72332fe76566 to 90104da1647bae8fec647067b9b18bc42e541f0e. Vercel dpl_dejUmnD83VYik5oTWzarZH1sUXY4 READY on mechkeyshub.com.
+- Verified 36 HTTP 200 responses. All 35 changed site files matched Preview after excluding feedback injection. Search index unchanged. Checked 467 ASINs and 424 brand cards, including 234 changed cards.
+- Compare retained 439 options including eight kits. Checked Akko 5075B and Q6 Max kits against K673 Pro at 390, 768 and 1440 px. Confirmed all eight brand warnings and six existing kit search results at 390 px for search.
+- Linear 153, tactile 82, clicky 35, TKL 57, full-size 84 and hot-swap 30. No kits appeared in these six views. Layout unknown for 62 entries and switch unknown for 66 non-kits. No exhaustive manufacturer variant verification.
+
 ### 2026-12-17 - R2-D2 kit, layout and switch reconciliation
 
 Type: Product trust corrections, Preview only. Production approval pending.
