@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-B Production confirmation
+
+Type: Authorized standalone release
+
+Completed Items:
+
+- Fast-forwarded main from 528fb142c7fd1cab1139744b8a96de99d78736a6 to fdcd320908bea16c95998199b4a7d342dd7d2aee after Preview approval. Git deployment dpl_GLxYA8rpGnZRsf7Eprr7bvjnuYpx reached READY for Production.
+- Verified HTTP 200, expected canonical, no noindex and content parity with Preview excluding the feedback script for 25 production requests. The directory lists 23 distinct destinations with 498 product listings and 4 separate guide models.
+- Clicked through the directory to MageGee at 390px, Filco at 768px and Other Brands at 1440px. Confirmed 1, 2 and 168 cards respectively. No horizontal overflow or console errors observed.
+- Product identity and switch label follow-ups remain open for R2-C.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R2-B brand directory reconciliation
 
 Type: Directory labels and listing counts

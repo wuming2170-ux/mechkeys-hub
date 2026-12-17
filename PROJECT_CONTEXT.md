@@ -23,7 +23,7 @@ Current Phase: Product Data Trust Audit & Remediation
 
 R2 品牌目录与 SEO 只读初审已完成。R2-A 已独立上线，增加 7 条配件排除（含 1 条仅在主数据出现的收纳包），另隔离 B0DGPJQV3Z 的整机与保护膜身份冲突。移除 5 个品牌页的 7 张静态卡片，同步目录分项。未核实 Amazon 实时商品，不得据此恢复冲突商品。2026-12-17 正式版本 528fb142c7fd1cab1139744b8a96de99d78736a6，Vercel dpl_HG1JSyToRcpYvNaoByfJk86ysnUZ READY。23 个正式请求和浏览器抽查通过。
 
-R2-B 目录修正已进入开发分支，待 Preview 验收及单独上线授权。目录 22 个具名页面和 1 个综合页，共 498 条商品展示，另计 Leopold 4 个型号。商品展示按各页实际卡片数求和，可重复。去掉重复的 MageGee 入口，恢复 Filco 和 MageGee 名称。保留全部商品卡与历史数据。R2-C 待核对品牌误归类、MageGee 标题 Blue Switch 与 Linear Red 标签冲突及 B092CHWH1D 是否应收录。
+2026-12-17 R2-B 目录修正已独立上线，正式版本 fdcd320908bea16c95998199b4a7d342dd7d2aee，Vercel dpl_GLxYA8rpGnZRsf7Eprr7bvjnuYpx READY。正式站 25 个请求、三个视口的入口跳转及布局抽测通过。目录 22 个具名页面和 1 个综合页，共 498 条商品展示，另计 Leopold 4 个型号。商品展示按各页实际卡片数求和，可重复。去掉重复的 MageGee 入口，恢复 Filco 和 MageGee 名称。保留全部商品卡与历史数据。R2-C 待核对品牌误归类、MageGee 标题 Blue Switch 与 Linear Red 标签冲突及 B092CHWH1D 是否应收录。
 
 后续建议分开处理目录重复名称和总数、品牌误归类、目录路由与 sitemap、SEO 文案及生成器保护。
 
