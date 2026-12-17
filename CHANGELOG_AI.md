@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-D1 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main from 97b24665fb103ca8b3f80cf0b74829af79cb8118 to 487beb1f8bbb9bb181cc5188752d72332fe76566. Vercel dpl_8nUQZTvBbqbmgD7FihR1YSk5stV7 READY on mechkeyshub.com.
+- Verified 30 HTTP 200 responses. All 27 changed site files matched Preview after excluding Vercel feedback injection. Homepage, search page and index unchanged. Checked 419 static Amazon links for affiliate tag.
+- Tested 439 Compare options with Filco Ninja, K673 PRO and MX Mechanical Mini for Mac at 390, 768 and 1440 px. Both rows displayed No / Yes / Unknown with no page overflow. Filco Convertible II also displayed No for both.
+- Confirmed 30 hot-swap cards and checked Filco, Redragon and Keychron badges on Production. Unknown counts remain 220 hot-swap and 169 RGB. No live variant-by-variant vendor verification.
+
 ### 2026-12-17 - R2-D1 hot-swap and RGB trust
 
 Type: Product display corrections, Preview only. Production approval pending.

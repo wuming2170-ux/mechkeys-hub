@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-D1 正式上线（2026-12-17）
+
+正式提交 487beb1f8bbb9bb181cc5188752d72332fe76566，Vercel dpl_8nUQZTvBbqbmgD7FihR1YSk5stV7 READY。30 个文件均返回 200，27 个变更文件与预览一致。Compare 439 款，390、768、1440 像素实测三态正确，两款 Filco 均为 No。热插拔专题 30 款，已复测 Filco、Redragon、Keychron 品牌卡。热插拔 220 款、RGB 169 款仍为未知，未逐款核验厂商变体。
+
 ### R2-D1 热插拔与 RGB 三态治理（2026-12-17）
 
 - 分支 codex/product-trust-r2-d1，基于 R2-C4-E 正式版和上线记录，当前仅 Preview，未获正式发布批准。
