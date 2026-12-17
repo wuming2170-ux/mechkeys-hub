@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-B brand directory reconciliation
+
+Type: Directory labels and listing counts
+
+Completed Items:
+
+- Removed one duplicate link to MageGee. Restored Filco and MageGee names and left one Other Brands collection at the end of the directory.
+- Reconciled the 23 distinct destination pages with their static cards. The 498 product listings include repeat appearances. Four Leopold guide models are counted separately.
+- Updated the directory summary and the three affected detail headers and descriptions. Allowed the headers to wrap on small screens. Preserved product cards, scripts, canonicals, URLs and raw brand data.
+- The second MageGee catalog ASIN and the existing Blue Switch versus Linear Red labeling conflict require a separate product review.
+
+Preview or Production: Preview candidate only
+
 ### 2026-12-17 - R2-A Production confirmation
 
 Type: Authorized standalone release
