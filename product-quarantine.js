@@ -6,6 +6,22 @@
         B07QXVCNZZ: Object.freeze({status: 'QUARANTINED', reason: 'Local Flow2/title versus keycap URL identity conflict; external access blocked.', verifiedAt: '2026-12-14', externalResult: 'BLOCKED', restoreWhen: 'Confirm this exact ASIN and variant using sufficient external evidence; explicitly approve restoration.'}),
         B0B3SDTHC8: Object.freeze({status: 'QUARANTINED', reason: 'Local Logitech title, Leopold brand and FC660MBT URL identity conflict; external access blocked.', verifiedAt: '2026-12-14', externalResult: 'BLOCKED', restoreWhen: 'Confirm this exact ASIN and variant using sufficient external evidence; explicitly approve restoration.'})
     });
+    // R1-A3: explicit product types, separate from unresolved identities.
+    // These ASINs describe parts or cases, not complete keyboards.
+    const accessoryTypes = Object.freeze({
+        B07R39F66J: 'keycap',
+        B07XDXFSBP: 'keycap',
+        B096SW9S7P: 'keycap',
+        B0C3H7PR1Z: 'switch',
+        B0D99P16XP: 'switch',
+        B0D7QW8SQ9: 'switch',
+        B0CJY6RV2V: 'switch',
+        B0FDQDT45R: 'switch',
+        B0CBK74L29: 'switch',
+        B0FCS4J3JH: 'switch',
+        B09Z2SJJQ8: 'carrying-case',
+        B07GCGX8Q1: 'keyboard-case'
+    });
     function getAsin(product) {
         if (!product) return '';
         return String(product.amazon_asin || '').trim().toUpperCase();
@@ -13,7 +29,7 @@
     function isAllowed(product) {
         if (!product) return false;
         // Check explicit ASIN and URL targets; never infer identity from internal IDs.
-        const targets = [getAsin(product)];
+        const targets = [getAsin(product), String(product.asin || '').trim().toUpperCase()];
         for (const value of [product.url, product.link]) {
             if (!value) continue;
             let decoded = String(value);
@@ -21,7 +37,10 @@
             const match = decoded.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[/?#]|$)/i);
             if (match) targets.push(match[1].toUpperCase());
         }
-        return !targets.some(asin => Object.prototype.hasOwnProperty.call(records, asin) && records[asin].status !== 'VERIFIED');
+        return !targets.some(asin =>
+            Object.prototype.hasOwnProperty.call(accessoryTypes, asin) ||
+            (Object.prototype.hasOwnProperty.call(records, asin) && records[asin].status !== 'VERIFIED')
+        );
     }
-    root.ProductQuarantine = Object.freeze({records, isAllowed});
+    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed});
 })(globalThis);

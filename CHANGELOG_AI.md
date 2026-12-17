@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A3 complete keyboard eligibility
+
+Type: Product trust / accessory exclusions
+
+Completed Items:
+
+- Excluded three keycap listings, seven loose switch listings, a carrying case and a keyboard case by explicit ASIN or purchase URL in the shared keyboard filter. Product type comes from catalog titles, not live Amazon verification. Preserved the three R1-A1 quarantine decisions and R1-A2 corrections.
+- Removed matching static cards and synchronized directory counts for Akko (11), Cherry (58), Other (168) and Razer (18). No change to raw data, brand totals across the site, historical generators or editorial switch guides.
+- Simulated 12 active arrays, search and master data. Search retains 282 records and Compare 516. Homepage excludes B09Z2SJJQ8 before ranking and retains 30 slots. Checked direct and encoded URLs, conflicting fields and internal IDs. The master still holds 625 records.
+- Browser checks pending. The pre-existing Switches renderProducts error is outside this change.
+
+Preview or Production: Preview candidate only, pending review
+
 ### 2026-12-17 - R1-A2 Production confirmation
 
 Type: Authorized standalone release
