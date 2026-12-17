@@ -12714,14 +12714,16 @@
 ];
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts));
 
+    // Imported IDs collide across sources. Bind the selector to each filtered row.
+    topProducts.forEach((product, index) => { topProducts[index] = {...product, compareKey: `row-${index}`}; });
     let selectedProducts = [];
 
     function renderProductSelector() {
         const container = document.getElementById('productSelector');
         container.innerHTML = topProducts.map(p => `
-            <button onclick="toggleProduct('${p.id}')"
+            <button onclick="toggleProduct('${p.compareKey}')"
                 class="product-select-btn p-3 rounded-xl border border-white/20 text-left text-sm"
-                id="btn-${p.id}">
+                id="btn-${p.compareKey}">
                 <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-16 object-contain mb-2 rounded">
                 <div class="font-medium text-xs leading-tight">${p.name}</div>
             </button>
@@ -12729,12 +12731,12 @@
     }
 
     function toggleProduct(id) {
-        const product = topProducts.find(p => p.id === id);
+        const product = topProducts.find(p => p.compareKey === id);
         if (!ProductTrust.allowed(product)) return;
         const btn = document.getElementById('btn-' + id);
 
-        if (selectedProducts.find(p => p.id === id)) {
-            selectedProducts = selectedProducts.filter(p => p.id !== id);
+        if (selectedProducts.find(p => p.compareKey === id)) {
+            selectedProducts = selectedProducts.filter(p => p.compareKey !== id);
             btn.classList.remove('selected');
         } else {
             if (selectedProducts.length >= 3) {

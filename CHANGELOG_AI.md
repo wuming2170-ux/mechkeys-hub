@@ -19,7 +19,7 @@ Quarantine pending exact variant review: B092CHWH1D, B0DB1YLSVR, B0CBM8R78V, B0D
 - B004VKUSG6 Filco Majestouch 2 – Cherry MX Brown (https://pricehistory.app/p/filco-majestouch-2-mechanical-keyboard-cherry-mx-wxxqXrIm)
 - B0CQ2MSP2B RK Royal Kludge S98 Wireless Mechanical Keyboard (https://device.report/rk-royal-kludge/b0cq2msp2b)
 
-Checked all 14 input sets against the prior filter. Only the six holds were newly excluded where present. Compare 504 → 498, Search 270 → 265. Checked inline JS syntax and all 23 directory counts. Preview browser checks pending.
+Checked all 14 input sets against the prior filter. Only the six holds were newly excluded where present. Compare 504 → 498, Search 270 → 265. Checked inline JS syntax and all 23 directory counts. Initial Preview testing found MageGee and TECWARE sharing ID 10003. Compare now selects and removes by filtered row key, preserving raw IDs. Retest on the updated Preview.
 
 ### 2026-12-17 - R2-C1 Production confirmation
 
