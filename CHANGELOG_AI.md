@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-E Production confirmation
+
+Type: User-approved independent release
+Completed items:
+- Fast-forwarded main from fcaf92db39e9a89561d706d8a03dacc97c8cfc81 to 97b24665fb103ca8b3f80cf0b74829af79cb8118. Vercel dpl_75fC5yQNTLZFSDN8GZ586sjN3eHf READY on mechkeyshub.com.
+- Verified 30 HTTP 200 responses, including 20 files matching Preview after excluding Vercel feedback injection. Reconciled all 23 brand pages with 420 listings plus four separate guide models, 417 distinct purchase ASINs and retained affiliate disclosures.
+- Tested 226 keyboard results at 390, 768, 1440 and 2560 px. No clipped titles, page overflow or misaligned purchase buttons. Longest title 200 characters. Checked renewed listing without a link, zero results, clearing the query and YUNZII B75 search. Search retains noindex,follow with 232 results including 194 purchase links. Compare has 439 options.
+- Verified separate links for two YUNZII B75 variants and the paused RK84 link in the silent guide. Nine conflicting ASINs remain quarantined. No live Amazon price, stock or variant checks.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C4-E Search titles and product consistency
 
 Type: Search display and cross-page catalog reconciliation
