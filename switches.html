@@ -269,7 +269,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2c2"></script>
+    <script src="/product-quarantine.js?v=r2d2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12785,14 +12785,18 @@
         "identityReviewed": "2026-12-17"
     }
 ];
-    topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts));
+    topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 
     function getSwitchCategory(switchType) {
-        if (!switchType) return '';
-        const s = switchType.toLowerCase();
-        if (s.includes('linear') || s.includes('red') || s.includes('yellow') || s.includes('black')) return 'linear';
-        if (s.includes('tactile') || s.includes('brown')) return 'tactile';
-        if (s.includes('clicky') || s.includes('blue')) return 'clicky';
+        // Match explicit feel or a known variant, never a substring of a switch name.
+        const label = (switchType || '').trim().toLowerCase();
+        const feel = label.match(/\b(linear|tactile|clicky)\b/);
+        if (feel) return feel[1];
+        if (['gateron red', 'optical red', 'outemu red', 'jupiter red', 'silk pom red',
+            'silent k pro red', 'mx2a red', 'cherry mx low profile red', 'mx speed',
+            'cherry mx silver', 'cherry silver', 'mlx red v2'].includes(label)) return 'linear';
+        if (label === 'optical brown') return 'tactile';
+        if (label === 'hybrid blue') return 'clicky';
         return '';
     }
 

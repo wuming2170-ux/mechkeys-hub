@@ -651,6 +651,211 @@
         return null;
     }
 
+
+    // R2-D2. Exact ASIN overrides for imported listings. A null entry explicitly
+    // withdraws a suspect default. Do not infer size from a model number or a
+    // switch from a case colour. Use the same fields for search, badges and filters.
+    const barebones = new Set('B0FLDHKMWX B09YZ3WTZ8 B09YZ538FY B09963YS4P B01MSVHZTT B09966HJT6 B0DCGT7P3H B0CSYGRQ5Q'.split(' '));
+    function specIndex(groups) {
+        const index = new Map();
+        for (const [value, keys] of groups) {
+            for (const key of keys.split(' ')) index.set(key, value);
+        }
+        return index;
+    }
+    const layoutOverrides = specIndex([
+        ["Compact with numpad", 'B0DKNWS8X6 B0DKNSSKQT B0CJ4QSX9T B0F8PYRDBF B0DKN46FXP B0F93FMYD5 B0DS7SF7BJ'],
+        ["Compact with numpad", 'B0G4TFGJC3 B0GL6Y4MVQ'],
+        ["Full Size", 'B0CLH89X2K B0CLHC34YW B0CLH96LY4 B0CH3MRGK7 B09LK1P1RD B09LK2Q3HL B0CDWP1D58'],
+        ["Full Size", 'B0DJNMXZXF B08WQX1XS3 B08G4H448Q B0F7RTZ5SS B0FDKPF9QJ B0BXW81W3W B07KCRTN9Q'],
+        ["Full Size", 'B09DK9CSTQ B0BSNYZ9CH B0CSYGRQ5Q B0DCH5GHVR B08YRRLV25 B0BV3T6FSV B0B8FR938D'],
+        ["Full Size", 'B0DCHKYNWF B09YZ3BNYP B0DCHR635V B0DCGT7P3H B0G13JTSY9 B0D631D7N9 B0FG2MWXCJ'],
+        ["Full Size", 'B08Z6X4NK3 B086YD9Z2X B0C5XH23ZK B01NAI2TXC B0DK8WN5B7 B0FKBJ5L2Y B0CS68QV83'],
+        ["Full Size", 'B00NATU530 B0CSXYG85H B0G3TGDDNW B0FR55BYWP'],
+        ["75%", 'B0DCVQBMVP B0DCVPGB9N B0D4YKXSPD B0DM8QFPWG B08LSJ4RHH B0DGQ4XG27 B0DCVSBSQG'],
+        ["75%", 'B0GK8ZFLVJ B0CF1Q4WHT B0DJNYH3X2 B0FLD91DCH B0CVCFFN7X B0FLDHKMWX B0CLG95X4G'],
+        ["75%", 'B08M3KPXV5 B0D83KCLPR B0F1C924S2 B0CYZHC69C B0D14N2QZF B0F1T7D29Q B0DCHKHZNS'],
+        ["75%", 'B09963YS4P B09WRSX7JX B0DCHP3ZSD B0DDR3YLQS B0D96H4TSK B0F9YFY3BF B09YV3S2RT'],
+        ["75%", 'B07QBPDWLS B09GG1ZD6V B0G4M99132 B0FN3FZX1S B0DZMLL649 B0CMYYKJFN B0CMXC46KH'],
+        ["75%", 'B0CMYYQDST B0D5PWYM8X B0FFFZ7R2K B0FFGSRLR2 B0C9ZJHQHM B0FMK2JP7V B0CDX5XGLK'],
+        ["75%", 'B0C3GDTYNJ B0BGPZ66VC B098Q6SHS8 B098Q6CF65 B0GL1TWXTF B0GHZ3PHXD B0GJ4WYQ5B'],
+        ["75%", 'B0FLX7FFY5 B0FPQ8GRMB B0FPQ6MTV5 B0FF9WN7R1 B0G3PTHM36 B0FBRV9WZX B0DBV65LH9'],
+        ["75%", 'B07Z4Z35D3 B0G24YWPPM B0FY6QGKQM B0C9THQ36P B0CWGR5KM9'],
+        ["65%", 'B07ZT7W5FP B0D3L31BD1 B0CRTQDQ9R B0BZ4CZNNZ B0BC8S7229 B0BX6B4K6S B0DDBYZG2M'],
+        ["65%", 'B09NVKW45T B09NVG5JPR B0B1F47J8W B0D2XPQ9KB B09RLXG4KW B09YZ48RQH B09YZ3WTZ8'],
+        ["65%", 'B09YZ538FY B09RB7XB8Q B0CT4SP53Y B0F6N6X2MQ B0CJ8Z2FY5 B0BSP3XGQY'],
+        ["60%", 'B0D8R1GGFS B0BWJPHNMF B07W3KPM97 B0DSMWJD6M B0FX4BTD9T B0DTG6KXDB B0BSP4RDYL'],
+        ["60%", 'B09Y2D5BBR B09Y2JNTPS B08KGQM8D6 B0FQBTRTFY B0DH27NBTB B08QV9D8WN B0FJRGTFF3'],
+        ["60%", 'B0BVVYW6L6 B0D1G3HPSH B0C77GZYP6 B0F598Z1QQ B0B1TMSGQ4 B0CHQJK59Y B0F2GVF5HC'],
+        ["60%", 'B0FFJDH7GM B0FL19HHYS B0DP9V3VBC B0FMFBZCVT B0DP9VC6SL B089GN2KBT B0F62XJWMF'],
+        ["60%", 'B095ST5TSW B0B148M3TC B0DRHV9BGN B096S17LLZ B0CP5SZ2JB B0DP9X3FQT'],
+        ["96%", 'B0C7KFZ5TL B0G1Y9TPQN B0F1CGBP44 B0CLLHSWRL B0D9NZNLYF B0CQ4TBV2N B0D5LKZD3J'],
+        ["96%", 'B0GGGD5KJR B0CX4SCGT3 B0CRKQ1BQ9 B0DWMX5TXV B07WS7KSGT B0FSKC87NC B0CQ2L9PCB'],
+        ["96%", 'B0CQ2MSKJM B0C49N4MKS B0C49KC6P2 B0CMTR3VJC B0F6376QK8 B08LYMDYV9 B0C49H3BN1'],
+        ["96%", 'B0CR17L7C4'],
+        ["98%", 'B0FPWR96KY B0D9Y4NY7F B0B87N1714'],
+        ["99%", 'B0GMR9V158'],
+        ["68-key", 'B0DPZL65J8 B0BGXZF1MD B0G1SJCCP9 B0BGYMYPDB B0BHSSZ8NJ'],
+        ["95-key", 'B0DKHHWJT3'],
+        ["97-key", 'B0BQJF5G4X'],
+        ["98-key", 'B0DT6CKGT4 B0FLVJQ66S B0CZ6SMBR4 B0B87RCDLZ B0DG2SYQKR'],
+        ["100-key", 'B0CJ2Q799Z'],
+        ["TKL", 'B079HQM71L B0DF2KPGJ3 B079HTZQYV B0DLHK9BDB B09RYVRTFS B0BSNZ37C9 B09Y2F7CQ2'],
+        ["TKL", 'B01MSVHZTT B0D83TJ5RB B0D7J5XVXG B0DY1BYPHH B0DY17T591 B0DY1DXBW4 B08B5WHYTT'],
+        ["TKL", 'B08B5WFP9S B0F43V6CW1 B0DT3F35D4 B0DYHH8ZXC B0BVX8YJ37 B08Z7J4KV3 B07QQB9VCV'],
+        ["TKL", 'B098J8XTLG B09698GFZJ B016MAK38U B0BTDGXZ9V B09Y2KY2NV B08HMNS8B3'],
+        ["Compact", 'B0877DQJJR B09LK3JCHX B09LJTPXCF B07W86N3JV B09LK63PKB B0CN1MS518 B0891L5SS3'],
+        ["Detachable numpad", 'B0F3SH26P9 B0F3SCQ658'],
+        [null, 'B09DKQWTNC B0DD4Z4PMG B0BZWLX9VN B09G9SZTZZ B09RYS67W9 B08FQTGFT5 B07NZX84HB'],
+        [null, 'B08M38ZWPS B0C8QYB8W6 B08QTXDBJ8 B0C6RK64Z2 B0D4NMMFXB B0C8QTMK43 B0CK43NCL2'],
+        [null, 'B07G11G2X8 B07VPVFJDD B0CF3VGQFL B098785CL3 B0G1M6QL9M B07ZGDD6B1 B09Y2GV7LM'],
+        [null, 'B0F3MKVPPT B0DRNHQG82'],
+    ]);
+    const switchOverrides = specIndex([
+        [null, 'B0D2XPQ9KB B0CJ4QSX9T B07M66R9DG B0F5W7VRSQ B0DPWX3WTL B0DKN46FXP B0F1T7D29Q'],
+        [null, 'B0D9NZNLYF B0D5LKZD3J B0DZ28ZGYL B0DCHKYNWF B0DCHKHZNS B0DCHR635V B0DCHP3ZSD'],
+        [null, 'B0877DQJJR B0DDR3YLQS B0D96H4TSK B0DM8QFPWG B07QQB9VCV B098J8XTLG B0F58SM5BT'],
+        [null, 'B0D5PWYM8X B0DBZGH5XM B0C9ZJHQHM B0FPWR96KY B0F598Z1QQ B07G11G2X8 B0DJNMXZXF'],
+        [null, 'B0GL1TWXTF B0GHZ3PHXD B0FPQ8GRMB B0FPQ6MTV5 B0G1M6QL9M B0G24YWPPM B0FR55BYWP'],
+        [null, 'B0C9THQ36P'],
+        ["Rosewood", 'B0DJNYH3X2'],
+        ["Piano", 'B0DKNWS8X6'],
+        ["Kailh Ice Cream Pink", 'B0DKNSSKQT'],
+        ["Creamy Blue", 'B0CVCFFN7X'],
+        ["Gateron Red", 'B07W3KPM97 B0CR165Y3J'],
+        ["ROG NX Snow Linear", 'B0C7KFZ5TL B0CP6J59XB'],
+        ["Linear", 'B0G1Y9TPQN B0D83KCLPR B0F1CGBP44 B0F8PYRDBF B0CLLHSWRL B0CQ4TBV2N B0DTG6KXDB'],
+        ["Linear", 'B09YZ48RQH B09YZ3BNYP B09LK2Q3HL B0F93FMYD5 B0DDBYZG2M B0DK8WN5B7 B0FKBJ5L2Y'],
+        ["Linear", 'B0DG2SYQKR B0DWMX5TXV B0G3PTHM36 B0GGGD5KJR B0DKNFPVT9 B0CLP634KF B0CX4SCGT3'],
+        ["Linear", 'B0DKNLMD9D B0DKHHWJT3'],
+        ["Reaper", 'B0F1C924S2 B0D14N2QZF B0CQ53BKWT'],
+        ["Greywood", 'B0CYZHC69C'],
+        ["Linear Silent Red", 'B0CLH89X2K B0BSP1Y7L4 B0BSNZPB6V B0F3MKVPPT'],
+        ["Cross Linear Viola", 'B0BZWLX9VN'],
+        ["MX Low Profile Speed", 'B09G9SZTZZ'],
+        ["MLX Red Linear", 'B0CH3MRGK7'],
+        ["Fox", 'B09WRSX7JX'],
+        ["Banana", 'B0F9YFY3BF'],
+        ["Silk POM Banana", 'B0G13JTSY9'],
+        ["Super Banana", 'B0D631D7N9 B0F47NZ6DM B0DJQZ9S92'],
+        ["Milk POM", 'B0FG2MWXCJ'],
+        ["Optical Red", 'B09YV3S2RT'],
+        ["Super Switch", 'B07QBPDWLS'],
+        ["Optical Brown", 'B09GG1ZD6V B0FN3FZX1S'],
+        ["Tactile", 'B08Z7J4KV3 B08Z6X4NK3'],
+        ["Tactile Quiet", 'B09LK3JCHX B09LK1P1RD'],
+        ["Clicky", 'B09LJTPXCF'],
+        ["Blush Nano", 'B0DZMLL649 B0FFFZ7R2K B0FFG49DGP'],
+        ["Red Nano", 'B0FFGSRLR2'],
+        ["Gateron Aloe", 'B0CMYYKJFN'],
+        ["Gateron Moss", 'B0DGQ4XG27'],
+        ["Clicky Green", 'B08FQTGFT5 B07NZX84HB B08M38ZWPS B0C6RK64Z2 B0C8QTMK43 B0CK43NCL2'],
+        ["Linear Yellow", 'B09698GFZJ B0C8QYB8W6 B0CF1Q4WHT B0BGPZ66VC'],
+        ["Linear Optical", 'B0F2GVF5HC B0FFJDH7GM'],
+        ["Analog Optical", 'B08QTXDBJ8 B0CG7BWG7J B0CG7FQML2'],
+        ["Tactile Orange", 'B0D4NMMFXB'],
+        ["Cream", 'B0FL19HHYS'],
+        ["Linear Dream", 'B0FBRV9WZX'],
+        ["Hybrid Blue", 'B07ZGDD6B1'],
+        ["Blueberry", 'B0FMFBZCVT'],
+        ["Magnetic/Hall Effect", 'B0DXZ97PCG B0F62XJWMF B0DSMWJD6M B0FX4BTD9T B0FQBTRTFY B0D83TJ5RB B0DCVQBMVP'],
+        ["Magnetic/Hall Effect", 'B0DY1BYPHH B0DY17T591 B0DCVPGB9N B0DY1DXBW4 B0D4YKXSPD B0G1SJCCP9'],
+        ["Linear Red", 'B0F1ZW5BGT B089GN2KBT B0F43XFV36 B0D62Z6BJY B0CXY7Q7F1 B08G4H448Q B0B2DQHV7Z'],
+        ["Linear Red", 'B0DYNTXNYN B09JG8H5R8 B0G3FWCFPP B0CMTR3VJC B07QBPCGY2 B08Y8RSC1Q B08Y8NKX6Z'],
+        ["Linear Red", 'B0BSP35VRY B0BXW81W3W B0FLVJQ66S B09Y2GGNFN B0BSP3HV18 B07KCRTN9Q B09BVCVTBC'],
+        ["Linear Red", 'B09JG81YRT B08MLJMDNN B0FYDFJGHK B0BBV2HY6F B0BGKR52NX B07SWNSXQN B07TGQ7CNF'],
+        ["Linear Red", 'B0CZ6SMBR4 B0CLG95X4G B0BV3T6FSV B09Y2D5BBR B0BSNZ37C9 B09RB7XB8Q B0DH27NBTB'],
+        ["Linear Red", 'B0DYHH8ZXC B0BVX8YJ37 B086YD9Z2X B0DPZL65J8 B08QV9D8WN B0BVVYW6L6 B0D1G3HPSH'],
+        ["Linear Red", 'B0C77GZYP6 B0D3L31BD1 B0CT4SP53Y B0BGXZF1MD B0CRTQDQ9R B0B1TMSGQ4 B0BZ4CZNNZ'],
+        ["Linear Red", 'B0BC8S7229 B0BX6B4K6S B0C5XH23ZK B0CDX5XGLK B0CDWP1D58 B016MAK38U B0CF3VGQFL'],
+        ["Linear Red", 'B0CS68QV83 B098785CL3 B098Q6SHS8 B0DP9V3VBC B0DBV65LH9 B0B1F47J8W B095ST5TSW'],
+        ["Linear Red", 'B0B148M3TC B0G3TGDDNW B0CP5SZ2JB'],
+        ["GL Red Linear", 'B0DB1WY5L9'],
+        ["Outemu Red", 'B079HQM71L'],
+        ["Flamingo", 'B0BQJF5G4X'],
+        ["Silent Tactile", 'B0F3SH26P9'],
+        ["Lime Magnetic", 'B0GD7FLJFF'],
+        ["Silent Linear", 'B0F3SCQ658'],
+        ["Wine Red", 'B0GKDM7FRJ B0GKCCP1MD'],
+        ["Jupiter Banana", 'B0CR14G15Q'],
+        ["Silk POM Red", 'B0G13KFDFQ'],
+        ["Wisteria Linear", 'B0FK55ZMXK'],
+        ["Linear HyperX Red", 'B07W86N3JV B0891L5SS3'],
+        ["Mint Mambo", 'B0FDKPF9QJ'],
+        ["Silent K Pro Red", 'B0DT3LPDGP B0DT3HZYVZ'],
+        ["K Pro Banana", 'B0C49KC6P2 B0C49H3BN1'],
+        ["Baby", 'B0GKCS2WFP B0GKCP6CG1'],
+        ["Jupiter Red", 'B0CR16KS3F'],
+        ["Specter Linear", 'B0DP2W7BRF'],
+        ["OPX", 'B08HR74WV4'],
+        ["Silent", 'B0FWCG4NDG'],
+        ["Cocoa Cream V2", 'B0DT72GPXF B0D9Y4NY7F'],
+        ["Blush", 'B0FP55LLSJ'],
+        ["MX2A Red", 'B0DHW4GW5V'],
+        ["Milk V2", 'B0FLX6H62D'],
+        ["Cherry MX Low Profile Red", 'B07MNNC2VJ'],
+        ["MX Speed", 'B09GTRMJXY'],
+        ["MLX", 'B0GNSBL1H3'],
+        ["Clicky Blue", 'B00NATU530 B09DKQWTNC B0C3GDTYNJ B0BGYMYPDB B0DP9VC6SL B0BHSSZ8NJ B0DP9X3FQT'],
+        ["Candy", 'B0FY6QGKQM'],
+        ["Tactile Brown", 'B0BTDGXZ9V B09Y2KY2NV B08M3KPXV5 B0DLHK9BDB B0CLHC34YW B0B8FR938D B09RYVRTHC'],
+        ["Tactile Brown", 'B08KGQM8D6 B08B5WHYTT B08LSJ4RHH B08B5WFP9S B0G4M99132 B0F43V6CW1 B0CMXC46KH'],
+        ["Tactile Brown", 'B0CMYYQDST B0CRKQ1BQ9 B0F6N6X2MQ B01NAI2TXC B07VPVFJDD B098Q6CF65 B0CSXYG85H'],
+        ["Tactile Brown", 'B07Z4Z35D3 B0B87N1714'],
+        ["Gateron Kangaroo", 'B0BSP3XGQY'],
+        ["Cherry MX Silver", 'B09Y2GV7LM'],
+        ["Tactile Aqua", 'B08HMNS8B3'],
+        ["Gateron Zero", 'B0DRHV9BGN'],
+        ["Gateron Optical Yellow", 'B096S17LLZ'],
+        ["Linear Pink", 'B0DRNHQG82'],
+        ["Silver", 'B0CWGR5KM9'],
+    ]);
+
+    function specText(value) {
+        if (typeof value !== 'string') return null;
+        const label = value.trim();
+        return /^(?:other|unknown|undefined|null|n\/a|[-—])?$/i.test(label) ? null : label;
+    }
+
+    // Drop contradictory layout words from display copy only. Keep the original feeds.
+    function layoutText(value, layout) {
+        if (!value || !layout) return value;
+        if (layout === '75%' || layout === '65%') {
+            value = value.replace(/(?:Compact |Tenkeyless )?TKL Size \((?:65|75)%\), |TKL Size, |(?:Tenkeyless )?TKL | TKL(?=,)/gi, '')
+                .replace(/\b60(?:%| Percent) |Full Size /gi, '');
+        }
+        if (layout === '68-key') value = value.replace(/60% /g, '');
+        if (layout === '98%') value = value.replace(/Full Size /gi, '');
+        return value;
+    }
+
+    function applySpecs(result, key, conflict) {
+        const kit = !conflict && (barebones.has(key) ||
+            /\b(?:bare[ -]?bones?|frame only)\b/i.test(result.name || ''));
+        const layout = layoutOverrides.has(key) ? layoutOverrides.get(key) : specText(result.layout);
+        const type = switchOverrides.has(key) ? switchOverrides.get(key) :
+            specText(result.switch_type) || specText(result.switch);
+        result.barebones = kit;
+        result.layout = conflict ? null : layout;
+        result.switch_type = kit || conflict ? null : type;
+        result.switch = result.switch_type;
+        if (layoutOverrides.has(key) || ['B09YZ48RQH','B09YZ3WTZ8','B09YZ538FY','B09963YS4P','B09WRSX7JX','B09966HJT6','B0DDR3YLQS','B0C3GDTYNJ','B0CP6J59XB'].includes(key)) {
+            result.name = layoutText(result.name, result.layout);
+            result.tagline = layoutText(result.tagline, result.layout);
+        }
+        if (kit) {
+            result.tagline = 'Barebones kit — switches not included.';
+            result.description = [result.tagline];
+        }
+    }
+
+    function matchesLayout(pro, layout) {
+        if (/^(?:Compact TKL Layout|TKL)$/i.test(pro)) return layout === 'TKL' || layout === '80%';
+        if (/^Full Size(?: with Numpad)?$/i.test(pro)) return layout === 'Full Size';
+        if (/^Compact Layout$/i.test(pro)) return !!layout && layout !== 'Full Size';
+        return true;
+    }
+
     function forDisplay(product, index, rows) {
         const item = reconcileListing(product, index, rows);
         if (!item) return null;
@@ -658,11 +863,13 @@
         const conflict = targets.some(key => key !== targets[0]);
         const reviewed = listingFeatures.get(targets[0]);
         const result = {...item};
+        applySpecs(result, targets[0], conflict);
         for (const key of ['hot_swap', 'rgb']) {
             result[key] = conflict ? null : reviewed ? reviewed[key] : featureValue(item[key]);
         }
         if (Array.isArray(item.pros)) {
             result.pros = item.pros.filter(pro => {
+                if (!matchesLayout(pro, result.layout)) return false;
                 if (/^hot-swappable( custom keyboard)?$/i.test(pro)) return result.hot_swap === true;
                 if (/^rgb backlight$/i.test(pro)) return result.rgb === true;
                 return true;

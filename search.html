@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2c2"></script>
+    <script src="/product-quarantine.js?v=r2d2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -369,6 +369,7 @@
 
         const results = searchIndex.filter(p =>
             p.name.toLowerCase().includes(query) ||
+            (p.barebones && 'barebones kit'.includes(query)) ||
             (p.brand && (p.brand + ' ' + p.name).toLowerCase().includes(query)) ||
             (p.switch_type && p.switch_type.toLowerCase().includes(query)) ||
             (p.layout && p.layout.toLowerCase().includes(query))
@@ -393,7 +394,8 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            if (product.brand && product.brand !== 'Other') brand.textContent = product.brand;
+            const labels = [product.brand !== 'Other' && product.brand, product.barebones && 'Barebones kit — no switches included'].filter(Boolean);
+            if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
 
             const image = card.querySelector('img');

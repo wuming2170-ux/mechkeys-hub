@@ -296,7 +296,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2c2"></script>
+    <script src="/product-quarantine.js?v=r2d2"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12725,7 +12725,7 @@
                 class="product-select-btn p-3 rounded-xl border border-white/20 text-left text-sm"
                 id="btn-${p.compareKey}">
                 <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-16 object-contain mb-2 rounded">
-                <div class="font-medium text-xs leading-tight">${p.name}</div>
+                <div class="font-medium text-xs leading-tight">${p.barebones ? 'Barebones kit · ' : ''}${p.name}</div>
             </button>
         `).join('');
     }
@@ -12804,6 +12804,10 @@
                 <td class="p-4 text-slate-400 font-medium">${spec.label}</td>
                 ${selectedProducts.map(p => {
                     let val = p[spec.key];
+                    if (spec.key === 'switch_type' && p.barebones) {
+                        return '<td class="p-4 text-center text-amber-200">Barebones — no switches included</td>';
+                    }
+                    if (spec.key === 'layout' || spec.key === 'switch_type') val = val || 'Unknown';
                     if (spec.bool) {
                         if (val === true) return '<td class="p-4 text-center compare-check">Yes</td>';
                         if (val === false) return '<td class="p-4 text-center compare-x">No</td>';
@@ -12833,7 +12837,8 @@
 	            <tr class="border-t border-white/10 bg-slate-900/50">
 	                <td class="p-4 text-slate-400 font-semibold">Best For</td>
 	                ${selectedProducts.map(p => {
-	                    let verdict = '';
+	                    if (p.barebones) return '<td class="p-4 text-center">Custom build — assembly required</td>';
+                        let verdict = '';
 	                    if (p.layout === '60%' || p.layout === '65%') verdict += '🎮 Compact gaming';
 	                    else if (p.layout === 'TKL') verdict += '🖥️ Balanced use';
 	                    else if (p.layout === 'Full Size') verdict += '📝 Office/Numpad';

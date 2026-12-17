@@ -276,7 +276,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2c2"></script>
+    <script src="/product-quarantine.js?v=r2d2"></script>
     </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12874,6 +12874,7 @@ const topProducts = [
         const q = query.toLowerCase();
         return searchIndex.filter(p =>
             p.name.toLowerCase().includes(q) ||
+            (p.barebones && 'barebones kit'.includes(q)) ||
             (p.brand || '').toLowerCase().includes(q) ||
             (p.switch_type && p.switch_type.toLowerCase().includes(q)) ||
             (p.layout && p.layout.toLowerCase().includes(q))
@@ -12900,7 +12901,7 @@ const topProducts = [
                 <div class="flex items-center gap-3">
                     <img src="${p.image}" alt="" class="w-12 h-12 object-contain rounded" loading="lazy" onerror="this.hidden=true">
                     <div class="flex-1 min-w-0">
-                        <div class="font-semibold text-sm truncate">${p.name}</div>
+                        <div class="font-semibold text-sm truncate">${p.barebones ? 'Barebones · No switches · ' : ''}${p.name}</div>
                         <div class="text-xs text-gray-400">${p.brand || ''}</div>
                     </div>
                 </div>
@@ -12952,7 +12953,7 @@ const topProducts = [
             ];
             const byAsin = new Map(topProducts.map(p => [p.amazon_asin, p]));
             const choices = browseAsins.map(asin => byAsin.get(asin))
-                .filter(p => p && !p.purchasePaused && p.url?.startsWith('https://www.amazon.com/') && p.image && p.name);
+                .filter(p => p && !p.barebones && !p.purchasePaused && p.url?.startsWith('https://www.amazon.com/') && p.image && p.name);
             renderProducts(choices);
         }
     });

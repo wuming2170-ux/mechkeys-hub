@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-D2 kit, layout and switch reconciliation
+
+Type: Product trust corrections, Preview only. Production approval pending.
+Completed items:
+- Distinguished eight barebones listings from assembled products and unknown switches. Kept the listings in Compare and the six existing search entries. Excluded kits from assembled picks and switch categories.
+- Reconciled layout and switch fields by listing, removed unsupported default labels and contradictory layout copy, and updated brand cards. Refreshed the shared script version across 13 pages.
+- Preserved product feeds, D1 feature states, affiliate destinations and SEO metadata. Reference checks included https://www.keychron.com/products/keychron-q6-max-qmk-via-wireless-custom-mechanical-keyboard and https://www.gloriousgaming.com/pages/guide-gmmk3 .
+
 ### 2026-12-17 - R2-D1 Production confirmation
 
 Type: User-approved release

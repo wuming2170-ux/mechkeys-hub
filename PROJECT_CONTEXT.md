@@ -11,6 +11,12 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-D2 裸套件、布局及轴体（2026-12-17）
+
+- 分支 codex/product-trust-r2-d2，基于 R2-D1 正式版及其上线记录，仅 Preview。8 款裸套件在品牌、Compare 及现有搜索入口明确不含轴体，退出成品推荐和轴体筛选。搜索索引仍覆盖其中 6 款。
+- 按确切 ASIN 统一 layout、switch_type 和 switch。优先保留同一商品的明确型号、轴体及键数，未证实的旧默认值留空。Compare 区分 Unknown 和裸套件。依据为现有商品标题、已有纠偏及部分厂商规格抽查，未逐款核验实时变体。
+- 不改原始数组、隔离清单、搜索索引及购买目标。后续更新需同步静态品牌卡。复核参考 Keychron Q6 Max、K2 HE、Q1 HE、K6，Glorious GMMK 3 指南，EPOMAKER F99 及 Logitech MX Mechanical。
+
 ### R2-D1 正式上线（2026-12-17）
 
 正式提交 487beb1f8bbb9bb181cc5188752d72332fe76566，Vercel dpl_8nUQZTvBbqbmgD7FihR1YSk5stV7 READY。30 个文件均返回 200，27 个变更文件与预览一致。Compare 439 款，390、768、1440 像素实测三态正确，两款 Filco 均为 No。热插拔专题 30 款，已复测 Filco、Redragon、Keychron 品牌卡。热插拔 220 款、RGB 169 款仍为未知，未逐款核验厂商变体。

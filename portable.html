@@ -184,7 +184,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2c2"></script>
+    <script src="/product-quarantine.js?v=r2d2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -8934,7 +8934,7 @@
         "updated": "2026-04-03"
     }
 ];
-    topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts));
+    topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 document.addEventListener('click', function(e) {
         const nav = document.getElementById('mobile-nav');
         const btn = document.querySelector('.mobile-menu-btn');
@@ -15494,8 +15494,8 @@ document.addEventListener('click', function(e) {
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-        const filteredProducts = topProducts.filter(p => (p.name || '').toLowerCase().includes('60%') || (p.name || '').toLowerCase().includes('65%') || (p.name || '').toLowerCase().includes('tkl') || (p.name || '').toLowerCase().includes('tenkeyless') || (p.name || '').toLowerCase().includes('compact')).slice(0, 30);
-        renderProducts(filteredProducts.length > 0 ? filteredProducts : topProducts.slice(0, 30));
+        const portableLayouts = new Set(['60%', '65%', '68-key', 'Compact', 'TKL', '80%']);
+        renderProducts(topProducts.filter(p => portableLayouts.has(p.layout)).slice(0, 30));
     });
     </script>
 
