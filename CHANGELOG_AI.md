@@ -6,6 +6,18 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A4 Switches initialization
+
+Type: Runtime error fix
+
+Completed Items:
+
+- Reproduced a ReferenceError on the production switch guide at line 12788 after the product list had already rendered.
+- Removed the stale DOMContentLoaded listener calling undefined renderProducts. Kept filterProducts for initial display and hash changes. No changes to data, filters, trust rules, affiliate links, styles or SEO.
+- Checked inline JS syntax and simulated initial loads for all, linear, tactile, clicky and unrecognized hashes. Expected card counts are 516, 183, 40, 14 and 516 respectively. Unclassified records still appear only in the unfiltered list.
+
+Preview or Production: Preview candidate only. Production remains on R1-A3.
+
 ### 2026-12-17 - R1-A3 Production confirmation
 
 Type: Authorized standalone production release

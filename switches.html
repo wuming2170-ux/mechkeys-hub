@@ -12783,12 +12783,6 @@
 ];
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts));
 
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof topProducts !== 'undefined' && topProducts.length > 0) {
-                renderProducts(topProducts);
-            }
-        });;
-
     function getSwitchCategory(switchType) {
         if (!switchType) return '';
         const s = switchType.toLowerCase();
