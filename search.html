@@ -283,6 +283,7 @@
     const AFFILIATE_TAG = 'mechkeyshub-20';
 
     function getAmazonProductUrl(product) {
+        if (product.purchasePaused) return null;
         const sourceUrl = product.url || product.link || '';
         const asin = product.amazon_asin || (sourceUrl.match(/\/dp\/([A-Z0-9]{10})(?:[/?]|$)/i) || [])[1];
         return asin ? `https://www.amazon.com/dp/${asin.toUpperCase()}/?tag=${AFFILIATE_TAG}` : null;
@@ -390,16 +391,16 @@
                 <h3 class="text-lg font-bold mb-2 line-clamp-2">${p.name}</h3>
                 <p class="text-gray-400 text-sm mb-4">${p.brand || ''}</p>
                 <div class="flex items-center justify-between mb-4">
-                    <span class="text-yellow-400">★ ${formatRating(p.rating)}/5</span>
-                    <span class="text-2xl font-bold ${priceClass}">${formatProductPrice(p.price)}</span>
+                    ${p.rating != null ? `<span class="text-yellow-400">★ ${formatRating(p.rating)}/5</span>` : ''}
+                    ${!p.purchasePaused ? `<span class="text-2xl font-bold ${priceClass}">${formatProductPrice(p.price)}</span>` : ''}
                 </div>
                 ${amazonUrl ? `
-                <a href="${amazonUrl}" target="_blank" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
+                <a href="${amazonUrl}" target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
                     Check Price on Amazon →
                 </a>
                 ` : `
                 <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">
-                    Currently unavailable on Amazon
+                    ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'Currently unavailable on Amazon'}
                 </div>
                 `}
             </article>`;

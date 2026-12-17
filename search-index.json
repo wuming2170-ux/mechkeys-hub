@@ -518,14 +518,16 @@
   },
   {
     "id": 47,
-    "name": "Logitech G515 Lightspeed TKL Low Profile Wireless Gaming Keyboard, LIGHTSYNC RGB, Thin Tenkeyless Design, PBT Keycaps, Tactile (Brown) Mechanical Switches - White",
+    "name": "Logitech G515 LIGHTSPEED TKL – White, Tactile Brown",
     "brand": "Logitech",
-    "price": "$158.49",
-    "rating": 4.4,
+    "price": null,
+    "rating": null,
     "image": "https://m.media-amazon.com/images/I/61kFc75+7OL._AC_UY218_.jpg",
-    "url": "https://www.amazon.com/Logitech-Lightspeed-Tenkeyless-Double-Shot-Mechanical/dp/B0D1DN9GR2/ref=sr_1_16?dib=eyJ2IjoiMSJ9.-FmTjgZwfiWhmYPV0yRJUzj-UTPmUCy-Z3Lfmgxd4PRTY4CsHYBAbuLtUdHc1qvccT_bgvwHEO0HwUv3ZF28G_8LId5DoMhTZsTNEa7nLcHtVzuchKIKFi8sDyg7ufs2VeFaMeYhGDV0Np4zeWg-slm9M9MuajG1W7VEZ7fRPjxbOS2u3VFeFNpLkDrzmK_7B1ikV4Qsh2UtvytW9jZV0bHC9R-26xJzCLc_Eq4mUT0.1YLG_l7Kd7gOJc3_TQubfw_gclcwAhEfk4kqgBEN8s4&dib_tag=se&keywords=Logitech+MX+Mechanical+G413+keyboard&qid=1775193076&sr=8-16",
-    "switch_type": "",
-    "layout": ""
+    "url": "https://www.amazon.com/dp/B0D1DN9GR2?tag=mechkeyshub-20",
+    "amazon_asin": "B0D1DN9GR2",
+    "switch_type": "Tactile Brown",
+    "layout": "TKL",
+    "identityReviewed": "2026-12-17"
   },
   {
     "id": 48,
@@ -1321,14 +1323,16 @@
   },
   {
     "id": 120,
-    "name": "MX Mechanical Wireless Illuminated Performance Keyboard, Clicky Switches, Backlit Keys, Bluetooth, USB-C, macOS, Windows, Linux, iOS, Android, Metal",
-    "brand": "Leopold",
-    "price": "$179.99",
-    "rating": 4.4,
+    "name": "Logitech MX Mechanical Wireless – Clicky",
+    "brand": "Logitech",
+    "price": null,
+    "rating": null,
     "image": "https://m.media-amazon.com/images/I/61++ok6AqtL._AC_UY218_.jpg",
-    "url": "https://www.amazon.com/Logitech-Mechanical-Illuminated-Performance-Bluetooth/dp/B09LJWWX4Y/ref=sr_1_3?dib=eyJ2IjoiMSJ9.J6LY3wZOkKuxGgyqnpBncqNEKi3_pB6JC43stM1MH7K0oi9lIyimyKIyWeL2Q5fbzg7CjMahEBjJ88jCM96rZASkI4YmPTtNNntjPD41B9bI4rf16c_X0puVRi4bmyp0OiAXoVFDppvCW1ApIyYXY9BjVPwkcgr5le_3qCSmOjptWu0_RxqI9hZwBZ1DwQ16q0DpaDHfQGhQIlw3KeotCNP3elahzoAfpY22UFF0BJ0.KiUQbuqVGpo3ElOk4BrZ_gve6Mg7BxNHTBHncO-a-sI&dib_tag=se&keywords=Leopold+FC750R+FC980M+mechanical+keyboard&qid=1775193109&sr=8-3",
-    "switch_type": "",
-    "layout": ""
+    "url": "https://www.amazon.com/dp/B09LJWWX4Y?tag=mechkeyshub-20",
+    "amazon_asin": "B09LJWWX4Y",
+    "switch_type": "Clicky",
+    "layout": "Full Size",
+    "identityReviewed": "2026-12-17"
   },
   {
     "id": 121,
@@ -1728,14 +1732,16 @@
   },
   {
     "id": 157,
-    "name": "Alloy Origins Core - Tenkeyless Mechanical Gaming Keyboard, Software Controlled Light & Macro Customization, Compact Form Factor, RGB LED Backlit, Linear HyperX Red Switch,Black",
+    "name": "HyperX Alloy Origins Core – Black, HyperX Red",
     "brand": "HyperX",
-    "price": "$79.99",
-    "rating": 4.6,
+    "price": null,
+    "rating": null,
     "image": "https://m.media-amazon.com/images/I/713HboKyvoL._AC_UY218_.jpg",
-    "url": "https://www.amazon.com/HyperX-Alloy-Origins-Core-Customization/dp/B07YMHGP86/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ec4uvzN9T3acclD1WVncHa2Nlc3SnJyonin-3JaCGULo87h2jcUfXRMRKv7vTns1bSRa8MojytggcJ7kgUHSK9Ewcmp_mY2ftFlRd7lqzv12E7Q71Rm1wJhSJcY62DAEcwwAUM6QwUZexr6a9PxSwteRwuSMQxl0gOAygPfw9olUCMeXZVDEBjrfbFZqzDg3yZlP26ISdwK5BHOTsPsvUY9N4E3Da-XPihbY-6I7cwg.fMi3wCnaCFU3y4LNU3UN8bzLdYwcfDdMCEt8OzceIF4&dib_tag=se&keywords=HyperX+Alloy+Origins+keyboard+mechanical&qid=1775193135&sr=8-4",
-    "switch_type": "",
-    "layout": ""
+    "url": "https://www.amazon.com/dp/B07YMHGP86?tag=mechkeyshub-20",
+    "amazon_asin": "B07YMHGP86",
+    "switch_type": "Linear HyperX Red",
+    "layout": "TKL",
+    "identityReviewed": "2026-12-17"
   },
   {
     "id": 158,
@@ -2740,14 +2746,17 @@
   },
   {
     "id": 249,
-    "name": "Cherry KC 200 MX Mechanical Office Keyboard with New MX2A switches. Modern Design with Metal Plate Frame. (Bronze W/MX2A Brown Switch) (Renewed)",
+    "name": "Cherry KC 200 MX – Bronze, MX2A Brown (Renewed)",
     "brand": "Cherry",
-    "price": "$49.99",
-    "rating": 5,
+    "price": null,
+    "rating": null,
     "image": "https://m.media-amazon.com/images/I/51W9SFldoqL._AC_UY218_.jpg",
-    "url": "https://www.amazon.com/Cherry-Mechanical-Keyboard-switches-Renewed/dp/B0D82LCXWP/ref=sr_1_14?dib=eyJ2IjoiMSJ9.sTNGPZOH-NHu9dtV3e2sN_pP4dw98AZ_OFYXd_q2izxfphQnr6smSGajtGFBOF3Kjo5hbTGyjHvJykx8YIUv6B1UyYNqToZp1XWS7XkPnIzji-PX3LemBPbGUb3aAizLU-v7WoA2yC3fQ6UZ7jIyX8Lk824Wby6L8w9NmsYftTYExsdjMJDO7zF_YbCWESNEowHysQtZ7GCTUYgoE9ZW9i75lAtqdgCQfxQBQKBCiRw.EbO4WiVcIBhAE2S4p1-Ett_rU6SY6OFawZaY4zK-xz4&dib_tag=se&keywords=Cherry+MX+mechanical+keyboard&qid=1775193272&sr=8-14",
-    "switch_type": "",
-    "layout": ""
+    "url": "",
+    "amazon_asin": "B0D82LCXWP",
+    "switch_type": "Tactile MX2A Brown",
+    "layout": "Full Size",
+    "purchasePaused": true,
+    "identityReviewed": "2026-12-17"
   },
   {
     "id": 250,

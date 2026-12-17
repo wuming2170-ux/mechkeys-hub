@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A2 keyboard identity corrections
+
+Type: Product trust remediation on codex/product-trust-r1-a2
+
+Completed Items:
+
+- Corrected B09LJWWX4Y (Logitech MX Mechanical, full size, Clicky), B07YMHGP86 (HyperX Alloy Origins Core, black, TKL, Red), B0D1DN9GR2 (Logitech G515 LIGHTSPEED TKL, white, Brown), B0D82LCXWP (Cherry KC 200 MX, Bronze, MX2A Brown, Renewed) and B09YZ4L8SJ (Glorious GMMK 2 65%, white, linear). Kept B09YZ48RQH separate.
+- Evidence: Dec 14 C1 Amazon snapshots with matching selected ASINs, corroborating model/retailer references and visual inspection of existing thumbnails. Direct Amazon checks on Dec 17 did not establish current variants, offers or stock. Renewed condition relies on historical evidence. Suppressed that purchase link until rechecked.
+- Updated 66 records across master, 12 active page arrays and search. Used distinct selection keys, cleared stale prices, ratings and review claims, and handled unknown metrics in displays. Updated Gaming and four brand pages, moving white GMMK 2 from Cherry to Glorious and adjusting directory counts. Retained raw evidence, unused legacy arrays, generation scripts and the R1-A1 quarantine.
+- Checked non-target records, metadata, headings, schemas and inline JS syntax. Simulated all ten Compare pairs with a stub DOM. Live Preview checks pending. Existing Switches renderProducts error is out of scope.
+
+Preview or Production: Preview candidate only. No Production release.
+
 ### 2026-12-17 - Product trust project handoff
 
 Type: Project progress and priorities

@@ -11,14 +11,16 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
-### 下一批建议（待授权）
+### R1-A2 开发分支与后续计划
 
-1. **R1-A2 优先复核五个错配 ASIN**。2026-12-14 C1 基于历史抓取，以下只作核对线索。B09LJWWX4Y 对应 Logitech MX Mechanical 全尺寸 Clicky，B07YMHGP86 对应 HyperX Alloy Origins Core TKL Red，B0D1DN9GR2 对应 Logitech G515 LIGHTSPEED TKL 白色段落轴，B0D82LCXWP 对应 Cherry KC 200 MX Brown 翻新品，B09YZ4L8SJ 对应 Glorious GMMK 2 65% 白色线性轴。不要与 65% 页黑色推荐 B09YZ48RQH 混用。
-2. 先列出每个入口的可见标题、链接、图片、规格及购买页实际选中 ASIN。记录证据、日期、版本和新旧状况。保留已正确的 Gaming 推荐。无法核实时建议暂停错误入口，不猜测替换，不沿用冲突商品的价格或评分。按入口验收搜索、比较、分类、品牌和静态推荐，检查联盟 tag、手机和平板交互。
+2026-12-17 已启动 `codex/product-trust-r1-a2`，五项已按 C1 和补充资料修订，等待 Preview 验收及审核。Amazon 实时选中变体未复核，Cherry 翻新品暂停购买。其余四项沿用有身份依据的链接，不沿用旧价格或评分。尚未发布 Production。
+
+1. **R1-A2 五个错配 ASIN**。2026-12-14 C1 基于历史抓取，以下为历史身份依据。B09LJWWX4Y 对应 Logitech MX Mechanical 全尺寸 Clicky，B07YMHGP86 对应 HyperX Alloy Origins Core TKL Red，B0D1DN9GR2 对应 Logitech G515 LIGHTSPEED TKL 白色段落轴，B0D82LCXWP 对应 Cherry KC 200 MX Brown 翻新品，B09YZ4L8SJ 对应 Glorious GMMK 2 65% 白色线性轴。不要与 65% 页黑色推荐 B09YZ48RQH 混用。
+2. 复核时列出每个入口的可见标题、链接、图片、规格及购买页实际选中 ASIN。记录证据、日期、版本和新旧状况。保留已正确的 Gaming 推荐。无法核实时建议暂停错误入口，不猜测替换，不沿用冲突商品的价格或评分。按入口验收搜索、比较、分类、品牌和静态推荐，检查联盟 tag、手机和平板交互。
 3. 清理整机推荐中的键帽、独立轴体和配件，先检查首页保护壳 B09Z2SJJQ8。单独修复 switches.html 的 renderProducts 未定义错误。核查购买区披露、sponsored、评分来源、未知价格与排序资格。
 4. 跟进首页 H1、品牌目录与 Sitemap，复核 Leopold V2 候选。按 28 天窗口对比 GSC 查询、落地页、设备和地区，结合联盟点击与订单决定后续内容优先级。Compare 扩展与 TKL 升级继续暂缓。
 
-以上计划不授权改动页面或发布。每次实际修复按开发分支、Preview 验收、审核、用户明确授权、Git 发布、正式站复核的流程执行。
+后续计划不授权其他页面改动或发布。每次实际修复按开发分支、Preview 验收、审核、用户明确授权、Git 发布、正式站复核的流程执行。
 
 ## Site Identity
 
@@ -59,7 +61,7 @@ This phase prioritizes a site-wide read-only product data trust audit, brand dir
 | Preserve the completed technical SEO baseline during product data trust audits and authorized remediation. | Codex | Active |
 | A、B1–B3 审计及 C1 核验，保留未完成项。 | ChatGPT / Codex | In progress |
 | R1-A1.2 隔离与故障处理。 | ChatGPT / Codex | Released |
-| R1-A2 复核五个商品身份错配。 | ChatGPT / Codex | Proposed |
+| R1-A2 复核五个商品身份错配。 | ChatGPT / Codex | Preview pending |
 | 品牌目录及 Sitemap SEO 审计。 | Codex | Pending |
 | Leopold V2 真实联盟商品恢复（验证后、另行确认实施范围）。 | Codex | Pending |
 | Keep all future changes preview-first before any production release. | Codex | Active |
