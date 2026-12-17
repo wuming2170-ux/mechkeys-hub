@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-A Production confirmation
+
+Type: Standalone Git release after user approval
+Completed items:
+- Fast-forwarded main from 6a697307c32c99b15edc0873edc52caf70717db6 to 8249c3448a9308a20bc8683e8af75c2cad8106db. Vercel dpl_CFdwxMMLmGPVck85wpJyFEWKxHVK READY on mechkeyshub.com.
+- Verified 22 production responses against Preview excluding the Vercel feedback script. Search retained noindex,follow.
+- Chrome confirmed two Leopold results, 496 Compare choices, selection and removal for all six corrected brands and matching ASIN targets. Brand directory showed 486 listings. Other 155, SOLAKAKA 14, RK Royal Kludge 15, AULA 35, NuPhy 12.
+- Responsive checks covered eight pages in three fixed Preview frames. Amazon US variants and stock remain unverified. Follow up on Cherry attribution, remaining Other duplicates and clipped search titles.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C4-A cross-brand identity corrections
 
 Type: Scoped product display reconciliation
