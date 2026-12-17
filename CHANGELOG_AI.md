@@ -6,6 +6,18 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-D Standalone mechanical keyboard listings
+
+Type: Display eligibility, duplicate removal and listing brand review
+Completed items:
+- Collapsed Keychron V3 B0B2DMMMG2 and C2 B09JG7KRC7 pairs only when full records match after normalizing the C2 brand prefix. Preserved raw sources and distinct variants.
+- Excluded 19 mouse bundles and 17 membrane, scissor or mechanical-feel products by ASIN. Removed DK75 from the 75% preference list. Retained Apex 5 Hybrid Blue and Merdia B0CJ2Q799Z (Brown Combo is a color label). References include https://www.aulastar.com/inspection/ and https://support.steelseries.com/hc/en-us/articles/360050722712-What-are-Hybrid-Blue-Mechanical-Switches .
+- Quarantined K95 vs K503 B08CFPXPB7 and TMKB T68SE vs AULA T102 B0B3RJML38. Search titles and destination slugs contradict the embedded models. See https://device.report/asin/B08CFPXPB7 and https://device.report/aula/au-km001-t102 . Require exact variant reconciliation and separate approval before restoration.
+- Seven pending ASINs reviewed. Retained Womier SK80 (XVX alias), used Geeky GK61 and Gegago 98-key listing brands. See https://womierkeyboard.com/collections/womier-keyboard/products/womier-s-k80 , https://www.desertcart.in/products/646852876-geeky-gk61-60-hot-swappable-mechanical-gaming-keyboard-61-keys and https://www.desertcart.in/products/783114045-mechanical-gaming-keyboard-98-keys .
+- Moved white KJ1 B0FYDG91JK to Keychron per https://www.desertcart.com.sa/products/791754854-kj1-low-profile-wireless-mechanical-keyboard-75-layout-red-switch . Excluded B0G62P1X7X as a keyboard and mouse set. Black KJ1 B0FYDFJGHK and duck keyboard B0GMLLY8FK lack ASIN-specific evidence. No live Amazon US variant, price or availability verification.
+- Checked 23 brand pages, 12 embedded datasets and search index. Directory 434 listings including 431 distinct purchase ASINs, plus four Leopold guide models. Compare 453 and search 247.
+Preview or Production: Preview only
+
 ### 2026-12-17 - R2-C4-C Production confirmation
 
 Type: User-approved independent release

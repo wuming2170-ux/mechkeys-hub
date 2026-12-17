@@ -2,6 +2,8 @@
 (function (root) {
     'use strict';
     const records = Object.freeze({
+        B08CFPXPB7: Object.freeze({status: 'QUARANTINED', reason: 'K95 mechanical versus Redragon K503 membrane in Search and destination URL.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Confirm exact US listing, reconcile all surfaces and obtain restoration approval.'}),
+        B0B3RJML38: Object.freeze({status: 'QUARANTINED', reason: 'TMKB T68SE versus AULA T102 keyboard and mouse set in Search and destination URL.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Confirm exact US listing, reconcile all surfaces and obtain restoration approval.'}),
         B07X4ZBM8J: Object.freeze({status: 'QUARANTINED', reason: 'CHERRY XTRFY MX 3.1 title conflicts with KM360 in Search and purchase URL.', reviewedAt: '2026-12-17', externalResult: 'NOT_CHECKED', restoreWhen: 'Verify exact US variant and reconcile all listings before approval.'}),
         // R2-C2: the catalog and another active source disagree on the model.
         B092CHWH1D: Object.freeze({status: 'QUARANTINED', reason: 'MageGee MK-Box 68-key versus K71M 107-key.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
@@ -64,9 +66,52 @@
         }
         return targets.filter(Boolean);
     }
+    // R2-C4-D: standalone mechanical keyboard lists exclude complete bundles
+    // and non-mechanical models. Never infer eligibility from a word in a title.
+    const outOfScope = Object.freeze({
+        // Keyboard and mouse bundles (including mechanical keyboards sold in sets).
+        B0BBFWTD7T: true,
+        B0BKVY4WKT: true,
+        B0FPQN7TN9: true,
+        B0DSL67F2B: true,
+        B0CP5NTTKL: true,
+        B0FCMLLNPD: true,
+        B0CVFH3VRX: true,
+        B0FMHWV6Y8: true,
+        B0FBR4Y11Y: true,
+        B09N9FR2FH: true,
+        B00NLZUM36: true,
+        B0G62P1X7X: true,
+        B09W4X9BMV: true,
+        B0F36RKWDH: true,
+        B0BTNXW6W2: true,
+        B0FLVGY5HZ: true,
+        B0C98JSS73: true,
+        B0C98KSYHV: true,
+        B0C98LGD81: true,
+        // Membrane, scissor, and mechanical-feel models.
+        B0BXX2DHY2: true,
+        B0BKW3LB2B: true,
+        B07QGHK6Q8: true,
+        B0D3CZYCH2: true,
+        B0FFMRHG3N: true,
+        B0B4ZWZ89X: true,
+        B0DCNSNM6P: true,
+        B0DRFGNWV1: true,
+        B07ZV2CKH4: true,
+        B09FTNMT84: true,
+        B07ZGDPT4M: true,
+        B0D9M75HS5: true,
+        B0GLGF9MGK: true,
+        B0CCZWCPRQ: true,
+        B0898R8DTH: true,
+        B09X6FKCBD: true,
+        B098JPSVKY: true,
+    });
     function isAllowed(product) {
         if (!product) return false;
         return !listingTargets(product).some(asin =>
+            Object.prototype.hasOwnProperty.call(outOfScope, asin) ||
             Object.prototype.hasOwnProperty.call(accessoryTypes, asin) ||
             (Object.prototype.hasOwnProperty.call(records, asin) && records[asin].status !== 'VERIFIED')
         );
@@ -251,6 +296,10 @@
     });
     // R2-C4-C: manufacturer evidence is scoped to individual listings, never model substrings.
     const otherCorrections = Object.freeze({
+        B0C9ZJHQHM: {brand: 'Womier'},
+        B0C77GZYP6: {brand: 'Geeky'},
+        B0FLVJQ66S: {brand: 'Gegago'},
+        B0FYDG91JK: {brand: 'Keychron', switch_type: 'Linear Red'},
         B0GJ66LNQQ: {"brand":"Keychron","layout":"96%"},
         B0G13L834L: {"brand":"Keychron"},
         B0C49N4MKS: {"brand":"Keychron"},
@@ -394,9 +443,20 @@
     });
     const repeatedOther = new Set(['B0FZMMNZ95', 'B0CR165Y3J', 'B0FR54RGQN']);
 
+    // Only the two audited pairs. Preserve every other field, including URLs,
+    // images and switch options. The C2 title sometimes omits the brand.
+    function keychronIdentity(row) {
+        if (getAsin(row) !== 'B09JG7KRC7') return JSON.stringify(row);
+        return JSON.stringify({...row, name: (row.name || '').replace(/^Keychron /, '')});
+    }
+
     function forDisplay(product, index, rows) {
         const targets = listingTargets(product);
         const asin = targets[0];
+        if ((asin === 'B0B2DMMMG2' || asin === 'B09JG7KRC7') &&
+            getAsin(product) === asin && Array.isArray(rows) &&
+            rows.slice(0, index).some(row => getAsin(row) === asin &&
+                keychronIdentity(row) === keychronIdentity(product))) return null;
         const other = targets.find(key => Object.prototype.hasOwnProperty.call(otherCorrections, key));
         if (other) {
             if (targets.some(target => target !== other)) return null;
@@ -405,7 +465,7 @@
                 rows.slice(0, index).some(row => getAsin(row) === other &&
                     JSON.stringify(row) === JSON.stringify(product))) return null;
             const fields = otherCorrections[other];
-            const title = product.name || '';
+            const title = other === 'B0FLVJQ66S' ? (product.name || '').replace('keybaord', 'keyboard') : (product.name || '');
             const name = title.toLowerCase().startsWith(fields.brand.toLowerCase() + ' ')
                 ? title : (fields.brand + ' ' + title).trim();
             product = {...product, ...fields, name};

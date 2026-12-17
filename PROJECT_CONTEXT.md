@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C4-D 独立预览（2026-12-17）
+
+分支 codex/product-trust-r2-c4-d，基于正式版 aff3da2 和验收记录 72e2157。合并两组 Keychron 重复。排除 19 个键鼠套装和 17 个非机械或仅标明机械手感的商品，另隔离 B08CFPXPB7、B0B3RJML38 两处型号冲突。目录 434 条展示及 4 个导购型号，431 个购买 ASIN 无重复，Keychron 81、Other 54、Compare 453、搜索 247。黑色 KJ1 和小鸭键盘待核实。保留原始记录，未核实 Amazon 实时变体。待预览验收及单独上线授权。
+
 ### R2-C4-C 正式上线（2026-12-17）
 
 正式提交 aff3da22eba962c9af7a72097b50970da5f35705，Vercel dpl_3g7hd2esE2EfHLvueRayRJmzydBC READY。正式域名 20 个文件与预览一致，14 个变更品牌商品页的 397 个联盟入口通过核查。Other 69 条、Keychron 82 条、目录 470 条及 4 个导购型号，Compare 489 条、搜索 266 条。X82 搜索、三款比较及移除、四页手机和平板宽度通过。后续建议核查 Keychron 两组既有重复、7 款待定品牌、薄膜与套装分类和搜索标题。未核实 Amazon 实时变体。
