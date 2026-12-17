@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-C Production confirmation
+
+Type: User-approved independent release
+Completed items:
+- Fast-forwarded main from 2effd7a686812827bacc1a132ea6098ef6e516b2 to aff3da22eba962c9af7a72097b50970da5f35705. Vercel dpl_3g7hd2esE2EfHLvueRayRJmzydBC READY on mechkeyshub.com.
+- Verified HTTP 200 and matching Preview content for 20 files after excluding the Vercel feedback script. All 397 Amazon card links across 14 changed brand pages retained the affiliate tag, sponsored attribute and paid disclosure. Search keeps noindex,follow.
+- Verified 69 distinct Other links, 82 Keychron cards, 470 directory listings plus four guide models, 489 Compare options and 266 searchable records. Tested X82 search, three-product selection and removal, and 25 tagged homepage links. Checked Other, Keychron, Search and Compare at 390 and 768 px without page-level overflow.
+- Seven uncertain brand assignments and two pre-existing Keychron duplicate groups remain open. No live Amazon price, stock or variant validation.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C4-C Other listing review
 
 Type: Brand directory and shared display corrections
