@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C1 Production confirmation
+
+Type: Standalone release after responsive verification
+
+Completed Items:
+
+- Checked eight pages at 390×844 and 768×1024 in fixed-size browser frames on a separate QA Preview. All eight page files, search index and shared script matched the candidate. No horizontal page overflow. Tested menu, brand navigation, search and two-item comparison. No QA wrapper was merged.
+- Fast-forwarded main from fdcd320908bea16c95998199b4a7d342dd7d2aee to 0fe8dde2ac4e14bc28c1b040b08b4ea281c7b6fd. Git Production deployment dpl_CoQ5CUPvSf6GqHRHxPCTsKFupFvK READY.
+- Verified 23 HTTP responses against the candidate after removing Preview feedback injection. Search retained its existing noindex,follow. Production desktop checks confirmed 25 home cards, 265 results for keyboard, 504 comparison choices and a working comparison. HyperX 9, Ducky 14, Keychron 43, RK 11. Directory 493 listings plus 4 guide models. No targeted purchase URLs seen.
+- Follow-up: R2-B already left aria-expanded false on the homepage, Search and Compare mobile menus when open. Visible toggles worked. Schedule an accessibility fix separately. Keep the five ASINs quarantined pending US variant verification.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C1 homepage identity conflicts
 
 Type: Targeted product quarantine

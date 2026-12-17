@@ -25,7 +25,7 @@ R2 品牌目录与 SEO 只读初审已完成。R2-A 已独立上线，增加 7 �
 
 2026-12-17 R2-B 目录修正已独立上线，正式版本 fdcd320908bea16c95998199b4a7d342dd7d2aee，Vercel dpl_GLxYA8rpGnZRsf7Eprr7bvjnuYpx READY。正式站 25 个请求、三个视口的入口跳转及布局抽测通过。目录 22 个具名页面和 1 个综合页，共 498 条商品展示，另计 Leopold 4 个型号。商品展示按各页实际卡片数求和，可重复。去掉重复的 MageGee 入口，恢复 Filco 和 MageGee 名称。保留全部商品卡与历史数据。
 
-R2-C1 独立开发分支候选版本。首页与搜索的五组型号冲突已按 ASIN 隔离，Amazon US 详情请求均返回 503，未确认实时变体。首页保留 25 款，品牌目录 493 条商品展示和 4 个导购型号。原始快照保留。恢复须核实目标变体并同步所有入口，另行审批。待 Preview 验收及正式发布授权。
+2026-12-17 R2-C1 已独立上线，正式版本 0fe8dde2ac4e14bc28c1b040b08b4ea281c7b6fd，Vercel dpl_CoQ5CUPvSf6GqHRHxPCTsKFupFvK READY。首页与搜索的五组型号冲突已按 ASIN 隔离，Amazon US 详情请求均返回 503，未确认实时变体。首页保留 25 款，品牌目录 493 条商品展示和 4 个导购型号。原始快照保留。恢复须核实目标变体并同步所有入口，另行审批。移动和平板固定视口预览测试及正式站复核完成。另行处理首页、Search 和 Compare 既有菜单 aria-expanded 状态不同步问题。
 
 R2-C2 及后续待核对品牌误归类、MageGee 标题 Blue Switch 与 Linear Red 标签冲突及 B092CHWH1D 是否应收录，另行清理轴体冲突和 Other 分类。
 
