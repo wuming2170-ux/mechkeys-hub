@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-B Production confirmation
+
+Type: Independent release approved by the user
+Completed items:
+- Fast-forwarded main from 8249c3448a9308a20bc8683e8af75c2cad8106db to 2effd7a686812827bacc1a132ea6098ef6e516b2. Confirmed Vercel Production dpl_9pRGXrT9KAYjSEhkXXxDMoU5YJ5j READY on mechkeyshub.com.
+- Verified HTTP 200 on 22 files and matched Preview content excluding Vercel feedback injection. Search retains its existing noindex,follow. Confirmed 477 listings and four guide models, Cherry 12 cards with 11 Amazon links, Ducky 37, Filco 10, Corsair 6, Other 156.
+- Production browser checks covered H61 and K100 search links, 495 Compare options and a three-keyboard selection and removal. Responsive tests ran in Preview frames at three widths on eight pages. Amazon live variants and stock remain unverified.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C4-B Cherry keyboard attribution
 
 Type: Manufacturer correction on display surfaces

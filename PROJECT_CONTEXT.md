@@ -11,9 +11,13 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C4-B 正式上线（2026-12-17）
+
+正式提交 2effd7a686812827bacc1a132ea6098ef6e516b2，Vercel dpl_9pRGXrT9KAYjSEhkXXxDMoU5YJ5j READY。22 个文件与预览核对通过，线上搜索 H61、K100 及三款对比与移除通过。后续建议 R2-C4-C 先核对 Other 重复与品牌归属，暂未实施。
+
 ### R2-C4-B Cherry 品牌归属（2026-12-17）
 
-开发分支 codex/product-trust-r2-c4-b，基于正式版 8249c34 及其验收记录。Cherry 56→12，35 张移至相应品牌或 Other，8 张 FC 卡撤出 Cherry，仅在动态展示纠正 Leopold 归属，五键宏键盘停止参与整机展示。目录 477 条及四个导购型号。待 Preview 验收及独立上线授权。未核实 Amazon 实时变体，未修改原始证据。Other 其余重复、搜索标题截断留待后续。
+开发分支 codex/product-trust-r2-c4-b，基于正式版 8249c34 及其验收记录。Cherry 56→12，35 张移至相应品牌或 Other，8 张 FC 卡撤出 Cherry，仅在动态展示纠正 Leopold 归属，五键宏键盘停止参与整机展示。目录 477 条及四个导购型号。已通过 Preview 验收并获授权独立上线。未核实 Amazon 实时变体，未修改原始证据。Other 其余重复、搜索标题截断留待后续。
 
 ### R2-C4-A 独立发布（2026-12-17）
 
