@@ -6,6 +6,18 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C1 homepage identity conflicts
+
+Type: Targeted product quarantine
+
+Completed Items:
+
+- Paused B07HRNKTCM (Alloy Origins 60 / Alloy Core RGB), B0DSYD662Z (SF Aura / Mini Pro Nazca), B0DZGY1R6C (K2 / K4 HE), B09Y2HQQT1 (Mist Grey Brown / Pure White Blue) and B0CQ2MBCWZ (R75 / S98). All five Amazon US detail requests returned 503. Secondary listings do not establish the current selected variants.
+- Removed these five homepage selections and corresponding static brand cards. Updated counts to 25 homepage boards and 493 brand listings plus four guide models. No replacement products or raw data changes.
+- Tested the shared filter against the master, search index and twelve page arrays. Only the five targeted records changed eligibility per source. Eligible search rows decreased from 275 to 270 and Compare options from 509 to 504. Checked all 23 directory destinations and unchanged non-target cards.
+
+Preview or Production: Preview candidate only
+
 ### 2026-12-17 - R2-B Production confirmation
 
 Type: Authorized standalone release
