@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C2 Production confirmation
+
+Type: Independent Git release after user approval
+Completed items:
+- Fast-forwarded main from 0fe8dde2ac4e14bc28c1b040b08b4ea281c7b6fd to f3e2163f984332037beb2a680aed4c27a57e613f. Vercel dpl_6JW5AUy1MRKFaZ15vT9HqNhUoUWm READY on mechkeyshub.com.
+- Matched all 24 changed HTML responses and shared JS against Preview after removing the Vercel feedback script. Search retains its existing noindex,follow. No production noindex response header on tested paths.
+- Live Chrome confirmed 25 homepage articles, 488 directory listings plus 4 guide models, two MageGee cards and 498 distinct Compare button IDs. Selected both MageGee models, checked the ASIN links and removed one. Mobile and tablet checks used separate fixed-size Preview frames.
+- Search for keyboard returned 259 results. MageGee returned zero. Reconcile the independent search index separately. Amazon US variant checks remain outstanding.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C2 brand and model reconciliation
 
 Preview candidate only. Preserve raw snapshots and prior exclusions. Apply six display overrides after filtering in all 13 consumers. Moved existing listings from Other to MageGee and RK, and from Cherry to Filco. Removed five conflicting static cards. Directory now has 488 listings plus four Leopold guide models.
