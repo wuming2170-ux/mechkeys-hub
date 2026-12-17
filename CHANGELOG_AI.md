@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - Product trust project handoff
+
+Type: Project progress and priorities
+
+- Confirmed main and the production domain at 469b42539a87a953919fc69481fa34de3127de20.
+- Recorded R1-A1.2 scope, test boundaries, outstanding audit work and the proposed five-ASIN R1-A2 review in PROJECT_CONTEXT.md.
+- Documentation only. No product edits, new Amazon checks or production release.
+
+Preview or Production: Development branch documentation
+
 ### 2026-12-08 - Leopold Brand Trust V1 Production Confirmation and Operating Rules
 
 Type: Production release record / project operating rules and follow-up update
