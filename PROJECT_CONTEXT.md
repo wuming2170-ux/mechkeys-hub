@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C3 独立预览候选（2026-12-17）
+
+基于 R2-C2 正式版及其发布记录。搜索索引补入两款既有 MageGee，旧冲突商品继续隔离。修正 102 个品牌卡片轴体标签及对应动态字段，将 4 张 Other 卡片移到 TMKB 和 RK Royal Kludge。新增隔离 B07X4ZBM8J。预期目录 487 条商品展示及 4 个导购型号，Compare 497 条，搜索过滤后 266 条。仅做站内一致性修复，未核实实时 Amazon 变体。剩余 Other 分类、Cherry 制造商与轴体品牌混淆仍需另行核对。正式站发布需单独授权。
+
 ### R1-A2 正式发布与后续计划
 
 2026-12-17 R1-A2 已独立发布，main 和 Production 均为 b9be6c6bd87fd0e2c74859482441646198bff16b，Vercel dpl_54eN7cSsYg31znyN1kDq9d8MfNBK READY。五项修订已上线。Amazon 直接请求均返回 503，当前变体与在售情况未确认。Cherry 翻新品暂停购买，其余四款保留链接。

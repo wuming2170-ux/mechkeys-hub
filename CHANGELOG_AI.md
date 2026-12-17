@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C3 search coverage and switch labels
+
+Type: Product data consistency
+Completed items:
+- Appended B097BGS36R and B098LG3N6R to the search index from the existing MageGee cards. Kept B092CHWH1D excluded.
+- Reconciled 102 static Linear Red badges against explicit switch descriptions in the titles. Shared display corrections are keyed by ASIN and include five Leopold records in dynamic data. The Leopold guide is unchanged.
+- Moved B0FJRGTFF3 and B0FMK2JP7V to TMKB, B0B87RCDLZ and B07XVCP7F5 to RK Royal Kludge. Adjusted conflicting layout labels for S108, One 3 Matcha 100% and FC730MBT. No new brand page.
+- Quarantined B07X4ZBM8J (MX 3.1 vs KM360). Removed its Cherry card. Verified all remaining brand link targets unchanged, 487 listings plus four guide models across 23 groups.
+- Checked 14 input sets. Compare 497 rows and Search 266 after exclusions. Original catalog and archived source records preserved. No live Amazon offer or switch variant certification.
+Preview or Production: Preview candidate only. Browser verification and independent release tracked separately.
+
 ### 2026-12-17 - R2-C2 Production confirmation
 
 Type: Independent Git release after user approval

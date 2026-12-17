@@ -3186,5 +3186,25 @@
     "url": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo0OTc1NzczNjc4NDQ3NzcwOjE3NzUxOTMyOTA6c3BfYnRmOjMwMDg0OTMzMTAyMTQwMjo6MDo6&url=%2FTMKB-Percent-Keyboard-Mouse-Combo%2Fdp%2FB0C98LGD81%2Fref%3Dsr_1_22_sspa%3Fdib%3DeyJ2IjoiMSJ9.LTuxfE3WWsV2uIVfgIyGyaHaA118aBAIfz6RUIQcU7aEZka6trkwOSjNuOB1bgsg6m_-jly0Ru40Ro33eddk5YJjS_UgS_VPO5MbghCjGwyDgaLwdk5q8JEF3UCm7IVMoQpDG89Z54dOOPHkbImYPtRLyGVHEqMlUhqLXFLMYAwG24ajasYdj-LTqBVGb8NHS5ro6YAk2bPS5bGBSrITtuToS6yBLmT0vyKSTSU_lsc.u5ljLV_z0eeJHLv0ki75aWC1FvWs9mjXyghvjiyCzoU%26dib_tag%3Dse%26keywords%3DTMKB%2Bmechanical%2Bkeyboard%2Bgaming%26qid%3D1775193290%26sr%3D8-22-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1",
     "switch_type": "",
     "layout": ""
+  },
+  {
+    "id": 289,
+    "name": "MageGee MK-Box 68-Key Keyboard – Red Switches",
+    "brand": "MageGee",
+    "amazon_asin": "B098LG3N6R",
+    "image": "https://m.media-amazon.com/images/I/61meQuPPc-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B098LG3N6R?tag=mechkeyshub-20",
+    "switch_type": "Linear Red",
+    "layout": "68-key"
+  },
+  {
+    "id": 290,
+    "name": "MageGee 87-Key Mechanical Keyboard – Blue Switches",
+    "brand": "MageGee",
+    "amazon_asin": "B097BGS36R",
+    "image": "https://m.media-amazon.com/images/I/71w8BcErW2L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B097BGS36R/?tag=mechkeyshub-20",
+    "switch_type": "Clicky Blue",
+    "layout": "TKL"
   }
 ]
