@@ -2,6 +2,13 @@
 (function (root) {
     'use strict';
     const records = Object.freeze({
+        // R2-C2: the catalog and another active source disagree on the model.
+        B092CHWH1D: Object.freeze({status: 'QUARANTINED', reason: 'MageGee MK-Box 68-key versus K71M 107-key.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
+        B0DB1YLSVR: Object.freeze({status: 'QUARANTINED', reason: 'HyperX Alloy Origins Core versus Logitech G515.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
+        B0CBM8R78V: Object.freeze({status: 'QUARANTINED', reason: 'YUNZII AL65 versus RisoPhy 60%.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
+        B0DNYQ9GDK: Object.freeze({status: 'QUARANTINED', reason: 'Air75 V3 versus Keychron K8 Version 2.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
+        B0BSNY49QK: Object.freeze({status: 'QUARANTINED', reason: 'Ducky One 3 TKL Pure White versus Aura Black full-size.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
+        B0D3LPNN9N: Object.freeze({status: 'QUARANTINED', reason: 'ProtoArc wireless versus HUO JI E-Yooso wired.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Confirm exact US listing and variant, reconcile the snapshots and obtain approval.'}),
         // R2-C1: homepage and search describe different products for these ASINs.
         B07HRNKTCM: Object.freeze({status: 'QUARANTINED', reason: 'HyperX Alloy Origins 60 mechanical versus Alloy Core RGB membrane.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Verify the selected US ASIN, model and variant, reconcile all surfaces and obtain restoration approval.'}),
         B0DSYD662Z: Object.freeze({status: 'QUARANTINED', reason: 'Ducky One 3 SF Aura 65% versus Mini Pro Nazca Line 8K 60%.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_HTTP_503', restoreWhen: 'Verify the selected US ASIN, model and variant, reconcile all surfaces and obtain restoration approval.'}),
@@ -41,8 +48,7 @@
         if (!product) return '';
         return String(product.amazon_asin || '').trim().toUpperCase();
     }
-    function isAllowed(product) {
-        if (!product) return false;
+    function listingTargets(product) {
         // Check explicit ASIN and URL targets; never infer identity from internal IDs.
         const targets = [getAsin(product), String(product.asin || '').trim().toUpperCase()];
         for (const value of [product.url, product.link]) {
@@ -52,10 +58,33 @@
             const match = decoded.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[/?#]|$)/i);
             if (match) targets.push(match[1].toUpperCase());
         }
-        return !targets.some(asin =>
+        return targets.filter(Boolean);
+    }
+    function isAllowed(product) {
+        if (!product) return false;
+        return !listingTargets(product).some(asin =>
             Object.prototype.hasOwnProperty.call(accessoryTypes, asin) ||
             (Object.prototype.hasOwnProperty.call(records, asin) && records[asin].status !== 'VERIFIED')
         );
     }
-    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed});
+    // Presentation only. Preserve the source objects and their original links.
+    // Brand and model evidence is recorded in CHANGELOG_AI.md (R2-C2).
+    const displayFields = Object.freeze({
+        B097BGS36R: ["MageGee","MageGee 87-Key Mechanical Keyboard – Blue Switches","TKL","Clicky Blue","Wired","87 keys with a dedicated function row and no number pad."],
+        B098LG3N6R: ["MageGee","MageGee MK-Box 68-Key Keyboard – Red Switches","68-key","Linear Red","Wired","Compact wired keyboard with 68 keys."],
+        B0DKNDPKV3: ["AULA","AULA F99 Pro Wireless Mechanical Keyboard","Compact with numpad",null,"Bluetooth / 2.4GHz / USB-C","Wireless keyboard with a control knob and number pad."],
+        B0D1G53TZ2: ["Logitech","Logitech G915 X Wired – GL Red Linear","Full Size","Linear Red","Wired","Low-profile wired gaming keyboard with a number pad."],
+        B004VKUSG6: ["Filco","Filco Majestouch 2 – Cherry MX Brown","Full Size","Tactile Brown","Wired","Full-size wired keyboard with tactile switches."],
+        B0CQ2MSP2B: ["RK Royal Kludge","RK Royal Kludge S98 Wireless Mechanical Keyboard","98-key",null,"Bluetooth / 2.4GHz / USB-C","98 keys with a display and control knob."]
+    });
+    function forDisplay(product) {
+        const targets = listingTargets(product);
+        const asin = targets[0];
+        if (!Object.prototype.hasOwnProperty.call(displayFields, asin)) return product;
+        if (targets.some(target => target !== asin)) return null;
+        const [brand, name, layout, switch_type, connectivity, tagline] = displayFields[asin];
+        return {...product, brand, name, layout, switch_type, switch: switch_type,
+            connectivity, tagline, hot_swap: null, rgb: null, pros: [], description: []};
+    }
+    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay});
 })(globalThis);

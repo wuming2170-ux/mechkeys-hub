@@ -6,6 +6,21 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C2 brand and model reconciliation
+
+Preview candidate only. Preserve raw snapshots and prior exclusions. Apply six display overrides after filtering in all 13 consumers. Moved existing listings from Other to MageGee and RK, and from Cherry to Filco. Removed five conflicting static cards. Directory now has 488 listings plus four Leopold guide models.
+
+Quarantine pending exact variant review: B092CHWH1D, B0DB1YLSVR, B0CBM8R78V, B0DNYQ9GDK, B0BSNY49QK, B0D3LPNN9N. See product-quarantine.js for conflicts. B092CHWH1D stays off the MageGee page. All 12 direct Amazon US requests returned HTTP 503. No current offer, variant, price or image verification. Display evidence from local titles and secondary sources:
+
+- B097BGS36R MageGee 87-Key Mechanical Keyboard – Blue Switches (https://device.report/asin/B097BGS36R)
+- B098LG3N6R MageGee MK-Box 68-Key Keyboard – Red Switches (https://device.report/asin/B098LG3N6R)
+- B0DKNDPKV3 AULA F99 Pro Wireless Mechanical Keyboard (https://www.desertcart.com.my/products/743665598-aula-f99-pro-wireless-mechanical-keyboard-with-knob-bt5-0)
+- B0D1G53TZ2 Logitech G915 X Wired – GL Red Linear (https://www.basketprice.com/p/logitech-g915-x-wired-gaming-keyboard-linear-black-b0d1g53tz2)
+- B004VKUSG6 Filco Majestouch 2 – Cherry MX Brown (https://pricehistory.app/p/filco-majestouch-2-mechanical-keyboard-cherry-mx-wxxqXrIm)
+- B0CQ2MSP2B RK Royal Kludge S98 Wireless Mechanical Keyboard (https://device.report/rk-royal-kludge/b0cq2msp2b)
+
+Checked all 14 input sets against the prior filter. Only the six holds were newly excluded where present. Compare 504 → 498, Search 270 → 265. Checked inline JS syntax and all 23 directory counts. Preview browser checks pending.
+
 ### 2026-12-17 - R2-C1 Production confirmation
 
 Type: Standalone release after responsive verification
