@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-D3 search coverage and listing consistency
+
+Type: Product search, Preview only. Production approval pending.
+Completed items:
+- Added a repeatable ASIN-based index sync across twelve catalog datasets. Retained the original 291 records and exclusions. 235 additions yield 467 searchable products, including all 439 Compare entries and all eight kits.
+- Kept the 194 existing direct search links. Allowed 213 additional direct destinations. No new purchase links for incomplete records, encoded redirects, unresolved listings or Leopold guides.
+- Added combined brand, model, layout, switch, feature and ASIN queries. Clarified same-title variants, kit and renewed status. Restored eight missing condition labels and removed twelve incomplete title endings. Removed unused homepage autocomplete and its index request. No raw inventory, quarantine rules or SEO metadata changed.
+
 ### 2026-12-17 - R2-D2 Production confirmation
 
 Type: User-approved release

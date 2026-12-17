@@ -3206,5 +3206,2355 @@
     "url": "https://www.amazon.com/dp/B097BGS36R/?tag=mechkeyshub-20",
     "switch_type": "Clicky Blue",
     "layout": "TKL"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D9NZNLYF",
+    "name": "AULA F99 Wireless Mechanical Keyboard,Tri-Mode BT5.0/2.4GHz/USB-C Hot Swappable Custom Keyboard",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61sRh2vgf-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D9NZNLYF/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DZ28ZGYL",
+    "name": "AULA S99 Gaming Keyboard, Wireless Computer Keyboards, Tri-Mode Bluetooth/2.4GHz/USB-C Custom Creamy",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61r9aziJGFL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DZ28ZGYL/?tag=mechkeyshub-20",
+    "layout": "98-key",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GMR9V158",
+    "name": "Corsair Vanguard AIR 99 Wireless Low-Profile Optical-Mechanical RGB Gaming Keyboard – QWERTY US, 99%",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71OsUef0QfL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GMR9V158/?tag=mechkeyshub-20",
+    "layout": "99%",
+    "switch_type": "Optical"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09RYHRD5S",
+    "name": "One 3 Daybreak 80% Mechanical Keyboard: QUACK Mechanics Dampening, Hot-Swappable Cherry MX Black Switches, High-Density PBT Doubleshot Keycaps, RGB",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71lMHi4lBGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09RYHRD5S/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Black"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09966HJT6",
+    "name": "Gaming GMMK PRO 75% Barebones White (Frame Only) - Modular Mechanical Gaming Keyboard, 3.3lb Frame, RGB, Fully Customisable",
+    "brand": "Glorious",
+    "image": "https://m.media-amazon.com/images/I/61ocUN8iK0L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09966HJT6/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07ZT7W5FP",
+    "name": "K6 Bluetooth 5.1 Wireless Mechanical Keyboard with Keychron K Pro Brown Switch/LED Backlit/Rechargeable Battery, 68 Keys Compact Keyboard",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61QD-5d+vPS._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07ZT7W5FP/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CD31TDHZ",
+    "name": "FC660MBT Ash Yellow 65% Bluetooth Double Shot PBT Mechanical Keyboard Cherry MX Red",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/41zdwGNB4YL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F8RCNXDJ",
+    "name": "FC750RBT V2 Coral/Blue Bluetooth Mechanical Keyboard (Cherry MX2A Speed Silver)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/41yTBx6U3DL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Linear Speed Silver"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BW4QFGYW",
+    "name": "FC750RBT Purple/Grey TKL Bluetooth PD Double Shot PBT Mechanical Keyboard Cherry MX Brown",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/41vRhhx45sL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BW4TR6KM",
+    "name": "FC750RBT White/Pink TKL Bluetooth PD Double Shot PBT Mechanical Keyboard Cherry MX Red",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/51TCLFBFhsL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BW4Q8QC1",
+    "name": "FC750RBT White/Pink TKL Bluetooth PD Double Shot PBT Mechanical Keyboard Cherry MX Brown",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/51TCLFBFhsL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07KXS9N69",
+    "name": "FC750R PD Mechanical Keyboard with Cherry MX Red Switch for Windows/Mac (Tenkeyless/TKL, Black Case, Black/Dark Gray PBT Doubleshot Keycaps, 87 Keys",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/71kjYtuPCWL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07CVDLPJG",
+    "name": "FC750R PD KOR 87Keys Mechanical Keyboard MX Cherry Switch for Gaming Keyboard, Red Switch White Color",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/41yTGU7y-uL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F58SM5BT",
+    "name": "Newmen GM325Pro Mechanical Keyboard,104 Keys Rainbow LED Backlit Wired Gaming Keyboards,Hot-Swap",
+    "brand": "Newmen",
+    "image": "https://m.media-amazon.com/images/I/71+fs+2vzoL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F58SM5BT/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DP42TFQL",
+    "name": "Air75 HE Rapid Trigger Wired Custom Magnetic Gaming Keyboard,RGB HotSwap, 84 Keys 75% Layout Adjustable Actuation Esports Low-Profile Hall Effect",
+    "brand": "NuPhy",
+    "image": "https://m.media-amazon.com/images/I/61z5MXDifdL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DP42TFQL/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Magnetic/Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DBZGH5XM",
+    "name": "Kisnt KN85 Wireless Mechanical Gaming Keyboard, 75% Layout with RGB Backlit, Custom Hot Swappable, Creamy",
+    "brand": "Kisnt",
+    "image": "https://m.media-amazon.com/images/I/714ycqhrb5L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DBZGH5XM/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FPWR96KY",
+    "name": "Keymatic Foundation Mechanical Keyboard,98% Pink Creamy Keyboard Gaming Keyboard,3 Mode",
+    "brand": "Keymatic",
+    "image": "https://m.media-amazon.com/images/I/71suHFSytGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FPWR96KY/?tag=mechkeyshub-20",
+    "layout": "98%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09TR4Y91J",
+    "name": "RisoPhy Mechanical Gaming Keyboard, RGB 104 Keys Ultra-Slim LED Backlit USB Wired Keyboard with Blue",
+    "brand": "RisoPhy",
+    "image": "https://m.media-amazon.com/images/I/71T1WQSxp9L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09TR4Y91J/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07XVCP7F5",
+    "name": "RK Royal Kludge S108 Wired Typewriter Keyboard",
+    "brand": "RK Royal Kludge",
+    "image": "https://m.media-amazon.com/images/I/71MFO2LGM5L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07XVCP7F5/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07NZX84HB",
+    "name": "BlackWidow Mechanical Gaming Keyboard: Green Mechanical Switches, Tactile & Clicky, Chroma RGB Lighting, Anti-Ghosting",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/71sXzUqI9XL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07NZX84HB/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Green"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0C8QTMK43",
+    "name": "BlackWidow V4 X Mechanical Gaming Keyboard: Green Switches Tactile & Clicky - 6 Macro Keys - Chroma RGB - Doubleshot ABS Keycaps - Roller & Media Keys",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/71qoXjgRb-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0C8QTMK43/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Green"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07G11G2X8",
+    "name": "Redragon K580 VATA RGB LED Backlit Mechanical Gaming Keyboard with Macro Keys",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/71jPClBDPDL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07G11G2X8/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DJNMXZXF",
+    "name": "Redragon K689 Wired Gasket RGB Gaming Keyboard, 108 Keys Mechanical Keyboard w/Extra 4 Hotkeys",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/617KI0P7BxL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DJNMXZXF/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08CGNI2K3",
+    "name": "Filco Ninja Majestouch-2",
+    "brand": "Filco",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20320%20220%22%3E%3Crect%20width=%22320%22%20height=%22220%22%20fill=%22%231e293b%22%2F%3E%3Crect%20x=%2252%22%20y=%2274%22%20width=%22216%22%20height=%2272%22%20rx=%2210%22%20fill=%22%23334155%22%2F%3E%3Crect%20x=%2272%22%20y=%2292%22%20width=%22176%22%20height=%2212%22%20rx=%223%22%20fill=%22%2364758b%22%2F%3E%3Crect%20x=%2272%22%20y=%22118%22%20width=%22132%22%20height=%2212%22%20rx=%223%22%20fill=%22%2364758b%22%2F%3E%3Ctext%20x=%22160%22%20y=%22178%22%20text-anchor=%22middle%22%20font-family=%22Arial%2Csans-serif%22%20font-size=%2218%22%20fill=%22%2394a3b8%22%3EImage%20unavailable%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "url": "",
+    "layout": "80%",
+    "switch_type": "Cherry MX"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07KFHQX8L",
+    "name": "Filco Majestouch Convertible II",
+    "brand": "Filco",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20320%20220%22%3E%3Crect%20width=%22320%22%20height=%22220%22%20fill=%22%231e293b%22%2F%3E%3Crect%20x=%2252%22%20y=%2274%22%20width=%22216%22%20height=%2272%22%20rx=%2210%22%20fill=%22%23334155%22%2F%3E%3Crect%20x=%2272%22%20y=%2292%22%20width=%22176%22%20height=%2212%22%20rx=%223%22%20fill=%22%2364758b%22%2F%3E%3Crect%20x=%2272%22%20y=%22118%22%20width=%22132%22%20height=%2212%22%20rx=%223%22%20fill=%22%2364758b%22%2F%3E%3Ctext%20x=%22160%22%20y=%22178%22%20text-anchor=%22middle%22%20font-family=%22Arial%2Csans-serif%22%20font-size=%2218%22%20fill=%22%2394a3b8%22%3EImage%20unavailable%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "url": "",
+    "layout": "80%",
+    "switch_type": "Cherry MX"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FGGZK4X7",
+    "name": "ASUS ROG Strix Scope II X Wired USB Mechanical Gaming Keyboard – 100% Full-Size, Hot Swappable Pre-lubed ROG NX Snow V2 Linear Switches, PBT Keycaps, RGB, PC/Mac Support - Black",
+    "brand": "ASUS",
+    "image": "https://m.media-amazon.com/images/I/71iyRkaBAEL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FGGZK4X7/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "ROG NX Snow V2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GJ66LNQQ",
+    "name": "Keychron V5 8K 96% Compact Mechanical Keyboard, 8000 Hz Polling Rate Hot-Swappable QMK Programmable Wired Keyboard with Numpad & Knob, RGB Backlit, Ergonomic for Mac Windows Linux-Linear Red Switch",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71tNCDhTfHL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GJ66LNQQ/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DXZ97PCG",
+    "name": "Keychron K10 HE Hall Effect Keyboard Wireless, Magnetic Switch Hot Swappable, Adjustable Actuation Rapid Trigger Mode with Aluminum + Wood Frame, Full-Size Custom RGB for Mac Windows Linux - Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61G-mjwnv3L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DXZ97PCG/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Magnetic/Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G3PN1VS4",
+    "name": "Corsair Galleon 100 SD RGB Mechanical Wired Gaming Keyboard – QWERTY US, Stream Deck-Integrated, Pre-Lubed MLX Pulse Thocky Hotswappable PBT Double-Shot Switches, FlashTap SOCD, 8,000Hz – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71+tkqze3FL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G3PN1VS4/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "MLX Pulse"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F1ZW5BGT",
+    "name": "Newmen GM611 Mechanical Keyboard,Rainbow LED Backlit Gaming Wired Keyboards Compact Mini 61 Keys Portable 60 Percent Mechanical Keyboard with Black Keycaps,for Windows Laptop PC Linear Red Switches",
+    "brand": "Newmen",
+    "image": "https://m.media-amazon.com/images/I/71yEm1QmYeL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F1ZW5BGT/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DB1WY5L9",
+    "name": "Logitech G915 X Lightspeed Low-Profile Wireless Gaming Keyboard, Double-Shot PBT Keycaps, Fully Programmable Keys, RGB Backlighting, Sleek Aluminum Finishing, GL Red Linear Switches - PC/Mac - Black",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/61iged2bMlL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DB1WY5L9/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "GL Red Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09JG7KRC7",
+    "name": "Keychron C2 Full Size Wired Mechanical Keyboard Compatible with Mac, Keychron Brown Switch, 104 Keys ABS Retro Color Keycaps Gaming Keyboard for Windows, USB-C Type-C Braid Cable",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61BD671xg7L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09JG7KRC7/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B079HQM71L",
+    "name": "TECWARE Phantom 87 Key RGB Mechanical Gaming Keyboard | Outemu Red Switch | 16.8M Color LED Lighting | 18 Pre-Set | Low Latency | N-Key Rollover | Software Customizable Keys | Wired USB Connection",
+    "brand": "TECWARE",
+    "image": "https://m.media-amazon.com/images/I/71+GqIHjlYL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B079HQM71L/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Outemu Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FMD2Z3N2",
+    "name": "Logitech Alto Keys K98M Wireless Mechanical Keyboard, Customizable Keyboard with Vibration Absorbing Gasket, Backlit Keys, Bluetooth, USB-C Charging, for PC, Mac, Laptops - Off-White",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/61FYlW5tsFL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FMD2Z3N2/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BQJF5G4X",
+    "name": "EPOMAKER RT100 97 Keys Gasket BT5.0/2.4G/USB-C Mechanical Gaming Keyboard with Customizable Display Screen, Knob, Hot Swappable Socket, 5000mAh Battery for Win/Mac (Flamingo Switch)",
+    "brand": "EPOMAKER",
+    "image": "https://m.media-amazon.com/images/I/619I8FQsDoL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BQJF5G4X/?tag=mechkeyshub-20",
+    "layout": "97-key",
+    "switch_type": "Flamingo"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FQJ3HBBW",
+    "name": "AULA S75 PRO Wireless Mechanical Keyboard with Screen&Knob, Tri-Mode Hot Swappable Gaming Keyboard 75%, Pre-lubed Switches, RGB Backlit, Side Printed PBT Keycaps, Creamy Sounding Computer Keyboards",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/71iz1MXIpzL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FQJ3HBBW/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DT43NNNF",
+    "name": "AULA WIN68 HE Mechanical Gaming Keyboard 60%, Hall Effect Magnetic Switch, Fast Trigger Mode Adjustable Actuation, 8000Hz Polling Rate, RGB Backlit, Wired Black Keyboard for Laptop/PC Gamer",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61uArG8glcL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DT43NNNF/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F3SH26P9",
+    "name": "be quiet! Dark Mount Mechanical Keyboard | Tactile | Hot-Swappable Lubricated Silent Switches | Detachable Numpad and Media Dock | Programmable ARGB Keys | Quality PBT Double Shot Keycaps | BT002US",
+    "brand": "be quiet!",
+    "image": "https://m.media-amazon.com/images/I/71bEqlPNGVL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F3SH26P9/?tag=mechkeyshub-20",
+    "layout": "Detachable numpad",
+    "switch_type": "Silent Tactile"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B2DMMMG2",
+    "name": "V3 Wired Custom Mechanical Keyboard Knob Version, TKL QMK/VIA Programmable with Hot-swappable Keychron K Pro Brown Switch Compatible with Mac Windows Linux Carbon Black (Non-Transparent)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61ozM9WWtmL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B2DMMMG2/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G13KDQRW",
+    "name": "Keychron Q6 Ultra 8K Polling Rate Aluminum Wireless Mechanical Keyboard, 2.4 GHz/Bluetooth/Wired Full-Size Custom RGB, Hot-Swappable Silk POM Brown Switch for Mac Windows Linux - Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71xnVFsv4NL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G13KDQRW/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07WS7KSGT",
+    "name": "K4 96% Layout 100 Keys Wireless Bluetooth 5.1/Wired USB Mechanical Gaming Keyboard with Keychron Super Brown Switch White LED Backlight N-Key Rollover for Mac Windows PC-Version 2",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61wQjmfVjCL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07WS7KSGT/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D14L7VZ6",
+    "name": "Keychron V6 Max Wireless Custom Mechanical Keyboard, 2.4 GHz Bluetooth QMK Full-Size Layout RGB with Hot-swappable Gateron Brown Switch Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61ZGr72ba4L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D14L7VZ6/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08MKSNYJD",
+    "name": "K10 Full Size 104 Keys Bluetooth Wireless Mechanical Gaming Keyboard for Mac Windows with Keychron Super Brown Switch, Multitasking/White LED Backlight/USB C Wired Computer Keyboard",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/616P6EAYVXL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08MKSNYJD/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G13L834L",
+    "name": "Keychron Q6 Ultra 8K Polling Rate Aluminum Wireless Mechanical Keyboard, 2.4 GHz/Bluetooth/Wired Full-Size Custom RGB, Hot-Swappable Silk POM Brown Switch for Mac Windows Linux - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71c73D2oC-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G13L834L/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F43XFV36",
+    "name": "Keychron C3 Pro TKL 80% Wired Mechanical Keyboard, 8K Polling Rate, QMK/VIA Programmable, Hot-Swappable, RGB Backlit Shine-Through Keycaps, Super Red Switch, for Windows/Mac",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71OHKixxDAL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F43XFV36/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DXZPH1GN",
+    "name": "Keychron K10 HE Rapid Trigger Gaming Keyboard Wireless, Hall Effect Magnetic Switch Hot Swappable, 2.4 GHz/Bluetooth/Wired Adjustable Actuation, Full-Size Custom RGB for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61YvDhTndEL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DXZPH1GN/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CR14LGX6",
+    "name": "Keychron V1 Max 75% RGB Custom Mechanical Keyboard, 2.4Ghz/Bluetooth 5.1/Wired QMK/VIA Programmable Macro, Hot-Swappable Gateron Jupiter Brown Switch Gasket Mount for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71SuvfNLXbL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CR14LGX6/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F2FF1J8K",
+    "name": "Keychron C2 Pro Wired Mechanical Keyboard with 8K Hz Polling Rate, Full Size Custom RGB Backlit Hot-Swappable, Non-Shine Through PBT Keycaps Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71kSe4Ej0eL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F2FF1J8K/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D62Z6BJY",
+    "name": "K10 Max Wireless Custom Mechanical Keyboard, QMK 2.4 GHz Bluetooth Full-Size with Hot-swappable Keychron Super Red Switch Compatible with Mac Windows Linux (RGB Backlit)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61mnSsyGMzL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D62Z6BJY/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CR165Y3J",
+    "name": "Keychron V5 Max Custom Wireless Mechanical Gaming Keyboard with Number Pad, 96% Layout QMK/VIA 2.4 GHz/Bluetooth 5.1/Wired, RGB Backlit Hot-Swappable Gateron Red Switch for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61KXWM0CJHL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CR165Y3J/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Gateron Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BLG3G54L",
+    "name": "Keychron C2 Pro Wired Custom Mechanical Keyboard Full Size Layout QMK/VIA Programmable Macro White Backlit with Tactile Brown Switch OEM Profile Double-Shot PBT Keycaps for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61BD0Q4JcyL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BLG3G54L/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FSKC87NC",
+    "name": "LEOBOG A98-96% Mechanical Keyboard Wireless, Tri-Mode BT5.0/2.4GHz/USB-C, Creamy Keyboard with Number Pad, Gasket Structure Hot Swappable, RGB Backlit Green Gaming Keyboard with Knob for PC",
+    "brand": "LEOBOG",
+    "image": "https://m.media-amazon.com/images/I/61tfAanZLQL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FSKC87NC/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D9XGS2CF",
+    "name": "Leopold FC630MBT Coral/Blue 60% Bluetooth (Cherry MX2A Silent Red)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/51LIPNHIyqL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "60%",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D437TXFM",
+    "name": "Leopold FC630MBT Blue/Grey 60% Bluetooth (Cherry MX2A Brown)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/51FCkJ-DBNL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "60%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B3SB6RSC",
+    "name": "Leopold x MK FC660MBT Vapor 65% Double Shot PBT Wireless/Bluetooth (Cherry MX Brown)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/613cPM6CFvL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G3FRLCXW",
+    "name": "Keychron V6 8K Full Size Wired Mechanical Keyboard with Programmable Knob, 8000 Hz Polling Rate, OSA PBT Keycaps, Hot-swappable Super Brown Switchs, RGB Backlit for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71-tsb8e+OL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G3FRLCXW/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B8JZCMJG",
+    "name": "Leopold FC650MDS Blue/Grey PD 65% Double Shot PBT (Cherry MX Blue)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/61lJzowYu1L._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B8JZ43XX",
+    "name": "Leopold FC650MDSBT Bluetooth Blue/Grey PD 65% Double Shot PBT (Cherry MX Blue)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/51uuqY9ISfL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B3Y99WSZ",
+    "name": "Leopold x MK FC660M Vapor 65% Double Shot PBT (Cherry MX Brown)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/61UoJ29iVQL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GD7FLJFF",
+    "name": "Keychron J2 HE TMR Wired Gaming Keyboard Volume Knob, 8000Hz Rapid Trigger Launcher Web with RGB Hot-Swappable Ultra-Fast Lime Magnetic Switch, Non-Shine-Through PBT for Mac Windows Linux - 75% Layout",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/712c4ByjThL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GD7FLJFF/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Lime Magnetic"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F3SCQ658",
+    "name": "be quiet! Dark Mount Mechanical Keyboard | Linear | Hot-Swappable Lubricated Silent Switches | Detachable Numpad and Media Dock | Programmable ARGB Keys | Quality PBT Double Shot Keycaps | BT001US",
+    "brand": "be quiet!",
+    "image": "https://m.media-amazon.com/images/I/61H6kWIUL8L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F3SCQ658/?tag=mechkeyshub-20",
+    "layout": "Detachable numpad",
+    "switch_type": "Silent Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CXY7Q7F1",
+    "name": "Ducky Origin Black Double Shot PBT (Cherry MX Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CXY7Q7F1/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B2DMCFZD",
+    "name": "V3 Wired Custom Mechanical Keyboard, TKL Tenkeyless QMK/VIA Programmable Macro with Hot-swappable Keychron K Pro Brown Switch Compatible with Mac Windows Linux (Frosted Black-Translucent)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61ZWleMKetL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B2DMCFZD/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CYCMKGXZ",
+    "name": "Ducky Origin Vintage Double Shot PBT (Cherry MX Brown)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/51tGTLbhF3L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CYCMKGXZ/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CXY7ZKSG",
+    "name": "Ducky Origin Black Double Shot PBT (Cherry MX Silver)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61u-g4I3IoL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CXY7ZKSG/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Cherry MX Silver"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GKDM7FRJ",
+    "name": "Ducky OK-M - 75% Wireless Mechanical Gaming Keyboard : Gasket-Mount Design, Hot-Swappable Switches, Five-Layer Acoustic Dampening, RGB, USB-C, 2.4Ghz, Bluetooth, Wine Red Switch",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKDM7FRJ/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Wine Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CQ2L9PCB",
+    "name": "RK Royal Kludge S98 Mechanical Keyboard w/Smart Display & Knob, Top Mount 96% Wireless Mechanical Keyboard BT/2.4G/USB-C, Hot Swappable, Software Support, Creamy Sounding, 98 Keys",
+    "brand": "RK Royal Kludge",
+    "image": "https://m.media-amazon.com/images/I/61g03L1eB1L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CQ2L9PCB/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CXYB18QT",
+    "name": "Ducky Origin Black Double Shot PBT (Cherry MX Blue)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CXYB18QT/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D47V71DS",
+    "name": "Ducky One 3 Pro Nazca 8K Hotswap RGB Triple Shot PBT - Cherry MX2A Speed Silver",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71MT9pPyVaL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D47V71DS/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Speed Silver"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CYCPSVN2",
+    "name": "Ducky Origin Vintage Double Shot PBT (Cherry MX Blue)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61OhuRJ8ktL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CYCPSVN2/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CYCNP4GZ",
+    "name": "Ducky Origin Vintage Double Shot PBT (Cherry MX Silent Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71c3wWkzQ3L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CYCNP4GZ/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F1D8Y8G6",
+    "name": "MCHOSE Jet 75 Wired Magnetic Switch Mechanical Gaming Keyboard, 75% Rapid Trigger Hall Effect Keyboard, Hyper-Fast Adjustable Actuation, 8K Hz Polling Rate, RGB HotSwap, for PC/Mac, White",
+    "brand": "MCHOSE",
+    "image": "https://m.media-amazon.com/images/I/71Y1OxMFaZL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F1D8Y8G6/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09RYS2BCB",
+    "name": "Ducky One 3 TKL Matcha Hotswap Double Shot PBT Quack (Cherry MX Silent Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61aYxn9iOwL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09RYS2BCB/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D8R1GGFS",
+    "name": "Ducky One 2 Pro Mini White Edition, RGB LED - Cherry Silver (US)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61R9nSrMC6L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D8R1GGFS/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Cherry Silver"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09NVKW45T",
+    "name": "USB-C x Ducky One 2 SF RGB Mechanical Keyboard with Kailh Brown Switches",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71A8gIyqj0L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09NVKW45T/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DHW5D8LM",
+    "name": "Ducky Zero 6108 Pure White Hotswap Bluetooth RGB - Cherry MX2A Brown",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/610w6IEGpzL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DHW5D8LM/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0C7C34Y6F",
+    "name": "Ducky One 3 Pro Nazca 8K – MX2A Brown",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/716+JK4RLNL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0C7C34Y6F/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F1MWG455",
+    "name": "MCHOSE Jet 75 Wired Magnetic Switch Mechanical Gaming Keyboard, 75% Rapid Trigger Hall Effect Keyboard, Hyper-Fast Adjustable Actuation, 8K Hz Polling Rate, RGB HotSwap, for PC/Mac, Black",
+    "brand": "MCHOSE",
+    "image": "https://m.media-amazon.com/images/I/71497S60OlL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F1MWG455/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08WQX1XS3",
+    "name": "Redragon K550 RGB Gaming Keyboard, 104 Keys + 12 Macro G Keys Wired Mechanical Keyboard w/Aluminum Top Plate, Custom Clicky Purple Switch, Extra USB Port & Wrist Rest",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/71ytDGRs8hL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08WQX1XS3/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Purple"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B089YFHYYS",
+    "name": "Logitech K845 Mechanical Illuminated Keyboard, Mechanical Switches, Strong Adjustable Tilt Legs, Full Size, Aluminum Top Case, 104 Keys, USB Corded, Windows (TTC Brown Switches)",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/51J05wjSVGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B089YFHYYS/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CQ2MSKJM",
+    "name": "RK ROYAL KLUDGE S98 Mechanical Keyboard w/Smart Display & Knob, Top Mount 96% Wireless Mechanical Keyboard BT/2.4G/USB-C, Hot Swappable, Software Support, Creamy Sounding, 98 Keys",
+    "brand": "RK Royal Kludge",
+    "image": "https://m.media-amazon.com/images/I/61Gmcp3-ljL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CQ2MSKJM/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DT6CKGT4",
+    "name": "Redragon K686 PRO 98 Keys Wireless Gasket RGB Gaming Keyboard, 3-Mode PBT Mechanical Keyboard w/Hot-Swap South-Facing RGB Socket, Dedicated Knob Control & 5-Layer Noise Dampening, Gradient PBT Keycaps",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/71x07h8kwkL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DT6CKGT4/?tag=mechkeyshub-20",
+    "layout": "98-key",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08G4H448Q",
+    "name": "Redragon K556 RGB LED Backlit Wired Mechanical Gaming Keyboard, 104 Keys Hot-Swap Mechanical Keyboard w/Aluminum Base, Upgraded Socket and Noise Absorbing Foams, Quiet Linear Red Switch",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61UVv+vB+1L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08G4H448Q/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CR14G15Q",
+    "name": "Keychron V1 Max 75% RGB Custom Mechanical Keyboard, 2.4Ghz/Bluetooth 5.1/Wired QMK/VIA Programmable Macro, Hot-Swappable Gateron Jupiter Banana Switch Gasket Mount for Mac Windows",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71uyGNA40uL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CR14G15Q/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Jupiter Banana"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B2DQHV7Z",
+    "name": "K10 Pro Wireless Custom Mechanical Keyboard, Full-Size QMK/VIA Programmable Bluetooth/Wired White Backlight with Hot-swappable Keychron K Pro Red Switch Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61J1eiXwYFL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B2DQHV7Z/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G13KFDFQ",
+    "name": "Keychron Q6 Ultra 8K Polling Rate Aluminum Wireless Mechanical Keyboard, 2.4 GHz/Bluetooth/Wired Full-Size Custom RGB, Hot-Swappable Silk POM Red Switch for Mac Windows Linux - Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71xnVFsv4NL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G13KFDFQ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Silk POM Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DCVSBSQG",
+    "name": "Keychron K2 HE Rapid Trigger Wireless Custom Keyboard with Hall Effect Gateron Double-Rail Magnetic Switch, 2.4 GHz QMK Bluetooth 5.2 RGB Compatible with Mac Windows Linux (Aluminum + Wood)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61T2GXNxlHL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DCVSBSQG/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FK55ZMXK",
+    "name": "EPOMAKER Galaxy100 Lite QMK/VIA Gaming Keyboard with 8000mAh Battery and Numpad, 1800 Aluminum Mechanical Keyboard, USB-C/BT/2.4Ghz, Hot-Swap, Creamy Sound (Creamy White, Wisteria Linear Switch)",
+    "brand": "EPOMAKER",
+    "image": "https://m.media-amazon.com/images/I/616djVYs2sL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FK55ZMXK/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Wisteria Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BW25LPV6",
+    "name": "Leopold FC750RBT Navy Blue TKL Bluetooth PD Double Shot PBT Cherry MX Brown",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/41oCevLYYYL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DYNTXNYN",
+    "name": "Keychron Q13 Max Alice Layout QMK Wireless Custom Ergonomic Mechanical Keyboard with 3-Mode BT5.2/2.4GHz/USB-C, Hot Swappable PBT Keycaps, RGB Backlight, Red Switch & Knob for MacOS & Windows, Q13M-M1",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61AoY91QsoL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DYNTXNYN/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FMD1DGS8",
+    "name": "Logitech Alto Keys K98M Wireless Mechanical Keyboard, Customizable Keyboard with Vibration Absorbing Gasket, Backlit Keys, Bluetooth, USB-C Charging, for PC, Mac, Laptops - Graphite",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/613zl8HXvqL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FMD1DGS8/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B8FTS1WW",
+    "name": "Leopold FC650MDS White/Pink PD 65% Double Shot PBT (Cherry MX Brown)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/61668NVKHkL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "65%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G492WCX4",
+    "name": "Keychron R3 Retro Wireless Mechanical Keyboard, 80% TKL Hot Swappable RGB Tactile Super Brown Switch, QMK Tri-Mode(2.4 GHz/Bluetooth/Wired), Compatible with Mac PC Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71SIt4ncDfL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G492WCX4/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F7RTZ5SS",
+    "name": "AULA F108 PRO - Wireless Mechanical Keyboard with Screen&Knob,Hot Swappable Gaming Keyboard with 8000mAh Battery,Pre-lubed Switches,RGB Backlit,PBT Keycaps Creamy Sounding Computer Keyboards,104 Keys",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/7179aQCCVuL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F7RTZ5SS/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09NVG5JPR",
+    "name": "x Ducky One 2 SF RGB USB-C Mechanical Keyboard with Kailh White Switches",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71A8gIyqj0L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09NVG5JPR/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Kailh White"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DZ23N8C2",
+    "name": "Ducky One 2 Pro RGB Pudding - Cherry MX2A Blue Switch",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71AdmUThaTL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DZ23N8C2/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BWJPHNMF",
+    "name": "Ducky One 2 Pro Mini, RGB LED - Cherry Silver (US)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61VTLAPqC7L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BWJPHNMF/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Cherry Silver"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GGGD5KJR",
+    "name": "AULA F99 Wireless Mechanical Keyboard-Silent Version,Tri-Mode(BT5.0/2.4GHz/USB-C),Gasket Structure,Hot Swappable Mechanical Keyboard with Pre-lubed Linear Switches,RGB Backlit PC Gaming Keyboards,Pink",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61mOQ9EJhsL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GGGD5KJR/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DS7SF7BJ",
+    "name": "AULA F99 Pro Wireless Mechanical Keyboard with Knob,Tri-Mode BT5.0/USB-C/2.4GHz Hot Swappable Keyboard,Gasket Structure,Creamy Sound,RGB Backlit Computer Gaming Keyboards",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/618ZZNVX6BL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DS7SF7BJ/?tag=mechkeyshub-20",
+    "layout": "Compact with numpad",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CJ2Q799Z",
+    "name": "Merdia Wireless Mechanical Keyboard, Triple Mode 2.4G/USB-C/BT Gaming Keyboards 100 Keys RGB Backlit, Brown Switch Rechargeable | Brown Combo",
+    "brand": "Merdia",
+    "image": "https://m.media-amazon.com/images/I/61Wt6jMyxGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CJ2Q799Z/?tag=mechkeyshub-20",
+    "layout": "100-key",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CQ53BKWT",
+    "name": "AULA F75 75% Wireless Mechanical Keyboard, Hot Swappable Creamy Keyboard, Pre-lubed Reaper Switches, 2.4GHz/Type-C/BT5.0, RGB Backlit Gaming Keyboards(White & Blue)",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61T79euEq2L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CQ53BKWT/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Reaper"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FDKPF9QJ",
+    "name": "Redragon K745 PRO Wireless Gasket RGB Gaming Keyboard, 108 Keys Mechanical Keyboard w/Extra 4 Hotkeys, Hot-Swap Socket, 5-Layer Noise Dampening, See-Through Round PBT Keycaps, Mint Mambo Switch",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/7122HAI+2sL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FDKPF9QJ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Mint Mambo"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08CNBBHQ1",
+    "name": "Keychron C2 Full Size Wired Mechanical Keyboard for Mac, Hot-swappable, Gateron G Pro Brown Switch, White Backlight, 104 Keys ABS keycaps Gaming Keyboard for Windows,Type-C Braid Cable",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61qTiGEQFtL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08CNBBHQ1/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B2DP88SD",
+    "name": "K10 Pro Wireless Custom Mechanical Keyboard, Full-Size QMK/VIA Programmable Bluetooth/Wired White Backlight with Hot-swappable Keychron Super Brown Switch Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61+E4eLlSWL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B2DP88SD/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B2DMKFM5",
+    "name": "V6 Wired Custom Mechanical Keyboard Knob Version, Full-size QMK/VIA Programmable Macro with Hot-swappable Keychron K Pro Brown Switch Compatible with Mac Windows Linux Black (Non-Transparent)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61ukjOVJ9qL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B2DMKFM5/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F47NZ6DM",
+    "name": "Keychron C3 Pro TKL 80% Wired Mechanical Keyboard, 8K Polling Rate, QMK/VIA Programmable, Hot-Swappable, RGB Backlit Shine-Through Keycaps, Super Banana Switch, for Windows/Mac",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71y5g+UCiyL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F47NZ6DM/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Super Banana"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DT3LPDGP",
+    "name": "K10 Full Size 104 Keys Bluetooth Wireless Mechanical Gaming Keyboard for Mac Windows with Keychron Silent K Pro Red Switch, Multitasking/White LED Backlight/USB C Wired Computer Keyboard",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61jAoFG1+8L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DT3LPDGP/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Silent K Pro Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09Y36RQF1",
+    "name": "Ducky One 3 White 60% – Silent Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/41vsrRtXAVL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09Y36RQF1/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CDJFK7WG",
+    "name": "Ducky x Dimanche Peter Pan Neverland One 2 Pro White LED Dye Sub PBT Limited Mechanical Keyboard Varmilo EC Iris V2",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71KEm0goWWL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CDJFK7WG/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G4TFGJC3",
+    "name": "AULA Hero 99 Wired Gaming Keyboard, Hall Effect Keyboard with Rapid Trigger Mode, Hot Swappable Magnetic Switch Keyboard with Number Pad, Web Driver,RGB Backlit Mechanical Keyboard for Office PC Gamer",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/610B8pZQH-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G4TFGJC3/?tag=mechkeyshub-20",
+    "layout": "Compact with numpad",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FR54RGQN",
+    "name": "LINGBAO K108 Pro Wireless Mechanical Keyboard with Screen & Knob, Full Size Creamy Keyboard with Number Pad, 10000mAh Battery, PBT Keycaps, RGB Backlit, Hot-swappable Pink Gaming Keyboard for PC/Mac",
+    "brand": "LINGBAO",
+    "image": "https://m.media-amazon.com/images/I/610S5xYnGmL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0C49N4MKS",
+    "name": "Keychron Q5 Pro QMK/VIA Wireless Custom Mechanical Keyboard, 96% Layout with Programmable Knob, KSA Double-Shot PBT Keycaps with Hot-swappable K Pro Brown Switch for Mac Windows Linux - Gray",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/619FrkkxZ-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0C49N4MKS/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0C49KC6P2",
+    "name": "Keychron Q5 Pro QMK/VIA Wireless Custom Mechanical Keyboard, Full Aluminum 96% Layout with Programmable Knob, Double-Gasket Design with Hot-swappable K Pro Banana Switch for Mac Windows Linux - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61TDsmzKbOL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0C49KC6P2/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "K Pro Banana"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09JG8H5R8",
+    "name": "C2 Full Size Hot-swappable Wired Mechanical Keyboard Compatible with Mac, Keychron Red Switch, 104 Keys ABS Retro Color Keycaps Gaming Keyboard for Windows, USB-C Type-C Braid Cable",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/618KOG0KvmL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09JG8H5R8/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G3FWCFPP",
+    "name": "Keychron V6 Ultra 8K Full Size Wireless Mechanical Keyboard, 8000Hz, Hot-Swappable Red Switch, RGB Backlight, PBT Keycaps, 2.4GHz/Bluetooth/Wired, for Windows macOS Linux– Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61hgN6fga+L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G3FWCFPP/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CMTR3VJC",
+    "name": "Keychron Q5 Pro Wireless QMK/VIA Mechanical Keyboard, Full Customizable 96% Layout with Programmable Knob, Hot-swappable K Pro Red Switch Compatible with Mac Windows Linux - Purple",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61ltb+7OqQL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CMTR3VJC/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07QBPCGY2",
+    "name": "Keychron K2 75% Layout Bluetooth Mechanical Keyboard Super Red Switch/White LED Backlit/Anti Ghosting/N-Key Rollover/84 Key USB C Wired Computer Keyboard for Mac Windows-Version 2",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/6175ExyI-KL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07QBPCGY2/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DHV3MG2N",
+    "name": "LEOBOG A75 Alice Keyboard, Tri-Mode Ergonomic Gaming Keyboard with RGB Backlit Functional Knob Joystick, 75% Layout Hot-Swap Gasket Custom Keyboards for Win Mac PC Gamer-Black",
+    "brand": "LEOBOG",
+    "image": "https://m.media-amazon.com/images/I/61IzLq9gWuL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DHV3MG2N/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08Y8RSC1Q",
+    "name": "Redragon K630 Dragonborn 60% Wired RGB Gaming Keyboard, 61 Keys Compact Mechanical Keyboard with Linear Red Switch, Pro Driver Support, Black",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61nbyP2eX7L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08Y8RSC1Q/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08Y8NKX6Z",
+    "name": "Redragon K630 Dragonborn 60% Wired RGB Gaming Keyboard, 61 Keys Compact Mechanical Keyboard with Linear Red Switch, Pro Driver Support, White",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61TWnN7BSML._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08Y8NKX6Z/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G4TZN7NJ",
+    "name": "LEOBOG A80 RT Hall Effect Gaming Keyboard Wired, Rapid Trigger Magnetic Switch Keyboard with 0.01mm RT Adjustable Actuation, 8000Hz Polling Rate, RGB Backlit Mechanical Keyboard 75% for PC Gamer",
+    "brand": "LEOBOG",
+    "image": "https://m.media-amazon.com/images/I/61wL98xwZBL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G4TZN7NJ/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GKCS2WFP",
+    "name": "Ducky OK-M - 65% Wireless Mechanical Gaming Keyboard : Gasket-Mount Design, Hot-Swappable Switches, Five-Layer Acoustic Dampening, RGB, USB-C, 2.4Ghz, Bluetooth, Baby Switch",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71xZkjcT61L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKCS2WFP/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Baby"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CXYBHG24",
+    "name": "Ducky Origin Black Double Shot PBT (Cherry MX Silent Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61u-g4I3IoL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CXYBHG24/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CXY9B7Y5",
+    "name": "Ducky Origin Black Double Shot PBT (Cherry MX Brown)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CXY9B7Y5/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BSP35VRY",
+    "name": "Ducky One 3 Mini Aura 60% – Black, Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BSP35VRY/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DKNFPVT9",
+    "name": "AULA S98 Pro Wireless Mechanical Keyboard,Smart Screen & Knob,Tri-Mode BT5.0/USB-C/2.4GHz Creamy Keyboard,Pre-lubed Linear Switches,Hot Swappable RGB Backlit Computer Gaming Keyboards",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61puyBIy3DL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DKNFPVT9/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FGJ6MHCT",
+    "name": "wegear Mechanical Gaming Keyboard with Blue Switch, 104-Key Full Size RGB Backlit Wired Keyboard（11 Modes, Anti-Ghosting, Double-Shot ABS Keycaps, Lighted Computer Key-Board for PC Windows-Black",
+    "brand": "wegear",
+    "image": "https://m.media-amazon.com/images/I/618ngUqq5xL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FGJ6MHCT/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BXW81W3W",
+    "name": "Redragon K556 SE RGB LED Backlit Wired Mechanical Gaming Keyboard, Aluminum Base, 104 Keys Upgraded Socket, 3.5mm Sound Absorbing Foams, Hot-Swap Linear Quiet Red Switch, Gradient Blue",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61AFbJi-e9L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BXW81W3W/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B088KRJ28T",
+    "name": "Logitech K845 Mechanical Illuminated Keyboard,Mechanical Switches, Strong Adjustable Tilt Legs, Full Size, Aluminum Top Case, 104 Keys, USB Corded, Windows (TTC Blue Switches)",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/51J05wjSVGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B088KRJ28T/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FDW8TNWL",
+    "name": "GEEZER AK96 Mechanical Gaming Keyboard, Pre-Lubed Red Switches, 96 Keys Full Size with LED Colorful Backlit, Clicky Creamy Sound, USB Wired Computer Keyboard with Volume Knob for PC, Mac, Windows",
+    "brand": "GEEZER",
+    "image": "https://m.media-amazon.com/images/I/71xkXiDkjsL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FDW8TNWL/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FGYBW71Y",
+    "name": "Meidosa AK96 Smart Mechanical Keyboard Gaming, 96 Keys Full Size with LED Colorful Backlit, Clicky Creamy Sounding, USB Wired Computer Keyboard with Volume Knob for PC, Mac, Windows(Grey)",
+    "brand": "Meidosa",
+    "image": "https://m.media-amazon.com/images/I/61cxA0Ly0kL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FGYBW71Y/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FLVJQ66S",
+    "name": "Gegago Mechanical Gaming Keyboard with Red Switches: 98 Keys PC Gaming Keyboard with Backlit，Multi-Function Volume & Lighting Knob,Anti-Ghosting Wired USB keyboard for Elite PC/Mac Gamers",
+    "brand": "Gegago",
+    "image": "https://m.media-amazon.com/images/I/71-UmOra9JL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FLVJQ66S/?tag=mechkeyshub-20",
+    "layout": "98-key",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FGXKKG32",
+    "name": "MOFII AK96 Mechanical Gaming Keyboard, Full Keys LED Backlit Programmable, Plug and Play USB A/C Wired Computer Custom Keyboard with Sound/Light Control Knob for Win/Mac - Gray & Black",
+    "brand": "MOFII",
+    "image": "https://m.media-amazon.com/images/I/71RfgLl3cgL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FGXKKG32/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CLP634KF",
+    "name": "AULA F98 Pro Wireless Mechanical Keyboard with Transparent Keycaps,Hot-swappable,Pre-lubed Linear Switches,Gasket Structure,RGB Backlit,OLED Screen,BT5.0/2.4G/USB-C Wired Computer Keyboard",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/719jCF8aRLL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CLP634KF/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CR16KS3F",
+    "name": "Keychron V1 Max 75% RGB Custom Mechanical Keyboard, 2.4Ghz/Bluetooth 5.1/Wired QMK/VIA Programmable Macro, Hot-Swappable Gateron Jupiter Red Switch Gasket Mount for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/718Hgwrz7RL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CR16KS3F/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Jupiter Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F2FC8HSZ",
+    "name": "Keychron C2 Pro Wired Mechanical Keyboard with 8K Hz Polling Rate, Full Size Custom RGB Backlit Hot-Swappable, Non-Shine Through PBT Keycaps Compatible with Mac Windows Linux (Silent Red Switch)",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/7159bq7tqqL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F2FC8HSZ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DF2KPGJ3",
+    "name": "FL·ESPORTS OG87 Tri-Mode Retro Mechanical Keyboard, 87-Key Gasket Mount Gaming Keyboard, Pre-lubed Creamy Linear Switches, Hot Swappable, PBT Keycaps, 4000mAh for Mac/PC - Gray",
+    "brand": "FL·ESPORTS",
+    "image": "https://m.media-amazon.com/images/I/71B8TUYYSyL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DF2KPGJ3/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D1G3NYJJ",
+    "name": "Logitech G915 X Low-Profile Wired Mechanical Gaming Keyboard, Double-Shot PBT Keycaps, Fully Programmable Keys, RGB Lighting, Aluminum Finish, GL Brown Tactile Switches - PC/Mac - Black",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/61FO2QWeK3L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D1G3NYJJ/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DQXVG7B2",
+    "name": "RisoPhy Mechanical Gaming Keyboard, Blue Switch USB Wired Keyboard, 20 RGB Light up Backlit Modes, 104 Key Full Size Clicky Keyboards, Anti-Ghosting/Spill-Resistant Rainbow LEDKeyboards for PC(Black)",
+    "brand": "RisoPhy",
+    "image": "https://m.media-amazon.com/images/I/71rxatUJCqL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DQXVG7B2/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CZPRDYV2",
+    "name": "Adesso AKB-670UB Mechanical Keyboard with Copilot AI Hotkey - Blue Switch, Multi-OS Compatible | Enhanced Productivity with Tactile Feel and Multimedia Keys",
+    "brand": "Adesso",
+    "image": "https://m.media-amazon.com/images/I/610CVNZlwtL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CZPRDYV2/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09Y2GGNFN",
+    "name": "Ducky One 3 TKL Pure White Hotswap RGB (Cherry MX Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/51JGOfxtSYL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09Y2GGNFN/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CX4SCGT3",
+    "name": "AULA F99 Wireless Mechanical Keyboard, Hot Swappable Custom Keyboard,Pre-lubed Linear Switches,Gasket Structure,RGB Backlit Gaming Keyboard (Blue&White)",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/61WcUsgIRGL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CX4SCGT3/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DKNLMD9D",
+    "name": "AULA S98 Pro Wireless Mechanical Keyboard with Screen & Knob,2.4GHz/USB-C/BT5.0 Hot Swappable Creamy Keyboard,Pre-lubed Linear Switches,Side Printed PBT Keycaps,RGB Backlit Gaming Keyboards",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/71+WPdLb6tL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DKNLMD9D/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08JCVPZPQ",
+    "name": "RK ROYAL KLUDGE RK100 Wireless Mechanical Keyboard RGB Backlit Bluetooth5.1/2.4G/Wired 96% Full Size 100-Key Hot Swappable Gaming Keyboard Brown Switch Carbon",
+    "brand": "RK Royal Kludge",
+    "image": "https://m.media-amazon.com/images/I/713MMRAIaUL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08JCVPZPQ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FGXHQR8S",
+    "name": "MOFII AK96 Mechanical Gaming Keyboard, Full Keys LED Backlit Programmable, Plug and Play USB A/C Wired Computer Custom Keyboard with Sound/Light Control Knob for Win/Mac - Gray & White",
+    "brand": "MOFII",
+    "image": "https://m.media-amazon.com/images/I/71UdxZDWEvL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FGXHQR8S/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DP2W7BRF",
+    "name": "LOFREE Flow Lite 84 Keys Low Profile Mechanical Keyboard, 75% Swappable Rechargeable Wireless Keyboard with 2.4G Receiver, Bluetooth and Wired Connection for Windows, Mac/Specter Linear Switches (Off-White)",
+    "brand": "LOFREE",
+    "image": "https://m.media-amazon.com/images/I/61z5Q8bkrkL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DP2W7BRF/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Specter Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BSP1Y7L4",
+    "name": "Ducky One 3 Mini Aura 60% – Black, Silent Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BSP1Y7L4/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DXZF4D4S",
+    "name": "Keychron K10 HE Hall Effect Keyboard Wireless, Magnetic Switch Hot Swappable, Adjustable Actuation Rapid Trigger Mode with Aluminum + Wood Frame, Full-Size Custom RGB for Mac Windows Linux - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61akip8ZtZL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DXZF4D4S/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08PB61J5F",
+    "name": "Leopold New Red Edition FC980M PD White Blue Star Meet 5 Different Types of High-End Mechanical Keyboards and find a Switch That Suits You. (Blue Switch)",
+    "brand": "Leopold",
+    "image": "https://m.media-amazon.com/images/I/61Q777NGQhL._AC_UL320_.jpg",
+    "url": "",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BSP3HV18",
+    "name": "Ducky One 3 Mini Aura 60% – White, Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71jZDOe+5UL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BSP3HV18/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07KCRTN9Q",
+    "name": "Redragon K582 RGB Mechanical Gaming Keyboard, 100% 104 Keys Standard Layout Gaming Keyboard with Double-Shot ABS Keycaps, Dynamic 16.8M RGB Backlit & Linear Red Switch, Redefine Software Supported",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61uofDvRldS._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07KCRTN9Q/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FH6MV5VY",
+    "name": "Gurjot Wireless Mechanical Keyboard, 75% Hot Swappable Custom Keyboard with Knob,PBT Keycaps,BT5.0/2.4GHz/USB-C,RGB Backlit, Mechanical Gaming Keyboards for PC/Tablet/PS/Xbox",
+    "brand": "Gurjot",
+    "image": "https://m.media-amazon.com/images/I/71I-G4mW7iL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FH6MV5VY/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F6376QK8",
+    "name": "SOLAKAKA KI99 Pro 96% Wireless Mechanical Keyboard, RGB Gaming Keyboard, Hot-Swappable Pre-Lubed Switches, Gasket Structure Creamy Keyboards (Gradient-Black, Non-Silent Version)",
+    "brand": "SOLAKAKA",
+    "image": "https://m.media-amazon.com/images/I/61K6Zi3SR2L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F6376QK8/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08LYMDYV9",
+    "name": "Keychron K4 Wireless Bluetooth/USB Wired Gaming Mechanical Keyboard, Compact 100 Keys RGB LED Backlit Gateron Brown Switch N-Key Rollover, Aluminum Frame for Mac Windows, Version 2",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61xgXGaP2-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08LYMDYV9/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09BVCVTBC",
+    "name": "Redragon K617 Fizz 60% Wired RGB Gaming Keyboard, 61 Keys Hot-Swap Compact Mechanical Keyboard w/White and Grey Color Keycaps, Linear Red Switch, Pro Driver/Software Supported",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/610P9MPegbL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09BVCVTBC/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09DK9CSTQ",
+    "name": "Camiysn Typewriter Style Mechanical Gaming Keyboard, Black Retro Punk Gaming Keyboard with RGB Backlit, 104 Keys Blue Switch Wired Cute Keyboards, Round Keycaps for Windows/Mac/PC",
+    "brand": "Camiysn",
+    "image": "https://m.media-amazon.com/images/I/8196nDEwHnL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09DK9CSTQ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GMLLY8FK",
+    "name": "Duck Mechanical Keyboard with RGB Backlit Lighting - Wired USB-C Cute Duck Theme Keyboard with Quack Sound & Volume Control",
+    "brand": "Other",
+    "image": "https://m.media-amazon.com/images/I/714FSz9zYRL._AC_UY218_.jpg",
+    "url": "",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B079HTZQYV",
+    "name": "TECWARE Phantom 87 Key RGB Mechanical Gaming Keyboard | Outemu Brown Switch | 16.8M Color LED Lighting | 18 Pre-Set | Low Latency | N-Key Rollover | Software Customizable Keys | Wired USB Connection",
+    "brand": "TECWARE",
+    "image": "https://m.media-amazon.com/images/I/71+GqIHjlYL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B079HTZQYV/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08HR74WV4",
+    "name": "Corsair K100 RGB Optical-Mechanical Wired Gaming Keyboard - QWERTY US Layout, OPX Switches - PBT Double-Shot Keycaps - Elgato Stream Deck and iCUE Compatible - Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71QCqjg5j8L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08HR74WV4/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "OPX"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09JG81YRT",
+    "name": "C2 Full Size Wired Mechanical Keyboard Compatible with Mac, Keychron Red Switch, 104 Keys ABS Retro Color Keycaps Gaming Keyboard for Windows, USB-C Type-C Braid Cable",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/613jmltWw9L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09JG81YRT/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0C49H3BN1",
+    "name": "Keychron Q5 Pro Wireless QMK/VIA Mechanical Keyboard, 96% Layout Programmable Knob Full Aluminum Double-Gasket Design, Hot-swappable K Pro Banana Switch for Mac Windows Linux - Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61JeS0Po9vL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0C49H3BN1/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "K Pro Banana"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GKCCP1MD",
+    "name": "Ducky OK-M - 65% Wireless Mechanical Gaming Keyboard : Gasket-Mount Design, Hot-Swappable Switches, Five-Layer Acoustic Dampening, RGB, USB-C, 2.4Ghz, Bluetooth, Wine Red Switch",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKCCP1MD/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Wine Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DCZYQ5XL",
+    "name": "MX 2.0S, Wired Mechanical Gaming Keyboard with RGB-Lighting, Designed in Germany, Full Key Rollover, Anti Ghosting, Cherry MX2A Blue Switches, White",
+    "brand": "Cherry",
+    "image": "https://m.media-amazon.com/images/I/71vhDT9fvVL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DCZYQ5XL/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FWCG4NDG",
+    "name": "SOLAKAKA KI99 Pro Wireless Mechanical Keyboard Quiet Switch,Hot Swappable Pre-Lubed Switches Silent Keyboard with RGB Backlit,Gasket Structure Computer Gaming Keyboards(BlackBlue, Silent Switch)",
+    "brand": "SOLAKAKA",
+    "image": "https://m.media-amazon.com/images/I/61tA+J22rYL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FWCG4NDG/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Silent"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DT72GPXF",
+    "name": "YUNZII AL80 Wireless Mechanical Keyboard,Full Aluminum CNC, Smart LCD Display,Hot Swappable Gasket Mount 75% Layout with Knob,BT/2.4G/USB-C,QMK/VIA Support for Win/Mac (Black, Cocoa Cream V2 Switch)",
+    "brand": "YUNZII",
+    "image": "https://m.media-amazon.com/images/I/71bNfyfHrSL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DT72GPXF/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Cocoa Cream V2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DKHHWJT3",
+    "name": "Redragon K719 Wireless Gasket Gaming Keyboard w/Hype Screen & Knob, 95 Keys Mechanical Keyboard, Easy-Control 1.14’’ TFT Info Display, 5-Layer Noise Dampening, Custom Linear Switch, Jade Cloud Color",
+    "brand": "Redragon",
+    "image": "https://m.media-amazon.com/images/I/61gJg0pc-4L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DKHHWJT3/?tag=mechkeyshub-20",
+    "layout": "95-key",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DT3HZYVZ",
+    "name": "Keychron K2 75% Layout Bluetooth Wireless Mechanical Gaming Keyboard Silent K Pro Red Switch/White LED Backlit/USB C/Anti Ghosting/N-Key Rollover, 84 Keys, for Mac Windows",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/619NUBdzR0L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DT3HZYVZ/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Silent K Pro Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DMCXJ9VB",
+    "name": "Keychron V6 Max Wireless Custom Mechanical Keyboard, 2.4 GHz Bluetooth 5.1 QMK Full-Size Layout RGB with Hot-swappable Silent Red Switch Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71suAuJMR-L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DMCXJ9VB/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FYDG91JK",
+    "name": "Keychron KJ1 Low Profile Wireless Mechanical Keyboard - 75% Layout Red Switch, QMK RGB Backlit, 2.4G/Bluetooth/USB-C, Double-Shot PBT Keycaps, 2000mAh Battery, Mac/Win/Linux Compatible - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71Aet1y4wSL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FYDG91JK/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08MLJMDNN",
+    "name": "K10 Full Size 104 Keys Bluetooth Wireless Mechanical Gaming Keyboard for Mac Windows with Keychron Super Red Switch, Multitasking/White LED Backlight/USB C Wired Computer Keyboard",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61RsUqT08JL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08MLJMDNN/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CSYD3W8W",
+    "name": "Keychron Q6 Max QMK/LAUNCHER Wireless Bluetooth/2.4 GHz/USB-C Wired Custom Mechanical Keyboard, Full Size Programmable Knob RGB Backlit Hot-Swappable Gateron Brown Switch for Mac Windows Linux - Black",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61YhxEVvSvL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CSYD3W8W/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GKB2HVGC",
+    "name": "FL·ESPORTS OG104 Retro Tri-Mode Mechanical Keyboard, Full-Size Gasket Mount Gaming Keyboard, Hot Swappable, PBT Keycaps, 4000mAh for Mac/PC - Pre-lubed Creamy Linear Switches | Gray",
+    "brand": "FL·ESPORTS",
+    "image": "https://m.media-amazon.com/images/I/61ZZucDBrtL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKB2HVGC/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BSNYZ9CH",
+    "name": "Ducky One 3 Aura 100% – Black, Blue switches",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71SkC-X+NeL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BSNYZ9CH/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FP55LLSJ",
+    "name": "NuPhy Halo65 V2 Wireless Mechanical Keyboard with PBT Keycaps, 65% Hot Swappable Custom Gaming Keyboard Compatible with QMK/VIA, RGB Backlit, Gasket Structure, BT5.0/USB-C/2.4GHz,Black-Blush Switches",
+    "brand": "NuPhy",
+    "image": "https://m.media-amazon.com/images/I/61tyh80UHxL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FP55LLSJ/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Blush"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09RYYLRDQ",
+    "name": "Ducky One 3 Matcha Full-Size Keyboard (Cherry MX Silent Red)",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/61hMhhUNUdL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09RYYLRDQ/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FNWWKG4N",
+    "name": "Ajazz AK35I V4 Customizable Wireless Gaming Mechanical Keyboard, Wired/Wireless 2.4G/BT, Gasket Structure, 10000mAh Battery, Full-Color RGB, 1.14-inch Color Screen, Knob, Multi-Function Keys.",
+    "brand": "Ajazz",
+    "image": "https://m.media-amazon.com/images/I/61PuaUcHeKL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FNWWKG4N/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CP6J59XB",
+    "name": "ASUS ROG Azoth Wireless Mechanical Gaming Keyboard – 75%, Tri-Mode Connectivity, Hot Swappable Pre-lubed ROG NX Snow Linear Switches, PBT Keycaps, RGB, OLED Display, PC/Mac Support - Black",
+    "brand": "ASUS",
+    "image": "https://m.media-amazon.com/images/I/61UvNbsmDrL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CP6J59XB/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "ROG NX Snow Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CSYGRQ5Q",
+    "name": "Keychron Q6 Max QMK/VIA Wireless Custom Mechanical Keyboard Barebone Knob Version, Full-Metal Hot-Swappable RGB Backlight 2.4 GHz/Bluetooth/Type-C Wired Gaming Keyboard for Mac/Windows/Linux - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/51432HfDYPL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CSYGRQ5Q/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0G5F43GXK",
+    "name": "Keychron C3 HE TKL Wired Mechanical Keyboard (80% Layout), Magnetic Switches with Adjustable Actuation, Rapid Trigger, RGB Backlight & Side Lighting, Double-Shot PBT Keycaps – Mac/Windows/Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/71+Su4oJ+xL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0G5F43GXK/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Magnetic"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FYDFJGHK",
+    "name": "KJ1 Low Profile Wireless Mechanical Keyboard - 75% Layout Red Switch, QMK RGB Backlit, 2.4G/Bluetooth/USB-C, Double-Shot PBT Keycaps, 2000mAh Battery, Mac/Win/Linux Compatible - Black",
+    "brand": "Other",
+    "image": "https://m.media-amazon.com/images/I/71mO9-SdoEL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "75%",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CR17L7C4",
+    "name": "Keychron V5 Max Custom Wireless Mechanical Gaming Keyboard with Number Pad, 96% Layout QMK/VIA 2.4 GHz/Bluetooth 5.1/Wired, RGB Backlit Hot-Swappable Gateron Brown Switch for Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/612+emUXPDL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CR17L7C4/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CSXXJLVC",
+    "name": "Keychron Q6 Max QMK/LAUNCHER Wireless Bluetooth/2.4 GHz/USB-C Wired Custom Mechanical Keyboard, Full Size Programmable Knob RGB Backlit Hot-Swappable Gateron Brown Switch for Mac Windows Linux - White",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61hiKhBUZuL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CSXXJLVC/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DHW4GW5V",
+    "name": "Ducky Zero 6108 Classic Black Hotswap Bluetooth RGB - Cherry MX2A Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71AwtccUQ2L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DHW4GW5V/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "MX2A Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08CNDQJDN",
+    "name": "Keychron C2 Full Size 104 Keys Wired Mechanical Gaming Keyboard for Mac Layout, Gateron G Pro Brown Switch/White LED Backlight/Double Shot ABS Keycaps/USB C Computer Keyboard for Windows Laptop",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61wCpogFktL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08CNDQJDN/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GKCP6CG1",
+    "name": "Ducky OK-M - 75% Wireless Mechanical Gaming Keyboard : Gasket-Mount Design, Hot-Swappable Switches, Five-Layer Acoustic Dampening, RGB, USB-C, 2.4Ghz, Bluetooth, Baby Switch",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKCP6CG1/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Baby"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DJQZ9S92",
+    "name": "Keychron K2 75% Layout QMK Wireless and Wired Options Mechanical Keyboard Super Banana Switch, RGB Backlit with Shine-Through Double-Shot PBT Keycaps for Mac Windows-Version 3",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/61HW0i4cCDL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DJQZ9S92/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Super Banana"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F191HYH2",
+    "name": "AULA Hero 68 HE 60% Gaming Keyboard Wired, Hall Effect Magnetic Switch Keyboard with Adjustable Actuation, Fast Trigger Mode, 8K Hz Polling Rate, 0.125ms Latency,Side Printed PBT Keycaps, RGB Backlit",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/71V+PkT4Y2L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F191HYH2/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0F8H61968",
+    "name": "AULA F75 Pro Wireless Mechanical Keyboard with Knob,75% Hot Swappable Custom Gaming Keyboards,RGB Backlit,Pre-lubed Switches,Side Printed PBT Keycaps Creamy Sounding Computer Keyboard, Line White",
+    "brand": "AULA",
+    "image": "https://m.media-amazon.com/images/I/71DMKGhYLWL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0F8H61968/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GK8ZFLVJ",
+    "name": "Keychron K3 Max SE QMK Wireless (2.4 GHz & Bluetooth) Custom Mechanical Keyboard with Ultra-Slim Body Launcher Support Hot-swappable Low-Profile Switch PBT Keycaps Compatible with Mac Windows Linux",
+    "brand": "Keychron",
+    "image": "https://m.media-amazon.com/images/I/717ngcg0kfL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GK8ZFLVJ/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BSNZPB6V",
+    "name": "Ducky One 3 SF Aura 65% – Black, Silent Red",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71xeuxAFmhL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BSNZPB6V/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Linear Silent Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FLX6H62D",
+    "name": "YUNZII C75 Wireless Mechanical Keyboard,75% Layout, Hot-Swappable NKRO,BT5.0/2.4G/USB-C Mode,Dye-Sub PBT MOA Keycaps,RGB Gasket Mount,Cute Cake Design for Mac/Win/Gaming (Blue, Milk V2 Switch)",
+    "brand": "YUNZII",
+    "image": "https://m.media-amazon.com/images/I/71ctwpZTMkL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FLX6H62D/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Milk V2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GL6Y4MVQ",
+    "name": "LEOBOG A98 Wireless Mechanical Keyboard, Tri-Mode BT5.0/2.4GHz/USB-C, Creamy Keyboard with Number Pad, Gasket Structure Hot Swappable, PBT Keycaps, RGB Backlit Pink Gaming Keyboard with Knob for PC",
+    "brand": "LEOBOG",
+    "image": "https://m.media-amazon.com/images/I/61D7S5+03bL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GL6Y4MVQ/?tag=mechkeyshub-20",
+    "layout": "Compact with numpad",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BBV2HY6F",
+    "name": "Filco Majestouch 3 TKL Double Shot PBT Cherry MX Red",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61ep2nnUI1L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BBV2HY6F/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BBV4625G",
+    "name": "Filco Majestouch 3 Full Size Double Shot PBT Cherry MX Brown",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61VCA8r1olL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BBV4625G/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B08QRG6X3V",
+    "name": "Filco Majestouch 2SS TKL Double Shot PBT Mechanical Keyboard",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61iUE9S8ZpL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B08QRG6X3V/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BGKS273R",
+    "name": "Filco Majestouch 3 Ninja TKL Laser Engraved PBT (Cherry MX Brown)",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/514D6hi0XvL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BGKS273R/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BBV1SSW8",
+    "name": "Filco Majestouch 3 TKL Double Shot PBT Cherry MX Brown",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61ep2nnUI1L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BBV1SSW8/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FDW2GSDD",
+    "name": "Filco Majestouch 3 HAKUA TKL Keyboard (Cherry MX Brown)",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61NL-5yKxiL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FDW2GSDD/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BGKR52NX",
+    "name": "Filco Majestouch 3 Ninja Laser Engraved PBT (Cherry MX Red)",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61cMtBC9a1L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BGKR52NX/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B004VKUSG6",
+    "name": "Filco Majestouch 2 – Cherry MX Brown",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61N5rLdyTtL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B004VKUSG6/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Brown"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D9Y4NY7F",
+    "name": "YUNZII YZ98 Gasket Mechanical Keyboard,99 Key Hot Swappable BT5.0/2.4G/USB-C Wireless NKRO 98% 1800 Layout with RGB LED Backlit for Linux/Win/Mac(Black, Cocoa Cream V2 Switch)",
+    "brand": "YUNZII",
+    "image": "https://m.media-amazon.com/images/I/71SWZRHEBsL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D9Y4NY7F/?tag=mechkeyshub-20",
+    "layout": "98%",
+    "switch_type": "Cocoa Cream V2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07MNNC2VJ",
+    "name": "Filco Stingray Ninja Low Profile Cherry MX Low Profile Red",
+    "brand": "Filco",
+    "image": "https://m.media-amazon.com/images/I/61d-XVG0bXL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07MNNC2VJ/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Cherry MX Low Profile Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FZMMNZ95",
+    "name": "Logitech MX Mechanical Full-Size Wireless Mechanical Keyboard, Tactile Quiet Switches, Low Profile Backlit Keys, Bluetooth, USB-C, Multi-Device Performance, Windows/macOS Graphite, Bulk Packaging",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/51SaAGOz-OL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FZMMNZ95/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Tactile Quiet"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07SWNSXQN",
+    "name": "SteelSeries Apex 7 Mechanical Gaming Keyboard – OLED Smart Display – USB Passthrough and Media Controls – Linear , Quiet – RGB Backlit (Red Switch)",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/81yOuAUQAiL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07SWNSXQN/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D4RKYZJ5",
+    "name": "SteelSeries Apex Pro Gen 3 OmniPoint 3.0 HyperMagnetic Switches — Adjustable Actuation — Rapid Trigger — Game-Ready Presets — Protection Mode — Rapid Tap/SOCD — OLED — RGB — PBT Keycaps — USB-C",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/71tbHaSmb+L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D4RKYZJ5/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "OmniPoint 3.0"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DGZLHN8G",
+    "name": "SteelSeries Apex Pro TKL Gen 3 OmniPoint 3.0 HyperMagnetic Switches — Adjustable Actuation — Rapid Trigger — Game-Ready Presets — Protection Mode — Rapid Tap/SOCD — OLED — RGB — PBT Keycaps — USB-C",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DGZLHN8G/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "OmniPoint 3.0"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07SVJJCP3",
+    "name": "SteelSeries Apex Pro HyperMagnetic Gaming Keyboard — Adjustable Actuation — OLED Screen — RGB – USB Passthrough​",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/71HmUNj01VL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07SVJJCP3/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "HyperMagnetic"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B169JSRT",
+    "name": "SteelSeries New Apex 9 TKL – HotSwap Optical Mini Keyboard – TKL Esports Design – Optical Switches – RGB Customization – Aluminum Alloy Frame – Double Shot PBT Keycaps",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/71Mi6qhb2aL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B169JSRT/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Optical"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07SRCSML4",
+    "name": "SteelSeries Apex 7 Mechanical Gaming Keyboard – OLED Smart Display – USB Passthrough and Media Controls – Tactile and Clicky – RGB Backlit (Blue Switch)",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/81yOuAUQAiL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07SRCSML4/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Blue"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07RWDX9TW",
+    "name": "SteelSeries Apex 7 TKL Mechanic Keyboards, Mechanical Gaming Keyboard",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/615Ib-WCIoS._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07RWDX9TW/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07VFK33Q6",
+    "name": "SteelSeries Apex 7 TKL Mechanical USB Gaming Keyboard",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/61yxZosfL9L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07VFK33Q6/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B07TGQ7CNF",
+    "name": "SteelSeries Apex 7 TKL Compact Mechanical Gaming Keyboard – OLED Smart Display – USB Passthrough and Media Controls – Linear and Quiet – RGB Backlit (Red Switch)",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/811-0kItnvL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B07TGQ7CNF/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Linear Red"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0B16JFF54",
+    "name": "SteelSeries Apex Pro Mini Wireless Keyboard - 60% Design - OmniPoint 2.0 - Quantum 2.0 Wireless - Double Shot PBT Keycaps - Black",
+    "brand": "SteelSeries",
+    "image": "https://m.media-amazon.com/images/I/71NFUiC1XaL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0B16JFF54/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "OmniPoint 2.0"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BDMLY69R",
+    "name": "Corsair K100 AIR Wireless RGB – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/61VrrJ8rDZL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BDMLY69R/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FKHNFR8G",
+    "name": "Corsair Vanguard 96 Wired Mechanical Gaming Keyboard – 96% Layout, MLX Fusion Tactile Switches, 8000Hz Polling, LCD Display, Virtual Stream Deck, G-Keys, SOCD Flashtap, QWERTY US – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71fjsPsNCdL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FKHNFR8G/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Tactile MLX Fusion"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09GTRMJXY",
+    "name": "Corsair K65 RGB MINI 60% – White, MX Speed",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/51N8qQpcBtL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09GTRMJXY/?tag=mechkeyshub-20",
+    "layout": "60%",
+    "switch_type": "MX Speed"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D9W9KBT3",
+    "name": "Corsair K65 Plus Wireless 75% RGB Hot-Swappable Mechanical Gaming Keyboard – Pre-Lubricated MLX Fusion Tactile Switches – Dual-Layer Sound Dampening – PBT Keycaps – QWERTY NA – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/81xeTeYNFJL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D9W9KBT3/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": "Tactile MLX Fusion"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BBWL8WX7",
+    "name": "Corsair K60 RGB TKL RGB Tenkeyless Optical-Mechanical Wired Gaming Keyboard - OPX Switches - Polycarbonate Keycaps - iCUE Compatible - QWERTY NA Layout - Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/61f+pqReaHL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0BBWL8WX7/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "OPX"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FKHPRZ45",
+    "name": "Corsair Vanguard PRO 96 Wired Hall Effect Magnetic Mechanical Gaming Keyboard – 96% Layout, MGX Hyperdrive Switches, 8000Hz Polling, Rapid Trigger, Virtual Stream Deck, SOCD Flashtap, QWERTY US",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71OlC89bOWL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FKHPRZ45/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0D7J3T8LH",
+    "name": "Corsair K70 CORE TKL Wireless RGB Tenkeyless Mechanical Gaming Keyboard – Pre-Lubed MLX Red v2 Linear Switches, SOCD, ABS Double-Shot Keycaps, Sound Dampening, 1000Hz Polling, QWERTY NA – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/81dfrNLyvnL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0D7J3T8LH/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "MLX Red v2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0GNSBL1H3",
+    "name": "Corsair Vanguard 96 Wireless Mechanical RGB Gaming Keyboard – QWERTY US, 96% Layout, Hot-Swappable MLX Switches, 8000Hz Hyper-Polling, Stream Deck Integration, Flashtap SOCD – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71v1i2Yd-oL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0GNSBL1H3/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "MLX"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FKJBZHTW",
+    "name": "Corsair Vanguard 96 Wired Mechanical Gaming Keyboard – 96% Layout, MLX Plasma Linear Switches, 8000Hz Polling, LCD Display, Virtual Stream Deck, G-Keys, SOCD Flashtap, QWERTY US – Black",
+    "brand": "Corsair",
+    "image": "https://m.media-amazon.com/images/I/71fjsPsNCdL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FKJBZHTW/?tag=mechkeyshub-20",
+    "layout": "96%",
+    "switch_type": "MLX Plasma"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CG7BWG7J",
+    "name": "Huntsman V3 Pro TKL Esports Gaming Keyboard: Analog Optical Switches - Razer Snap Tap - Rapid Trigger - Adjustable Actuation - Media Keys & Dial - Doubleshot PBT Keycaps - Wrist Rest - Black",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/81y14ID9oHL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CG7BWG7J/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Analog Optical"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FRPGVP9G",
+    "name": "Razer Huntsman V3 Pro TKL 8KHz Esports Gaming Keyboard: Analog Optical Switches Gen 2-8000 Hz Polling Snap Tap - Rapid Trigger - Adjustable Actuation - Media Controls - PBT Keycaps - Black",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/81zUBZKswJL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FRPGVP9G/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Analog Optical Gen 2"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CG7FQML2",
+    "name": "Huntsman V3 Pro Esports Gaming Keyboard: Analog Optical Switches - Razer Snap Tap - Rapid Trigger - Adjustable Actuation - Media Keys & Dial - Doubleshot PBT Keycaps - Wrist Rest - Black",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/81XP54BIpQL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CG7FQML2/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Analog Optical"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FCVB8QNR",
+    "name": "Razer BlackWidow V4 X Mechanical Gaming Keyboard: Green Switches Tactile & Clicky - 6 Macro Keys - Chroma RGB - Doubleshot ABS Keycaps - Sound Dampening & Stabilizers - Pokémon Edition",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/815cLDf95YL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FCVB8QNR/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Clicky Green"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FH7QJ6QQ",
+    "name": "Razer BlackWidow V4 Low Profile TKL HyperSpeed Wireless Gaming Keyboard: Orange Mechanical Switches - 2.4GHz Wireless & Bluetooth - Multi-Function Roller - 3 Control Buttons - Long Battery Life",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/81oTs5rmvVL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FH7QJ6QQ/?tag=mechkeyshub-20",
+    "layout": "TKL",
+    "switch_type": "Orange"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FH7V1TRN",
+    "name": "Razer BlackWidow V4 Low Profile HyperSpeed Wireless Gaming Keyboard: Yellow Mechanical Switches - 2.4GHz Wireless & Bluetooth - Multi-Function Roller - 11 Control Buttons - Long Battery Life",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/71FhaN2nK3L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FH7V1TRN/?tag=mechkeyshub-20",
+    "layout": null,
+    "switch_type": "Yellow"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DQRCRS1G",
+    "name": "Razer BlackWidow V4 Mini HyperSpeed Wireless Hot Swappable 65% Gaming Keyboard: HyperSpeed Wireless & Bluetooth 5.0 - Orange Switches Tactile & Quiet - Phantom Pudding Keycap(Renewed)",
+    "brand": "Razer",
+    "image": "https://m.media-amazon.com/images/I/7183Vusae5L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DQRCRS1G/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Tactile Orange"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09LK63PKB",
+    "name": "Logitech MX Mechanical Mini for Mac Wireless Illuminated Keyboard, Low-Profile Performance Switches, Tactile Quiet Keys, Backlit, Bluetooth, USB-C, Apple, iPad - Pale Grey",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/61t9weP8ReL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09LK63PKB/?tag=mechkeyshub-20",
+    "layout": "Compact",
+    "switch_type": "Tactile Quiet"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0CN1MS518",
+    "name": "Logitech MX Mechanical Mini for Mac Wireless Illuminated Keyboard, Low-Profile Performance Switches, Tactile Quiet Keys, Backlit, Bluetooth, USB-C, Apple, iPad - Space Grey (Renewed)",
+    "brand": "Logitech",
+    "image": "https://m.media-amazon.com/images/I/61+6kI9ATAL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0CN1MS518/?tag=mechkeyshub-20",
+    "layout": "Compact",
+    "switch_type": "Tactile Quiet"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0FKVBZ2PD",
+    "name": "Glorious Gaming Keyboard GMBK 75% - Swappable MX Compatible keycaps, Detachable USB Cable, IP57 Water and dust Resistant, 10 Zone RGB Lighting, Quiet switches - 321x137x41 mm - English QWERTY Layout",
+    "brand": "Glorious",
+    "image": "https://m.media-amazon.com/images/I/61LKUhIvToL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0FKVBZ2PD/?tag=mechkeyshub-20",
+    "layout": "75%",
+    "switch_type": null
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0DCH5GHVR",
+    "name": "Glorious Gaming - GMMK 3 HE Rapid Trigger Keyboard, Hall Effect, 8K Polling Rate, MX Mechanical & Magnetic Switches, Hotswappable 100% Keyboard, Modular Gasket System, Doubleshot PBT keycaps (Black)",
+    "brand": "Glorious",
+    "image": "https://m.media-amazon.com/images/I/61FI+jO0O9L._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B0DCH5GHVR/?tag=mechkeyshub-20",
+    "layout": "Full Size",
+    "switch_type": "Hall Effect"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B09YZ4L8SJ",
+    "name": "Glorious GMMK 2 65% – White, Linear",
+    "brand": "Glorious",
+    "image": "https://m.media-amazon.com/images/I/71tjIdtQjaL._AC_UY218_.jpg",
+    "url": "https://www.amazon.com/dp/B09YZ4L8SJ/?tag=mechkeyshub-20",
+    "layout": "65%",
+    "switch_type": "Linear"
+  },
+  {
+    "source": "catalog-v1",
+    "amazon_asin": "B0BWZLQFL4",
+    "name": "One 3 Mini Aura 60% Mechanical Keyboard: Quack Mechanics Dampening, Hot-Swappable Cherry MX Blue Switches, High-Density PBT Tripleshot Keycaps, RGB",
+    "brand": "Ducky",
+    "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
+    "url": "",
+    "layout": "60%",
+    "switch_type": "Clicky Blue"
   }
 ]

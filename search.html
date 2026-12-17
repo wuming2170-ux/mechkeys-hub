@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2d2"></script>
+    <script src="/product-quarantine.js?v=r2d3"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -303,11 +303,61 @@
     let searchInputTimer = null;
     const AFFILIATE_TAG = 'mechkeyshub-20';
 
+    // A listing ID identifies a result. Only a direct Amazon product path
+    // authorizes a purchase link. Never turn tracking redirects into CTAs.
     function getAmazonProductUrl(product) {
         if (product.purchasePaused) return null;
-        const sourceUrl = product.url || product.link || '';
-        const asin = product.amazon_asin || (sourceUrl.match(/\/dp\/([A-Z0-9]{10})(?:[/?]|$)/i) || [])[1];
-        return asin ? `https://www.amazon.com/dp/${asin.toUpperCase()}/?tag=${AFFILIATE_TAG}` : null;
+        const direct = (product.url || product.link || '').match(/^https:\/\/www\.amazon\.com\/(?:[^/?#]+\/)?dp\/([A-Z0-9]{10})(?:[/?#]|$)/i);
+        if (!direct || direct[1].toUpperCase() !== product.searchAsin) return null;
+        return 'https://www.amazon.com/dp/' + product.searchAsin + '/?tag=' + AFFILIATE_TAG;
+    }
+
+    function normalizeTerms(value) {
+        return value.toLowerCase()
+            .replace(/\bhot[\s-]*swap(?:pable)?\b/g, 'hotswap')
+            .replace(/\bbare[\s-]*bones?\b/g, 'barebones')
+            .replace(/\btenkeyless\b/g, 'tkl')
+            .replace(/\bfull[\s-]*size\b/g, 'fullsize')
+            .replace(/\b(\d{2,3})\s*percent\b/g, '$1%')
+            .replace(/[\s,–—/()|_-]+/g, ' ').trim();
+    }
+
+    function prepareSearch(data) {
+        const products = ProductTrust.filter(data);
+        if (!ProductTrust.ready()) throw Error('Product checks unavailable');
+        const index = new Map();
+        for (const product of products) {
+            const targets = new Set(ProductQuarantine.listingTargets(product));
+            const [asin] = targets;
+            if (targets.size !== 1 || !/^[A-Z0-9]{10}$/.test(asin || '') || !product.name?.trim()) continue;
+            // Never let a later duplicate replace an unavailable or paused entry.
+            if (index.has(asin)) {
+                index.set(asin, null);
+                continue;
+            }
+            const terms = normalizeTerms([product.name, product.brand !== 'Other' && product.brand,
+                product.switch_type, product.layout, product.barebones && 'barebones kit',
+                product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
+                product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
+                product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
+            index.set(asin, {...product, searchAsin: asin, terms});
+        }
+        const listings = [...index.values()].filter(Boolean);
+        const counts = new Map();
+        for (const listing of listings) counts.set(listing.name, (counts.get(listing.name) || 0) + 1);
+        for (const listing of listings) listing.sameTitle = counts.get(listing.name) > 1;
+        return listings;
+    }
+
+    function matchesTerm(product, term) {
+        if (term === product.searchAsin.toLowerCase()) return true;
+        if (term === 'rgb') return product.rgb === true;
+        if (term === 'hotswap') return product.hot_swap === true;
+        if (term === 'barebones') return product.barebones;
+        if (term === 'tkl' || term === '80%') return ['TKL', '80%'].includes(product.layout);
+        if (term === 'fullsize' || term === '100%') return product.layout === 'Full Size';
+        if (/^\d{2}%$/.test(term)) return product.layout === term;
+        return product.terms.includes(term);
     }
 
     function toggleMobileMenu() {
@@ -321,11 +371,11 @@
     // Load search index
     async function loadSearchIndex() {
         try {
-            const response = await fetch('/search-index.json');
+            const response = await fetch('/search-index.json?v=r2d3');
             if (!response.ok) throw new Error('Search index HTTP error');
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Invalid search index');
-            searchIndex = ProductTrust.filter(data);
+            searchIndex = prepareSearch(data);
         } catch (error) {
             searchIndex = [];
             searchIndexLoaded = false;
@@ -367,13 +417,8 @@
             return;
         }
 
-        const results = searchIndex.filter(p =>
-            p.name.toLowerCase().includes(query) ||
-            (p.barebones && 'barebones kit'.includes(query)) ||
-            (p.brand && (p.brand + ' ' + p.name).toLowerCase().includes(query)) ||
-            (p.switch_type && p.switch_type.toLowerCase().includes(query)) ||
-            (p.layout && p.layout.toLowerCase().includes(query))
-        );
+        const terms = normalizeTerms(query).split(' ').filter(Boolean);
+        const results = terms.length ? searchIndex.filter(p => terms.every(term => matchesTerm(p, term))) : [];
 
         summary.textContent = `Found ${results.length} result${results.length !== 1 ? 's' : ''} for "${visibleQuery}"`;
 
@@ -394,7 +439,10 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            const labels = [product.brand !== 'Other' && product.brand, product.barebones && 'Barebones kit — no switches included'].filter(Boolean);
+            const labels = [product.brand !== 'Other' && product.brand, product.layout,
+                product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
+                /\(renewed\)/i.test(title) && 'Renewed',
+                product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
 

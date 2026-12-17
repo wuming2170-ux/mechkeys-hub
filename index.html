@@ -56,17 +56,6 @@
         .switch-badge { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
         .nav-link { padding: 0.5rem 0.75rem; border-radius: 0.5rem; color: #d1d5db; font-size: 0.9375rem; font-weight: 500; transition: all 0.2s; white-space: nowrap; }
 
-        /* Search Box */
-        #search-input::placeholder { color: #9ca3af; }
-        #search-input:focus { width: 200px; }
-        #search-results { scrollbar-width: thin; scrollbar-color: #4f46e5 #1e293b; }
-        #search-results::-webkit-scrollbar { width: 6px; }
-        #search-results::-webkit-scrollbar-track { background: #1e293b; }
-        #search-results::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 3px; }
-        .search-result-item { padding: 0.75rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); cursor: pointer; transition: background 0.2s; }
-        .search-result-item:hover { background: rgba(99, 102, 241, 0.2); }
-        .search-result-item:last-child { border-bottom: none; }
-
         /* Mobile Navigation */
         .mobile-menu-btn { display: none; }
         .mobile-nav { display: none; }
@@ -12842,103 +12831,6 @@ const topProducts = [
         </article>
     `).join('');
 }
-
-
-    // Search functionality
-    let searchIndex = [];
-
-    // Load search index
-    let searchIndexFailed = false;
-    fetch('/search-index.json')
-        .then(response => {
-            if (!response.ok) throw new Error('Search index HTTP error');
-            return response.json();
-        })
-        .then(data => {
-            if (!Array.isArray(data)) throw new Error('Invalid search index');
-            searchIndex = ProductTrust.filter(data).flatMap(p => {
-                if (p.purchasePaused) return [];
-                const asin = p.amazon_asin || (p.url || '').match(/\/dp\/([A-Z0-9]{10})(?:[/?#]|$)/i)?.[1];
-                return /^[A-Z0-9]{10}$/i.test(asin || '') ? [{...p, url: 'https://www.amazon.com/dp/' + asin.toUpperCase() + '/?tag=mechkeyshub-20'}] : [];
-            });
-            if (!ProductTrust.ready()) ProductTrust.notice();
-        })
-        .catch(() => {
-            searchIndex = [];
-            searchIndexFailed = true;
-            if (searchInput?.value.trim().length >= 2) renderSearchResults([]);
-        });
-
-    function performSearch(query) {
-        if (!query || query.length < 2) return [];
-        const q = query.toLowerCase();
-        return searchIndex.filter(p =>
-            p.name.toLowerCase().includes(q) ||
-            (p.barebones && 'barebones kit'.includes(q)) ||
-            (p.brand || '').toLowerCase().includes(q) ||
-            (p.switch_type && p.switch_type.toLowerCase().includes(q)) ||
-            (p.layout && p.layout.toLowerCase().includes(q))
-        ).slice(0, 8);
-    }
-
-    function renderSearchResults(results, query) {
-        const container = document.getElementById('search-results');
-        if (!container) return;
-
-        if (searchIndexFailed) {
-            container.textContent = 'Product search is temporarily unavailable. Please reload the page to try again.';
-            container.classList.remove('hidden');
-            return;
-        }
-        if (results.length === 0) {
-            container.innerHTML = '<div class="p-4 text-gray-400 text-center">No results found</div>';
-            container.classList.remove('hidden');
-            return;
-        }
-
-        container.innerHTML = '<p class="p-3 text-xs text-gray-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases.</p>' + results.map(p => `
-            <a href="${p.url}" target="_blank" rel="sponsored noopener" class="search-result-item block">
-                <div class="flex items-center gap-3">
-                    <img src="${p.image}" alt="" class="w-12 h-12 object-contain rounded" loading="lazy" onerror="this.hidden=true">
-                    <div class="flex-1 min-w-0">
-                        <div class="font-semibold text-sm truncate">${p.barebones ? 'Barebones · No switches · ' : ''}${p.name}</div>
-                        <div class="text-xs text-gray-400">${p.brand || ''}</div>
-                    </div>
-                </div>
-            </a>
-        `).join('');
-        container.classList.remove('hidden');
-    }
-
-    // Search input events
-    const searchInput = document.getElementById('search-input');
-    const searchResults = document.getElementById('search-results');
-
-    if (searchInput) {
-        searchInput.addEventListener('input', function(e) {
-            const query = e.target.value.trim();
-            if (query.length < 2) {
-                searchResults?.classList.add('hidden');
-                return;
-            }
-            const results = performSearch(query);
-            renderSearchResults(results, query);
-        });
-
-        searchInput.addEventListener('focus', function() {
-            if (this.value.trim().length >= 2) {
-                const results = performSearch(this.value.trim());
-                renderSearchResults(results, this.value);
-            }
-        });
-    }
-
-    // Close search results when clicking outside
-    document.addEventListener('click', function(e) {
-        if (!e.target.closest('#search-input') && !e.target.closest('#search-results')) {
-            searchResults?.classList.add('hidden');
-        }
-    });
 
 
     document.addEventListener('DOMContentLoaded', function() {

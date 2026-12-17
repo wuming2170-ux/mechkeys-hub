@@ -856,6 +856,31 @@
         return true;
     }
 
+    // R2-D3: retain condition from the longer same-ASIN title. Drop broken
+    // trailing fragments without inferring missing words or variants.
+    const catalogTitles = Object.freeze({
+        "B0D9NZNLYF": "AULA F99 Wireless Mechanical Keyboard,Tri-Mode BT5.0/2.4GHz/USB-C Hot Swappable Custom Keyboard",
+        "B09RYHRD5S": "One 3 Daybreak 80% Mechanical Keyboard: QUACK Mechanics Dampening, Hot-Swappable Cherry MX Black Switches, High-Density PBT Doubleshot Keycaps, RGB",
+        "B0DCHR635V": "Glorious Gaming - GMMK 3 Custom Mechanical Gaming Full Size Keyboard with Knob, Modular Gasket System, Doubleshot PBT Keycaps, Aluminum Switch Plate, Hotswappable Switches, ANSI (Black) (Renewed)",
+        "B08KGQM8D6": "Glorious GMMK Modular Mechanical Gaming Keyboard - 60% Compact Size (61 Key) - RGB LED Backlit, Brown Switches, Hot Swap Switches (Black)(GMMK-Compact-BRN) (Renewed)",
+        "B09966HJT6": "Gaming GMMK PRO 75% Barebones White (Frame Only) - Modular Mechanical Gaming Keyboard, 3.3lb Frame, RGB, Fully Customisable",
+        "B07ZT7W5FP": "K6 Bluetooth 5.1 Wireless Mechanical Keyboard with Keychron K Pro Brown Switch/LED Backlit/Rechargeable Battery, 68 Keys Compact Keyboard",
+        "B07KXS9N69": "FC750R PD Mechanical Keyboard with Cherry MX Red Switch for Windows/Mac (Tenkeyless/TKL, Black Case, Black/Dark Gray PBT Doubleshot Keycaps, 87 Keys",
+        "B0F58SM5BT": "Newmen GM325Pro Mechanical Keyboard,104 Keys Rainbow LED Backlit Wired Gaming Keyboards,Hot-Swap",
+        "B0DP42TFQL": "Air75 HE Rapid Trigger Wired Custom Magnetic Gaming Keyboard,RGB HotSwap, 84 Keys 75% Layout Adjustable Actuation Esports Low-Profile Hall Effect",
+        "B0FPWR96KY": "Keymatic Foundation Mechanical Keyboard,98% Pink Creamy Keyboard Gaming Keyboard,3 Mode",
+        "B07NZX84HB": "BlackWidow Mechanical Gaming Keyboard: Green Mechanical Switches, Tactile & Clicky, Chroma RGB Lighting, Anti-Ghosting",
+        "B08M38ZWPS": "Razer BlackWidow V3 Mechanical Gaming Keyboard: Green Mechanical Switches - Tactile & Clicky - Chroma RGB Lighting - Compact Form Factor - Programmable Macro Functionality - USB Passthrough (Renewed)",
+        "B0CK43NCL2": "Razer BlackWidow V4 Mechanical Gaming Keyboard: Green Switches Tactile & Clicky - Chroma RGB - 6 Dedicated Macro Keys - Magnetic Wrist Rest- Multi-Function Roller &Media Keys (Renewed)",
+        "B07G11G2X8": "Redragon K580 VATA RGB LED Backlit Mechanical Gaming Keyboard with Macro Keys",
+        "B0DJNMXZXF": "Redragon K689 Wired Gasket RGB Gaming Keyboard, 108 Keys Mechanical Keyboard w/Extra 4 Hotkeys",
+        "B08HMNS8B3": "HyperX Alloy Origins Core Mechanical Gaming Keyboard Low Profile Aluminum Body Aqua Switch Tactile RGB Backlit for Xbox Series PS5 PS4 Computer PC Gaming Keyboards Tenkeyless Compact, Black (Renewed)",
+        "B0891L5SS3": "HyperX Alloy Origins - Mechanical Gaming Keyboard - Software-Controlled Light & Macro Customization - Compact Form Factor - Linear Switch - HyperX Red - RGB LED Backlit (Renewed)",
+        "B0B1F47J8W": "HyperX Alloy Origins 65 - Mechanical Gaming Keyboard Red Switch RGB LED Backlit Double Shot PBT Keycaps Computer Gamer Wired Linear Keyboard for PC Xbox PlayStation, Black (Renewed)",
+        "B095ST5TSW": "HyperX Alloy Origins 60 - Mechanical Gaming Keyboard, Ultra Compact 60% Form Factor, Double Shot PBT Keycaps, RGB LED Backlit, NGENUITY Software Compatible - Linear Red Switch (Renewed)",
+        "B0BWZLQFL4": "One 3 Mini Aura 60% Mechanical Keyboard: Quack Mechanics Dampening, Hot-Swappable Cherry MX Blue Switches, High-Density PBT Tripleshot Keycaps, RGB"
+    });
+
     function forDisplay(product, index, rows) {
         const item = reconcileListing(product, index, rows);
         if (!item) return null;
@@ -864,6 +889,9 @@
         const reviewed = listingFeatures.get(targets[0]);
         const result = {...item};
         applySpecs(result, targets[0], conflict);
+        if (!conflict && Object.prototype.hasOwnProperty.call(catalogTitles, targets[0])) {
+            result.name = catalogTitles[targets[0]];
+        }
         for (const key of ['hot_swap', 'rgb']) {
             result[key] = conflict ? null : reviewed ? reviewed[key] : featureValue(item[key]);
         }
@@ -877,5 +905,5 @@
         }
         return result;
     }
-    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay});
+    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets});
 })(globalThis);
