@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C3 Production confirmation
+
+Type: Standalone Git release after user approval
+Completed items:
+- Fast-forwarded main from f3e2163f984332037beb2a680aed4c27a57e613f to 6a697307c32c99b15edc0873edc52caf70717db6. Vercel dpl_7wjNYmraLznaVDCeKVweNQKmq7aU READY with mechkeyshub.com.
+- Matched 26 production responses to Preview after removing the Vercel feedback script. Search retained its existing noindex,follow.
+- Chrome showed two MageGee search results with matching affiliate links. Compare showed 497 unique selectors, both correct switch labels and working deselection. Verified the 487 listing summary, four moves to TMKB and RK, and removal of the conflicting Cherry link.
+- Mobile and tablet checks used fixed-size frames in Preview. No live Amazon variant or inventory verification. Follow up on long search titles, remaining Other listings and manufacturer attribution.
+Preview or Production: Production
+
 ### 2026-12-17 - R2-C3 search coverage and switch labels
 
 Type: Product data consistency
