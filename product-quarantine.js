@@ -2,6 +2,16 @@
 (function (root) {
     'use strict';
     const records = Object.freeze({
+        // R2-C4-E: Search and catalog snapshots disagree for the same ASIN.
+        B08LSBTTQX: Object.freeze({status: 'QUARANTINED', reason: 'K3 V2 vs Node75.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B0F9Y27M6Q: Object.freeze({status: 'QUARANTINED', reason: 'K3 QMK vs B2 Pro.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B0DCK11YRR: Object.freeze({status: 'QUARANTINED', reason: 'K17 Max vs Q6 Max.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B0BSP23T3W: Object.freeze({status: 'QUARANTINED', reason: 'Ducky One 3 Mini Aura MX Brown vs MX Blue.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B0CNP1BG1W: Object.freeze({status: 'QUARANTINED', reason: 'RK R65 vs RK61.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B09KC63YSZ: Object.freeze({status: 'QUARANTINED', reason: 'GT61 wireless vs GK61/SK61 wired.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B07W41BVHX: Object.freeze({status: 'QUARANTINED', reason: 'Anne Pro 60% vs LINGBAO K108 Pro.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B08M3CRLGW: Object.freeze({status: 'QUARANTINED', reason: 'RK84 vs RK98.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
+        B0BHSPL274: Object.freeze({status: 'QUARANTINED', reason: 'T68SE red vs T63 blue.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Verify the exact US variant and reconcile all surfaces before separate approval.'}),
         B08CFPXPB7: Object.freeze({status: 'QUARANTINED', reason: 'K95 mechanical versus Redragon K503 membrane in Search and destination URL.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Confirm exact US listing, reconcile all surfaces and obtain restoration approval.'}),
         B0B3RJML38: Object.freeze({status: 'QUARANTINED', reason: 'TMKB T68SE versus AULA T102 keyboard and mouse set in Search and destination URL.', reviewedAt: '2026-12-17', externalResult: 'AMAZON_US_NOT_VERIFIED', restoreWhen: 'Confirm exact US listing, reconcile all surfaces and obtain restoration approval.'}),
         B07X4ZBM8J: Object.freeze({status: 'QUARANTINED', reason: 'CHERRY XTRFY MX 3.1 title conflicts with KM360 in Search and purchase URL.', reviewedAt: '2026-12-17', externalResult: 'NOT_CHECKED', restoreWhen: 'Verify exact US variant and reconcile all listings before approval.'}),
@@ -69,6 +79,13 @@
     // R2-C4-D: standalone mechanical keyboard lists exclude complete bundles
     // and non-mechanical models. Never infer eligibility from a word in a title.
     const outOfScope = Object.freeze({
+        // Scissor keyboards found during the Search review.
+        B0FG2PFBFK: true, // Keychron B2 Pro
+        B0FRMHFJTC: true, // Keychron B3 Pro
+        B0FZ9FPX1T: true, // Keychron B35
+        B0F4D15VZK: true, // Keychron B36
+        B01LZTBKBG: true, // Logitech K780
+        B0FRM8STLW: true, // Keychron B3 Pro
         // Keyboard and mouse bundles (including mechanical keyboards sold in sets).
         B0BBFWTD7T: true,
         B0BKVY4WKT: true,
@@ -296,6 +313,40 @@
     });
     // R2-C4-C: manufacturer evidence is scoped to individual listings, never model substrings.
     const otherCorrections = Object.freeze({
+        // R2-C4-E: preserve the complete indexed title for matched catalog rows.
+        B0F5W7VRSQ: {"brand":"AULA","name":"AULA F99 Pro Mechanical Keyboard, Wireless Gaming Keyboards RGB Backlit Hot Swappable Custom Creamy Bluetooth Computer Keyboard, Tri-Mode BT5.0/2.4GHz/USB-C, Pre-lubed Switches PBT Keycaps","layout":"96%"},
+        B0DPWX3WTL: {"brand":"AULA","name":"EPOMAKER x AULA F75 MAX Wireless Mechanical Keyboard with TFT Screen and Knob, Gasket Gaming Keyboard in 75% Layout, Hot Swappable, RGB Backlight, for PC/Mac/Linux (Black Gradient)","layout":"75%"},
+        B0CNT61VMZ: {"brand":"AULA","name":"EPOMAKER x AULA F75 Gasket Mechanical Keyboard, 75% Wireless Hot Swappable Gaming Keyboard with Five-Layer Padding&Knob, BT/2.4GHz/USB-C, RGB (Light Blue, LEOBOG Reaper Switch)","switch_type":"LEOBOG Reaper","layout":"75%"},
+        B0D3F69XSP: {"brand":"AULA","name":"EPOMAKER x AULA F75 Gasket Mechanical Keyboard, 75% Wireless Hot Swappable Gaming Keyboard with Five-Layer Padding&Knob, BT/2.4GHz/USB-C, RGB (Black Gradient, LEOBOG Reaper Switch)","switch_type":"LEOBOG Reaper","layout":"75%"},
+        B00NATU530: {"brand":"i-rocks"},
+        B0G24YWPPM: {"brand":"NuPhy"},
+        B0FLD91DCH: {"brand":"YUNZII","name":"YUNZII B75 PRO Wireless Mechanical Keyboard,75% Layout with Knob,Hot Swap Gasket Structure,Creamy Pre-lubed Switches,RGB Backlit,Bluetooth/Type-C/2.4G for Win/Mac (Dark Grey, Milk Switch)","switch_type":"Milk"},
+        B0FY6QGKQM: {"brand":"YUNZII"},
+        B0D83TJ5RB: {"brand":"Corsair","name":"Corsair K70 PRO TKL RGB Tenkeyless Mechanical Wired Gaming Keyboard – Pre-Lubed Hall Effect MGX Hyperdrive Adjustable Switches, Simultaneous SOCD and Rapid Trigger, ABS Double-Shot, QWERTY NA – Black"},
+        B0D7J5XVXG: {"brand":"Corsair","name":"Corsair K70 CORE TKL RGB Tenkeyless Mechanical Wired Gaming Keyboard – Pre-Lubed MLX Red v2 Linear Switches, SOCD, ABS Double-Shot Keycaps, Sound Dampening, 1000Hz Polling, QWERTY NA – Black","switch_type":"MLX Red v2"},
+        B0DH27NBTB: {"brand":"Womier","name":"Womier 60% Percent Keyboard Gaming, WK61 V2 Creamy Mechanical Wired Keyboard Anime, Hot-Swappable RGB Key Board with PBT Keycaps for Windows PC Gamers - POM Linear Red Switch(Black Kanagawa)"},
+        B0D96H4TSK: {"brand":"Lenovo","name":"Lenovo Legion K510 Mini Pro Wired Mechanical Gaming Keyboard - 75% Compact Design, RGB Illumination, Hot-Swappable Mechanical Switches, Programable Keys"},
+        B0FQBTRTFY: {"brand":"Redragon","name":"Redragon K617 HE Rapid Trigger Gaming Keyboard, 60% 61 Keys Wired Mechanical Keyboard w/Hyper-Fast Actuation, Dedicated Hall Effect Magnetic Switch, Actuation Point Adjustable, Strap Version"},
+        B0B148M3TC: {"brand":"surmen"},
+        B0DRHV9BGN: {"brand":"YUNZII"},
+        B096S17LLZ: {"brand":"GTSP"},
+        B0G3TGDDNW: {"brand":"ProtoArc"},
+        B07M66R9DG: {"brand":"Anne Pro","name":"Anne Pro 2 Mechanical Gaming Keyboard","layout":"60%"},
+        B0CZ6SMBR4: {"brand":"Redragon","name":"Redragon K686 PRO 98 Keys Wireless Gasket RGB Gaming Keyboard, 3-Mode Win/Mac Mechanical Keyboard w/5-Layer Noise Dampening, Dedicated Knob Control & Hot-Swap in Linear Red Switch, Blue Himmel Color"},
+        B08M3KPXV5: {"brand":"RK Royal Kludge","name":"RK Royal Kludge RK84 Wireless RGB 75% Triple Mode BT5.0/2.4G/USB-C Hot Swappable Mechanical Keyboard, 84 Keys Wireless Gaming Keyboard w/High-Capacity Battery, Tactile Brown Switch"},
+        B0DPKQZZ5X: {"brand":"AULA","name":"AULA F98 Pro V3 Wireless Mechanical Keyboard with Transparent Keycaps,Hot-swappable,Pre-lubed Linear Switches,Gasket Structure,RGB Backlit,TFT Screen,BT5.0/2.4G/USB-C Wired Computer Keyboard","switch_type":"Linear","layout":"98-key"},
+        B0CLG95X4G: {"brand":"Redragon","name":"Redragon K673 PRO 75% Wireless Gasket RGB Gaming Keyboard, 3-Modes 81 Keys Compact Mechanical Keyboard w/Hot-Swap Socket, Dedicated Knob Control & Sound Absorbing Pads, Linear Red Switch"},
+        B0C9THQ36P: {"brand":"Womier"},
+        B0CP5SZ2JB: {"brand":"DIERYA"},
+        B0DRNHQG82: {"brand":"RedThunder"},
+        B0FF9WN7R1: {"brand":"YUNZII","name":"YUNZII B75 PRO Wireless Mechanical Keyboard,75% Layout with Knob,Hot Swap Gasket Structure,Creamy Pre-lubed Switches,RGB Backlit,Bluetooth/Type-C/2.4G for Win/Mac (Matcha Green, Cocoa Cream V2 Switch)","switch_type":"Cocoa Cream V2"},
+        B0G3PTHM36: {"brand":"AULA","name":"AULA F75 75% Wireless Mechanical Keyboard, Hot Swappable Creamy Keyboard, Pre-lubed Linear Switches, 2.4GHz/Type-C/BT5.0, RGB Backlit Gaming Keyboards(White&Brown)"},
+        B0FLX7FFY5: {"brand":"YUNZII","name":"YUNZII C75 Wireless Mechanical Keyboard,75% Layout, Hot-Swappable NKRO,BT5.0/2.4G/USB-C Mode,Dye-Sub PBT MOA Keycaps,RGB Gasket Mount,Cute Cake Design for Mac/Win/Gaming (Beige, Milk V2 Switch)","switch_type":"Milk V2"},
+        B0FBRV9WZX: {"brand":"DAREU","name":"DAREU EK75 Wired Mechanical Keyboard,75% Keyboard with Volume Knob,Gasket Mount Mechanical Gaming Keyboards,81 Keys Rainbow Backlit,PBT Keycaps,Linear Dream Switch for PC Laptop Windows(Black-White)"},
+        B0GJ4WYQ5B: {"brand":"AOC","name":"AOC GK330 Gaming Keyboard, Hot Swappable Wireless Mechanical Keyboard Support BT/2.4GHz/USB-C, RGB Backlit, Pre-lubed Reaper Switches, Anti-ghosting, 75% Gasket Custom Keyboard with Five-Layer Padding","switch_type":"Reaper"},
+        B0CJ8Z2FY5: {"brand":"YUNZII","name":"YUNZII C68 Wireless Mechanical Keyboard,65% Layout,Hot Swap,Triple Mode BT5.0/2.4G/Wired, RGB Backlit NKRO,Cute Cat Silicone Ergonomic Design for Win/Mac (Pink, Milk Switch)","switch_type":"Milk"},
+        B0BGYMYPDB: {"brand":"DIERYA","name":"DIERYA T68SE 60% Gaming Mechanical Keyboard,Ultra Compact Mini 68 Key with Blue Switches Wired Keyboard,Anti-Ghosting Keys, for Windows Laptops and PC Gamers,White"},
+        B0FR55BYWP: {brand: "Other"}, // K108 Pro listing and seller labels disagree.
         B0C9ZJHQHM: {brand: 'Womier'},
         B0C77GZYP6: {brand: 'Geeky'},
         B0FLVJQ66S: {brand: 'Gegago'},
@@ -466,8 +517,8 @@
                     JSON.stringify(row) === JSON.stringify(product))) return null;
             const fields = otherCorrections[other];
             const title = other === 'B0FLVJQ66S' ? (product.name || '').replace('keybaord', 'keyboard') : (product.name || '');
-            const name = title.toLowerCase().startsWith(fields.brand.toLowerCase() + ' ')
-                ? title : (fields.brand + ' ' + title).trim();
+            const name = fields.name || (fields.brand === 'Other' || title.toLowerCase().startsWith(fields.brand.toLowerCase() + ' ')
+                ? title : (fields.brand + ' ' + title).trim());
             product = {...product, ...fields, name};
             if (fields.switch_type) product.switch = fields.switch_type;
         }

@@ -32,7 +32,8 @@
     <style>
         body { font-family: 'Inter', system-ui, sans-serif; }
         .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
-        .product-card { background: linear-gradient(180deg, rgba(99,102,241,0.1) 0%, transparent 100%); }
+        #search-summary, .product-card { overflow-wrap: anywhere; }
+        .product-card { min-width: 0; display: flex; flex-direction: column; background: linear-gradient(180deg, rgba(99,102,241,0.1) 0%, transparent 100%); }
         .card-hover { transition: all 0.3s ease; }
         .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2); }
         .badge { padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; }
@@ -248,7 +249,7 @@
                 <div class="flex flex-col sm:flex-row gap-3">
                     <input type="search" id="search-input" name="q" placeholder="Search keyboards, brands, layouts, or features..."
                            aria-label="Search keyboards"
-                           class="flex-1 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-base focus:outline-none focus:border-cyan-400 focus:bg-white/15 transition">
+                           class="min-w-0 flex-1 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-base focus:outline-none focus:border-cyan-400 focus:bg-white/15 transition">
                     <button type="submit" class="px-6 py-3 bg-cyan-600 hover:bg-cyan-500 rounded-lg font-semibold transition">
                         <i class="fas fa-search"></i>
                         <span class="ml-2">Search</span>
@@ -279,6 +280,22 @@
             <p>© 2026 MechKeys Hub. All rights reserved.</p>
         </div>
     </footer>
+
+    <template id="result-card">
+        <article class="product-card rounded-2xl p-5 card-hover border border-white/10">
+            <div class="aspect-video bg-white rounded-xl mb-4 flex items-center justify-center overflow-hidden">
+                <img loading="lazy" class="w-full h-full object-contain p-2" alt="">
+                <span hidden class="text-sm text-slate-600">Image unavailable</span>
+            </div>
+            <p data-brand class="mb-2 text-sm font-semibold text-indigo-300"></p>
+            <h3 class="mb-5 text-base font-semibold leading-snug text-slate-100"></h3>
+            <div class="mt-auto">
+                <a target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                <span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
+            </div>
+            <p data-unavailable class="mt-auto py-3 px-2 bg-slate-700/60 rounded-xl text-center text-sm text-slate-300"></p>
+        </article>
+    </template>
 
     <script>
     let searchIndex = [];
@@ -334,6 +351,7 @@
         if (!ProductTrust.ready()) { ProductTrust.notice(); return; }
         const visibleQuery = rawQuery.trim();
         const query = visibleQuery.toLowerCase();
+        document.title = visibleQuery ? `"${visibleQuery}" - Search Results | MechKeys Hub` : 'Search Results - MechKeys Hub';
         const container = document.getElementById('results-container');
         const noResults = document.getElementById('no-results');
         const summary = document.getElementById('search-summary');
@@ -351,7 +369,7 @@
 
         const results = searchIndex.filter(p =>
             p.name.toLowerCase().includes(query) ||
-            (p.brand && p.brand.toLowerCase().includes(query)) ||
+            (p.brand && (p.brand + ' ' + p.name).toLowerCase().includes(query)) ||
             (p.switch_type && p.switch_type.toLowerCase().includes(query)) ||
             (p.layout && p.layout.toLowerCase().includes(query))
         );
@@ -368,27 +386,44 @@
         noResults.classList.add('hidden');
         container.classList.remove('hidden');
 
-        container.innerHTML = results.map(p => {
-            const amazonUrl = getAmazonProductUrl(p);
+        const template = document.getElementById('result-card');
+        const fragment = document.createDocumentFragment();
+        for (const product of results) {
+            const card = template.content.firstElementChild.cloneNode(true);
+            const title = product.name.trim();
+            card.querySelector('h3').textContent = title;
+            const brand = card.querySelector('[data-brand]');
+            if (product.brand && product.brand !== 'Other') brand.textContent = product.brand;
+            else brand.remove();
 
-            return `<article class="product-card rounded-2xl p-6 card-hover border border-white/10">
-                <div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
-                    <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
-                    <span class="text-6xl hidden items-center justify-center">⌨️</span>
-                </div>
-                <h3 class="text-lg font-bold mb-2 line-clamp-2">${p.name}</h3>
-                <p class="text-gray-400 text-sm mb-4">${p.brand || ''}</p>
-                ${amazonUrl ? `
-                <a href="${amazonUrl}" target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
-                    Check Price on Amazon →
-                </a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
-                ` : `
-                <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">
-                    ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'No purchase link available'}
-                </div>
-                `}
-            </article>`;
-        }).join('');
+            const image = card.querySelector('img');
+            const showFallback = () => {
+                image.nextElementSibling.hidden = false;
+                image.remove();
+            };
+            image.alt = title;
+            if (product.image) {
+                image.addEventListener('error', showFallback, {once: true});
+                image.src = product.image;
+            } else {
+                showFallback();
+            }
+
+            const link = card.querySelector('a');
+            const notice = card.querySelector('[data-unavailable]');
+            const amazonUrl = getAmazonProductUrl(product);
+            if (amazonUrl) {
+                link.href = amazonUrl;
+                notice.remove();
+            } else {
+                link.parentElement.remove();
+                notice.textContent = product.purchasePaused
+                    ? 'No purchase link for this renewed listing'
+                    : 'No purchase link available';
+            }
+            fragment.append(card);
+        }
+        container.replaceChildren(fragment);
     }
 
     const searchForm = document.getElementById('search-page-form');
@@ -397,6 +432,7 @@
     if (searchForm && pageSearchInput) {
         searchForm.addEventListener('submit', function(e) {
             e.preventDefault();
+            clearTimeout(searchInputTimer);
             const nextQuery = pageSearchInput.value.trim();
             const nextUrl = nextQuery ? `/search.html?q=${encodeURIComponent(nextQuery)}` : '/search.html';
             window.history.replaceState({}, '', nextUrl);
@@ -414,11 +450,6 @@
         });
     }
 
-    // Set page title
-    const query = getQueryParam('q');
-    if (query) {
-        document.title = `"${query}" - Search Results | MechKeys Hub`;
-    }
     </script>
 
     <!-- Related Links -->

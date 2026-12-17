@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-E Search titles and product consistency
+
+Type: Search display and cross-page catalog reconciliation
+Completed items:
+- Render the full indexed title as text, allow long words to wrap, contain the entire product image, and align action areas within each row. Keep unavailable and renewed states distinct. Preserve original destinations, disclosure, search filters and noindex. Support brand plus model queries and synchronize tab title when editing or clearing the query.
+- Cross-checked the 247 visible search ASINs against brand and Compare snapshots. Quarantined nine conflicting ASINs. The shared records describe both versions. Removed their static brand cards and paused the RK84 purchase on silent.html while preserving its editorial discussion. Do not restore before US variant verification and separate approval.
+- Excluded six scissor keyboard ASINs (B2 Pro, B3 Pro, B35, B36 and K780). References include https://www.keychron.com/collections/scissor-switch-keyboards and https://www.keychron.com/collections/keychron-b-pro-series/ . Retained source snapshots.
+- Corrected 27 display brands based on indexed titles, model families and Amazon destination slugs. Moved 17 cards, kept original link targets and images, and aligned 22 shared titles including incomplete AULA and Anne Pro prefixes. Omitted the disputed Anne Pro label for B0FR55BYWP (K108 Pro). Its LINGBAO/CORBOBO attribution remains open. No new purchase destinations. Existing encoded-only shopping redirects still show unavailable.
+- Checked 23 brand pages and 12 embedded arrays. Directory 420 listings, 417 distinct purchase ASINs and four separate guide models. Compare 439. Search 232 with 194 active purchase links. No live Amazon US variant, stock or price verification.
+Preview or Production: Preview only
+
 ### 2026-12-17 - R2-C4-D Production confirmation
 
 Type: User-approved independent release
