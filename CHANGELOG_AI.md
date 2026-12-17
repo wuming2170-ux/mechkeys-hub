@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-A4 Production confirmation
+
+Type: Authorized standalone Switches runtime fix
+
+Completed Items:
+
+- Fast-forwarded main from 6dd785c15a339396e091d2223213c504713b12c0 to 22c8b45734602df64777ad6d5a6e52a817de7c4f. Vercel Git deployment dpl_B5Hor8npycY7HfThKfGoWMwYYaUT READY.
+- Production /switches.html returned 200 with the correct canonical and no noindex. HTML matched Preview after excluding the Vercel feedback script. Only the six obsolete lines changed on the site.
+- Tested All, Linear, Tactile and Clicky on 390, 768 and 1440 px screens. Observed 516, 183, 40 and 14 cards respectively. All three direct hash links also passed. No horizontal overflow, console errors or excluded purchase links observed in those tests.
+- No data or category changes. 279 records still do not match the three filters. This release record follows on the development branch only.
+
+Preview or Production: Production
+
 ### 2026-12-17 - R1-A4 Switches initialization
 
 Type: Runtime error fix
