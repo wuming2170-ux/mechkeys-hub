@@ -19,6 +19,7 @@ Completed items:
 - B0FFG49DGP NuPhy Air75 V3 — https://www.xydc.com/opendata/asin-research/US/B0FFG49DGP
 - Moved four existing cards to SOLAKAKA, RK Royal Kludge, AULA and NuPhy. Keymatic and LOFREE remain named in Other. Merged the identical duplicate F108 PRO display row. Existing ASIN destinations retained, no new Search purchase links.
 - Checked 14 data sets, prior exclusions and 23 directory counts. Other 155 cards, 486 listings plus four guide models, 496 Compare choices, 266 Search records. Raw data, historic URLs and SEO headers unchanged.
+- The 390px Preview test found 4px of horizontal overflow in the SOLAKAKA header. Stack the icon on narrow screens and allow the updated count to wrap.
 Preview or Production: Preview candidate only. No main change.
 
 ### 2026-12-17 - R2-C3 Production confirmation
