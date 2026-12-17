@@ -251,6 +251,7 @@
     <!-- Products Grid -->
     <section class="py-12 px-4">
         <div class="max-w-7xl mx-auto">
+            <p class="mb-5 text-sm leading-relaxed text-slate-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases. Check Amazon for current prices and availability.</p>
             <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
         </div>
     </section>
@@ -15461,34 +15462,6 @@ document.addEventListener('click', function(e) {
     }
 ]
 
-    function formatRating(rating) {
-        if (rating === null || rating === undefined || String(rating).trim() === "") return "N/A";
-        return String(rating).trim();
-    }
-
-    function renderTierBadge(priceTier) {
-        const badges = {
-            budget: {
-                className: 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30',
-                label: '💰 Budget'
-            },
-            mid: {
-                className: 'bg-amber-500/20 text-amber-400 border border-amber-500/30',
-                label: '⭐ Best Value'
-            },
-            premium: {
-                className: 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-                label: '💎 Premium'
-            },
-            high: {
-                className: 'bg-purple-500/20 text-purple-400 border border-purple-500/30',
-                label: '💎 Premium'
-            }
-        };
-        const badge = badges[priceTier];
-        return badge ? `<span class="badge ${badge.className}">${badge.label}</span>` : '';
-    }
-
     function renderProducts(products) {
         const grid = document.getElementById('keyboard-grid');
         if (!grid) return;
@@ -15496,8 +15469,7 @@ document.addEventListener('click', function(e) {
         grid.innerHTML = products.map(p => `
             <article class="product-card rounded-2xl p-6 card-hover border border-white/10">
                 <div class="flex items-start justify-between mb-4">
-                    ${p.price_tier ? renderTierBadge(p.price_tier) : ''}
-                    <span class="switch-badge">${p.switch_type || 'Linear'}</span>
+                    <span class="switch-badge">${p.switch_type || ''}</span>
                 </div>
                 <div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
                     <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
@@ -15505,16 +15477,13 @@ document.addEventListener('click', function(e) {
                 </div>
                 <h3 class="text-lg font-bold mb-2 line-clamp-2">${p.name}</h3>
                 <p class="text-gray-400 text-sm mb-4">${p.tagline || ''}</p>
-                <div class="flex items-center justify-between mb-4">
-                    ${p.rating != null ? `<span class="text-yellow-400">★ ${formatRating(p.rating)}/5</span>` : ''}
-                </div>
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
                     Check Price on Amazon →
-                </a>
+                </a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
                 ` : `
                 <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">
-                    Currently unavailable on Amazon
+                    No purchase link available
                 </div>
                 `}
             </article>

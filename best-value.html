@@ -406,7 +406,7 @@
                 <span class="inline-block px-4 py-2 bg-amber-500/20 text-amber-400 rounded-full text-sm font-semibold mb-4">💰 EDITOR'S PICKS</span>
                 <h1 class="text-3xl md:text-5xl font-bold mb-4">Best Value Mechanical Keyboards</h1>
                 <p class="text-xl text-gray-400 max-w-3xl mx-auto">
-                    Value is not only about finding the lowest price. A good mechanical keyboard should match your layout needs, switch preference, desk setup, and upgrade plans without paying for features you will not use. These editor-curated picks highlight practical boards across budgets and use cases. Ratings, images, and Amazon links come from existing MechKeysHub product data, while the notes below explain why each board is worth a closer look.
+                    Value is not only about finding the lowest price. A good mechanical keyboard should match your layout needs, switch preference, desk setup, and upgrade plans without paying for features you will not use. These editor-curated picks highlight practical boards across budgets and use cases. Compare the features you will use, then check the current price for your preferred variant.
                 </p>
             </div>
 
@@ -449,6 +449,7 @@
                         <p class="text-gray-400 mt-2">Six focused recommendations selected from existing MechKeysHub product data.</p>
                     </div>
                 </div>
+                <p class="mb-5 text-sm leading-relaxed text-slate-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases. Check Amazon for current prices and availability.</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="featured-products"></div>
             </div>
 
@@ -12753,16 +12754,13 @@ const topProducts = [
         }
 
         function getAmazonProductUrl(product) {
+            if (product.purchasePaused) return null;
             const asin = getProductAsin(product);
             return asin ? `https://www.amazon.com/dp/${asin}/?tag=${AFFILIATE_TAG}` : null;
         }
 </script>
     <script>
 
-        function formatRating(rating) {
-            if (rating === null || rating === undefined || String(rating).trim() === "" || Number(rating) === 0) return "N/A";
-            return String(rating).trim();
-        }
 
         function escapeHtml(value) {
             return String(value || "")
@@ -12855,8 +12853,8 @@ const topProducts = [
         function renderAmazonCta(product) {
             const amazonUrl = getAmazonProductUrl(product);
             return amazonUrl
-                ? `<a href="${amazonUrl}" class="block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>`
-                : `<div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">Currently unavailable on Amazon</div>`;
+                ? `<a rel="sponsored noopener" href="${amazonUrl}" class="block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>`
+                : `<div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">No purchase link available</div>`;
         }
 
         function renderProductRecommendations() {
@@ -12875,10 +12873,6 @@ const topProducts = [
             <article id="${meta.anchor}" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
                 <div class="inline-flex self-start items-center px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-sm font-semibold mb-4">${meta.label}</div>
                 ${renderProductImage(product)}
-                <div class="flex items-center gap-2 text-sm text-amber-300 mb-3">
-                    <i class="fas fa-star"></i>
-                    <span>${formatRating(product.rating)}/5</span>
-                </div>
                 <h3 class="text-xl font-bold mb-1">${escapeHtml(meta.shortName)}</h3>
                 <p class="secondary-title-clamp min-h-[2.5rem] text-xs leading-5 text-gray-500 mb-4">${escapeHtml(product.name)}</p>
                 <ul class="space-y-2 text-gray-300 text-sm mb-4">
@@ -12898,7 +12892,7 @@ const topProducts = [
                 .filter(Boolean);
             const fallbackMoreProducts = topProducts.filter(product => {
                 const asin = getProductAsin(product);
-                return asin && !reservedAsins.has(asin) && getAmazonProductUrl(product) && product.image && product.name && Number(product.rating) > 0;
+                return asin && !reservedAsins.has(asin) && getAmazonProductUrl(product) && product.image && product.name && !product.purchasePaused;
             });
             const moreProducts = [...selectedMoreProducts, ...fallbackMoreProducts]
                 .slice(0, MORE_PRODUCTS_LIMIT);
@@ -12908,10 +12902,6 @@ const topProducts = [
                 return `
                 <article class="h-full flex flex-col bg-white/[0.03] rounded-lg p-5 border border-white/5 hover:border-white/15 transition">
                     ${renderProductImage(product, "more")}
-                    <div class="flex items-center gap-2 text-sm text-amber-300/80 mb-2">
-                        <i class="fas fa-star"></i>
-                        <span>${formatRating(product.rating)}/5</span>
-                    </div>
                     <h3 class="product-title-clamp min-h-[3.75rem] text-sm leading-5 font-semibold text-gray-200 mb-3">${escapeHtml(product.name)}</h3>
                     <div class="flex flex-wrap gap-2 mb-4">
                         ${pros.slice(0, 2).map(pro => `<span class="text-xs text-gray-400 bg-white/5 px-2 py-1 rounded">✓ ${escapeHtml(pro)}</span>`).join('')}

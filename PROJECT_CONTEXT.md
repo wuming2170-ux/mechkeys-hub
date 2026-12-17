@@ -17,7 +17,11 @@ Current Phase: Product Data Trust Audit & Remediation
 
 2026-12-17 R1-A3 已独立发布，main 和 Production 均为 6dd785c15a339396e091d2223213c504713b12c0，Vercel dpl_2o4ZZY3FLR6Drd7F8AYchEi5bTDa READY。整机列表排除 12 个已识别的配件 ASIN，保留原数据，另撤下四个品牌页的对应卡片。正式站首页 30 张推荐卡，Compare 516 个可选项，保护壳搜索未命中。品牌目录历史总数及重复分组另行审计，Switches 既有错误留给 R1-A4。
 
-2026-12-17 R1-A4 已独立上线，main 与 Production 为 22c8b45734602df64777ad6d5a6e52a817de7c4f，Vercel dpl_B5Hor8npycY7HfThKfGoWMwYYaUT READY。已移除 Switches 失效回调，三种视口与三个直达链接均复测通过。商品记录及分类规则未修改，516 条中有 279 条未匹配三个轴体筛选，后续另查。下一阶段为 R1-B 价格及评分治理，尚未启动。
+2026-12-17 R1-A4 已独立上线，main 与 Production 为 22c8b45734602df64777ad6d5a6e52a817de7c4f，Vercel dpl_B5Hor8npycY7HfThKfGoWMwYYaUT READY。已移除 Switches 失效回调，三种视口与三个直达链接均复测通过。商品记录及分类规则未修改，516 条中有 279 条未匹配三个轴体筛选，后续另查。
+
+2026-12-17 R1-B 价格、评分与联盟链接治理已启动，分支 `codex/product-trust-r1-b`。原始数据保留，移除购买区旧星级、商品价格、评论数及自动档位。首页按固定 ASIN 清单展示 30 个选项，展示顺序不依据价格或评分。保留编辑选购建议与独立指南中的通用预算说明。购买链接前增加佣金说明，购买按钮旁标注 Paid link。等待 Preview 验收，生产仍为 A4。
+
+后续另查旧生成脚本、Compare 和 Best Value 元数据中对价格或评分的描述、未识别的配件与未归类轴体。未来若恢复数值，须有逐字段来源和可核查时效，不从存量快照直接恢复。
 
 1. **R1-A2 五个错配 ASIN**。2026-12-14 C1 基于历史抓取，以下为历史身份依据。B09LJWWX4Y 对应 Logitech MX Mechanical 全尺寸 Clicky，B07YMHGP86 对应 HyperX Alloy Origins Core TKL Red，B0D1DN9GR2 对应 Logitech G515 LIGHTSPEED TKL 白色段落轴，B0D82LCXWP 对应 Cherry KC 200 MX Brown 翻新品，B09YZ4L8SJ 对应 Glorious GMMK 2 65% 白色线性轴。不要与 65% 页黑色推荐 B09YZ48RQH 混用。
 2. 复核时列出每个入口的可见标题、链接、图片、规格及购买页实际选中 ASIN。记录证据、日期、版本和新旧状况。保留已正确的 Gaming 推荐。无法核实时建议暂停错误入口，不猜测替换，不沿用冲突商品的价格或评分。按入口验收搜索、比较、分类、品牌和静态推荐，检查联盟 tag、手机和平板交互。

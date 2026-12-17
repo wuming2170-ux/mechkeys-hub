@@ -375,6 +375,7 @@
             </div>
 
             <!-- Products Grid -->
+            <p class="mb-5 text-sm leading-relaxed text-slate-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases. Check Amazon for current prices and availability.</p>
             <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             </div>
 
@@ -12833,30 +12834,21 @@
             grid.innerHTML = filtered.map(p => `
                 <article class="rounded-2xl p-6 border border-white/10 bg-slate-800/50">
                     <div class="flex items-start justify-between mb-4">
-                        ${p.price_tier != null ? `<span class="text-xs font-semibold px-3 py-1 rounded-full ${p.price_tier === 'budget' ? 'bg-green-500/20 text-green-400' : p.price_tier === 'mid' ? 'bg-indigo-500/20 text-indigo-400' : 'bg-purple-500/20 text-purple-400'}">
-                            ${p.price_tier === 'budget' ? '💰 Budget' : p.price_tier === 'mid' ? '⭐ Best Value' : '💎 Premium'}
-                        </span>` : ''}
-                        <span class="text-xs px-2 py-1 rounded bg-slate-700">${p.switch_type}</span>
+                        <span class="text-xs px-2 py-1 rounded bg-slate-700">${p.switch_type || '—'}</span>
                     </div>
                     <div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
-                        <img alt="Best For: - MechKeys Hub" loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
                         <span class="text-6xl hidden items-center justify-center">⌨️</span>
                     </div>
                     <h3 class="text-lg font-bold mb-2 line-clamp-2">${p.name}</h3>
                     ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 line-clamp-3">${p.description[0]}</p>` : ''}
-                    <div class="flex items-center justify-between mb-4">
-                        ${p.rating != null ? `<div class="flex items-center gap-1">
-                            <i class="fas fa-star text-amber-400 text-sm"></i>
-                            <span class="font-bold text-sm">${p.rating}</span>
-                        </div>` : ''}
-                    </div>
                     ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                     <a href="${p.url}" target="_blank" rel="sponsored noopener" class="block w-full py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-center text-sm font-semibold transition">
                         Check Price on Amazon →
-                    </a>
+                    </a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
                     ` : `
                     <div class="block w-full py-2 bg-slate-700/60 rounded-lg text-center text-sm font-semibold text-slate-300">
-                        ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'Currently unavailable on Amazon'}
+                        ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'No purchase link available'}
                     </div>
                     `}
                 </article>

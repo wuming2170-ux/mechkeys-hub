@@ -6,6 +6,20 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R1-B price, rating and affiliate presentation
+
+Type: Product data trust / recommendations and affiliate links
+
+Completed Items:
+
+- Removed historical product prices, star ratings, review counts and automatic price badges from shopping surfaces. Removed price-tier verdicts from Compare and unsupported daily verification claims from home. Preserved existing editorial picks and generic budget guidance.
+- Changed the homepage to an explicit 30-ASIN browsing list spanning layouts. Catalog order and existing preferred lists replace historical rating gates and ranking. No fallback from unknown values to numerical prices or ratings. Missing optional comparison fields no longer break the table.
+- Added commission notices and visible paid-link labels. Checked 542 literal Amazon anchors and added sponsored where absent (499). Preserved existing static destinations. Never forward raw ad redirects through autocomplete.
+- Checked JS syntax, unchanged embedded product arrays and SEO elements. Simulated alternate prices, ratings and reviews with stable rendered lists, and tested 516 comparison pairs with stub DOM elements.
+- Preserved raw evidence, quarantine, accessory rules, original index, generation scripts and metadata. No new live price source or Amazon offer checks. Follow up on outdated social/search snippets, accessory coverage, and generator defaults separately.
+
+Preview or Production: Preview candidate only. Production remains on R1-A4.
+
 ### 2026-12-17 - R1-A4 Production confirmation
 
 Type: Authorized standalone Switches runtime fix

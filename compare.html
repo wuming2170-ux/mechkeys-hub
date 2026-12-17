@@ -382,7 +382,7 @@
 <main class="max-w-7xl mx-auto px-4 py-8">
         <div class="text-center mb-8">
             <h1 class="text-4xl font-bold mb-3">Compare Mechanical Keyboards</h1>
-            <p class="text-slate-300 text-lg">Select up to 3 keyboards to compare specs, features, and prices side by side</p>
+            <p class="text-slate-300 text-lg">Select up to 3 keyboards to compare layouts, switches and features side by side</p>
         </div>
 
         <div class="bg-cyan-500/10 border border-cyan-400/30 rounded-xl p-5 mb-8">
@@ -421,6 +421,7 @@
 
         <!-- Compare Table -->
         <div id="compareSection" class="hidden">
+            <p class="mb-5 text-sm leading-relaxed text-slate-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases. Check Amazon for current prices and availability.</p>
             <div class="flex justify-end mb-4">
                 <button onclick="clearComparison()" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition">
                     <i class="fas fa-trash-alt mr-2"></i>Clear Comparison
@@ -12768,15 +12769,11 @@
                     <th class="p-4 text-center min-w-48">
                         <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-24 h-16 object-contain mx-auto mb-2">
                         <div class="font-semibold text-sm">${p.name}</div>
-                        ${p.rating != null ? `<div class="flex items-center justify-center gap-1 mt-1">
-                            <span class="text-yellow-400">★</span>
-                            <span>${p.rating}</span>
-                        </div>` : ''}
                         ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                         <a href="${p.url}" target="_blank" rel="sponsored noopener"
                             class="inline-block mt-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-sm transition">
                             View on Amazon <i class="fas fa-external-link-alt ml-1"></i>
-                        </a>
+                        </a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
                         ` : `
                         <div class="inline-block mt-2 px-4 py-2 bg-slate-700/60 rounded-lg text-sm text-slate-300">
                             ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'Currently unavailable'}
@@ -12795,7 +12792,6 @@
             { label: 'Hot-Swappable', key: 'hot_swap', bool: true },
             { label: 'RGB Backlight', key: 'rgb', bool: true },
             { label: 'Brand', key: 'brand' },
-            { label: 'Price Tier', key: 'price_tier' }
         ];
 
         const featureRows = specs.map(spec => `
@@ -12821,7 +12817,7 @@
 	                ${selectedProducts.map(p => `
 	                    <td class="p-4 text-center">
 	                        <ul class="text-sm text-left space-y-1">
-	                            ${p.pros.map(pro => `<li class="text-green-400"><i class="fas fa-plus mr-1"></i>${pro}</li>`).join('')}
+	                            ${(Array.isArray(p.pros) ? p.pros : []).map(pro => `<li class="text-green-400"><i class="fas fa-plus mr-1"></i>${pro}</li>`).join('')}
 	                        </ul>
 	                    </td>
 	                `).join('')}
@@ -12834,16 +12830,12 @@
 	                <td class="p-4 text-slate-400 font-semibold">Best For</td>
 	                ${selectedProducts.map(p => {
 	                    let verdict = '';
-	                    if (p.price_tier === 'budget') verdict = '💰 Budget buyers';
-	                    else if (p.price_tier === 'premium') verdict = '💎 Premium users';
-	                    else if (p.price_tier) verdict = '⚖️ Best value';
+	                    if (p.layout === '60%' || p.layout === '65%') verdict += '🎮 Compact gaming';
+	                    else if (p.layout === 'TKL') verdict += '🖥️ Balanced use';
+	                    else if (p.layout === 'Full Size') verdict += '📝 Office/Numpad';
+	                    else verdict = '—';
 
-	                    if (p.layout === '60%' || p.layout === '65%') verdict += '<br>🎮 Compact gaming';
-	                    else if (p.layout === 'TKL') verdict += '<br>🖥️ Balanced use';
-	                    else if (p.layout === 'Full Size') verdict += '<br>📝 Office/Numpad';
-	                    else verdict += '<br>🔢 Compact + Numpad';
-
-	                    if (p.connectivity.includes('Bluetooth')) verdict += '<br>📡 Wireless';
+	                    if (p.connectivity?.includes('Bluetooth')) verdict += '<br>📡 Wireless';
 
 	                    return `<td class="p-4 text-center"><div class="text-sm">${verdict}</div></td>`;
 	                }).join('')}
