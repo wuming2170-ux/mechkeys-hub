@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-17 - R2-C4-C Other listing review
+
+Type: Brand directory and shared display corrections
+Completed items:
+- Reviewed all 156 Other cards (152 distinct ASINs). Collapsed four exact copies across B0FZMMNZ95, B0CR165Y3J and B0FR54RGQN. Dynamic deduplication requires an identical source row for a listed ASIN. Retained separate colors and switches.
+- Moved 80 cards across 13 brand pages. Corrected manufacturer display for 140 ASINs using titles, distinctive model families and selected external cross-checks. Corrected explicit layout and switch contradictions on moved cards. Related evidence includes https://device.report/aula/aula-s98-pro (B0DKNFPVT9), https://qchart.org/ja/research/aliexpress/1005006537132230 (B0CQ2L9PCB), https://manuals.plus/asin/B0CDJFK7WG and https://tiendamia.com.uy/p/amz/b0gkccp1md/ducky-ok-m-65-wireless-mechanical-gaming-keyboard-gasket-mount .
+- Removed one-handed keypads B07NBJVH4G and B07754PYFK from keyboard lists. Removed B08PB61J5F from Other, keeping dynamic Leopold attribution and the guide without shopping links. Preserved original datasets and existing destinations for retained listings.
+- Checked 23 brand pages, 12 embedded arrays and the search index. Other 69, directory 470 listings plus four guide models, Compare 489 and search 266. No live Amazon US variant, stock or price verification.
+- Deferred unresolved attribution for B0C9ZJHQHM (Womier/XVX), B0C77GZYP6, B0FLVJQ66S, B0G62P1X7X, B0FYDG91JK, B0FYDFJGHK and B0GMLLY8FK. Review membrane and combo inventory separately. Existing Keychron duplicates B0B2DMMMG2 and B09JG7KRC7 are outside Other.
+Preview or Production: Preview only
+
 ### 2026-12-17 - R2-C4-B Production confirmation
 
 Type: Independent release approved by the user

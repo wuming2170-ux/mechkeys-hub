@@ -24,6 +24,8 @@
     // R1-A3: explicit product types, separate from unresolved identities.
     // These ASINs describe parts or cases, not complete keyboards.
     const accessoryTypes = Object.freeze({
+        B07NBJVH4G: 'one-handed-keypad',
+        B07754PYFK: 'one-handed-keypad',
         B0GJRT6JWR: 'macro-keypad',
         B07R39F66J: 'keycap',
         B07XDXFSBP: 'keycap',
@@ -247,9 +249,168 @@
         B0FDW2GSDD: {"brand":"Filco","name":"Filco Majestouch 3 HAKUA TKL Keyboard (Cherry MX Brown)"},
         B0BGKR52NX: {"brand":"Filco","name":"Filco Majestouch 3 Ninja Laser Engraved PBT (Cherry MX Red)"}
     });
+    // R2-C4-C: manufacturer evidence is scoped to individual listings, never model substrings.
+    const otherCorrections = Object.freeze({
+        B0GJ66LNQQ: {"brand":"Keychron","layout":"96%"},
+        B0G13L834L: {"brand":"Keychron"},
+        B0C49N4MKS: {"brand":"Keychron"},
+        B0G5F43GXK: {"brand":"Keychron","switch_type":"Magnetic"},
+        B0DJQZ9S92: {"brand":"Keychron"},
+        B0C49KC6P2: {"brand":"Keychron"},
+        B0F43XFV36: {"brand":"Keychron"},
+        B0CR165Y3J: {"brand":"Keychron","layout":"96%"},
+        B0G3FRLCXW: {"brand":"Keychron"},
+        B0DYNTXNYN: {"brand":"Keychron"},
+        B0GD7FLJFF: {"brand":"Keychron"},
+        B08CNBBHQ1: {"brand":"Keychron"},
+        B0G3FWCFPP: {"brand":"Keychron"},
+        B0CMTR3VJC: {"brand":"Keychron"},
+        B0F2FC8HSZ: {"brand":"Keychron"},
+        B08CNDQJDN: {"brand":"Keychron"},
+        B0DCVSBSQG: {"brand":"Keychron"},
+        B0G492WCX4: {"brand":"Keychron"},
+        B0DMCXJ9VB: {"brand":"Keychron"},
+        B0DXZ97PCG: {"brand":"Keychron"},
+        B0DXZPH1GN: {"brand":"Keychron"},
+        B07QBPCGY2: {"brand":"Keychron"},
+        B08LYMDYV9: {"brand":"Keychron"},
+        B0DXZF4D4S: {"brand":"Keychron"},
+        B0CSYD3W8W: {"brand":"Keychron"},
+        B0CR14LGX6: {"brand":"Keychron"},
+        B0F2FF1J8K: {"brand":"Keychron"},
+        B0CR14G15Q: {"brand":"Keychron"},
+        B0DT3HZYVZ: {"brand":"Keychron"},
+        B0CSYGRQ5Q: {"brand":"Keychron"},
+        B0CSXXJLVC: {"brand":"Keychron"},
+        B0D14L7VZ6: {"brand":"Keychron"},
+        B0F47NZ6DM: {"brand":"Keychron"},
+        B0CR16KS3F: {"brand":"Keychron"},
+        B0C49H3BN1: {"brand":"Keychron"},
+        B0CR17L7C4: {"brand":"Keychron"},
+        B0G13KFDFQ: {"brand":"Keychron"},
+        B0G13KDQRW: {"brand":"Keychron"},
+        B0BLG3G54L: {"brand":"Keychron"},
+        B0GK8ZFLVJ: {"brand":"Keychron"},
+        B0CDJFK7WG: {"brand":"Ducky"},
+        B0GKCS2WFP: {"brand":"Ducky"},
+        B0GKCP6CG1: {"brand":"Ducky"},
+        B0GKCCP1MD: {"brand":"Ducky"},
+        B0GKDM7FRJ: {"brand":"Ducky"},
+        B0FP55LLSJ: {"brand":"NuPhy"},
+        B0FZMMNZ95: {"brand":"Logitech"},
+        B0FMD1DGS8: {"brand":"Logitech"},
+        B09LK63PKB: {"brand":"Logitech"},
+        B0FGGZK4X7: {"brand":"ASUS","switch_type":"ROG NX Snow V2"},
+        B0F191HYH2: {"brand":"AULA"},
+        B0DKNFPVT9: {"brand":"AULA"},
+        B0F7RTZ5SS: {"brand":"AULA"},
+        B0DGZLHN8G: {"brand":"SteelSeries","switch_type":"OmniPoint 3.0"},
+        B07SVJJCP3: {"brand":"SteelSeries","switch_type":"HyperMagnetic"},
+        B07SRCSML4: {"brand":"SteelSeries"},
+        B07TGQ7CNF: {"brand":"SteelSeries"},
+        B07SWNSXQN: {"brand":"SteelSeries"},
+        B0B169JSRT: {"brand":"SteelSeries","switch_type":"Optical"},
+        B0D4RKYZJ5: {"brand":"SteelSeries","switch_type":"OmniPoint 3.0"},
+        B0B16JFF54: {"brand":"SteelSeries","switch_type":"OmniPoint 2.0"},
+        B08Y8RSC1Q: {"brand":"Redragon"},
+        B08Y8NKX6Z: {"brand":"Redragon"},
+        B09BVCVTBC: {"brand":"Redragon"},
+        B08QRG6X3V: {"brand":"Filco"},
+        B0CQ2L9PCB: {"brand":"RK Royal Kludge"},
+        B0BBWL8WX7: {"brand":"Corsair","switch_type":"OPX"},
+        B0D9W9KBT3: {"brand":"Corsair"},
+        B0D7J3T8LH: {"brand":"Corsair","switch_type":"MLX Red v2"},
+        B0FKJBZHTW: {"brand":"Corsair","switch_type":"MLX Plasma","layout":"96%"},
+        B0FKHNFR8G: {"brand":"Corsair","layout":"96%"},
+        B0G3PN1VS4: {"brand":"Corsair","switch_type":"MLX Pulse","layout":"Full Size"},
+        B0FKHPRZ45: {"brand":"Corsair","layout":"96%"},
+        B0GNSBL1H3: {"brand":"Corsair","layout":"96%"},
+        B0FCVB8QNR: {"brand":"Razer"},
+        B0FH7QJ6QQ: {"brand":"Razer","switch_type":"Orange"},
+        B0FH7V1TRN: {"brand":"Razer","switch_type":"Yellow"},
+        B0FRPGVP9G: {"brand":"Razer","switch_type":"Analog Optical Gen 2"},
+        B0FKVBZ2PD: {"brand":"Glorious"},
+        B0DCH5GHVR: {"brand":"Glorious"},
+        B08PB61J5F: {"brand":"Leopold"},
+        B0F1D8Y8G6: {"brand":"MCHOSE"},
+        B0F1MWG455: {"brand":"MCHOSE"},
+        B0DHV3MG2N: {"brand":"LEOBOG"},
+        B0G4TZN7NJ: {"brand":"LEOBOG"},
+        B0FSKC87NC: {"brand":"LEOBOG"},
+        B0GL6Y4MVQ: {"brand":"LEOBOG"},
+        B0FLX6H62D: {"brand":"YUNZII"},
+        B0DT72GPXF: {"brand":"YUNZII"},
+        B0D9Y4NY7F: {"brand":"YUNZII"},
+        B0DBZGH5XM: {"brand":"Kisnt"},
+        B0BVVYW6L6: {"brand":"Womier"},
+        B0F598Z1QQ: {"brand":"Womier"},
+        B0FPWR96KY: {"brand":"Keymatic"},
+        B0D3L31BD1: {"brand":"surmen"},
+        B0CVFH3VRX: {"brand":"Logitech"},
+        B098JPSVKY: {"brand":"Logitech"},
+        B09W4X9BMV: {"brand":"Logitech"},
+        B0F36RKWDH: {"brand":"Logitech"},
+        B0BTNXW6W2: {"brand":"Logitech"},
+        B0FR54RGQN: {"brand":"LINGBAO"},
+        B0DQXVG7B2: {"brand":"RisoPhy"},
+        B09TR4Y91J: {"brand":"RisoPhy"},
+        B079HTZQYV: {"brand":"TECWARE"},
+        B079HQM71L: {"brand":"TECWARE"},
+        B0BGXZF1MD: {"brand":"DIERYA"},
+        B0F6N6X2MQ: {"brand":"abucow"},
+        B0FK55ZMXK: {"brand":"EPOMAKER"},
+        B0BQJF5G4X: {"brand":"EPOMAKER"},
+        B0FMHWV6Y8: {"brand":"MOFII"},
+        B0FGXKKG32: {"brand":"MOFII"},
+        B0FGXHQR8S: {"brand":"MOFII"},
+        B0DF2KPGJ3: {"brand":"FL·ESPORTS"},
+        B0GKB2HVGC: {"brand":"FL·ESPORTS"},
+        B09N9FR2FH: {"brand":"RedThunder"},
+        B00NLZUM36: {"brand":"Redragon"},
+        B0DRFGNWV1: {"brand":"Redragon"},
+        B09X6FKCBD: {"brand":"Razer"},
+        B0B1TMSGQ4: {"brand":"iLovBee"},
+        B09KC63YSZ: {"brand":"GTSP"},
+        B0BZ4CZNNZ: {"brand":"Owpkeenthy"},
+        B0BC8S7229: {"brand":"Owpkeenthy"},
+        B0FGJ6MHCT: {"brand":"wegear"},
+        B0FDW8TNWL: {"brand":"GEEZER"},
+        B0DP2W7BRF: {"brand":"LOFREE"},
+        B0CCZWCPRQ: {"brand":"Rii"},
+        B0FH6MV5VY: {"brand":"Gurjot"},
+        B09DK9CSTQ: {"brand":"Camiysn"},
+        B0CJ2Q799Z: {"brand":"Merdia"},
+        B0CHQJK59Y: {"brand":"HK GAMING"},
+        B0F3SH26P9: {"brand":"be quiet!"},
+        B0F3SCQ658: {"brand":"be quiet!"},
+        B0FNWWKG4N: {"brand":"Ajazz"},
+        B0CZPRDYV2: {"brand":"Adesso"},
+        B0D1G3HPSH: {"brand":"YOUSUOMASTER"},
+        B0CT4SP53Y: {"brand":"iTastatur"},
+        B0CRTQDQ9R: {"brand":"Ussixchare"},
+        B0D3CZYCH2: {"brand":"GEODMAER"},
+        B0FGYBW71Y: {"brand":"Meidosa"},
+        B0FBR4Y11Y: {"brand":"RECCAZR"},
+    });
+    const repeatedOther = new Set(['B0FZMMNZ95', 'B0CR165Y3J', 'B0FR54RGQN']);
+
     function forDisplay(product, index, rows) {
         const targets = listingTargets(product);
         const asin = targets[0];
+        const other = targets.find(key => Object.prototype.hasOwnProperty.call(otherCorrections, key));
+        if (other) {
+            if (targets.some(target => target !== other)) return null;
+            // Compare unmodified rows so another variant or a different destination survives.
+            if (repeatedOther.has(other) && Array.isArray(rows) &&
+                rows.slice(0, index).some(row => getAsin(row) === other &&
+                    JSON.stringify(row) === JSON.stringify(product))) return null;
+            const fields = otherCorrections[other];
+            const title = product.name || '';
+            const name = title.toLowerCase().startsWith(fields.brand.toLowerCase() + ' ')
+                ? title : (fields.brand + ' ' + title).trim();
+            product = {...product, ...fields, name};
+            if (fields.switch_type) product.switch = fields.switch_type;
+        }
         const keyboard = targets.find(key => Object.prototype.hasOwnProperty.call(keyboardListings, key));
         if (keyboard) {
             if (targets.some(target => target !== keyboard)) return null;
@@ -264,7 +425,7 @@
         const matched = targets.find(key => Object.prototype.hasOwnProperty.call(reconciledListings, key));
         if (matched) {
             if (targets.some(target => target !== matched)) return null;
-            // Only F108 PRO has an identical second row. Never match by internal ID.
+            // F108 PRO has an identical second row. Never match by internal ID.
             if (matched === 'B0F2MNWCB6' && Array.isArray(rows) &&
                 rows.slice(0, index).some(row => getAsin(row) === matched && row.url === product.url &&
                     row.image === product.image && row.name === product.name)) return null;

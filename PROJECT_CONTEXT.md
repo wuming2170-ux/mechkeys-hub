@@ -11,6 +11,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-C4-C Other 归类和去重（2026-12-17）
+
+独立分支 codex/product-trust-r2-c4-c，保留 B 的上线记录。Other 156→69，80 张移入已有品牌，4 张完全重复，2 张单手键盘退出整机展示，FC980M 仅修正动态归属。目录 470 条展示及 4 个导购型号，Compare 489，搜索 266。待独立 Preview 验收和上线授权。未核实 Amazon 实时变体。后续核查未定品牌、薄膜键盘与套装、Keychron 页已有重复、搜索标题截断。
+
 ### R2-C4-B 正式上线（2026-12-17）
 
 正式提交 2effd7a686812827bacc1a132ea6098ef6e516b2，Vercel dpl_9pRGXrT9KAYjSEhkXXxDMoU5YJ5j READY。22 个文件与预览核对通过，线上搜索 H61、K100 及三款对比与移除通过。后续建议 R2-C4-C 先核对 Other 重复与品牌归属，暂未实施。
