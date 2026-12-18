@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B2 silent switch guide
+
+Type: Preview
+Completed items:
+- Revised the title, descriptions, opening answer and six comparison factors. Added a mobile layout, six scenarios, independent sound and feel references, and three FAQs. Linked from both switch guides and the guide directory. Updated only the target sitemap date.
+- Checked seven visible FAQ pairs against JSON-LD, fragment targets, canonical URLs, unchanged scripts, images and shopping links. Production approval pending.
+
 ### 2026-12-18 - R3-A2 page view correction verified in Production
 
 Type: User-approved Production release

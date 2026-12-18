@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-A2 GA4 与 Amazon 点击统计（已发布，浏览量去重与实时事件复测通过）
+Current Phase: R3-B2 静音轴对比页 SEO 优化（预览待验收）
+
+### R3-B2（2026-12-18）
+
+- 正式站基线 f58aa38，开发基于 R3-A2 结项记录 21f31d3。保留静音轴对比页路径，更新搜索摘要、按下与回弹说明、外部试听、场景、移动端表格及 FAQ。新增 guides.html、guide-switches.html、switches.html 三处入口。
+- GSC 单页基线 2026-11-19 至 12-16，729 次展示、3 次点击、平均排名 14.7。发布后用完整 28 天对照，关注直接比较词与泛品类词，保留小样本提示。
 
 ### R3-A2（2026-12-18）
 
