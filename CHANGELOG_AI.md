@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B4 Leopold keyboard guide
+
+Type: Preview
+Completed items:
+- Compared four featured Leopold models by layout, function row, number pad and connection. Added task examples, regional layout checks, four FAQs, breadcrumb markup and a dedicated social preview chart. Preserved the four official reference URLs.
+- Added links from TKL, 65% and wireless guidance. Clarified the brand directory count and corrected the Leopold sitemap date. Verified unchanged shopping links, images, canonical tags and runtime scripts. Production release pending approval.
+
 ### 2026-12-18 - R3-B2 silent switch guide release
 
 Type: User-approved Production release

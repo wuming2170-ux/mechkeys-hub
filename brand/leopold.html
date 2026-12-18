@@ -3,9 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leopold Mechanical Keyboards - MechKeys Hub</title>
-    <meta name="description" content="Explore Leopold mechanical keyboards and compare the compact FC660MBT, TKL FC750R series, and 73-key FC730MBT by layout and connection options.">
+    <title>Leopold Keyboards: FC660MBT vs FC750R vs FC730MBT</title>
+    <meta name="description" content="Compare four Leopold mechanical keyboards by layout, Bluetooth support and key placement. Find out which models keep a number pad or dedicated F-keys.">
     <link rel="canonical" href="https://mechkeyshub.com/brand/leopold.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="MechKeysHub">
+    <meta property="og:url" content="https://mechkeyshub.com/brand/leopold.html">
+    <meta property="og:title" content="Leopold Keyboards: FC660MBT vs FC750R vs FC730MBT">
+    <meta property="og:description" content="Compare four Leopold mechanical keyboards by layout, Bluetooth support and key placement. Find out which models keep a number pad or dedicated F-keys.">
+    <meta property="og:image" content="https://mechkeyshub.com/assets/leopold-model-guide.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Leopold FC660MBT, FC750R PD, FC750RBT and FC730MBT compared by layout, function row, number pad and connection.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://mechkeyshub.com/brand/leopold.html">
+    <meta name="twitter:title" content="Leopold Keyboards: FC660MBT vs FC750R vs FC730MBT">
+    <meta name="twitter:description" content="Compare four Leopold mechanical keyboards by layout, Bluetooth support and key placement. Find out which models keep a number pad or dedicated F-keys.">
+    <meta name="twitter:image" content="https://mechkeyshub.com/assets/leopold-model-guide.png">
+    <meta name="twitter:image:alt" content="Leopold FC660MBT, FC750R PD, FC750RBT and FC730MBT compared by layout, function row, number pad and connection.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mechkeyshub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brands",
+          "item": "https://mechkeyshub.com/brand/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Leopold",
+          "item": "https://mechkeyshub.com/brand/leopold.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a Leopold keyboard worth it for office work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be a good fit if you know which keys you use every day. The FC750R PD keeps a familiar function row and frees up mouse space. For frequent numeric entry, consider the FC730MBT US ANSI instead. Check the switch option and your office’s wireless policy before ordering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between FC750R PD and FC750RBT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are tenkeyless boards with a function row and dedicated navigation keys. The FC750R PD uses wired USB. The FC750RBT adds Bluetooth and still works over USB. Look for BT in the exact model code when comparing listings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Leopold keyboards support Bluetooth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The FC660MBT, FC750RBT and FC730MBT US ANSI support Bluetooth and wired USB. If your computer requires a 2.4 GHz USB receiver, check the exact product specifications before you buy. Bluetooth support alone does not guarantee a receiver."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Leopold make a full-size keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Leopold Japan lists the FC900RBT in a full-size Japanese JIS layout. Of the four models compared here, the FC730MBT US ANSI keeps a number pad but leaves out the dedicated function row. Check the regional layout if you need both."
+          }
+        }
+      ]
+    }
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -68,6 +149,29 @@
             }
             .mobile-nav .nav-link i { width: 20px; text-align: center; }
         }
+        .leo [id] { scroll-margin-top: 6rem; }
+        .leo p { line-height: 1.7; }
+        .leo a:not(.cta) { color: #a5f3fc; text-decoration: underline; text-underline-offset: .2em; }
+        .leo a:hover { color: white; }
+        .leo table { width: 100%; border-collapse: collapse; text-align: left; }
+        .leo td, .leo th { padding: 1rem; }
+        .leo thead { background: #202c45; color: #cbd5e1; }
+        .leo tbody tr { border-top: 1px solid #334155; }
+        .leo tbody th { color: #fcd34d; }
+        .leo tbody tr:hover { background: #1e293b; }
+        .leo td[data-value="Yes"] { color: #67e8f9; font-weight: 600; }
+        .leo kbd { font: 600 .88em monospace; padding: .12em .38em; background: #334155; border-radius: .3em; color: #fff; }
+        .leo summary { cursor: pointer; padding: 1rem 0; font-weight: 600; color: white; }
+        .leo summary::marker { color: #fbbf24; }
+        @media (max-width: 819px) {
+            .leo table, .leo tbody { display: block; }
+            .leo thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+            .leo tbody tr { display: grid; grid-template-columns: 1fr; }
+            .leo tbody th { background: #202c45; padding: .7rem 1rem; }
+            .leo tbody td { display: flex; justify-content: space-between; gap: .5rem; padding: .4rem 1rem; text-align: right; }
+            .leo td::before { content: attr(data-label); color: #94a3b8; text-align: left; font-weight: 400; }
+            .leo td:last-child { padding-bottom: .8rem; }
+        }
     </style>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
@@ -116,71 +220,100 @@
         </div>
     </header>
 
-    <main class="max-w-7xl mx-auto px-4 py-10">
-        <div class="mb-6">
-            <a href="/brand/" class="text-indigo-400 hover:underline text-sm">← All Brands</a>
-        </div>
-
-        <!-- Brand Header -->
-        <div class="bg-amber-900/30 rounded-2xl p-8 mb-8 border border-amber-500/30">
-            <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
-                <div class="w-20 h-20 bg-amber-900/30 rounded-2xl flex items-center justify-center text-4xl border border-amber-500/30">🏆</div>
-                <div class="flex-1">
-                    <div class="flex flex-wrap items-center gap-3 mb-2">
-                        <h1 class="text-3xl font-bold text-amber-400">Leopold</h1>
-                        <span class="bg-amber-900/30 text-amber-400 px-3 py-1 rounded-full text-sm font-semibold border border-amber-500/30">4 Models</span>
-                    </div>
-                    <p class="text-amber-400 text-lg mb-2 opacity-80">Premium Korean Mechanical Keyboards</p>
-                    <p class="text-slate-300 max-w-2xl">Leopold makes mechanical keyboards in compact and tenkeyless layouts. Start with the keys you need, then compare wired USB models with Bluetooth-capable alternatives.</p>
-                </div>
+    <main class="leo max-w-6xl mx-auto px-4 py-8 text-slate-300">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap gap-3 text-sm mb-6">
+            <a href="/">Home</a><span aria-hidden="true">/</span><a href="/brand/">Brands</a><span aria-hidden="true">/</span><span aria-current="page">Leopold</span>
+        </nav>
+        <div class="rounded-2xl p-5 md:p-9 border border-amber-400/25 bg-gradient-to-br from-amber-900/20 to-slate-900">
+            <div class="text-sm font-semibold text-amber-300 mb-3 tracking-wide">4 Featured Models</div>
+            <h1 class="text-3xl md:text-5xl font-bold text-white mb-4">Leopold Mechanical Keyboards</h1>
+            <p class="max-w-3xl text-lg">Leopold is a South Korean keyboard brand. To choose among these four models, start with the keys you reach for most. Keep the function row with the <strong class="text-white">FC750R series</strong>, save desk space with the <strong class="text-white">FC660MBT</strong>, or keep a number pad with the <strong class="text-white">FC730MBT</strong>.</p>
+            <div class="flex flex-wrap gap-x-6 gap-y-3 mt-5 text-sm font-semibold">
+                <a href="#leopold-models">Compare models</a><a href="#choose-leopold">Choose by task</a><a href="#versions">Check your layout</a>
             </div>
         </div>
 
-        <section aria-labelledby="choose-leopold" class="mb-8">
-            <h2 id="choose-leopold" class="text-2xl font-bold mb-4">Which Leopold Keyboard Should You Choose?</h2>
-            <ul class="space-y-3 text-slate-300 max-w-3xl">
-                <li><strong class="text-white">FC660MBT.</strong> Choose this compact <a href="/65_percent.html" class="text-indigo-300 underline">65% keyboard</a> if you want more mouse space and dedicated arrow keys. It gives up the dedicated function row and number pad, and connects by Bluetooth or USB.</li>
-                <li><strong class="text-white">FC750R series.</strong> Choose a <a href="/tkl.html" class="text-indigo-300 underline">TKL keyboard</a> if you rarely enter numbers on a number pad. The FC750R PD connects over USB. The FC750RBT has a dedicated function row and navigation cluster, and supports Bluetooth and USB.</li>
-                <li><strong class="text-white">FC730MBT.</strong> Consider the 73-key US ANSI version if you enter numbers often and want a compact board. This version keeps a number pad and arrow keys, omits the dedicated function row, and connects by Bluetooth or USB.</li>
+        <section class="mt-9" aria-labelledby="leopold-models">
+            <h2 id="leopold-models" class="text-2xl font-bold text-white mb-2">Leopold Keyboard Models Compared</h2>
+            <p class="mb-4">All four have dedicated arrow keys. The table shows whether F1–F12 have their own row.</p>
+            <div class="border border-white/10 rounded-2xl overflow-hidden bg-slate-900/60">
+                <table aria-labelledby="leopold-models">
+                    <thead><tr><th scope="col">Model</th><th scope="col">Layout</th><th scope="col">F1–F12 row</th><th scope="col">Number pad</th><th scope="col">Connection</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">FC660MBT</th><td data-label="Layout">65%</td><td data-label="F1–F12 row" data-value="No">No</td><td data-label="Number pad" data-value="No">No</td><td data-label="Connection">Bluetooth + USB</td></tr>
+                        <tr><th scope="row">FC750R PD</th><td data-label="Layout">TKL</td><td data-label="F1–F12 row" data-value="Yes">Yes</td><td data-label="Number pad" data-value="No">No</td><td data-label="Connection">USB</td></tr>
+                        <tr><th scope="row">FC750RBT</th><td data-label="Layout">TKL</td><td data-label="F1–F12 row" data-value="Yes">Yes</td><td data-label="Number pad" data-value="No">No</td><td data-label="Connection">Bluetooth + USB</td></tr>
+                        <tr><th scope="row">FC730MBT</th><td data-label="Layout">73-key US ANSI</td><td data-label="F1–F12 row" data-value="No">No</td><td data-label="Number pad" data-value="Yes">Yes</td><td data-label="Connection">Bluetooth + USB</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section aria-labelledby="choose-leopold" class="mt-10">
+            <h2 id="choose-leopold" class="text-2xl font-bold text-white mb-4">Which Leopold Keyboard Should You Choose?</h2>
+            <div class="grid md:grid-cols-2 gap-4">
+                <article class="rounded-2xl bg-slate-800/50 border border-white/10 p-5">
+                    <div class="text-sm font-semibold text-cyan-300 mb-1">Compact desk</div>
+                    <h3 class="font-bold text-xl text-white mb-2">FC660MBT</h3>
+                    <p>Keep the arrows and gain mouse space with a <a href="/65_percent.html">65% layout</a>. If you rename files with <kbd>F2</kbd> or refresh with <kbd>F5</kbd> all day, check the Fn shortcuts first.</p>
+                </article>
+                <article class="rounded-2xl bg-slate-800/50 border border-white/10 p-5">
+                    <div class="text-sm font-semibold text-cyan-300 mb-1">Office and programming</div>
+                    <h3 class="font-bold text-xl text-white mb-2">FC750R PD</h3>
+                    <p>For a wired desk, the <a href="/tkl.html">tenkeyless layout</a> keeps <kbd>F5</kbd> for debugging, <kbd>F12</kbd> for jumping to a definition and a separate navigation cluster. You give up the number pad.</p>
+                </article>
+                <article class="rounded-2xl bg-slate-800/50 border border-white/10 p-5">
+                    <div class="text-sm font-semibold text-cyan-300 mb-1">Laptop and desktop</div>
+                    <h3 class="font-bold text-xl text-white mb-2">FC750RBT</h3>
+                    <p>Keep the TKL key positions and use Bluetooth with a laptop or USB at your desk. If your work computer blocks Bluetooth, the wired FC750R PD may already cover everything you need.</p>
+                </article>
+                <article class="rounded-2xl bg-slate-800/50 border border-white/10 p-5">
+                    <div class="text-sm font-semibold text-cyan-300 mb-1">Spreadsheet work</div>
+                    <h3 class="font-bold text-xl text-white mb-2">FC730MBT</h3>
+                    <p>The 73-key US ANSI layout fits a number pad and arrows into a compact board. Try your everyday spreadsheet routine first. If you use <kbd>F2</kbd> to edit cells as often as you enter figures, consider a full-size layout.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-10 p-5 md:p-7 bg-slate-900/50 border-l-4 border-amber-400 rounded-lg" aria-labelledby="versions">
+            <h2 id="versions" class="text-2xl font-bold text-white mb-3">Before You Buy: US ANSI or Japanese JIS?</h2>
+            <p>Compare the seller’s photo with your current keyboard. Check the shape of Enter, the spacebar length and the positions of punctuation keys such as <kbd>@</kbd> and <kbd>[</kbd>. If you write code, try typing a few brackets using the layout you plan to buy.</p>
+            <p class="mt-3">The FC660MBT and FC750RBT references below show Japanese JIS boards. The FC730MBT manual covers the US ANSI version. Match the full model code, layout and <a href="/guide-switches.html">switch type</a> on the listing before ordering.</p>
+        </section>
+
+        <section class="mt-10" aria-labelledby="faq">
+            <h2 id="faq" class="text-2xl font-bold text-white mb-3">Leopold Keyboard FAQ</h2>
+            <details class="border-b border-white/15">
+                <summary>Is a Leopold keyboard worth it for office work?</summary>
+                <p class="pb-5 max-w-3xl">It can be a good fit if you know which keys you use every day. The FC750R PD keeps a familiar function row and frees up mouse space. For frequent numeric entry, consider the FC730MBT US ANSI instead. Check the switch option and your office’s wireless policy before ordering.</p>
+            </details>
+            <details class="border-b border-white/15">
+                <summary>What is the difference between FC750R PD and FC750RBT?</summary>
+                <p class="pb-5 max-w-3xl">Both are tenkeyless boards with a function row and dedicated navigation keys. The FC750R PD uses wired USB. The FC750RBT adds Bluetooth and still works over USB. Look for BT in the exact model code when comparing listings.</p>
+            </details>
+            <details class="border-b border-white/15">
+                <summary>Which Leopold keyboards support Bluetooth?</summary>
+                <p class="pb-5 max-w-3xl">The FC660MBT, FC750RBT and FC730MBT US ANSI support Bluetooth and wired USB. If your computer requires a 2.4 GHz USB receiver, check the exact product specifications before you buy. Bluetooth support alone does not guarantee a receiver.</p>
+            </details>
+            <details class="border-b border-white/15">
+                <summary>Does Leopold make a full-size keyboard?</summary>
+                <p class="pb-5 max-w-3xl">Yes. Leopold Japan lists the FC900RBT in a full-size Japanese JIS layout. Of the four models compared here, the FC730MBT US ANSI keeps a number pad but leaves out the dedicated function row. Check the regional layout if you need both.</p>
+            </details>
+        </section>
+
+        <section class="mt-10" aria-labelledby="references">
+            <h2 id="references" class="text-xl font-bold text-white mb-3">Official Model References</h2>
+            <ul class="grid sm:grid-cols-2 gap-3">
+                <li><a href="https://store.leopold.co.jp/products/fc660mbt-jnegb" class="text-indigo-300 underline">FC660MBT (Japanese JIS version)</a></li>
+                <li><a href="https://store.leopold.co.jp/products/fc750rbt-jnegb" class="text-indigo-300 underline">FC750RBT (Japanese JIS version)</a></li>
+                <li><a href="https://leopold.co.jp/wp-content/uploads/2025/07/LJ-UserManual-FC730MBTUSVer1.0.pdf" class="text-indigo-300 underline">FC730MBT US ANSI manual</a></li>
+                <li><a href="https://m.leopold.co.kr/exec/front/Board/download/?filename=FC750R_manual_%ED%86%B5%ED%95%A9.pdf&amp;no=1633&amp;realname=2023%2F12%2F18%2F620124926dceee04c12aaba5de872f0c.pdf" class="text-indigo-300 underline">FC750R manual</a></li>
             </ul>
         </section>
-
-        <section aria-labelledby="leopold-models">
-            <h2 id="leopold-models" class="text-2xl font-bold mb-3">Leopold Keyboard Models</h2>
-            <p class="text-slate-300 mb-5">Check the exact key layout and switch option before buying. Both can vary by version or market.</p>
-            <p class="text-sm text-slate-400 mb-5">We earn no commission from Amazon links.</p>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <article class="bg-slate-800/50 rounded-2xl border border-white/10 p-5">
-                    <h3 class="font-bold mb-2">FC660MBT</h3>
-                    <p class="text-sm text-slate-300">Compact 65% layout with dedicated arrow keys. Bluetooth and USB.</p>
-                </article>
-                <article class="bg-slate-800/50 rounded-2xl border border-white/10 p-5">
-                    <h3 class="font-bold mb-2">FC750R PD</h3>
-                    <p class="text-sm text-slate-300">Wired USB tenkeyless keyboard without a number pad.</p>
-                </article>
-                <article class="bg-slate-800/50 rounded-2xl border border-white/10 p-5">
-                    <h3 class="font-bold mb-2">FC750RBT</h3>
-                    <p class="text-sm text-slate-300">Tenkeyless layout with a dedicated function row. Bluetooth and USB.</p>
-                </article>
-                <article class="bg-slate-800/50 rounded-2xl border border-white/10 p-5">
-                    <h3 class="font-bold mb-2">FC730MBT</h3>
-                    <p class="text-sm text-slate-300">The US ANSI version has 73 keys, including a number pad and arrow keys, without a dedicated function row. Bluetooth and USB.</p>
-                </article>
-            </div>
-            <p class="text-sm text-slate-400 mt-4">Model references:
-                <a href="https://store.leopold.co.jp/products/fc660mbt-jnegb" class="text-indigo-300 underline">FC660MBT (Japanese JIS version)</a>,
-                <a href="https://store.leopold.co.jp/products/fc750rbt-jnegb" class="text-indigo-300 underline">FC750RBT (Japanese JIS version)</a>,
-                <a href="https://leopold.co.jp/wp-content/uploads/2025/07/LJ-UserManual-FC730MBTUSVer1.0.pdf" class="text-indigo-300 underline">FC730MBT US ANSI manual</a>,
-                <a href="https://m.leopold.co.kr/exec/front/Board/download/?filename=FC750R_manual_%ED%86%B5%ED%95%A9.pdf&amp;no=1633&amp;realname=2023%2F12%2F18%2F620124926dceee04c12aaba5de872f0c.pdf" class="text-indigo-300 underline">FC750R manual</a>.
-            </p>
-        </section>
-
-        <!-- CTA -->
-        <div class="mt-10 bg-amber-900/30 rounded-xl p-6 border border-amber-500/30 text-center">
-            <p class="text-slate-300 mb-4">Compare keyboard layouts, switches, and connectivity before you choose.</p>
-            <a href="../compare.html" class="inline-block px-6 py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl font-semibold transition">
-                <i class="fas fa-balance-scale mr-2"></i> Compare Keyboards
-            </a>
+        <div class="mt-10 bg-amber-900/20 rounded-xl p-6 border border-amber-500/30 text-center">
+            <p class="mb-4">Want to compare other layouts or brands? Open the keyboard comparison tool and select the exact variants.</p>
+            <a href="../compare.html" class="cta inline-block px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-semibold">Compare Keyboards</a>
+            <p class="text-sm text-slate-400 mt-4">We earn no commission from Amazon links.</p>
         </div>
     </main>
 
