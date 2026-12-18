@@ -15,8 +15,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51a2drhTXLL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-Mechanical-Keyboard-Percent-Hot-swappable/dp/B0CF1Q4WHT/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CF1Q4WHT/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -42,8 +42,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61VJS2hYf-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-Mechanical-Seclusion-Bluetooth-Hot-swappable/dp/B0D2XPQ9KB/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D2XPQ9KB/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -70,8 +70,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61krjcmoXUL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Wireless-Bluetooth-Ergonomic-Compatible/dp/B0FZ9FPX1T/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FZ9FPX1T/",
         "brand": "Akko",
         "pros": [
             "Wireless"
@@ -95,8 +95,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61HMaYj9u6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keyboard-Switch-Dustproof-Mechanical-Tactile-Switches/dp/B0C3H7PR1Z/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C3H7PR1Z/",
         "brand": "Akko",
         "pros": [
             "Great Value",
@@ -120,8 +120,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71mlrDFpMUL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-MU02-Mechanical-Bluetooth-Hot-Swappable/dp/B0DJNYH3X2/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DJNYH3X2/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -148,8 +148,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71dSlB1ecTL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/YUNZII-B75-PRO-Mechanical-Structure/dp/B0FLD91DCH/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FLD91DCH/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -177,8 +177,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61K29XtjsEL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-Lannesiana-Hot-Swappable-Mechanical-Numberpad/dp/B0DKNWS8X6/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DKNWS8X6/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -205,8 +205,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61FjxGfkW0L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-5098B-Mechanical-Hot-Swappable-Numberpad/dp/B0DKNSSKQT/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DKNSSKQT/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -233,8 +233,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Qqjutd7XL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-5075B-Plus-Hot-swappable-Multi-Modes/dp/B0CVCFFN7X/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CVCFFN7X/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -260,8 +260,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61EQwmnhdGL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Bluetooth-Full-Size-Ergonomic-Compatible/dp/B0F4D15VZK/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F4D15VZK/",
         "brand": "Akko",
         "pros": [
             "Wireless"
@@ -285,8 +285,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61N3ZJn+5yL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-Hot-swappable-Mechanical-Keyboard-Backlight/dp/B0CJ4QSX9T/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CJ4QSX9T/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -311,8 +311,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Sl23muAsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Akko-Multi-Modes-Mechanical-Programmable-Hot-swappable/dp/B0FLDHKMWX/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FLDHKMWX/",
         "brand": "Akko",
         "pros": [
             "RGB Backlight",
@@ -338,8 +338,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71Sy1KvI6CL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Bluetooth-Connection-Lightweight/dp/B0FRM8STLW/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FRM8STLW/",
         "brand": "Anne Pro",
         "pros": [
             "Wireless",
@@ -364,8 +364,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61F8bbQB+CL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K686-PRO-Mechanical-Dampening/dp/B0CZ6SMBR4/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CZ6SMBR4/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -392,8 +392,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61AmpGY5Z3L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K673-Mechanical-Dedicated-Absorbing/dp/B0CLG95X4G/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CLG95X4G/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -420,8 +420,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61SjS2rzDzL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Anne-Mechanical-Gaming-Keyboard-Backlit/dp/B07W41BVHX/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07W41BVHX/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -448,8 +448,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61LbDm+F9rL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Anne-Mechanical-Gaming-Keyboard-Backlit/dp/B07M66R9DG/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07M66R9DG/",
         "brand": "Anne Pro",
         "pros": [
             "Great Value",
@@ -473,8 +473,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51RmdH7RgiL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Anne-Mechanical-Gaming-Keyboard-Backlit/dp/B07W3KPM97/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07W3KPM97/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -501,8 +501,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61vAUrxGmZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-Connectable-Hot-Swappable/dp/B08M3KPXV5/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08M3KPXV5/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -530,8 +530,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61LAbuDaT3L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-Wireless-Keyboard-Multimedia-Membrane/dp/B08CFPXPB7/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08CFPXPB7/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -557,8 +557,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71+o-Ko+BaL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F98-Pro-Transparent-Hot-swappable/dp/B0DPKQZZ5X/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DPKQZZ5X/",
         "brand": "Anne Pro",
         "pros": [
             "RGB Backlight",
@@ -585,8 +585,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/91YxKZjwOPL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0C7KFZ5TL?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C7KFZ5TL/",
         "brand": "ASUS",
         "pros": [
             "Quality Build",
@@ -608,8 +608,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61oT-vF9AEL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F99-Mechanical-Keyboard-Silent-Triple-Mode/dp/B0G1Y9TPQN/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G1Y9TPQN/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -637,8 +637,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61m5GGx5j5L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F75-Mechanical-Swappable-Pre-lubed/dp/B0D83KCLPR/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D83KCLPR/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -666,8 +666,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71bM-ix7aLL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/F75-Wireless-Mechanical-Swappable-Bluetooth/dp/B0F1C924S2/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F1C924S2/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -695,8 +695,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61j8vJmvOqL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0DKNDPKV3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DKNDPKV3/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -724,8 +724,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71SKWWThkdL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/F99-Mechanical-Keyboards-Swappable-Bluetooth/dp/B0F5W7VRSQ/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F5W7VRSQ/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -753,8 +753,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/711DJIKRDzL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/F99-Bluetooth-Mechanical-Swappable-Keyboards/dp/B0F1CGBP44/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F1CGBP44/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -782,8 +782,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61yPM8dmZKL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/EPOMAKER-F75-MAX-Mechanical-Swappable/dp/B0DPWX3WTL/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DPWX3WTL/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -811,8 +811,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61FdpXHl+uL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-Mechanical-Keyboard-Silent-Swappable-Structure/dp/B0F8PYRDBF/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F8PYRDBF/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -840,8 +840,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71wwUoBpinL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F75-Mechanical-Swappable-Pre-lubed/dp/B0CYZHC69C/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CYZHC69C/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -869,8 +869,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61FZnf-5n1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F99-Pro-Mechanical-Swappable/dp/B0DKN46FXP/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DKN46FXP/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -898,8 +898,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61MC8BK0w0L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0D14N2QZF?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D14N2QZF/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -927,8 +927,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/714haFb-zoL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F75-Pro-Mechanical-Swappable/dp/B0F1T7D29Q/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F1T7D29Q/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -956,8 +956,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61EtsD0mfLL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/EPOMAKER-Mechanical-Swappable-Five-Layer-Bluetooth/dp/B0CNT61VMZ/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CNT61VMZ/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -985,8 +985,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71P5eKh8sVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/EPOMAKER-F75-Mechanical-Swappable-Five-Layer/dp/B0D3F69XSP/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D3F69XSP/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -1014,8 +1014,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61mB8mL33pL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0CLLHSWRL?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CLLHSWRL/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -1043,8 +1043,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61sRh2vgf-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0D9NZNLYF?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D9NZNLYF/",
         "brand": "AULA",
         "pros": [
             "Quality Build",
@@ -1066,8 +1066,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/6161iAaXAfL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F99-Mechanical-Bluetooth-Swappable/dp/B0CQ4TBV2N/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CQ4TBV2N/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -1095,8 +1095,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61mombg07LL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F99-Mechanical-Swappable-Pre-lubed/dp/B0D5LKZD3J/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D5LKZD3J/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -1124,8 +1124,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Qmeh+O2yL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Aula-WIN60-HE-Mechanical-Adjustable/dp/B0DSMWJD6M/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DSMWJD6M/",
         "brand": "AULA",
         "pros": [
             "RGB Backlight",
@@ -1152,8 +1152,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71XcWqobDVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B09DKQWTNC?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09DKQWTNC/",
         "brand": "AULA",
         "pros": [
             "Quality Build",
@@ -1175,8 +1175,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/711L4RxiqHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Aula-MINI60-HE-PRO-Mechanical/dp/B0FX4BTD9T/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FX4BTD9T/",
         "brand": "AULA",
         "pros": [
             "Hot-Swappable",
@@ -1204,8 +1204,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61r9aziJGFL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0DZ28ZGYL?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DZ28ZGYL/",
         "brand": "AULA",
         "pros": [
             "Quality Build",
@@ -1227,7 +1227,7 @@ const topProducts = [
         "connectivity": "Wired USB",
         "hot_swap": null,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51W9SFldoqL._AC_UY218_.jpg",
+        "image": "",
         "url": "",
         "brand": "Cherry",
         "pros": [
@@ -1254,8 +1254,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51SvUh-MmVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Wireless-Mechanical-Gaming-Keyboard/dp/B0DLHK9BDB/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DLHK9BDB/",
         "brand": "Cherry",
         "pros": [
             "Wireless",
@@ -1280,8 +1280,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71kHftOA6qL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/HITIME-XVX-H61-Swappable-Absorbing/dp/B0DTG6KXDB/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DTG6KXDB/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight",
@@ -1308,8 +1308,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61-RoURbxfL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0CLH89X2K?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CLH89X2K/",
         "brand": "Cherry",
         "pros": [
             "CHERRY MX2A SILENT RED switches",
@@ -1335,8 +1335,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71vbNIbThHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Mechanical-Keyboard-Aluminum-Housing-Switches/dp/B08YRRLV25/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08YRRLV25/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight"
@@ -1359,8 +1359,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71Ao94ZJeJL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Mechanical-Keyboard-Aluminum-Switches/dp/B0BV3T6FSV/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BV3T6FSV/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight"
@@ -1383,8 +1383,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61-RoURbxfL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Mechanical-Office-Keyboard-switches/dp/B0CLHC34YW/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CLHC34YW/",
         "brand": "Cherry",
         "pros": [
             "Great Value",
@@ -1408,8 +1408,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/41bBpnVMVlL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/CHERRY-XTRFY-Mechanical-Wireless-Keyboard/dp/B0DD4Z4PMG/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DD4Z4PMG/",
         "brand": "Cherry",
         "pros": [
             "Wireless"
@@ -1433,8 +1433,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/617nDPKZkAL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Mechanical-Office-Keyboard-switches/dp/B0CLH96LY4/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CLH96LY4/",
         "brand": "Cherry",
         "pros": [
             "Great Value",
@@ -1458,8 +1458,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/614KVwq3zML._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/KM360-Professional-Cherry-Red-White/dp/B07X4ZBM8J/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07X4ZBM8J/",
         "brand": "Cherry",
         "pros": [
             "Compact TKL Layout"
@@ -1482,8 +1482,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71vbNIbThHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Mechanical-Keyboard-Aluminum-Housing/dp/B0B8FR938D/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B8FR938D/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight"
@@ -1506,8 +1506,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61FgJppIOOL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Corsair-K100-Mechanical-Gaming-Keyboard/dp/B08HR68MQZ/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08HR68MQZ/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight",
@@ -1531,8 +1531,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51XsMFwmaDL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Cherry-Mechanical-Keyboard-Backlight-Switches/dp/B0BZWLX9VN/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BZWLX9VN/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight"
@@ -1555,8 +1555,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61MQXCwA-wL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Mechanical-Keyboard-switches-Aluminum-G8A-25010LVBUS-2/dp/B09G9SZTZZ/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09G9SZTZZ/",
         "brand": "Cherry",
         "pros": [
             "RGB Backlight",
@@ -1580,8 +1580,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71OsUef0QfL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0GMR9V158?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0GMR9V158/",
         "brand": "Corsair",
         "pros": [
             "RGB Backlight",
@@ -1609,8 +1609,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/81kMSyxh8+L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/CORSAIR-Mechanical-Gaming-Keyboard-Palmrest/dp/B0CH3MRGK7/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CH3MRGK7/",
         "brand": "Corsair",
         "pros": [
             "RGB Backlight",
@@ -1636,8 +1636,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71WX5GYwR2L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Mini-Nazca-Mechanical-Keyboard/dp/B0DSYD662Z/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DSYD662Z/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1663,8 +1663,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71jZDOe+5UL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Double-Mechanical-Keyboard/dp/B0BSP4RDYL/ref=sr_1_20?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BSP4RDYL/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1690,8 +1690,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51tre4y9IHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Daybreak-Keyboard-Cherry-Silent/dp/B09RLXG4KW/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RLXG4KW/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1717,8 +1717,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/41NZIC7dsTL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Mechanical-Keyboard-Cherry/dp/B09Y2HQQT1/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09Y2HQQT1/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1743,8 +1743,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71lMHi4lBGL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Daybreak-Hotswap-Mechanical-Keyboard/dp/B09RYHRD5S/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RYHRD5S/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1770,8 +1770,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51F1DXP6dXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Matcha-Full-Size-Keyboard-Cherry/dp/B09RYS67W9/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RYS67W9/",
         "brand": "Ducky",
         "pros": [
             "Hot-Swappable",
@@ -1796,8 +1796,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61hMhhUNUdL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Matcha-Full-Size-Keyboard-Cherry/dp/B09RYVRTHC/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RYVRTHC/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1823,8 +1823,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71MK8XK61-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Classic-Hotswap-Mechanical-Keyboard-Cherry/dp/B09Y2D5BBR/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09Y2D5BBR/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1850,8 +1850,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61aYxn9iOwL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Matcha-Keyboard-Cherry-Brown/dp/B09RYVRTFS/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RYVRTFS/",
         "brand": "Ducky",
         "pros": [
             "Hot-Swappable",
@@ -1877,8 +1877,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/41vsrRtXAVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Mechanical-Keyboard-Cherry/dp/B09Y2JNTPS/ref=sr_1_16_mod_primary_new?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09Y2JNTPS/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1904,8 +1904,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71SkC-X+NeL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Double-Mechanical-Keyboard/dp/B0BSNY49QK/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BSNY49QK/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1931,8 +1931,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71JYKkkM+jL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Double-Mechanical-Keyboard/dp/B0BSNZ37C9/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BSNZ37C9/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1958,8 +1958,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Hotswap-Double-Mechanical-Keyboard/dp/B0BSP23T3W/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BSP23T3W/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -1985,8 +1985,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/5104VoUlMWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ducky-Classic-Hotswap-Mechanical-Keyboard/dp/B09Y2F7CQ2/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09Y2F7CQ2/",
         "brand": "Ducky",
         "pros": [
             "RGB Backlight",
@@ -2012,8 +2012,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71-mdutc7JL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Keyboard-Swappable-Mechanical/dp/B09YZ48RQH/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YZ48RQH/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2039,8 +2039,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71HhS0EZTUL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Keyboard-Swappable-Mechanical/dp/B09YZ3WTZ8/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YZ3WTZ8/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2065,8 +2065,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/610b2gL7GkL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Mechanical-Doubleshot-Hotswappable/dp/B0DCHKYNWF/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCHKYNWF/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2093,8 +2093,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71uAlP7bK6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Keyboard-Swappable-Mechanical/dp/B09YZ538FY/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YZ538FY/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2119,8 +2119,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71JhqDP1oTL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Keyboard-Swappable-Mechanical/dp/B09YZ3BNYP/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YZ3BNYP/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2146,8 +2146,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61tsb9esimL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Mechanical-Tenkeyless-Hotswappable/dp/B0DCHKHZNS/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCHKHZNS/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2174,8 +2174,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61FPoM8PhvL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Barebones-Black-Frame-PC/dp/B09963YS4P/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09963YS4P/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2200,8 +2200,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61r2QjJ-6iL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-GMMK-PRO-75-PC/dp/B09WRSX7JX/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09WRSX7JX/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2227,8 +2227,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61pLEO9BVhL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Mechanical-Doubleshot-Hotswappable/dp/B0DCHR635V/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCHR635V/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2255,8 +2255,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71suZ8LSwDL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Modular-Mechanical-Gaming-Keyboard/dp/B08KGQM8D6/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08KGQM8D6/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2282,8 +2282,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61DC+tutIDL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Mechanical-Tenkeyless-Hotswappable/dp/B0DCHP3ZSD/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCHP3ZSD/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2310,8 +2310,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71gnq-D5WzL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Custom-Gaming-Keyboard-Mechanical/dp/B01MSVHZTT/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B01MSVHZTT/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2337,8 +2337,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61ocUN8iK0L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Barebones-White-Frame-PC/dp/B09966HJT6/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09966HJT6/",
         "brand": "Glorious",
         "pros": [
             "RGB Backlight",
@@ -2363,8 +2363,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71iGrttV-EL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/GLORIOUS-GMMK-White-Ice-Pre-Built/dp/B0877DQJJR/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0877DQJJR/",
         "brand": "Glorious",
         "pros": [
             "Great Value",
@@ -2388,8 +2388,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61em+fDCw-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-Barebones-Mechanical-Hotswappable/dp/B0DCGT7P3H/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCGT7P3H/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2416,8 +2416,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61rhLm8JQ0L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Glorious-Gaming-GMMK-Wireless-Mechanical-Keyboard/dp/B0DDR3YLQS/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DDR3YLQS/",
         "brand": "Glorious",
         "pros": [
             "Hot-Swappable",
@@ -2445,8 +2445,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71wOoRxobXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K617-Mechanical-Hyper-Fast-Adjustable/dp/B0FQBTRTFY/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FQBTRTFY/",
         "brand": "HyperX",
         "pros": [
             "Compact Layout",
@@ -2470,8 +2470,8 @@ const topProducts = [
         "connectivity": "Wired USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/713HboKyvoL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B07YMHGP86?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07YMHGP86/",
         "brand": "HyperX",
         "pros": [
             "TKL",
@@ -2495,8 +2495,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/714Sw9DWfWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/HyperX-Alloy-Origins-Mechanical-Compatible/dp/B09RB7XB8Q/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09RB7XB8Q/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2521,8 +2521,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/8113Zj6ES8L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Corsair-Tenkeyless-Mechanical-Gaming-Keyboard/dp/B0D83TJ5RB/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D83TJ5RB/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2547,8 +2547,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/713-gVcqMHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Womier-Keyboard-Mechanical-Hot-Swappable-Kanagawa/dp/B0DH27NBTB/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DH27NBTB/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2574,8 +2574,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71E28046OrL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/HyperX-Alloy-Core-RGB-Comfortable/dp/B07HRNKTCM/ref=sr_1_21?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07HRNKTCM/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight"
@@ -2598,8 +2598,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61UwCkZjeIL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Keyboard-Customizable-Double-Shot-Switches/dp/B0DB1YLSVR/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DB1YLSVR/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2625,8 +2625,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71gmhP5FgYL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Lenovo-Legion-Mechanical-Gaming-Keyboard/dp/B0D96H4TSK/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D96H4TSK/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2651,8 +2651,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71WNjISlrJL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Corsair-Tenkeyless-Mechanical-Gaming-Keyboard/dp/B0D7J5XVXG/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D7J5XVXG/",
         "brand": "HyperX",
         "pros": [
             "RGB Backlight",
@@ -2677,8 +2677,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/615I+-+6IVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Mechanical-Rechargeable-Professional/dp/B0F9YFY3BF/ref=sr_1_20?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F9YFY3BF/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2706,8 +2706,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71xnVFsv4NL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Bluetooth-Full-Size-Hot-Swappable/dp/B0G13JTSY9/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G13JTSY9/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2733,8 +2733,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/6197von8d0L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Bluetooth-Hot-swappable-Compatible/dp/B0D631D7N9/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D631D7N9/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2760,8 +2760,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/717voB73UzL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Bluetooth-Mechanical-Programmable-Shine-Through/dp/B0FG2MWXCJ/ref=sr_1_21?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FG2MWXCJ/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2787,8 +2787,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71Kf5h+HaQL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Wireless-Bluetooth-Connection/dp/B0FRMHFJTC/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FRMHFJTC/",
         "brand": "Keychron",
         "pros": [
             "Wireless",
@@ -2813,8 +2813,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71ayR53urCL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Double-Rail-Bluetooth-Compatible/dp/B0DCVQBMVP/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCVQBMVP/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2840,8 +2840,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61mO6oYFZnL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Mechanical-Hot-Swappable-Low-Profile/dp/B09YV3S2RT/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YV3S2RT/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2868,8 +2868,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71D-AH14cvL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-K4-HE-Wireless-Mechanical/dp/B0DZGY1R6C/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DZGY1R6C/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2895,8 +2895,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71FLyzHDCEL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-K8-HE-Swappable-Backlight/dp/B0DY1BYPHH/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DY1BYPHH/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2923,8 +2923,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71aAft9KbWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-K8-HE-Swappable-Backlight/dp/B0DY17T591/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DY17T591/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2952,8 +2952,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61ioq+AEmlL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Double-Rail-Bluetooth-Compatible/dp/B0DCVPGB9N/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCVPGB9N/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -2979,8 +2979,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71mGOrFUSeL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-K8-HE-Swappable-Backlight/dp/B0DY1DXBW4/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DY1DXBW4/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3007,8 +3007,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71sel8PrUJL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Double-Rail-Compatible-Hot-swappable/dp/B0D4YKXSPD/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D4YKXSPD/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3035,8 +3035,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71P6X0q8AcL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Programmable-Connection-Shine-Through/dp/B0DM8QFPWG/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DM8QFPWG/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3062,8 +3062,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61x3nRatR9L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-K3-Wireless-Mechanical-Keyboard/dp/B08LSBTTQX/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08LSBTTQX/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3089,8 +3089,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61OS8Ptfl2L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Keyboard-Tenkeyless-Bluetooth/dp/B08B5WHYTT/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08B5WHYTT/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3116,8 +3116,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61C-YQ5Fc6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Bluetooth-Wireless-Mechanical-Tenkeyless-Keyboard/dp/B07QBPDWLS/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07QBPDWLS/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3143,8 +3143,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61QD-5d+vPS._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Bluetooth-Mechanical-Rechargeable-Compatible/dp/B07ZT7W5FP/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07ZT7W5FP/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3169,8 +3169,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61x3nRatR9L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Profile-Wireless-Mechanical-Keyboard/dp/B08LSJ4RHH/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08LSJ4RHH/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3196,8 +3196,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61fK6WWESFS._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Bluetooth-Mechanical-Keyboard-Tenkeyless/dp/B08B5WFP9S/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08B5WFP9S/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3223,8 +3223,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61WsBGAY+xL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Hot-Swappable-Low-Profile-Gamer-Version/dp/B09GG1ZD6V/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09GG1ZD6V/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3251,8 +3251,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61AhukM78GL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Mechanical-Rechargeable-Professional/dp/B0F9Y27M6Q/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F9Y27M6Q/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3278,8 +3278,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61rgwLf3KXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Wireless-Mechanical-Bluetooth-Shine-Through/dp/B0DNYQ9GDK/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DNYQ9GDK/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3306,8 +3306,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71ILk9MqE3L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Hot-Swappable-Backlight-Bluetooth/dp/B0G4M99132/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G4M99132/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3334,8 +3334,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61y4omvSs6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Mechanical-Low-Profile-Compatible/dp/B0DCK11YRR/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCK11YRR/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3361,8 +3361,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71IkpGsEk6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Programmable-Hot-Swappable-Shine-Through/dp/B0F43V6CW1/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F43V6CW1/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3387,8 +3387,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61oai+iOFrL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Ultra-Slim-Mechanical-Hot-Swappable-Low-Profile/dp/B0FN3FZX1S/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FN3FZX1S/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3415,8 +3415,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61dBqSe5-bL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Wireless-Mechanical-Keyboard-Connectivity/dp/B0DT3F35D4/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DT3F35D4/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3442,8 +3442,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61gENtLI8GL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Mechanical-Bluetooth-Programmable-Swappable/dp/B0DYHH8ZXC/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DYHH8ZXC/",
         "brand": "Keychron",
         "pros": [
             "RGB Backlight",
@@ -3471,8 +3471,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51nrnVjKIZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keychron-Low-Profile-Keyboard-Travel-Pouch/dp/B0FRFNG9BB/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FRFNG9BB/",
         "brand": "Keychron",
         "pros": [
             "Compact Layout",
@@ -3496,8 +3496,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/41zdwGNB4YL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC660MBT-Bluetooth-Mechanical-Keyboard/dp/B0CD31TDHZ/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CD31TDHZ/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3523,8 +3523,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71GYeo0jO4L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-RK920-Mechanical/dp/B08TVN6M4K/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08TVN6M4K/",
         "brand": "Leopold",
         "pros": [
             "RGB Backlight",
@@ -3548,8 +3548,8 @@ const topProducts = [
         "connectivity": "Bluetooth / Logi Bolt",
         "hot_swap": null,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61++ok6AqtL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B09LJWWX4Y?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09LJWWX4Y/",
         "brand": "Logitech",
         "pros": [
             "Full Size",
@@ -3573,8 +3573,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/2110OTcfl9L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-Keyboard-Keycap-Compatible-FC900R/dp/B07QXVCNZZ/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07QXVCNZZ/",
         "brand": "Leopold",
         "pros": [
             "PBT Keycaps"
@@ -3597,8 +3597,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/31AnFGQNUhL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-Keyboard-Keycap-Compatible-FC900R/dp/B07R39F66J/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07R39F66J/",
         "brand": "Leopold",
         "pros": [
             "PBT Keycaps"
@@ -3621,8 +3621,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51BoHYJql3L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC730MBT-Bluetooth-Mechanical-Keyboard/dp/B0DFWSHKHY/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DFWSHKHY/",
         "brand": "Leopold",
         "pros": [
             "Wireless"
@@ -3646,8 +3646,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/41yTBx6U3DL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750RBT-Bluetooth-Mechanical-Keyboard/dp/B0F8RCNXDJ/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F8RCNXDJ/",
         "brand": "Leopold",
         "pros": [
             "Wireless"
@@ -3671,8 +3671,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51tZgSi5JAL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750RBT-Bluetooth-Mechanical-Keyboard/dp/B0BVX8YJ37/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BVX8YJ37/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3698,8 +3698,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/41vRhhx45sL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750RBT-Bluetooth-Mechanical-Keyboard/dp/B0BW4QFGYW/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BW4QFGYW/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3725,8 +3725,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51TCLFBFhsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750RBT-Bluetooth-Mechanical-Keyboard/dp/B0BW4TR6KM/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BW4TR6KM/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3752,8 +3752,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51TCLFBFhsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750RBT-Bluetooth-Mechanical-Keyboard/dp/B0BW4Q8QC1/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BW4Q8QC1/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3779,8 +3779,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71-FhVENfFL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Benemate-Keycaps-Dye-subbed-Mechanical-Keyboards/dp/B07XDXFSBP/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07XDXFSBP/",
         "brand": "Leopold",
         "pros": [
             "PBT Keycaps",
@@ -3804,8 +3804,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71kjYtuPCWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC750R-PD-Mechanical-Doubleshot/dp/B07KXS9N69/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07KXS9N69/",
         "brand": "Leopold",
         "pros": [
             "PBT Keycaps",
@@ -3829,8 +3829,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/41yTGU7y-uL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/LEOPOLD-FC750R-87Keys-Mechanical-Keyboard/dp/B07CVDLPJG/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07CVDLPJG/",
         "brand": "Leopold",
         "pros": [
             "Premium Build",
@@ -3854,8 +3854,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/613cPM6CFvL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Leopold-FC660MBT-Wireless-Bluetooth-Mechanical/dp/B0B3SDTHC8/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B3SDTHC8/",
         "brand": "Leopold",
         "pros": [
             "Wireless",
@@ -3881,8 +3881,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/610z5HRKIjL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Full-Size-Mechanical-Programmable-Anti-Ghosting/dp/B0BBFWTD7T/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BBFWTD7T/",
         "brand": "Logitech",
         "pros": [
             "Great Value",
@@ -3906,8 +3906,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61U-zlxQmWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Keyboard-Mechanical-Anti-Ghosting-Keys-White/dp/B08Z7J4KV3/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08Z7J4KV3/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -3931,8 +3931,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51K1mE5uVyL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Tenkeyless-Detachable-LIGHTSYNC/dp/B07QQB9VCV/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07QQB9VCV/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -3956,8 +3956,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71TyGobdfQL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Gaming-Keyboard-Ultra-Portable/dp/B098J8XTLG/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B098J8XTLG/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -3981,8 +3981,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61thTSgqWOL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B08Z6X4NK3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08Z6X4NK3/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4010,8 +4010,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61c2wJQNQZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Keys-Combo-Customizable-Illumination/dp/B0BKVY4WKT/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BKVY4WKT/",
         "brand": "Logitech",
         "pros": [
             "Wireless"
@@ -4035,8 +4035,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71kgPdXPx1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Laptop-Like-Programmable-Bluetooth-Rechargeable/dp/B0BXX2DHY2/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BXX2DHY2/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4061,8 +4061,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/611OJscHryL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Illuminated-Keyboard-Adjustable/dp/B086YD9Z2X/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B086YD9Z2X/",
         "brand": "Logitech",
         "pros": [
             "Full Size with Numpad"
@@ -4085,8 +4085,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71G7uXAb9BL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Programmable-Backlighting-Bluetooth-Rechargeable/dp/B0BKW3LB2B/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BKW3LB2B/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4112,8 +4112,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61+6kI9ATAL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Illuminated-Low-Profile-Performance/dp/B09LK3JCHX/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09LK3JCHX/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4139,8 +4139,8 @@ const topProducts = [
         "connectivity": "LIGHTSPEED / Bluetooth / USB",
         "hot_swap": null,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61kFc75+7OL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0D1DN9GR2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D1DN9GR2/",
         "brand": "Logitech",
         "pros": [
             "TKL",
@@ -4164,8 +4164,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/81Hxk0dV6uL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Keyboard-Mechanical-Compatible-Illuminated-Performance/dp/B0CDC1NCK7/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CDC1NCK7/",
         "brand": "Logitech",
         "pros": [
             "Wireless"
@@ -4189,8 +4189,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61ge3d+MQwL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Wireless-Illuminated-Bluetooth/dp/B09LJTPXCF/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09LJTPXCF/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4215,8 +4215,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71y+Sl+qWwL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B07QGHK6Q8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07QGHK6Q8/",
         "brand": "Logitech",
         "pros": [
             "Quality Build",
@@ -4238,8 +4238,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61++ok6AqtL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B09LK1P1RD?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09LK1P1RD/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4267,8 +4267,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61++ok6AqtL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Mechanical-Illuminated-Performance-Bluetooth/dp/B09LK2Q3HL/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09LK2Q3HL/",
         "brand": "Logitech",
         "pros": [
             "RGB Backlight",
@@ -4293,8 +4293,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71VIc-MHaNL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Portable-Mechanical-Keyboard-MageGee-Backlit/dp/B092CHWH1D/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B092CHWH1D/",
         "brand": "MageGee",
         "pros": [
             "RGB Backlight",
@@ -4318,8 +4318,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71+fs+2vzoL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0F58SM5BT?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F58SM5BT/",
         "brand": "Newmen",
         "pros": [
             "Hot-swappable",
@@ -4346,8 +4346,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Z2jgG27KL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Newmen-Mechanical-Keyboard-Swappable-Computer/dp/B0DPZL65J8/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DPZL65J8/",
         "brand": "Newmen",
         "pros": [
             "RGB Backlight",
@@ -4373,8 +4373,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61TTWsoUZiS._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/GM610-Wireless-Mechanical-Keyboard-Swappable/dp/B08QV9D8WN/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08QV9D8WN/",
         "brand": "Newmen",
         "pros": [
             "RGB Backlight",
@@ -4401,8 +4401,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61z5MXDifdL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-HE-Adjustable-Actuation/dp/B0DP42TFQL/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DP42TFQL/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4429,8 +4429,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71g7kZDtsZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Multi-Device-Wireless-Keyboard-Computer/dp/B01LZTBKBG/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B01LZTBKBG/",
         "brand": "NuPhy",
         "pros": [
             "Wireless",
@@ -4455,8 +4455,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61bQrTxtMlL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Wireless-Keyboard-Swappable-Mechanical/dp/B0DZMLL649/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DZMLL649/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4484,8 +4484,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/813pNBJmQXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/GEEKRIA-Keyboards-Carrying-Compatible-Mechanical/dp/B0G5G329G4/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G5G329G4/",
         "brand": "NuPhy",
         "pros": [
             "Wireless Premium",
@@ -4509,8 +4509,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61ZFeJiyvXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-V2-Mechanical-Grey-Gateron/dp/B0CMYYKJFN/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CMYYKJFN/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4536,8 +4536,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Ha0iYUncL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-V2-Mechanical-Systems-Gateron/dp/B0CMXC46KH/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CMXC46KH/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4564,8 +4564,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61zFTeuq7HL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-V2-Mechanical-White-Gateron/dp/B0CMYYQDST/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CMYYQDST/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4591,8 +4591,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61K+31zGyzL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Mechancial-Kyeboard-Swappable-Bluetooth/dp/B0D5PWYM8X/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D5PWYM8X/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4620,8 +4620,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61hAYID6ABL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-V3-Mechanical-White-Blush/dp/B0FFFZ7R2K/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FFFZ7R2K/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4649,8 +4649,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Xi+szqmbL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Air75-V3-Swappable-Mechanical/dp/B0FFGSRLR2/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FFGSRLR2/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4678,8 +4678,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61oKgYT4rsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Wireless-Mechanical-Bluetooth-Connection/dp/B0CRKQ1BQ9/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CRKQ1BQ9/",
         "brand": "NuPhy",
         "pros": [
             "RGB Backlight",
@@ -4704,8 +4704,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/616k-0GJE2L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/nuphy-Backlight-Mechanical-Hot-swappable-Connectivity/dp/B0DGQ4XG27/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DGQ4XG27/",
         "brand": "NuPhy",
         "pros": [
             "Hot-Swappable",
@@ -4731,8 +4731,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61jvQ-orO1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0FJRGTFF3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FJRGTFF3/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4760,8 +4760,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/714ycqhrb5L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0DBZGH5XM?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DBZGH5XM/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -4783,8 +4783,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71PB7gOSePL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Womier-Percent-Keyboard-Mechanical-Hot-Swappable/dp/B0BVVYW6L6/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BVVYW6L6/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4810,8 +4810,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61xk9OzvFXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/YOUSUOMASTER-X82-Mechanical-Translucent-Characters/dp/B0D1G3HPSH/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D1G3HPSH/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4838,8 +4838,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71duf0rTDqL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/XVX-Mechanical-Swappable-Pre-lubed-Stabilizer/dp/B0C9ZJHQHM/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C9ZJHQHM/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4866,8 +4866,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61qOs-UDWAL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0D3LPNN9N?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D3LPNN9N/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -4889,8 +4889,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71suHFSytGL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0FPWR96KY?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FPWR96KY/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -4912,8 +4912,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71sBN50YWYL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Geeky-GK61-60-Mechanical-Layout/dp/B0C77GZYP6/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C77GZYP6/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4939,8 +4939,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71RYEKbWaVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Womier-Mechanical-Topographic-Swappable-Translucent/dp/B0F598Z1QQ/ref=sr_1_21?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F598Z1QQ/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4967,8 +4967,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71k7mAByOxL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/surmen-Mechanical-Keyboard-Gamers%EF%BC%8868-Black-Ice/dp/B0D3L31BD1/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D3L31BD1/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -4992,8 +4992,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61O-ogTIHsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/iTastatur-Percent-Keyboard-Mechanical-Ultra-Compact/dp/B0CT4SP53Y/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CT4SP53Y/",
         "brand": "Other",
         "pros": [
             "PBT Keycaps",
@@ -5017,8 +5017,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71T1WQSxp9L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B09TR4Y91J?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09TR4Y91J/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5040,8 +5040,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/610yFgBrH6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0BGXZF1MD?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BGXZF1MD/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5063,8 +5063,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71lJcOHNMiL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0B87RCDLZ?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B87RCDLZ/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5086,8 +5086,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61UxZqXGOgL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0CQ2MSP2B?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CQ2MSP2B/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5109,8 +5109,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71MFO2LGM5L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B07XVCP7F5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07XVCP7F5/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5132,8 +5132,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71nuTzyKzqL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Ussixchare-Percent-Keyboard-Mechanical-Backlit/dp/B0CRTQDQ9R/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CRTQDQ9R/",
         "brand": "Other",
         "pros": [
             "RGB Backlight"
@@ -5156,8 +5156,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/51sAVGKx96L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/abucow-Wired-Mechanical-Keyboard-Anti-Ghosting/dp/B0F6N6X2MQ/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F6N6X2MQ/",
         "brand": "Other",
         "pros": [
             "Compact Layout"
@@ -5180,8 +5180,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/716YPOvc+yL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0FMK2JP7V?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FMK2JP7V/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5203,8 +5203,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/618bYwY81HL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/iLovBee-i61-Mechanical-Swappable-Grey-White/dp/B0B1TMSGQ4/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B1TMSGQ4/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5229,8 +5229,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71a9eoFJt5L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Wireless-Hot-Swappable-Mechanical-Bluetooth-Programmable/dp/B09KC63YSZ/ref=sr_1_20?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09KC63YSZ/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5257,8 +5257,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61RM1rMoceL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/GEODMAER-Keyboard-Ultra-Compact-Anti-Ghosting-No-Conflict/dp/B0D3CZYCH2/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D3CZYCH2/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5282,8 +5282,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71sk0uxL7SL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Owpkeenthy-Portable-Percent-Mechanical-Keyboard/dp/B0BZ4CZNNZ/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BZ4CZNNZ/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5307,8 +5307,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/610UxXhiWVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Owpkeenthy-Mechanical-Keyboard-Keycaps-Rollover/dp/B0BC8S7229/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BC8S7229/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5332,8 +5332,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61meQuPPc-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B098LG3N6R?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B098LG3N6R/",
         "brand": "Other",
         "pros": [
             "Quality Build",
@@ -5355,8 +5355,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71PvXeVg3LL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RisoPhy-Keyboard-Swappable-Mechanical-Supported/dp/B0CBM8R78V/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CBM8R78V/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5382,8 +5382,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71lWdIAHlwL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/HK-GAMING-GK61-60-Layout/dp/B0CHQJK59Y/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CHQJK59Y/",
         "brand": "Other",
         "pros": [
             "RGB Backlight",
@@ -5409,8 +5409,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61IlRsAYBVL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Silicone-Compatible-BlackWidow-Tenkeyless-Mechanical/dp/B0DGPJQV3Z/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DGPJQV3Z/",
         "brand": "Razer",
         "pros": [
             "Compact TKL Layout"
@@ -5433,8 +5433,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/71Vxvsda9mL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/co2CREA-Replacement-Blackwidow-Huntsman-Keyboard/dp/B09Z2SJJQ8/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09Z2SJJQ8/",
         "brand": "Razer",
         "pros": [
             "Great Value",
@@ -5458,8 +5458,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71MMyY42UHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard/dp/B08FQTGFT5/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08FQTGFT5/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5483,8 +5483,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71OAwYenQUL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Tenkeyless-Mechanical-Keyboard/dp/B09698GFZJ/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09698GFZJ/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5509,8 +5509,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71sXzUqI9XL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard/dp/B07NZX84HB/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07NZX84HB/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5534,8 +5534,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/618etkLUt9L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-Huntsman-Mini-Gaming-Keyboard/dp/B0F2GVF5HC/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F2GVF5HC/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5561,8 +5561,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61RJQnkdzeL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard/dp/B08M38ZWPS/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08M38ZWPS/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5586,8 +5586,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61PwMWg2e1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-Huntsman-Mini-Gaming-Keyboard/dp/B0FFJDH7GM/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FFJDH7GM/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5613,8 +5613,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71m+Xv1JKML._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Doubleshot-Stabilizers/dp/B0C8QYB8W6/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C8QYB8W6/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5638,8 +5638,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/51qTF0VxI6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Silicone-Keyboard-Compatible-BlackWidow-Mechanical/dp/B0CC8ZRR1L/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CC8ZRR1L/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5663,8 +5663,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/514YQ-r7HfL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-Huntsman-Analog-Gaming-Keyboard/dp/B08QTXDBJ8/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08QTXDBJ8/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5690,8 +5690,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/81EEknaRvIL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard/dp/B0C6RK64Z2/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C6RK64Z2/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5716,8 +5716,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/819MTNF5BPL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard-PC/dp/B0D4NMMFXB/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0D4NMMFXB/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5742,8 +5742,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71qoXjgRb-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Doubleshot-Stabilizers/dp/B0C8QTMK43/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C8QTMK43/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5767,8 +5767,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61BOYGtxJYL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Replacement-Huntsman-Keyboard-BlackWidow-Mechanical/dp/B09L524SVK/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09L524SVK/",
         "brand": "Razer",
         "pros": [
             "Great Value",
@@ -5792,8 +5792,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/81EEknaRvIL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Razer-BlackWidow-Mechanical-Gaming-Keyboard/dp/B0CK43NCL2/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CK43NCL2/",
         "brand": "Razer",
         "pros": [
             "RGB Backlight",
@@ -5818,8 +5818,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61CwxeydOAL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K631-Keyboard-Mechanical-Dedicated/dp/B0BX6B4K6S/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BX6B4K6S/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -5843,8 +5843,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71jPClBDPDL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B07G11G2X8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07G11G2X8/",
         "brand": "Redragon",
         "pros": [
             "Hot-swappable",
@@ -5870,8 +5870,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/710b8CHf2AL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-Mechanical-Progammable-Anti-Ghosting-K565/dp/B0C5XH23ZK/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C5XH23ZK/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight"
@@ -5894,8 +5894,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Yv5FQk-XL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K742-Mechanical-Bluetooth-Swappable/dp/B0F93FMYD5/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F93FMYD5/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -5922,8 +5922,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61uOqUtwc6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/DK75-Wireless-Keyboard-Anti-Ghosting-No-Conflict/dp/B0FFMRHG3N/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FFMRHG3N/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -5950,8 +5950,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61WzO55B9wL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K673-Mechanical-Dedicated-Absorbing/dp/B0CDX5XGLK/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CDX5XGLK/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -5978,8 +5978,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61y1Rc94rgL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K709-Wireless-Mechanical-Dampening/dp/B0DDBYZG2M/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DDBYZG2M/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6006,8 +6006,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71KBeJ1nz6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K556-Mechanical-Keyboard-Aluminum/dp/B01NAI2TXC/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B01NAI2TXC/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6032,8 +6032,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/618A+B25MKL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0CDWP1D58?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CDWP1D58/",
         "brand": "Redragon",
         "pros": [
             "Hot-swappable",
@@ -6059,8 +6059,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/617KI0P7BxL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0DJNMXZXF?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DJNMXZXF/",
         "brand": "Redragon",
         "pros": [
             "Hot-swappable",
@@ -6087,8 +6087,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61cJVGtAeIL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K689-PRO-Mechanical-Hot-swappable/dp/B0DK8WN5B7/ref=sr_1_1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DK8WN5B7/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6115,8 +6115,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Kb5bLtgmL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K668-Mechanical-Hot-swappable-Absorbing/dp/B0FKBJ5L2Y/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FKBJ5L2Y/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6142,8 +6142,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71HVNBsiyXL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-Mechanical-Pre-Lubed-MDA-Profile-Swappable/dp/B0DG2SYQKR/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DG2SYQKR/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6171,8 +6171,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61yHTAbmFIL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K580-PRO-Mechanical-Dedicated-Recording/dp/B07VPVFJDD/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07VPVFJDD/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6198,8 +6198,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71FSIp+tDNL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K552-Mechanical-Keyboard-Equivalent/dp/B016MAK38U/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B016MAK38U/",
         "brand": "Redragon",
         "pros": [
             "Great Value",
@@ -6223,8 +6223,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71Bk2A2WmOL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0CF3VGQFL?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CF3VGQFL/",
         "brand": "Redragon",
         "pros": [
             "Hot-swappable",
@@ -6252,8 +6252,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61IATVxjPyL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K580-Mechanical-Dedicated-Recording/dp/B0CS68QV83/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CS68QV83/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6280,8 +6280,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61X1TbsLQWL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Logitech-Signature-Full-Size-Deep-Cushioned-Compatible/dp/B0B4ZWZ89X/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B4ZWZ89X/",
         "brand": "Redragon",
         "pros": [
             "Wireless"
@@ -6305,8 +6305,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/6147uXUG0sL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-K631-HE-Mechanical-Hyper-Fast/dp/B0G1SJCCP9/ref=sr_1_8?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G1SJCCP9/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6330,8 +6330,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71CHhIHeqSL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-Keyboard-Anti-Ghosting-Multimedia-Programmable/dp/B0FPQN7TN9/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FPQN7TN9/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6357,8 +6357,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61QVdmMRIEL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-Mechanical-Bluetooth-Ultra-Thin-Connection/dp/B098785CL3/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B098785CL3/",
         "brand": "Redragon",
         "pros": [
             "RGB Backlight",
@@ -6385,8 +6385,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61uUrX9hc1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/Redragon-BK7114-Low-Profile-Mechanism-Connection/dp/B0DCNSNM6P/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DCNSNM6P/",
         "brand": "Redragon",
         "pros": [
             "Wireless",
@@ -6411,8 +6411,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61Ep46x7n-L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/ROYAL-KLUDGE-RK84-Wired-High-Capacity/dp/B0C3GDTYNJ/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0C3GDTYNJ/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6439,8 +6439,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61hOhuiqrTL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-R65-Mechanical/dp/B0CNP1BG1W/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CNP1BG1W/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6467,8 +6467,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61mb+wzeTuL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-M65-Hot-Swappable/dp/B0FL19HHYS/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FL19HHYS/",
         "brand": "RK Royal Kludge",
         "pros": [
             "Hot-Swappable",
@@ -6496,8 +6496,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/718cb2135RL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-R98-Pro/dp/B0DWMX5TXV/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DWMX5TXV/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6524,8 +6524,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61LwVqLEeoL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-KLUDGE-Mechanical-Keyboard-Swappable/dp/B0CQ2MBCWZ/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CQ2MBCWZ/",
         "brand": "RK Royal Kludge",
         "pros": [
             "Hot-Swappable",
@@ -6552,8 +6552,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61cPrnpP03L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/ROYAL-KLUDGE-RK84-RGB-Limited/dp/B0BGPZ66VC/ref=sr_1_20?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BGPZ66VC/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6581,8 +6581,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61vAUrxGmZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-Connectable-Hot-Swappable/dp/B08M3CRLGW/ref=sr_1_5?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08M3CRLGW/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6610,8 +6610,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61727jRrnlL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-Hot-Swappable-Mechanical/dp/B098Q6SHS8/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B098Q6SHS8/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6639,8 +6639,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61727jRrnlL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/RK-ROYAL-KLUDGE-Hot-Swappable-Mechanical/dp/B098Q6CF65/ref=sr_1_10?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B098Q6CF65/",
         "brand": "RK Royal Kludge",
         "pros": [
             "RGB Backlight",
@@ -6668,8 +6668,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/61kUZ3q2YRL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AOLIKES-Replacement-Wireless-Mechanical-Keyboard/dp/B0F8YTDHPH/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0F8YTDHPH/",
         "brand": "RK Royal Kludge",
         "pros": [
             "Wireless"
@@ -6693,8 +6693,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61as8Rtjl1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/SOLAKAKA-Wireless-Multifunction-Mechanical-Hot-Swappable/dp/B0GL1TWXTF/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0GL1TWXTF/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6721,8 +6721,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61SDaRqGh1L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/SOLAKAKA-Wireless-Multifunction-Mechanical-Hot-Swappable/dp/B0GHZ3PHXD/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0GHZ3PHXD/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6749,8 +6749,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71yUUOc++7L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AOC-GK330-Mechanical-Anti-ghosting-Five-Layer/dp/B0GJ4WYQ5B/ref=sr_1_13?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0GJ4WYQ5B/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6778,8 +6778,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71Ty7hEnJjL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/YUNZII-C75-Wireless-Mechanical-Hot-Swappable/dp/B0FLX7FFY5/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FLX7FFY5/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6806,8 +6806,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/619s3kBoxZL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/YUNZII-C68-Wireless-Mechanical-Ergonomic/dp/B0CJ8Z2FY5/ref=sr_1_14?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CJ8Z2FY5/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6835,8 +6835,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61-fIL1PfsL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B0FPQ8GRMB?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FPQ8GRMB/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6864,8 +6864,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61RUjUBqveL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/SOLAKAKA-Wireless-Mechanical-Swappable-Multifunction/dp/B0FPQ6MTV5/ref=sr_1_2?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FPQ6MTV5/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6893,8 +6893,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71ILf5pTlHL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/YUNZII-B75-PRO-Mechanical-Structure/dp/B0FF9WN7R1/ref=sr_1_7?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FF9WN7R1/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6922,8 +6922,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61N2U7DWPjL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-F75-Mechanical-Swappable-Pre-lubed/dp/B0G3PTHM36/ref=sr_1_9?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G3PTHM36/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6951,8 +6951,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61GfqiqMUeL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/DAREU-Mechanical-Keyboard-Keyboards-Black-White/dp/B0FBRV9WZX/ref=sr_1_12?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FBRV9WZX/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -6978,8 +6978,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/614Vf7Js9WL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/SOLAKAKA-A99-Pro-Gasket-Mounted-Hot-Swappable/dp/B0G1M6QL9M/ref=sr_1_16?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0G1M6QL9M/",
         "brand": "SOLAKAKA",
         "pros": [
             "RGB Backlight",
@@ -7006,8 +7006,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/81yd9W+0doL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B07ZGDD6B1?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07ZGDD6B1/",
         "brand": "SteelSeries",
         "pros": [
             "RGB Backlight",
@@ -7034,8 +7034,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71BeP1WQx2L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-T63-Mechanical-Bluetooth-Anti-Ghosting/dp/B0DP9V3VBC/ref=sr_1_18?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DP9V3VBC/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7061,8 +7061,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61sE0VH0paL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-Mechanical-Anti-Ghosting-Detachable-Double-Shot/dp/B0DSL67F2B/ref=sr_1_3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DSL67F2B/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7086,8 +7086,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61KiB92mLSL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-T68E-Mechanical-Hot-Swappable-Pre-Lubed/dp/B0FMFBZCVT/ref=sr_1_6?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FMFBZCVT/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7113,8 +7113,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": false,
-        "image": "https://m.media-amazon.com/images/I/610yFgBrH6L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/DIERYA-T68SE-Mechanical-Ultra-Compact-Stand-Alone/dp/B0BGYMYPDB/ref=sr_1_11?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BGYMYPDB/",
         "brand": "TMKB",
         "pros": [
             "Compact Layout"
@@ -7137,8 +7137,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61XogzWL2zL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-Keyboard-Ultra-Compact-Mechanical-T68SE/dp/B0BHSPL274/ref=sr_1_4?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0BHSPL274/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7162,8 +7162,8 @@ const topProducts = [
         "connectivity": "USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71cd3Qs3fEL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/AULA-Keyboard-Backlit-Computer-Windows/dp/B0B3RJML38/ref=sr_1_15?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0B3RJML38/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7187,8 +7187,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/716DtKV6d+L._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/DIERYA-T63-Mechanical-Bluetooth-Typist-Black/dp/B0CP5NTTKL/ref=sr_1_21?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0CP5NTTKL/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7214,8 +7214,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71WgukvwvML._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-T63-Mechanical-Bluetooth-Anti-Ghosting/dp/B0DP9VC6SL/ref=sr_1_19?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0DP9VC6SL/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7241,8 +7241,8 @@ const topProducts = [
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "hot_swap": false,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/61G0uqSAzbL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/TMKB-T68-Mechanical-Backlight-Anti-Ghosting/dp/B0FCMLLNPD/ref=sr_1_20?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B0FCMLLNPD/",
         "brand": "TMKB",
         "pros": [
             "RGB Backlight",
@@ -7268,8 +7268,8 @@ const topProducts = [
         "connectivity": "Wired",
         "hot_swap": "No",
         "rgb": "No",
-        "image": "https://m.media-amazon.com/images/I/71Q6xRkxJWL._AC_SL1500_.jpg",
-        "url": "https://www.amazon.com/dp/B08CGNI2K3?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B08CGNI2K3/",
         "brand": "Filco",
         "pros": [
             "Compact design",
@@ -7291,8 +7291,8 @@ const topProducts = [
         "connectivity": "Bluetooth",
         "hot_swap": "No",
         "rgb": "No",
-        "image": "https://m.media-amazon.com/images/I/71V9WXS5gSL._AC_SL1500_.jpg",
-        "url": "https://www.amazon.com/dp/B07KFHQX8L?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B07KFHQX8L/",
         "brand": "Filco",
         "pros": [
             "Wireless connectivity",
@@ -7308,14 +7308,14 @@ const topProducts = [
         "name": "ASUS ROG Strix Scope II X Wired USB Mechanical Gaming Keyboard – 100% Full-Size, Hot Swappable Pre-lubed ROG NX Snow V2 Linear Switches, PBT Keycaps, RGB, PC/Mac Support - Black",
         "price": "$129.99",
         "rating": 4.7,
-        "image": "https://m.media-amazon.com/images/I/71iyRkaBAEL._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Linear Red",
         "layout": "Full Size",
         "connectivity": "USB-C",
         "price_tier": "premium",
         "hot_swap": true,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0FGGZK4X7?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0FGGZK4X7/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7331,14 +7331,14 @@ const topProducts = [
         "name": "Keychron V5 8K 96% Compact Mechanical Keyboard, 8000 Hz Polling Rate Hot-Swappable QMK Programmable Wired Keyboard with Numpad & Knob, RGB Backlit, Ergonomic for Mac Windows Linux-Linear Red Switch",
         "price": "$84.99",
         "rating": 5,
-        "image": "https://m.media-amazon.com/images/I/71tNCDhTfHL._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Linear Red",
         "layout": "TKL (87-key)",
         "connectivity": "USB-C",
         "price_tier": "mid",
         "hot_swap": true,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0GJ66LNQQ?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0GJ66LNQQ/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7354,14 +7354,14 @@ const topProducts = [
         "name": "Logitech MX Keys S Combo for Mac, Wireless Keyboard and Mouse with Palm Rest, Backlit Keyboard, Fast Scroll Wireless Mouse, Bluetooth USB C for MacBook Pro, MacBook Air, iMac, iPad - Space Grey",
         "price": "$199.99",
         "rating": 4.6,
-        "image": "https://m.media-amazon.com/images/I/61DRuw6xDqL._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Gateron",
         "layout": "TKL (87-key)",
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "price_tier": "premium",
         "hot_swap": false,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0CVFH3VRX?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0CVFH3VRX/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7377,14 +7377,14 @@ const topProducts = [
         "name": "Keychron K10 HE Hall Effect Keyboard Wireless, Magnetic Switch Hot Swappable, Adjustable Actuation Rapid Trigger Mode with Aluminum + Wood Frame, Full-Size Custom RGB for Mac Windows Linux - Black",
         "price": "$144.99",
         "rating": 4.4,
-        "image": "https://m.media-amazon.com/images/I/61G-mjwnv3L._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Optical/Magnetic",
         "layout": "Full Size",
         "connectivity": "Bluetooth / 2.4GHz / USB-C",
         "price_tier": "premium",
         "hot_swap": true,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0DXZ97PCG?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0DXZ97PCG/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7400,14 +7400,14 @@ const topProducts = [
         "name": "Redragon K521 Upgrade Rainbow LED Gaming Keyboard, 104 Keys Wired Mechanical Feeling Keyboard with Multimedia Keys, One-Touch Backlit, Anti-Ghosting, Compatible with PC, Mac, PS4/5, Xbox",
         "price": "$16.02",
         "rating": 4.2,
-        "image": "https://m.media-amazon.com/images/I/71kp4T3JSIL._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Gateron",
         "layout": "Full Size",
         "connectivity": "USB-C",
         "price_tier": "budget",
         "hot_swap": false,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0DRFGNWV1?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0DRFGNWV1/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7423,14 +7423,14 @@ const topProducts = [
         "name": "Corsair Galleon 100 SD RGB Mechanical Wired Gaming Keyboard – QWERTY US, Stream Deck-Integrated, Pre-Lubed MLX Pulse Thocky Hotswappable PBT Double-Shot Switches, FlashTap SOCD, 8,000Hz – Black",
         "price": "$349.99",
         "rating": 3.9,
-        "image": "https://m.media-amazon.com/images/I/71+tkqze3FL._AC_UY218_.jpg",
+        "image": "",
         "switch_type": "Gateron",
         "layout": "TKL (87-key)",
         "connectivity": "USB-C",
         "price_tier": "premium",
         "hot_swap": false,
         "rgb": true,
-        "url": "https://www.amazon.com/dp/B0G3PN1VS4?tag=mechkeyshub-20",
+        "url": "https://www.amazon.com/dp/B0G3PN1VS4/",
         "pros": [
             "Great value",
             "Popular choice"
@@ -7450,8 +7450,8 @@ const topProducts = [
         "brand": "Newmen",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71yEm1QmYeL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F1ZW5BGT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F1ZW5BGT/",
         "categories": [
             "Gaming",
             "Portable"
@@ -7469,8 +7469,8 @@ const topProducts = [
         "brand": "RK Royal Kludge",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61nghmq8GPL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B089GN2KBT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B089GN2KBT/",
         "categories": [
             "Gaming",
             "Silent"
@@ -7488,8 +7488,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61iged2bMlL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DB1WY5L9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DB1WY5L9/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7507,8 +7507,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61BD671xg7L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09JG7KRC7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09JG7KRC7/",
         "categories": [
             "Gaming"
         ],
@@ -7525,8 +7525,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71VsXRc+fxL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07ZV2CKH4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07ZV2CKH4/",
         "categories": [
             "Gaming"
         ],
@@ -7543,8 +7543,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71+GqIHjlYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B079HQM71L?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B079HQM71L/",
         "categories": [
             "Gaming"
         ],
@@ -7561,8 +7561,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61FYlW5tsFL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FMD2Z3N2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FMD2Z3N2/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7580,8 +7580,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/619I8FQsDoL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BQJF5G4X?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BQJF5G4X/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7599,8 +7599,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71iz1MXIpzL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FQJ3HBBW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FQJ3HBBW/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7618,8 +7618,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61uArG8glcL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DT43NNNF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DT43NNNF/",
         "categories": [
             "Gaming"
         ],
@@ -7636,8 +7636,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71bEqlPNGVL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F3SH26P9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F3SH26P9/",
         "categories": [
             "Silent"
         ],
@@ -7654,8 +7654,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "TKL",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61ozM9WWtmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DMMMG2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DMMMG2/",
         "categories": [
             "General"
         ],
@@ -7672,8 +7672,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71xnVFsv4NL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G13KDQRW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G13KDQRW/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7691,8 +7691,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61wQjmfVjCL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07WS7KSGT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07WS7KSGT/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7710,8 +7710,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61ZGr72ba4L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D14L7VZ6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D14L7VZ6/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7729,8 +7729,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/616P6EAYVXL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08MKSNYJD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08MKSNYJD/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7748,8 +7748,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71c73D2oC-L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G13L834L?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G13L834L/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7767,8 +7767,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61BD671xg7L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09JG7KRC7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09JG7KRC7/",
         "categories": [
             "Gaming"
         ],
@@ -7785,8 +7785,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71OHKixxDAL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F43XFV36?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F43XFV36/",
         "categories": [
             "Gaming"
         ],
@@ -7803,8 +7803,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61YvDhTndEL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DXZPH1GN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DXZPH1GN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7822,8 +7822,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71SuvfNLXbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR14LGX6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR14LGX6/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7841,8 +7841,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71kSe4Ej0eL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F2FF1J8K?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F2FF1J8K/",
         "categories": [
             "Gaming"
         ],
@@ -7859,8 +7859,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61mnSsyGMzL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D62Z6BJY?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D62Z6BJY/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7878,8 +7878,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61KXWM0CJHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR165Y3J?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR165Y3J/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7897,8 +7897,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61BD0Q4JcyL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BLG3G54L?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BLG3G54L/",
         "categories": [
             "Gaming"
         ],
@@ -7915,8 +7915,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61KXWM0CJHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR165Y3J?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR165Y3J/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7934,8 +7934,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "TKL",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61ozM9WWtmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DMMMG2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DMMMG2/",
         "categories": [
             "General"
         ],
@@ -7952,8 +7952,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61tfAanZLQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FSKC87NC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FSKC87NC/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -7971,8 +7971,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51LIPNHIyqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D9XGS2CF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D9XGS2CF/",
         "categories": [
             "Silent",
             "Wireless"
@@ -7990,8 +7990,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51FCkJ-DBNL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D437TXFM?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D437TXFM/",
         "categories": [
             "Wireless"
         ],
@@ -8008,8 +8008,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/613cPM6CFvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B3SB6RSC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B3SB6RSC/",
         "categories": [
             "Wireless"
         ],
@@ -8026,8 +8026,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71-tsb8e+OL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G3FRLCXW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G3FRLCXW/",
         "categories": [
             "Gaming"
         ],
@@ -8044,8 +8044,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61lJzowYu1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B8JZCMJG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B8JZCMJG/",
         "categories": [
             "General"
         ],
@@ -8062,8 +8062,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51uuqY9ISfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B8JZ43XX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B8JZ43XX/",
         "categories": [
             "Wireless"
         ],
@@ -8080,8 +8080,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61UoJ29iVQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B3Y99WSZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B3Y99WSZ/",
         "categories": [
             "General"
         ],
@@ -8098,8 +8098,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/712c4ByjThL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GD7FLJFF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GD7FLJFF/",
         "categories": [
             "Gaming"
         ],
@@ -8116,8 +8116,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61H6kWIUL8L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F3SCQ658?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F3SCQ658/",
         "categories": [
             "Silent"
         ],
@@ -8134,8 +8134,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CXY7Q7F1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CXY7Q7F1/",
         "categories": [
             "General"
         ],
@@ -8152,8 +8152,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "TKL",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61ZWleMKetL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DMCFZD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DMCFZD/",
         "categories": [
             "General"
         ],
@@ -8170,8 +8170,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51tGTLbhF3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CYCMKGXZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CYCMKGXZ/",
         "categories": [
             "General"
         ],
@@ -8188,8 +8188,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61u-g4I3IoL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CXY7ZKSG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CXY7ZKSG/",
         "categories": [
             "General"
         ],
@@ -8206,8 +8206,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKDM7FRJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKDM7FRJ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8225,8 +8225,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61g03L1eB1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CQ2L9PCB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CQ2L9PCB/",
         "categories": [
             "Wireless"
         ],
@@ -8243,8 +8243,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CXYB18QT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CXYB18QT/",
         "categories": [
             "General"
         ],
@@ -8261,8 +8261,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71MT9pPyVaL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D47V71DS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D47V71DS/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -8280,8 +8280,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61OhuRJ8ktL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CYCPSVN2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CYCPSVN2/",
         "categories": [
             "General"
         ],
@@ -8298,8 +8298,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71c3wWkzQ3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CYCNP4GZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CYCNP4GZ/",
         "categories": [
             "Silent"
         ],
@@ -8317,8 +8317,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71Y1OxMFaZL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F1D8Y8G6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F1D8Y8G6/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -8336,8 +8336,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61aYxn9iOwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09RYS2BCB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09RYS2BCB/",
         "categories": [
             "Silent",
             "Hot-swap"
@@ -8355,8 +8355,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61R9nSrMC6L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D8R1GGFS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D8R1GGFS/",
         "categories": [
             "Gaming",
             "Portable"
@@ -8374,8 +8374,8 @@ const topProducts = [
         "brand": "Ducky",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71A8gIyqj0L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09NVKW45T?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09NVKW45T/",
         "categories": [
             "Gaming"
         ],
@@ -8392,8 +8392,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/610w6IEGpzL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DHW5D8LM?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DHW5D8LM/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -8412,8 +8412,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/716+JK4RLNL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C7C34Y6F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C7C34Y6F/",
         "categories": [
             "Gaming",
             "Portable",
@@ -8432,8 +8432,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/619XAJfvkSL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GJRT6JWR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GJRT6JWR/",
         "categories": [
             "Gaming",
             "Portable",
@@ -8452,8 +8452,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71497S60OlL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F1MWG455?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F1MWG455/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -8471,8 +8471,8 @@ const topProducts = [
         "brand": "SteelSeries",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71UnL+fUeWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09FTNMT84?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09FTNMT84/",
         "categories": [
             "Gaming",
             "Silent",
@@ -8491,8 +8491,8 @@ const topProducts = [
         "brand": "SteelSeries",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61is2ZwnHEL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07ZGDPT4M?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07ZGDPT4M/",
         "categories": [
             "Gaming",
             "Silent"
@@ -8510,8 +8510,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71ytDGRs8hL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08WQX1XS3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08WQX1XS3/",
         "categories": [
             "Gaming"
         ],
@@ -8528,8 +8528,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51J05wjSVGL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B089YFHYYS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B089YFHYYS/",
         "categories": [
             "General"
         ],
@@ -8546,8 +8546,8 @@ const topProducts = [
         "brand": "RK Royal Kludge",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61Gmcp3-ljL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CQ2MSKJM?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CQ2MSKJM/",
         "categories": [
             "Wireless"
         ],
@@ -8564,8 +8564,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71x07h8kwkL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DT6CKGT4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DT6CKGT4/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -8584,8 +8584,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61UVv+vB+1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08G4H448Q?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08G4H448Q/",
         "categories": [
             "Gaming",
             "Silent",
@@ -8604,8 +8604,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71uyGNA40uL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR14G15Q?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR14G15Q/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8623,8 +8623,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61J1eiXwYFL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DQHV7Z?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DQHV7Z/",
         "categories": [
             "Wireless"
         ],
@@ -8641,8 +8641,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71xnVFsv4NL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G13KFDFQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G13KFDFQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8660,8 +8660,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61T2GXNxlHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DCVSBSQG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DCVSBSQG/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8679,8 +8679,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/616djVYs2sL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FK55ZMXK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FK55ZMXK/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -8698,8 +8698,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/41oCevLYYYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BW25LPV6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BW25LPV6/",
         "categories": [
             "Wireless"
         ],
@@ -8716,8 +8716,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61AoY91QsoL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DYNTXNYN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DYNTXNYN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8735,8 +8735,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/613zl8HXvqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FMD1DGS8?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FMD1DGS8/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8754,8 +8754,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61668NVKHkL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B8FTS1WW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B8FTS1WW/",
         "categories": [
             "General"
         ],
@@ -8772,8 +8772,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71SIt4ncDfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G492WCX4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G492WCX4/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8791,8 +8791,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/7179aQCCVuL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F7RTZ5SS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F7RTZ5SS/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8810,8 +8810,8 @@ const topProducts = [
         "brand": "Ducky",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71A8gIyqj0L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09NVG5JPR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09NVG5JPR/",
         "categories": [
             "Gaming"
         ],
@@ -8828,8 +8828,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71AdmUThaTL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DZ23N8C2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DZ23N8C2/",
         "categories": [
             "Gaming"
         ],
@@ -8846,8 +8846,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61VTLAPqC7L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BWJPHNMF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BWJPHNMF/",
         "categories": [
             "Gaming",
             "Portable"
@@ -8865,8 +8865,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61mOQ9EJhsL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GGGD5KJR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GGGD5KJR/",
         "categories": [
             "Gaming",
             "Silent",
@@ -8885,8 +8885,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/618ZZNVX6BL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DS7SF7BJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DS7SF7BJ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8904,8 +8904,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61Wt6jMyxGL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CJ2Q799Z?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CJ2Q799Z/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8923,8 +8923,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71xE2G8q7lL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FMHWV6Y8?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FMHWV6Y8/",
         "categories": [
             "Wireless"
         ],
@@ -8941,8 +8941,8 @@ const topProducts = [
         "brand": "HyperX",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/612KPOukkQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07W86N3JV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07W86N3JV/",
         "categories": [
             "Gaming",
             "Portable"
@@ -8960,8 +8960,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61T79euEq2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CQ53BKWT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CQ53BKWT/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -8979,8 +8979,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/7122HAI+2sL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FDKPF9QJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FDKPF9QJ/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -8999,8 +8999,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61qTiGEQFtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08CNBBHQ1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08CNBBHQ1/",
         "categories": [
             "Gaming"
         ],
@@ -9017,8 +9017,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61+E4eLlSWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DP88SD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DP88SD/",
         "categories": [
             "Wireless"
         ],
@@ -9035,8 +9035,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61ukjOVJ9qL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DMKFM5?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DMKFM5/",
         "categories": [
             "General"
         ],
@@ -9053,8 +9053,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71y5g+UCiyL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F47NZ6DM?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F47NZ6DM/",
         "categories": [
             "Gaming"
         ],
@@ -9071,8 +9071,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61jAoFG1+8L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DT3LPDGP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DT3LPDGP/",
         "categories": [
             "Gaming",
             "Silent",
@@ -9091,8 +9091,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/41vsrRtXAVL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09Y36RQF1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09Y36RQF1/",
         "categories": [
             "Gaming",
             "Silent"
@@ -9110,8 +9110,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/616jd9XhqwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F1XS3JCQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F1XS3JCQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9129,8 +9129,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71KEm0goWWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CDJFK7WG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CDJFK7WG/",
         "categories": [
             "General"
         ],
@@ -9147,8 +9147,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/610B8pZQH-L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G4TFGJC3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G4TFGJC3/",
         "categories": [
             "Gaming"
         ],
@@ -9165,8 +9165,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61uV0-FAP8L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FZSYY892?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FZSYY892/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9184,8 +9184,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/610S5xYnGmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FR54RGQN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FR54RGQN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9203,8 +9203,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/619FrkkxZ-L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C49N4MKS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C49N4MKS/",
         "categories": [
             "Wireless"
         ],
@@ -9221,8 +9221,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61TDsmzKbOL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C49KC6P2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C49KC6P2/",
         "categories": [
             "Wireless"
         ],
@@ -9239,8 +9239,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/618KOG0KvmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09JG8H5R8?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09JG8H5R8/",
         "categories": [
             "Gaming"
         ],
@@ -9257,8 +9257,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61hgN6fga+L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G3FWCFPP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G3FWCFPP/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9276,8 +9276,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61ltb+7OqQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CMTR3VJC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CMTR3VJC/",
         "categories": [
             "Wireless"
         ],
@@ -9294,8 +9294,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/610S5xYnGmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FR54RGQN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FR54RGQN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9313,8 +9313,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/6175ExyI-KL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07QBPCGY2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07QBPCGY2/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9332,8 +9332,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61bBov3WvhL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F2MNWCB6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F2MNWCB6/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9351,8 +9351,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61IzLq9gWuL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DHV3MG2N?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DHV3MG2N/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -9370,8 +9370,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61nbyP2eX7L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08Y8RSC1Q?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08Y8RSC1Q/",
         "categories": [
             "Gaming",
             "Portable"
@@ -9389,8 +9389,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61TWnN7BSML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08Y8NKX6Z?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08Y8NKX6Z/",
         "categories": [
             "Gaming",
             "Portable"
@@ -9408,8 +9408,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61wL98xwZBL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G4TZN7NJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G4TZN7NJ/",
         "categories": [
             "Gaming"
         ],
@@ -9426,8 +9426,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71xZkjcT61L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKCS2WFP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKCS2WFP/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9445,8 +9445,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61u-g4I3IoL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CXYBHG24?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CXYBHG24/",
         "categories": [
             "Silent"
         ],
@@ -9463,8 +9463,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51kFf2gu75L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CXY9B7Y5?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CXY9B7Y5/",
         "categories": [
             "General"
         ],
@@ -9481,8 +9481,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61bBov3WvhL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F2MNWCB6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F2MNWCB6/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9500,8 +9500,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BSP35VRY?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BSP35VRY/",
         "categories": [
             "Gaming",
             "Portable"
@@ -9519,8 +9519,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61puyBIy3DL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DKNFPVT9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DKNFPVT9/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9538,8 +9538,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/610S5xYnGmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FR54RGQN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FR54RGQN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9557,8 +9557,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/618ngUqq5xL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGJ6MHCT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGJ6MHCT/",
         "categories": [
             "Gaming"
         ],
@@ -9575,8 +9575,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61AFbJi-e9L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BXW81W3W?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BXW81W3W/",
         "categories": [
             "Gaming",
             "Silent",
@@ -9595,8 +9595,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51J05wjSVGL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B088KRJ28T?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B088KRJ28T/",
         "categories": [
             "General"
         ],
@@ -9613,8 +9613,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71xkXiDkjsL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FDW8TNWL?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FDW8TNWL/",
         "categories": [
             "Gaming"
         ],
@@ -9631,8 +9631,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/61cxA0Ly0kL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGYBW71Y?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGYBW71Y/",
         "categories": [
             "Gaming"
         ],
@@ -9649,8 +9649,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71-UmOra9JL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FLVJQ66S?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FLVJQ66S/",
         "categories": [
             "Gaming"
         ],
@@ -9667,8 +9667,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71RfgLl3cgL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGXKKG32?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGXKKG32/",
         "categories": [
             "Gaming"
         ],
@@ -9685,8 +9685,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/719jCF8aRLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CLP634KF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CLP634KF/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9704,8 +9704,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/718Hgwrz7RL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR16KS3F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR16KS3F/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9723,8 +9723,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/7159bq7tqqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F2FC8HSZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F2FC8HSZ/",
         "categories": [
             "Gaming",
             "Silent"
@@ -9742,8 +9742,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71B8TUYYSyL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DF2KPGJ3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DF2KPGJ3/",
         "categories": [
             "Gaming"
         ],
@@ -9760,8 +9760,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61NN8IbwoPL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B096SW9S7P?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B096SW9S7P/",
         "categories": [
             "General"
         ],
@@ -9778,8 +9778,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61FO2QWeK3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D1G3NYJJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D1G3NYJJ/",
         "categories": [
             "Gaming"
         ],
@@ -9796,8 +9796,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71rxatUJCqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DQXVG7B2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DQXVG7B2/",
         "categories": [
             "Gaming"
         ],
@@ -9814,8 +9814,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/610CVNZlwtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CZPRDYV2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CZPRDYV2/",
         "categories": [
             "General"
         ],
@@ -9832,8 +9832,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51JGOfxtSYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09Y2GGNFN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09Y2GGNFN/",
         "categories": [
             "Gaming",
             "Hot-swap"
@@ -9851,8 +9851,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61WcUsgIRGL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CX4SCGT3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CX4SCGT3/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9870,8 +9870,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61Ntx2wRRZL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D9M75HS5?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D9M75HS5/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9889,8 +9889,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71+WPdLb6tL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DKNLMD9D?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DKNLMD9D/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9908,8 +9908,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71wmjN8M-BL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FBR4Y11Y?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FBR4Y11Y/",
         "categories": [
             "Silent",
             "Wireless"
@@ -9927,8 +9927,8 @@ const topProducts = [
         "brand": "RK Royal Kludge",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/713MMRAIaUL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08JCVPZPQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08JCVPZPQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -9946,8 +9946,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71UdxZDWEvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGXHQR8S?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGXHQR8S/",
         "categories": [
             "Gaming"
         ],
@@ -9964,8 +9964,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61z5Q8bkrkL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DP2W7BRF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DP2W7BRF/",
         "categories": [
             "Wireless"
         ],
@@ -9982,8 +9982,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71JUxUfS3QL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BSP1Y7L4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BSP1Y7L4/",
         "categories": [
             "Gaming",
             "Portable"
@@ -10001,8 +10001,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61akip8ZtZL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DXZF4D4S?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DXZF4D4S/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10020,8 +10020,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/61Q777NGQhL._AC_UL320_.jpg",
-        "link": "https://www.amazon.com/dp/B08PB61J5F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08PB61J5F/",
         "categories": [
             "General"
         ],
@@ -10038,8 +10038,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71jZDOe+5UL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BSP3HV18?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BSP3HV18/",
         "categories": [
             "Gaming",
             "Portable"
@@ -10057,8 +10057,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71RyPHQp6ML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09N9FR2FH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09N9FR2FH/",
         "categories": [
             "Gaming"
         ],
@@ -10075,8 +10075,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61uofDvRldS._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07KCRTN9Q?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07KCRTN9Q/",
         "categories": [
             "Gaming"
         ],
@@ -10093,8 +10093,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71I-G4mW7iL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FH6MV5VY?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FH6MV5VY/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10112,8 +10112,8 @@ const topProducts = [
         "brand": "SOLAKAKA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61K6Zi3SR2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F6376QK8?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F6376QK8/",
         "categories": [
             "Gaming",
             "Silent",
@@ -10132,8 +10132,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61xgXGaP2-L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08LYMDYV9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08LYMDYV9/",
         "categories": [
             "Gaming",
             "Portable",
@@ -10152,8 +10152,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/610P9MPegbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09BVCVTBC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09BVCVTBC/",
         "categories": [
             "Gaming",
             "Portable",
@@ -10172,8 +10172,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/8196nDEwHnL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09DK9CSTQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09DK9CSTQ/",
         "categories": [
             "Gaming"
         ],
@@ -10190,8 +10190,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71fH1AScO6L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FVDVR1PC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FVDVR1PC/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10209,8 +10209,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81OG51gWHVL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B00NLZUM36?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B00NLZUM36/",
         "categories": [
             "Gaming"
         ],
@@ -10227,8 +10227,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71zS0BekOfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07NBJVH4G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07NBJVH4G/",
         "categories": [
             "Gaming"
         ],
@@ -10245,8 +10245,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/714FSz9zYRL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GMLLY8FK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GMLLY8FK/",
         "categories": [
             "Gaming"
         ],
@@ -10264,8 +10264,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71+GqIHjlYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B079HTZQYV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B079HTZQYV/",
         "categories": [
             "Gaming"
         ],
@@ -10282,8 +10282,8 @@ const topProducts = [
         "brand": "Corsair",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71QCqjg5j8L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08HR74WV4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08HR74WV4/",
         "categories": [
             "Gaming"
         ],
@@ -10300,8 +10300,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/615LGFVKipL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GLGF9MGK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GLGF9MGK/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10319,8 +10319,8 @@ const topProducts = [
         "brand": "Magegee",
         "layout": "75%",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71w8BcErW2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B097BGS36R?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B097BGS36R/",
         "categories": [
             "Gaming",
             "Portable"
@@ -10338,8 +10338,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/613jmltWw9L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09JG81YRT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09JG81YRT/",
         "categories": [
             "Gaming"
         ],
@@ -10356,8 +10356,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61JeS0Po9vL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C49H3BN1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C49H3BN1/",
         "categories": [
             "Wireless"
         ],
@@ -10374,8 +10374,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "65%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKCCP1MD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKCCP1MD/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10393,8 +10393,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71vhDT9fvVL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DCZYQ5XL?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DCZYQ5XL/",
         "categories": [
             "Gaming"
         ],
@@ -10411,8 +10411,8 @@ const topProducts = [
         "brand": "SOLAKAKA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61tA+J22rYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FWCG4NDG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FWCG4NDG/",
         "categories": [
             "Gaming",
             "Silent",
@@ -10431,8 +10431,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61FO2QWeK3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D1G53TZ2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D1G53TZ2/",
         "categories": [
             "Gaming"
         ],
@@ -10449,8 +10449,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71bNfyfHrSL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DT72GPXF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DT72GPXF/",
         "categories": [
             "Wireless"
         ],
@@ -10467,8 +10467,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61gJg0pc-4L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DKHHWJT3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DKHHWJT3/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10486,8 +10486,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/619NUBdzR0L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DT3HZYVZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DT3HZYVZ/",
         "categories": [
             "Gaming",
             "Silent",
@@ -10506,8 +10506,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71suAuJMR-L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DMCXJ9VB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DMCXJ9VB/",
         "categories": [
             "Gaming",
             "Silent",
@@ -10526,8 +10526,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71Aet1y4wSL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FYDG91JK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FYDG91JK/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10545,8 +10545,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61RsUqT08JL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08MLJMDNN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08MLJMDNN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10564,8 +10564,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61YhxEVvSvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CSYD3W8W?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CSYD3W8W/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10583,8 +10583,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61Xi+szqmbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FFG49DGP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FFG49DGP/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10602,8 +10602,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61ZZucDBrtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKB2HVGC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKB2HVGC/",
         "categories": [
             "Gaming"
         ],
@@ -10620,8 +10620,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71SkC-X+NeL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BSNYZ9CH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BSNYZ9CH/",
         "categories": [
             "Gaming"
         ],
@@ -10638,8 +10638,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61tyh80UHxL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FP55LLSJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FP55LLSJ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10657,8 +10657,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61hMhhUNUdL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09RYYLRDQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09RYYLRDQ/",
         "categories": [
             "Silent"
         ],
@@ -10675,8 +10675,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61PuaUcHeKL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FNWWKG4N?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FNWWKG4N/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10694,8 +10694,8 @@ const topProducts = [
         "brand": "ASUS",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61UvNbsmDrL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CP6J59XB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CP6J59XB/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10713,8 +10713,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51432HfDYPL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CSYGRQ5Q?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CSYGRQ5Q/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10732,8 +10732,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71+Su4oJ+xL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G5F43GXK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G5F43GXK/",
         "categories": [
             "Gaming"
         ],
@@ -10750,8 +10750,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71mO9-SdoEL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FYDFJGHK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FYDFJGHK/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10769,8 +10769,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/612+emUXPDL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR17L7C4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR17L7C4/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10788,8 +10788,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61hiKhBUZuL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CSXXJLVC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CSXXJLVC/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10807,8 +10807,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61YNZRCJnuL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKLTZL13?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKLTZL13/",
         "categories": [
             "Wireless"
         ],
@@ -10825,8 +10825,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71AwtccUQ2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DHW4GW5V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DHW4GW5V/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -10845,8 +10845,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61jhVTLFAEL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CCZWCPRQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CCZWCPRQ/",
         "categories": [
             "Gaming"
         ],
@@ -10863,8 +10863,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61wCpogFktL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08CNDQJDN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08CNDQJDN/",
         "categories": [
             "Gaming"
         ],
@@ -10881,8 +10881,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71xoVChNoTL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKCP6CG1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKCP6CG1/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10900,8 +10900,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61HW0i4cCDL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DJQZ9S92?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DJQZ9S92/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10919,8 +10919,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71V+PkT4Y2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F191HYH2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F191HYH2/",
         "categories": [
             "Gaming"
         ],
@@ -10937,8 +10937,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/613BZu3TwUL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F62XJWMF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F62XJWMF/",
         "categories": [
             "Gaming",
             "Portable"
@@ -10956,8 +10956,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71DMKGhYLWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F8H61968?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F8H61968/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -10975,8 +10975,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/61-Bk2wOFUL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D99P16XP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D99P16XP/",
         "categories": [
             "Gaming"
         ],
@@ -10993,8 +10993,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/717ngcg0kfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GK8ZFLVJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GK8ZFLVJ/",
         "categories": [
             "Wireless"
         ],
@@ -11011,8 +11011,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71aJ5tMJV4L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G62P1X7X?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G62P1X7X/",
         "categories": [
             "Silent",
             "Wireless"
@@ -11030,8 +11030,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71xeuxAFmhL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BSNZPB6V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BSNZPB6V/",
         "categories": [
             "Gaming"
         ],
@@ -11048,8 +11048,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71ctwpZTMkL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FLX6H62D?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FLX6H62D/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11067,8 +11067,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61D7S5+03bL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL6Y4MVQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL6Y4MVQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11086,8 +11086,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61ep2nnUI1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BBV2HY6F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BBV2HY6F/",
         "categories": [
             "General"
         ],
@@ -11104,8 +11104,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61VCA8r1olL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BBV4625G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BBV4625G/",
         "categories": [
             "General"
         ],
@@ -11122,8 +11122,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61iUE9S8ZpL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08QRG6X3V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08QRG6X3V/",
         "categories": [
             "General"
         ],
@@ -11140,8 +11140,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/514D6hi0XvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BGKS273R?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BGKS273R/",
         "categories": [
             "General"
         ],
@@ -11158,8 +11158,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61ep2nnUI1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BBV1SSW8?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BBV1SSW8/",
         "categories": [
             "General"
         ],
@@ -11176,8 +11176,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61NL-5yKxiL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FDW2GSDD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FDW2GSDD/",
         "categories": [
             "General"
         ],
@@ -11194,8 +11194,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61cMtBC9a1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BGKR52NX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BGKR52NX/",
         "categories": [
             "General"
         ],
@@ -11212,8 +11212,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61N5rLdyTtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B004VKUSG6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B004VKUSG6/",
         "categories": [
             "General"
         ],
@@ -11230,8 +11230,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71SWZRHEBsL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D9Y4NY7F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D9Y4NY7F/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11249,8 +11249,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61d-XVG0bXL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07MNNC2VJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07MNNC2VJ/",
         "categories": [
             "General"
         ],
@@ -11267,8 +11267,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/51SaAGOz-OL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FZMMNZ95?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FZMMNZ95/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11287,8 +11287,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/81yOuAUQAiL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07SWNSXQN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07SWNSXQN/",
         "categories": [
             "Gaming",
             "Silent"
@@ -11306,8 +11306,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71tbHaSmb+L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D4RKYZJ5?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D4RKYZJ5/",
         "categories": [
             "Gaming"
         ],
@@ -11324,8 +11324,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DGZLHN8G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DGZLHN8G/",
         "categories": [
             "Gaming"
         ],
@@ -11342,8 +11342,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71HmUNj01VL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07SVJJCP3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07SVJJCP3/",
         "categories": [
             "Gaming"
         ],
@@ -11361,8 +11361,8 @@ const topProducts = [
         "brand": "SteelSeries",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81L8fk7SGQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0898R8DTH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0898R8DTH/",
         "categories": [
             "Gaming",
             "Silent"
@@ -11380,8 +11380,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71Mi6qhb2aL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B169JSRT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B169JSRT/",
         "categories": [
             "Gaming",
             "Portable",
@@ -11400,8 +11400,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/81yOuAUQAiL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07SRCSML4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07SRCSML4/",
         "categories": [
             "Gaming"
         ],
@@ -11418,8 +11418,8 @@ const topProducts = [
         "brand": "SteelSeries",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/615Ib-WCIoS._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07RWDX9TW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07RWDX9TW/",
         "categories": [
             "Gaming"
         ],
@@ -11436,8 +11436,8 @@ const topProducts = [
         "brand": "SteelSeries",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61yxZosfL9L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07VFK33Q6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07VFK33Q6/",
         "categories": [
             "Gaming"
         ],
@@ -11454,8 +11454,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/811-0kItnvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07TGQ7CNF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07TGQ7CNF/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11474,8 +11474,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71NFUiC1XaL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B16JFF54?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B16JFF54/",
         "categories": [
             "Portable",
             "Wireless"
@@ -11493,8 +11493,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61VrrJ8rDZL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BDMLY69R?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BDMLY69R/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11512,8 +11512,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71fjsPsNCdL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKHNFR8G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKHNFR8G/",
         "categories": [
             "Gaming"
         ],
@@ -11530,8 +11530,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51N8qQpcBtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09GTRMJXY?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09GTRMJXY/",
         "categories": [
             "Gaming",
             "Portable"
@@ -11549,8 +11549,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/81xeTeYNFJL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D9W9KBT3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D9W9KBT3/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11568,8 +11568,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61f+pqReaHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BBWL8WX7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BBWL8WX7/",
         "categories": [
             "Gaming"
         ],
@@ -11586,8 +11586,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71OlC89bOWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKHPRZ45?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKHPRZ45/",
         "categories": [
             "Gaming"
         ],
@@ -11604,8 +11604,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/81dfrNLyvnL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D7J3T8LH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D7J3T8LH/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11623,8 +11623,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71v1i2Yd-oL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GNSBL1H3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GNSBL1H3/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11642,8 +11642,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71fjsPsNCdL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKJBZHTW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKJBZHTW/",
         "categories": [
             "Gaming"
         ],
@@ -11660,8 +11660,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71YW8+KhOwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09X6FKCBD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09X6FKCBD/",
         "categories": [
             "Gaming"
         ],
@@ -11678,8 +11678,8 @@ const topProducts = [
         "brand": "Razer",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81y14ID9oHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CG7BWG7J?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CG7BWG7J/",
         "categories": [
             "Gaming"
         ],
@@ -11696,8 +11696,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81zUBZKswJL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FRPGVP9G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FRPGVP9G/",
         "categories": [
             "Gaming"
         ],
@@ -11714,8 +11714,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71r3ktfakgL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07754PYFK?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07754PYFK/",
         "categories": [
             "Gaming"
         ],
@@ -11732,8 +11732,8 @@ const topProducts = [
         "brand": "Razer",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81XP54BIpQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CG7FQML2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CG7FQML2/",
         "categories": [
             "Gaming"
         ],
@@ -11750,8 +11750,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/815cLDf95YL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FCVB8QNR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FCVB8QNR/",
         "categories": [
             "Gaming"
         ],
@@ -11768,8 +11768,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81oTs5rmvVL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FH7QJ6QQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FH7QJ6QQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11787,8 +11787,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FhaN2nK3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FH7V1TRN?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FH7V1TRN/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -11806,8 +11806,8 @@ const topProducts = [
         "brand": "Razer",
         "layout": "65%",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/7183Vusae5L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DQRCRS1G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DQRCRS1G/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11827,8 +11827,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/51SaAGOz-OL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FZMMNZ95?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FZMMNZ95/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11847,8 +11847,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61t9weP8ReL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09LK63PKB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09LK63PKB/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11868,8 +11868,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71lsfH+ww3L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B098JPSVKY?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B098JPSVKY/",
         "categories": [
             "Gaming",
             "Portable",
@@ -11888,8 +11888,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61t5SFFELwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09W4X9BMV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09W4X9BMV/",
         "categories": [
             "Silent",
             "Wireless"
@@ -11907,8 +11907,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61cisC35TCL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F36RKWDH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F36RKWDH/",
         "categories": [
             "Portable",
             "Wireless"
@@ -11926,8 +11926,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71ONC-gQH5L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BTNXW6W2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BTNXW6W2/",
         "categories": [
             "Wireless"
         ],
@@ -11944,8 +11944,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61+6kI9ATAL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CN1MS518?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CN1MS518/",
         "categories": [
             "Gaming",
             "Silent",
@@ -11965,8 +11965,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61LKUhIvToL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKVBZ2PD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKVBZ2PD/",
         "categories": [
             "Gaming",
             "Silent"
@@ -11984,8 +11984,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61FI+jO0O9L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DCH5GHVR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DCH5GHVR/",
         "categories": [
             "Gaming"
         ],
@@ -12004,8 +12004,8 @@ const topProducts = [
         "connectivity": "Wired USB-C",
         "hot_swap": true,
         "rgb": true,
-        "image": "https://m.media-amazon.com/images/I/71tjIdtQjaL._AC_UY218_.jpg",
-        "url": "https://www.amazon.com/dp/B09YZ4L8SJ?tag=mechkeyshub-20",
+        "image": "",
+        "url": "https://www.amazon.com/dp/B09YZ4L8SJ/",
         "brand": "Glorious",
         "pros": [
             "65%",
@@ -12027,8 +12027,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FfCmxEitL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07R4W1QY7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07R4W1QY7/",
         "categories": [
             "Gaming"
         ],
@@ -12045,8 +12045,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Clicky",
-        "image": "https://m.media-amazon.com/images/I/71+GqIHjlYL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B079HQBYDD?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B079HQBYDD/",
         "categories": [
             "Gaming"
         ],
@@ -12063,8 +12063,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/817a8MnWsrL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G3TGDDNW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G3TGDDNW/",
         "categories": [
             "Gaming",
             "Silent",
@@ -12083,8 +12083,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71lQzkh8aRL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G7S13S88?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G7S13S88/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12102,8 +12102,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71h6MbVjykL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G3FRBM2Y?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G3FRBM2Y/",
         "categories": [
             "Gaming"
         ],
@@ -12120,8 +12120,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71h6MbVjykL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G3FRBM2Y?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G3FRBM2Y/",
         "categories": [
             "Gaming"
         ],
@@ -12138,8 +12138,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/710EJ8QHoWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GK8M7K7K?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GK8M7K7K/",
         "categories": [
             "Wireless"
         ],
@@ -12156,8 +12156,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71lQzkh8aRL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G7S13S88?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G7S13S88/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12175,8 +12175,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61DZLGNjDML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DPYVNT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DPYVNT/",
         "categories": [
             "General"
         ],
@@ -12193,8 +12193,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61aEXDOdXBL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GWD99QFH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GWD99QFH/",
         "categories": [
             "Gaming",
             "Silent"
@@ -12212,8 +12212,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/717TQhViatL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GKCK3HC6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GKCK3HC6/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12231,8 +12231,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61l4hVU3ZuL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FB34JTXJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FB34JTXJ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12250,8 +12250,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FfCmxEitL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07R4W1QY7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07R4W1QY7/",
         "categories": [
             "Gaming"
         ],
@@ -12268,8 +12268,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61DZLGNjDML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B2DPYVNT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B2DPYVNT/",
         "categories": [
             "General"
         ],
@@ -12286,8 +12286,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61Sl8euzzeL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DP63G4Y3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DP63G4Y3/",
         "categories": [
             "Gaming"
         ],
@@ -12304,8 +12304,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FfCmxEitL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07R4W1QY7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07R4W1QY7/",
         "categories": [
             "Gaming"
         ],
@@ -12322,8 +12322,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51rUZO+YDWL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09FQCL9PT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09FQCL9PT/",
         "categories": [
             "Gaming",
             "Silent"
@@ -12341,8 +12341,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FQQjIHBwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CBHP4SWC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CBHP4SWC/",
         "categories": [
             "Gaming"
         ],
@@ -12359,8 +12359,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/81o8Tzb64SL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CQ31VFT4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CQ31VFT4/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12378,8 +12378,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71nenZCdcdL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F93XTPJF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F93XTPJF/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12397,8 +12397,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81XDJ20fJ+L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FWRWFNVR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FWRWFNVR/",
         "categories": [
             "Gaming"
         ],
@@ -12415,8 +12415,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/711wtgbozIL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C5MCP7BF?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C5MCP7BF/",
         "categories": [
             "Gaming",
             "Portable"
@@ -12434,8 +12434,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/81Wsrt05uLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BT3VC25K?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BT3VC25K/",
         "categories": [
             "Gaming"
         ],
@@ -12452,8 +12452,8 @@ const topProducts = [
         "brand": "Razer",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71ncSOmlNBL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F5FPG64M?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F5FPG64M/",
         "categories": [
             "Gaming",
             "Portable",
@@ -12472,8 +12472,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/91EQ97MLUML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FRVVTXRC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FRVVTXRC/",
         "categories": [
             "Gaming"
         ],
@@ -12490,8 +12490,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71rxLrFRRwL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BVGM8GZZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BVGM8GZZ/",
         "categories": [
             "Gaming"
         ],
@@ -12508,8 +12508,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/81VbPK0fFqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09C13WYDX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09C13WYDX/",
         "categories": [
             "Gaming"
         ],
@@ -12526,8 +12526,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61eMDp10eKL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CR16D8R2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CR16D8R2/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12545,8 +12545,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61OS8Ptfl2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08B5WBS2T?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08B5WBS2T/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12564,8 +12564,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/717fb4GN8CL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0C75QFJMP?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0C75QFJMP/",
         "categories": [
             "Silent",
             "Wireless"
@@ -12583,8 +12583,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61whrA5i6YL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BT4DP7SC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BT4DP7SC/",
         "categories": [
             "Portable",
             "Wireless"
@@ -12602,8 +12602,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71UFgCOP5wL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F9P27YWQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F9P27YWQ/",
         "categories": [
             "General"
         ],
@@ -12620,8 +12620,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71ZlOYIhqfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D2575G8M?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D2575G8M/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12639,8 +12639,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61woN7fK8eL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DCH2FK58?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DCH2FK58/",
         "categories": [
             "Gaming"
         ],
@@ -12657,8 +12657,8 @@ const topProducts = [
         "brand": "Glorious",
         "layout": "65%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71JevdVgg6L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B29DSYD4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B29DSYD4/",
         "categories": [
             "Gaming",
             "Portable"
@@ -12676,8 +12676,8 @@ const topProducts = [
         "brand": "Glorious",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81X9eAanCsL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B071KGHZY4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B071KGHZY4/",
         "categories": [
             "Gaming"
         ],
@@ -12694,8 +12694,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61cPOPqpNTL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D7QW8SQ9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D7QW8SQ9/",
         "categories": [
             "Gaming"
         ],
@@ -12712,8 +12712,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FfCmxEitL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07R4W1QY7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07R4W1QY7/",
         "categories": [
             "Gaming"
         ],
@@ -12730,8 +12730,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51eMxYDSoHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DJ77MY6V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DJ77MY6V/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12749,8 +12749,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61jHyhQuDqL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G63LWGP6?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G63LWGP6/",
         "categories": [
             "Gaming"
         ],
@@ -12767,8 +12767,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/51a2drhTXLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CF1Q51YH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CF1Q51YH/",
         "categories": [
             "Gaming"
         ],
@@ -12785,8 +12785,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61YRqiiOVDL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DVC6T2B9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DVC6T2B9/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12804,8 +12804,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/51LfryMhL1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CJY6RV2V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CJY6RV2V/",
         "categories": [
             "Gaming",
             "Silent"
@@ -12823,8 +12823,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61gxmsn9p6L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FDQDT45R?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FDQDT45R/",
         "categories": [
             "Gaming"
         ],
@@ -12841,8 +12841,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/51EAyw57brL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CBK74L29?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CBK74L29/",
         "categories": [
             "Gaming"
         ],
@@ -12859,8 +12859,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61P5DdrNiBL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FM3S872D?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FM3S872D/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12878,8 +12878,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/51ghLnxpdDL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FCS4J3JH?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FCS4J3JH/",
         "categories": [
             "Gaming"
         ],
@@ -12896,8 +12896,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61r4lrp65bL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CZ6VB7QT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CZ6VB7QT/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -12915,8 +12915,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/619EG6vA2FL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F8PZCDM2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F8PZCDM2/",
         "categories": [
             "Gaming",
             "Silent",
@@ -12935,8 +12935,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71Auzz--zCL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FQCB2QDX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FQCB2QDX/",
         "categories": [
             "Gaming",
             "Portable"
@@ -12954,8 +12954,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FZG5f1kbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DZGTGYX7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DZGTGYX7/",
         "categories": [
             "Wireless"
         ],
@@ -12972,8 +12972,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71WvCy7jhLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL5HC7VV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL5HC7VV/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -12992,8 +12992,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61PNrWCY-fL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G62RXPWG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G62RXPWG/",
         "categories": [
             "Wireless"
         ],
@@ -13010,8 +13010,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71WvCy7jhLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL5Q7F27?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL5Q7F27/",
         "categories": [
             "Gaming",
             "Hot-swap",
@@ -13030,8 +13030,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71fnHoL22LL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G1MPTSJ3?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G1MPTSJ3/",
         "categories": [
             "Gaming"
         ],
@@ -13048,8 +13048,8 @@ const topProducts = [
         "brand": "Keychron",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FZG5f1kbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DZGTGYX7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DZGTGYX7/",
         "categories": [
             "Wireless"
         ],
@@ -13066,8 +13066,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61PNrWCY-fL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0G62RXPWG?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0G62RXPWG/",
         "categories": [
             "Wireless"
         ],
@@ -13084,8 +13084,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71KyuFRH1lL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F9SP9HDV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F9SP9HDV/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13103,8 +13103,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61-fNNSiZmL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DCYRCY5Y?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DCYRCY5Y/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13122,8 +13122,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61GrZl844UL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BX69RF7C?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BX69RF7C/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13143,8 +13143,8 @@ const topProducts = [
         "brand": "SOLAKAKA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61bj5kElrvL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FWCDFJXR?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FWCDFJXR/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13163,8 +13163,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61Rz3ofKETL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GMH2F5JQ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GMH2F5JQ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13182,8 +13182,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/71KyuFRH1lL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F9SP9HDV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F9SP9HDV/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13201,8 +13201,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81rSbFdK+ZL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BNC6952W?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BNC6952W/",
         "categories": [
             "General"
         ],
@@ -13219,8 +13219,8 @@ const topProducts = [
         "brand": "Cherry",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61ep2nnUI1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0BBV22YWX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0BBV22YWX/",
         "categories": [
             "General"
         ],
@@ -13237,8 +13237,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61fF3i5EqML._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FB36TH6T?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FB36TH6T/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13257,8 +13257,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "TKL",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61u4MoegbsL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B9T6S5S4?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B9T6S5S4/",
         "categories": [
             "Gaming",
             "Portable"
@@ -13276,8 +13276,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61cQIVeqouL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F11HCGST?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F11HCGST/",
         "categories": [
             "Gaming",
             "Portable"
@@ -13295,8 +13295,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/51nlHjgaHHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CG8M6L8G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CG8M6L8G/",
         "categories": [
             "Gaming"
         ],
@@ -13313,8 +13313,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71L6KWc0jAL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CHRCY3GW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CHRCY3GW/",
         "categories": [
             "Gaming",
             "Portable",
@@ -13333,8 +13333,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71KKH1b7lRL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FYDJ17KV?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FYDJ17KV/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13352,8 +13352,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71FZG5f1kbL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DZGTGYX7?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DZGTGYX7/",
         "categories": [
             "Wireless"
         ],
@@ -13370,8 +13370,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/81ycyxqzoNL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07ZWK2TQT?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07ZWK2TQT/",
         "categories": [
             "Wireless"
         ],
@@ -13388,8 +13388,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71tQ7ZQ7TQL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GR118M6D?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GR118M6D/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13407,8 +13407,8 @@ const topProducts = [
         "brand": "Logitech",
         "layout": "Other",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/61++ok6AqtL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0B836YG1P?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0B836YG1P/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13427,8 +13427,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61-qVUxp1sL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CX4LBN35?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CX4LBN35/",
         "categories": [
             "Silent",
             "Wireless"
@@ -13446,8 +13446,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61JfL9WWBfL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07F8M844G?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07F8M844G/",
         "categories": [
             "Wireless"
         ],
@@ -13464,8 +13464,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61kq9KGDrUL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FPFQS3VB?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FPFQS3VB/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13483,8 +13483,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61-w7lA8POL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DRKDNV4Z?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DRKDNV4Z/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13502,8 +13502,8 @@ const topProducts = [
         "brand": "AULA",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61MF8dKZhcL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FPLVR4GZ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FPLVR4GZ/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13522,8 +13522,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/7165L+SRfDL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DXTV9BGJ?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DXTV9BGJ/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13541,8 +13541,8 @@ const topProducts = [
         "brand": "Redragon",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61zJGoA3sXL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGXK7X6F?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGXK7X6F/",
         "categories": [
             "Gaming"
         ],
@@ -13559,8 +13559,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61inzrg4F+L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0DXTG8K56?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0DXTG8K56/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13580,8 +13580,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/613l-eB+1GL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FKBCZS4T?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FKBCZS4T/",
         "categories": [
             "Gaming"
         ],
@@ -13598,8 +13598,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61cttAe2o4L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FR3ML7T1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FR3ML7T1/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13617,8 +13617,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/618scwj9N8L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FGNHB4VM?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FGNHB4VM/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13636,8 +13636,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61HogaXFFeL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CWGR5KM9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CWGR5KM9/",
         "categories": [
             "Gaming"
         ],
@@ -13654,8 +13654,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61cttAe2o4L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FR3ML7T1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FR3ML7T1/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13673,8 +13673,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61Lkt2+4bHL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0FY2XRSJX?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0FY2XRSJX/",
         "categories": [
             "Hot-swap",
             "Wireless"
@@ -13692,8 +13692,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61k39IyVFiL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D3GZYN1P?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D3GZYN1P/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13711,8 +13711,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61ORs8vthLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B08D8ZR2G2?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B08D8ZR2G2/",
         "categories": [
             "Gaming",
             "Portable",
@@ -13731,8 +13731,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71oyiM4f0oL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0D3LNKQ3W?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0D3LNKQ3W/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13750,8 +13750,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/713cAyifo1L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL2JLP4V?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL2JLP4V/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13769,8 +13769,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Tactile",
-        "image": "https://m.media-amazon.com/images/I/71LIID82d2L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CYC6759W?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CYC6759W/",
         "categories": [
             "Gaming",
             "Portable"
@@ -13788,8 +13788,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Full Size",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/610rnLdp-bL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL1WM3X9?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL1WM3X9/",
         "categories": [
             "Gaming"
         ],
@@ -13806,8 +13806,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61amDyQ8hjL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B07GCGX8Q1?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B07GCGX8Q1/",
         "categories": [
             "General"
         ],
@@ -13824,8 +13824,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/61ufcvDd66L._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B09P4Q7K9X?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B09P4Q7K9X/",
         "categories": [
             "Gaming",
             "Portable"
@@ -13843,8 +13843,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "Other",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71J-cQI7egL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0F636SKGS?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0F636SKGS/",
         "categories": [
             "Gaming",
             "Silent",
@@ -13863,8 +13863,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "75%",
         "switch": "Linear",
-        "image": "https://m.media-amazon.com/images/I/61TLrBlFVLL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0GL1PVFSC?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0GL1PVFSC/",
         "categories": [
             "Gaming",
             "Wireless"
@@ -13882,8 +13882,8 @@ const topProducts = [
         "brand": "Other",
         "layout": "60%",
         "switch": "Other",
-        "image": "https://m.media-amazon.com/images/I/71L6KWc0jAL._AC_UY218_.jpg",
-        "link": "https://www.amazon.com/dp/B0CHRCY3GW?tag=mechkeyshub-20",
+        "image": "",
+        "link": "https://www.amazon.com/dp/B0CHRCY3GW/",
         "categories": [
             "Gaming",
             "Portable",

@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A1 Non-affiliate shopping links
+
+Type: Shopping links and disclosures
+Completed items:
+- Replaced tagged URLs with ordinary direct product links, removed paid badges and corrected commission wording. Preserved the 456 static links, 407 Search links and 436 Compare links with their original ASINs. No purchase links added to restricted or redirect-only results.
+- Removed external Amazon product images from customer-facing pages. Retained identifier-only matching and distinguished duplicate A75 titles by ASIN. Updated catalog generation and maintenance guidance and removed hardcoded credentials from the edited generator and rules document.
+- Verified index consistency, 467 searchable products, 59 exclusions and 4,736 dynamic records against R2-E3.
+- Preview only. Production approval pending.
+
 ### 2026-12-18 - R2-E3 Production confirmation and R2 closeout
 
 Type: User-approved release

@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2e3"></script>
+    <script src="/product-quarantine.js?v=r3a1"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -257,7 +257,7 @@
                 </div>
             </form>
 
-            <p class="mb-5 text-sm leading-relaxed text-slate-300">As an Amazon Associate, MechKeys Hub earns from qualifying purchases. Check Amazon for current prices and availability.</p>
+            <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
             <div id="results-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid">
                 <!-- Results will be inserted here -->
             </div>
@@ -276,22 +276,18 @@
     <!-- Footer -->
     <footer class="py-12 px-4 border-t border-white/10 mt-12">
         <div class="max-w-7xl mx-auto text-center text-gray-400">
-            <p class="mb-4">MechKeys Hub is a participant in the Amazon Services LLC Associates Program.</p>
+            <p class="mb-4">We earn no commission from Amazon links.</p>
             <p>© 2026 MechKeys Hub. All rights reserved.</p>
         </div>
     </footer>
 
     <template id="result-card">
         <article class="product-card rounded-2xl p-5 card-hover border border-white/10">
-            <div class="aspect-video bg-white rounded-xl mb-4 flex items-center justify-center overflow-hidden">
-                <img loading="lazy" class="w-full h-full object-contain p-2" alt="">
-                <span hidden class="text-sm text-slate-600">Image unavailable</span>
-            </div>
             <p data-brand class="mb-2 text-sm font-semibold text-indigo-300"></p>
             <h3 class="mb-5 text-base font-semibold leading-snug text-slate-100"></h3>
             <div class="mt-auto">
-                <a target="_blank" rel="sponsored noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
-                <span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
+                <a target="_blank" rel="nofollow noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+
             </div>
             <p data-unavailable class="mt-auto py-3 px-2 bg-slate-700/60 rounded-xl text-center text-sm text-slate-300"></p>
         </article>
@@ -301,7 +297,6 @@
     let searchIndex = [];
     let searchIndexLoaded = false;
     let searchInputTimer = null;
-    const AFFILIATE_TAG = 'mechkeyshub-20';
 
     // A listing ID identifies a result. Only a direct Amazon product path
     // authorizes a purchase link. Never turn tracking redirects into CTAs.
@@ -309,7 +304,7 @@
         if (product.purchasePaused) return null;
         const direct = (product.url || product.link || '').match(/^https:\/\/www\.amazon\.com\/(?:[^/?#]+\/)?dp\/([A-Z0-9]{10})(?:[/?#]|$)/i);
         if (!direct || direct[1].toUpperCase() !== product.searchAsin) return null;
-        return 'https://www.amazon.com/dp/' + product.searchAsin + '/?tag=' + AFFILIATE_TAG;
+        return 'https://www.amazon.com/dp/' + product.searchAsin + '/';
     }
 
     function normalizeTerms(value) {
@@ -384,7 +379,7 @@
     // Load search index
     async function loadSearchIndex() {
         try {
-            const response = await fetch('/search-index.json?v=r2d3');
+            const response = await fetch('/search-index.json?v=r3a1');
             if (!response.ok) throw new Error('Search index HTTP error');
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Invalid search index');
@@ -458,19 +453,6 @@
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
-
-            const image = card.querySelector('img');
-            const showFallback = () => {
-                image.nextElementSibling.hidden = false;
-                image.remove();
-            };
-            image.alt = title;
-            if (product.image) {
-                image.addEventListener('error', showFallback, {once: true});
-                image.src = product.image;
-            } else {
-                showFallback();
-            }
 
             const link = card.querySelector('a');
             const notice = card.querySelector('[data-unavailable]');

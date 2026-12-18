@@ -539,7 +539,7 @@
             // F108 PRO has an identical second row. Never match by internal ID.
             if (matched === 'B0F2MNWCB6' && Array.isArray(rows) &&
                 rows.slice(0, index).some(row => getAsin(row) === matched && row.url === product.url &&
-                    row.image === product.image && row.name === product.name)) return null;
+                    row.sourceImageId === product.sourceImageId && row.name === product.name)) return null;
             const fields = reconciledListings[matched];
             const title = product.name || '';
             const name = title.startsWith(fields.brand + ' ') ? title : fields.brand + ' ' + title;

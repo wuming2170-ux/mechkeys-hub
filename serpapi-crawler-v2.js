@@ -6,7 +6,8 @@
 const https = require('https');
 const fs = require('fs');
 
-const API_KEY = 'cdd1aca98dbd77c0bff81297ff7dfa8242199466099c57ca22cd999497ed03c2';
+const API_KEY = process.env.SERPAPI_KEY;
+if (!API_KEY) throw new Error('Set SERPAPI_KEY before running this script');
 
 // 按分类搜索获取更多产品
 const SEARCH_QUERIES = [
@@ -44,6 +45,12 @@ function searchAmazon(query, page = 1) {
     });
 }
 
+// Never turn a redirect or an unmatched listing into a purchase link.
+function plainProductLink(p) {
+    const match = (p.link || '').match(/^https:\/\/www\.amazon\.com\/(?:[^/?#]+\/)?dp\/([A-Z0-9]{10})(?:[/?#]|$)/);
+    return match && match[1] === p.asin ? 'https://www.amazon.com/dp/' + p.asin + '/' : '';
+}
+
 function extractProducts(result) {
     // SerpAPI Amazon 搜索结果在 organic_results 中
     const items = result.organic_results || [];
@@ -62,8 +69,8 @@ function extractProducts(result) {
             return {
                 asin: p.asin,
                 name: p.title || '',
-                url: p.link || `https://www.amazon.com/dp/${p.asin}`,
-                image: p.thumbnail || `https://images-na.ssl-images-amazon.com/images/I/${p.asin}._SL500_.jpg`,
+                url: plainProductLink(p),
+                image: '',
                 price: price,
                 rating: parseFloat(p.rating || '0'),
                 reviews: parseInt((p.reviews || '0').toString().replace(/,/g, '')),
@@ -128,7 +135,7 @@ const topProducts = [
         hot_swap: p.name.toLowerCase().includes('hot swappable') || p.name.toLowerCase().includes('hot-swap'),
         rgb: p.name.toLowerCase().includes('rgb') || p.name.toLowerCase().includes('backlit'),
         image: "${p.image}",
-        url: "${p.url}?tag=mechkeyshub-20",
+        url: "${p.url}",
         pros: ["Great value", "Popular choice"],
         cons: ["Quality varies"],
         best_for: "Gaming & Typing",

@@ -1,6 +1,6 @@
-# MechKeys Hub - Mechanical Keyboard Affiliate Site
+# MechKeys Hub - Mechanical Keyboard Guides
 
-A niche affiliate website focused on mechanical keyboards, built with pure HTML/CSS/JS.
+An independent website focused on mechanical keyboards, built with pure HTML/CSS/JS.
 
 ## Site Structure
 
@@ -14,19 +14,17 @@ mechkeys-hub/
 ├── best-value.html     # Budget picks under $100
 ├── switches.html       # Switch type guide
 ├── data/
-│   └── products.js     # Product data + affiliate links
+│   └── products.js     # Legacy product data
 └── assets/            # CSS/JS if needed
 ```
 
 ## Next Steps
 
-### 1. Amazon Associates Application
-Apply for [Amazon Associates](https://affiliate-program.amazon.com/) to get your affiliate tag (e.g., `mechkeyshub-20`).
+### 1. Shopping links
+Use plain product links without tracking parameters. Keep blocked, missing and paused purchase destinations unavailable.
 
-### 2. Update Affiliate Links
-Replace all Amazon links in `data/products.js` with your own affiliate tag:
-- Find: `tag=mechkeyshub-20`
-- Replace with: `tag=YOUR_TAG`
+### 2. Catalog checks
+Run `node scripts/sync-search-index.mjs --check`. Keep affiliate statements and unlicensed external images out of the site.
 
 ### 3. Deploy
 - Push to GitHub and connect to Vercel/Netlify
@@ -44,11 +42,6 @@ Replace all Amazon links in `data/products.js` with your own affiliate tag:
 - Add "Best Keyboards for Gaming" / "Best Keyboards for Typing" landing pages
 - Build internal linking structure
 
-## Revenue Model
-- Amazon Associates (3-10% commission)
-- Display ads (Google AdSense)
-- Affiliate programs from keyboard vendors
-
 ## Tech Stack
 - Pure HTML5 + Tailwind CSS
 - Vanilla JavaScript
@@ -58,5 +51,4 @@ Replace all Amazon links in `data/products.js` with your own affiliate tag:
 ## Getting Started
 Simply open `index.html` in a browser to preview.
 
----
-*Note: Replace placeholder affiliate links with your own before going live.*
+

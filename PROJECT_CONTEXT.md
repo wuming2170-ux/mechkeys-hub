@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R2 Product Data Trust completed
+Current Phase: R3-A1 非联盟商品链接（Preview 阶段）
+
+### R3-A1 联盟暂停期间的购买入口（2026-12-18）
+
+- 基于正式站 fec46cf 与 R2 结项记录 6cb554a。当前不参加 Amazon 联盟，不使用历史追踪标签、佣金声明或外部商品图。历史日志中的旧要求仅作追溯。
+- 确认过的购买目标使用 https://www.amazon.com/dp/{ASIN}/，保留 nofollow 和 noopener。索引原有的广告跳转只保留商品标识，不新增购买入口。sourceImageId 是历史去重标识，不是图片地址。
+- 后续先执行 node scripts/sync-search-index.mjs --check，检查静态卡片、搜索、Compare 和分类页，确认链接、披露和购买状态一致。重新加入联盟须单独决策，核实新账户及标签后同步链接与披露。
 
 ## 开发进度与接续计划（2026-12-17）
 

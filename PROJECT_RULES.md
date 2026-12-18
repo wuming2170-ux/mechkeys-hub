@@ -1,13 +1,13 @@
 # MechKeys Hub 建站规则
 
-最后更新: 2026-12-09
+最后更新: 2026-12-18
 
 AGENTS.md 为项目操作规范最高依据；本文件中的操作指引必须遵循 AGENTS.md。
 
 ## 项目信息
 - **网站**: https://mechkeyshub.com/
 - **GitHub**: https://github.com/wuming2170-ux/mechkeys-hub
-- **追踪ID**: mechkeyshub-20 (Amazon Associates)
+- **购买链接**：联盟暂停。仅保留已核实的普通商品链接，不使用追踪标签、佣金声明或联盟图片。
 - **主题**: 机械键盘产品评测与购买指南
 
 ---
@@ -150,8 +150,8 @@ Compare → /compare.html
 
 **产品卡片:**
 - 使用与品牌主题色一致的 `border-[color]-500/50 hover` 效果
-- 图片使用 Amazon CDN: `m.media-amazon.com/images/I/...`
-- 必须有 Amazon 购买链接，带追踪 tag: `?tag=mechkeyshub-20`
+- 未确认图片使用授权时展示文字和规格。
+- 仅为已确认且允许购买的变体保留对应 ASIN 的直达链接。不得根据 ASIN 自动补齐缺失或停用的入口。
 
 ### 3.3 品牌列表页 (brand/index.html)
 - 显示所有品牌及产品数量
@@ -179,8 +179,7 @@ Compare → /compare.html
     connectivity: "Wired|Bluetooth|USB-C",
     hot_swap: "Yes|No",
     rgb: "Yes|No",
-    image: "https://m.media-amazon.com/images/I/...",
-    url: "https://www.amazon.com/dp/ASIN?tag=mechkeyshub-20",
+    url: "https://www.amazon.com/dp/ASIN/",
     brand: "BrandName",
     pros: ["Pro 1", "Pro 2"],
     description: "Description text",
@@ -200,7 +199,7 @@ Compare → /compare.html
 
 ### 5.1 数据源
 1. **SerpAPI** - Google 搜索结果
-   - API Key: `cdd1aca98dbd77c0bff81297ff7dfa8242199466099c57ca22cd999497ed03c2`
+   - 通过环境变量 SERPAPI_KEY 提供密钥，禁止写入仓库。
    - 用于爬取 Amazon 产品搜索结果
 
 2. **Amazon 直接爬取**
@@ -215,8 +214,7 @@ Compare → /compare.html
 5. 生成 inline-products-detailed.js
 
 ### 5.3 图片处理
-- 使用 Amazon CDN: `m.media-amazon.com/images/I/...`
-- 备用图片: `https://m.media-amazon.com/images/I/[ASIN]._AC_SX679_.jpg`
+- 仅使用具备独立授权的图片。sourceImageId 只用于历史商品去重与一致性检查，不得拼接为图片网址。
 
 ---
 
@@ -314,8 +312,8 @@ Compare → /compare.html
 - [ ] 导航样式一致（nav-link）
 - [ ] Footer链接正确
 - [ ] 所有页面年份一致（2026）
-- [ ] Amazon链接带追踪tag
-- [ ] 图片使用Amazon CDN
+- [ ] 普通 Amazon 链接无追踪参数，无付费链接标识，未改变 ASIN 或购买状态
+- [ ] 无未经授权的外部商品图片
 - [ ] 产品数据文件已更新
 - [ ] Git提交信息清晰
 - [ ] 推送开发分支到 GitHub，并按第八节完成 Preview 验收及后续发布流程
