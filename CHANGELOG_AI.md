@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E1 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main to 674fce9f2e0d94d42b49716ba271ac1ef4505223. Vercel dpl_NBjyRphoDHoxV2eKwimZeMAnscbo READY on mechkeyshub.com. All 16 changed site files returned HTTP 200 and matched the approved Preview.
+- Production Compare listed 439 keyboards. K2, K6 and K3 V2 showed Bluetooth / USB-C wired at 390, 768 and 1440 px. Unknown and Bluetooth-only samples passed. Search returned 147 results for 2.4 GHz and 129 for USB-C. B09LK3JCHX and B07QBPDWLS each yielded one result with the affiliate tag. No console errors observed during these checks.
+
 ### 2026-12-18 - R2-E1 Connection modes
 
 Type: Product data trust

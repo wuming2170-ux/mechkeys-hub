@@ -11,7 +11,9 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
-### R2-E1 连接方式治理（2026-12-18，待 Preview 验收）
+### R2-E1 连接方式治理（2026-12-18，已正式上线）
+
+- main 与 Production 均为 `674fce9f2e0d94d42b49716ba271ac1ef4505223`。正式域名 16 个变更文件与 Preview 一致，搜索和 Compare 验收通过。129 条搜索记录和 119 条 Compare 记录的连接方式仍未知，按证据逐项补充。
 
 - 仅按 ASIN 维护 product-quarantine.js 中的 connectionModes。优先查看准确型号的说明书及厂商规格，其次核对同一商品标题明确列出的输入方式。无线未指明协议时只标 Wireless (mode unspecified)。仅有接口、充电或接收器字样不认定为有线输入。缺失、冲突和未审核的 ASIN 保留 null。模式未列出不代表不支持。
 - 对比、搜索与分类页使用相同展示记录。原始快照包含旧连接值，不得直接用于展示。新增商品先审核连接模式，复查 scripts/sync-search-index.mjs --check 和 Compare。保留 D3 隔离、购买链接与索引范围。
