@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-A TKL and Full Size structured data
+
+Type: Preview
+Completed items:
+- Removed the stale ItemList and its comment from tkl.html and full-size.html. Both declared 30 products and listed the same three mixed-layout entries.
+- Kept WebSite, BreadcrumbList, canonical URLs, product data, images and rendering scripts unchanged. No sitemap or indexing changes.
+
 ### 2026-12-18 - R3-B9-C production release
 
 Type: User-approved Production release
