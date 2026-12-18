@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2e2"></script>
+    <script src="/product-quarantine.js?v=r2e3"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -314,6 +314,7 @@
 
     function normalizeTerms(value) {
         return value.toLowerCase()
+            .replace(/\b96[\s-]*keys?\b/g, '96key')
             .replace(/\b2\.4\s*(?:ghz|g)?\b/g, '2.4ghz')
             .replace(/\bbt\b/g, 'bluetooth')
             .replace(/\b(?:usb|type)[ -]?c\b/g, 'usbc')
@@ -360,6 +361,9 @@
         if (['bluetooth', 'wired', '2.4ghz', 'usbc', 'bolt', 'lightspeed'].includes(term)) {
             return product.modeTerms.includes(term);
         }
+        // A count is distinct from 96% or a model suffix. "Wired" is not a red switch.
+        if (term === '96key') return product.layout === '96-key';
+        if (term === 'red') return /\bred\b/.test(product.terms);
         if (term === 'rgb') return product.rgb === true;
         if (term === 'hotswap') return product.hot_swap === true;
         if (term === 'barebones') return product.barebones;

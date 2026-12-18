@@ -681,6 +681,8 @@
     ]);
 
     const layoutOverrides = specIndex([
+        // AK96 key count is known. Neither percentage layout follows from it.
+        ['96-key', 'B0FDW8TNWL B0FGYBW71Y'],
         ['96%', 'B09YZ3BNYP B08JCVPZPQ'],
         ["Compact with numpad", 'B0DKNWS8X6 B0DKNSSKQT B0CJ4QSX9T B0F8PYRDBF B0DKN46FXP B0F93FMYD5 B0DS7SF7BJ'],
         ["Compact with numpad", 'B0G4TFGJC3 B0GL6Y4MVQ'],
@@ -730,6 +732,9 @@
         [null, 'B0F3MKVPPT B0DRNHQG82'],
     ]);
     const switchOverrides = specIndex([
+        // Sound descriptors are not switch types. Meidosa sources disagree.
+        ['Linear Red', 'B0FDW8TNWL'],
+        [null, 'B0FGYBW71Y'],
         [null, 'B0D2XPQ9KB B0CJ4QSX9T B07M66R9DG B0F5W7VRSQ B0DPWX3WTL B0DKN46FXP B0F1T7D29Q'],
         [null, 'B0D9NZNLYF B0D5LKZD3J B0DZ28ZGYL B0DCHKYNWF B0DCHKHZNS B0DCHR635V B0DCHP3ZSD'],
         [null, 'B0877DQJJR B0DDR3YLQS B0D96H4TSK B0DM8QFPWG B07QQB9VCV B098J8XTLG B0F58SM5BT'],
@@ -880,6 +885,9 @@
     // R2-D3: retain condition from the longer same-ASIN title. Drop broken
     // trailing fragments without inferring missing words or variants.
     const catalogTitles = Object.freeze({
+        // R2-E3: omit unsupported layout and sound claims from search terms.
+        "B0FDW8TNWL": "GEEZER AK96 96-Key Wired Mechanical Gaming Keyboard – Pre-Lubed Red Switches, LED Backlighting, Volume Knob for PC, Mac and Windows",
+        "B0FGYBW71Y": "Meidosa AK96 96-Key Wired Mechanical Gaming Keyboard – LED Backlighting, Volume Knob for PC, Mac and Windows (Grey)",
         // R2-E2: full same-ASIN names from the search catalog, plus reviewed display edits.
         "B00NATU530": "i-rocks K71M RGB Mechanical Gaming Keyboard with Media Control Knob, Switches (Blue), 107 Keys w/Full NKRO, PBT Keycaps, Multimedia Hotkeys, Detachable USB-C Cable and Onboard Storage, Black",
         "B016MAK38U": "Redragon K552 Mechanical Gaming Keyboard, 87-Key Compact, LED Gaming Keyboard with Red Switches, Anti-Ghosting, Metal Frame for PC Gaming & Typing, Beginner-Friendly (Black)",

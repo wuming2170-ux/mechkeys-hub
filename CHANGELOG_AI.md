@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E3 AK96 layout and switch review
+
+Type: Product data trust
+Completed items:
+- Classified GEEZER B0FDW8TNWL and Meidosa B0FGYBW71Y by 96-key count. Removed both from Full Size. GEEZER uses Linear Red. Meidosa switch evidence conflicts, so its switch is unknown. Both MOFII variants unchanged.
+- Updated brand cards and generated index records. Isolated 96-key queries from percentage layouts. Matched red as a word to avoid matching wired.
+- Regression checks covered 4,736 dynamic occurrences, 439 Compare entries, 467 searchable listings, 59 exclusions, 407 search purchase links and 456 static affiliate links.
+- Preview only. Production approval pending.
+
 ### 2026-12-18 - R2-E2 Production confirmation
 
 Type: User-approved release

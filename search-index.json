@@ -4500,22 +4500,22 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B0FDW8TNWL",
-    "name": "GEEZER AK96 Mechanical Gaming Keyboard, Pre-Lubed Red Switches, 96 Keys Full Size with LED Colorful Backlit, Clicky Creamy Sound, USB Wired Computer Keyboard with Volume Knob for PC, Mac, Windows",
+    "name": "GEEZER AK96 96-Key Wired Mechanical Gaming Keyboard – Pre-Lubed Red Switches, LED Backlighting, Volume Knob for PC, Mac and Windows",
     "brand": "GEEZER",
     "image": "https://m.media-amazon.com/images/I/71xkXiDkjsL._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B0FDW8TNWL/?tag=mechkeyshub-20",
-    "layout": "Full Size",
-    "switch_type": "Clicky"
+    "layout": "96-key",
+    "switch_type": "Linear Red"
   },
   {
     "source": "catalog-v1",
     "amazon_asin": "B0FGYBW71Y",
-    "name": "Meidosa AK96 Smart Mechanical Keyboard Gaming, 96 Keys Full Size with LED Colorful Backlit, Clicky Creamy Sounding, USB Wired Computer Keyboard with Volume Knob for PC, Mac, Windows(Grey)",
+    "name": "Meidosa AK96 96-Key Wired Mechanical Gaming Keyboard – LED Backlighting, Volume Knob for PC, Mac and Windows (Grey)",
     "brand": "Meidosa",
     "image": "https://m.media-amazon.com/images/I/61cxA0Ly0kL._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B0FGYBW71Y/?tag=mechkeyshub-20",
-    "layout": "Full Size",
-    "switch_type": "Clicky"
+    "layout": "96-key",
+    "switch_type": null
   },
   {
     "source": "catalog-v1",
