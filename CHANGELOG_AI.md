@@ -10,7 +10,7 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 Type: Preview
 Completed items:
-- Removed duplicate descriptions on 17 pages and promoted the existing homepage hero to H1 without changing its text or classes.
+- Consolidated repeated homepage Open Graph tags and duplicate keyword lists on four pages. Removed duplicate descriptions on 17 pages and promoted the existing homepage hero to H1 without changing its text or classes.
 - Supplied a 1200 × 630 default JPEG with dimensions and alt text. Added social cards to the directory and 22 brand pages while retaining the Leopold image.
 - Preserved canonical URLs, noindex on search, brand redirects, scripts, product data and sitemap. Production pending approval.
 
