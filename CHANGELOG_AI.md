@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C3 Contextual links between keyboard layouts and brands
+
+Type: Preview
+Completed items:
+- Added 15 links from the five layout guides to ten brands using 16 exact featured listing matches. Preserved existing Leopold links. The 65% guide adds Glorious only because three other featured ASINs lack exact brand catalog matches.
+- Added 15 links from those brand introductions to layout diagrams, key placement guidance and the desk calculator. Brand pages with at least two distinct non-navigation sources increased from one to eleven in the preview corpus.
+- Local Chromium checked all 30 directions at 390 px, including fragment positions, and all 15 pages at six widths. Existing links, product cards, images, scripts and head metadata are unchanged. No sitemap, analytics or product data changes.
+
 ### 2026-12-18 - R3-C2 production release
 
 Type: User-approved Production release
