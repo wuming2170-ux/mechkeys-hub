@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best 75% Mechanical Keyboards: Compact with Function Row | MechKeysHub</title>
-    <meta name="description" content="Four 75% keyboard picks for programmers, office workers, gamers, and Mac users. Compare wireless options, layout trade-offs, and who should or shouldn't buy a 75% keyboard.">
+    <meta name="description" content="Compare four 75% mechanical keyboards, switch between 84-key and 81-key layout diagrams, and see where each board puts Home, End and Delete.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="75% mechanical keyboard, compact keyboard with function keys, 75% keyboard review, compact mechanical keyboard, best 75% keyboard, TKL alternative">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/75_percent.html">
     <meta property="og:title" content="Best 75% Mechanical Keyboards: Compact with Function Row | MechKeysHub">
-    <meta property="og:description" content="Four 75% keyboard picks for programmers, office workers, gamers, and Mac users. Compare wireless options, layout trade-offs, and who should or shouldn't buy a 75% keyboard.">
+    <meta property="og:description" content="Compare four 75% mechanical keyboards, switch between 84-key and 81-key layout diagrams, and see where each board puts Home, End and Delete.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/75_percent.html">
     <meta name="twitter:title" content="Best 75% Mechanical Keyboards: Compact with Function Row | MechKeysHub">
-    <meta name="twitter:description" content="Four 75% keyboard picks for programmers, office workers, gamers, and Mac users. Compare wireless options, layout trade-offs, and who should or shouldn't buy a 75% keyboard.">
+    <meta name="twitter:description" content="Compare four 75% mechanical keyboards, switch between 84-key and 81-key layout diagrams, and see where each board puts Home, End and Delete.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -35,6 +35,21 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body { font-family: 'Inter', system-ui, sans-serif; }
+        #layout, #models, #picks, #shortcuts { scroll-margin-top: 7rem; }
+        .layout75 { max-width: 54rem; }
+        #spaced75 { width: 1.15rem; height: 1.15rem; vertical-align: middle; accent-color: #67e8f9; }
+        #spaced75:checked ~ .map84, #spaced75:not(:checked) ~ .map81 { display: none; }
+        .layout75 svg { width: 100%; height: auto; font: 600 16px system-ui; text-anchor: middle; }
+        .layout75 rect { fill: #334155; }
+        .layout75 text { fill: #f1f5f9; }
+        .layout75 .function rect { fill: #67e8f9; }
+        .layout75 .navigation rect { fill: #fcd34d; }
+        .layout75 .arrow rect { fill: #6ee7b7; }
+        .layout75 .arrow text { font-size: 23px; }
+        .layout75 :is(.arrow,.navigation,.function) text { fill: #0f172a; }
+        .layout75 .display rect { fill: #020617; stroke: #64748b; }
+        .model75 { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 1rem; align-items: center; padding: 1.25rem; border-top: 1px solid #ffffff26; }
+        @media (max-width: 760px) { .model75 { grid-template-columns: 1fr; gap: .4rem; } }
         .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
         .featured-card { scroll-margin-top: 6.5rem; }
         .featured-image { height: 13.5rem; padding: 1rem; }
@@ -226,18 +241,42 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "Is a 75% keyboard good for programming?",
+                "name": "How many keys does a 75% keyboard have?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. A 75% keyboard is often a strong programming layout because it keeps the function row and dedicated arrow keys while using less desk space than TKL. It is especially useful if your editor, terminal, or IDE workflow relies on F-key shortcuts."
+                    "text": "The US layouts compared here have 80, 81 or 84 physical keys. The RK84 and Keychron K2 both have 84. We count the AULA F75 Pro knob separately from its 80 keys."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What is the difference between a 75% and a TKL keyboard?",
+                "name": "What is the difference between compact and spaced 75% layouts?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Both layouts remove the numpad, but TKL keeps more standard spacing and a wider navigation cluster. A 75% keyboard compresses those keys into a smaller footprint while still keeping the function row and arrows."
+                    "text": "Compact boards place the rows close together. Spaced layouts, sometimes called exploded layouts, add gaps around groups such as the function keys or arrows. Check the case dimensions if space is tight."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What keys are missing on a 75% keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There is no separate number pad. Some models also omit dedicated Insert, Home or End keys. Look for those labels in the right column and along the function row."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is a 75% keyboard good for programming?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, especially if you use F5 or F10 to debug. If you select text with Shift + Home or Shift + End, look for both keys on the base layer."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How does a 75% keyboard compare with TKL?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Both usually keep the function row and dedicated arrows. A traditional TKL has a separate six-key navigation block. A 75% saves width by moving or combining some of those keys."
                 }
             },
             {
@@ -245,23 +284,23 @@
                 "name": "Do 75% keyboards work with Mac?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Many 75% keyboards work with Mac, but the experience depends on key legends, Mac mode support, Bluetooth reliability, and remapping software. Keychron-style layouts are often easier for Mac users because they commonly include Mac-friendly keycaps and system switching."
+                    "text": "Many do. Check for a Mac mode, the positions of Command and Option, and whether the top row sends media commands or function keys by default."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Are 75% keyboards good for gaming?",
+                "name": "Is a 75% keyboard good for gaming?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "75% keyboards are good for gamers who want more mouse room than a full-size or TKL keyboard but still use the F-row for games, shortcuts, or media controls. Players who only care about maximum mouse space may prefer 60% or 65% instead."
+                    "text": "It works well for games that use F-key bindings. For wide mouse movements, compare the actual width of the case with the space available on your desk."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Why do 75% keyboards have fewer keycap options?",
+                "name": "Will a standard keycap set fit a 75% keyboard?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "75% keyboards often use compact right-side keys and non-standard bottom rows. That can require extra keycap sizes, so not every replacement set will cover the layout cleanly."
+                    "text": "Check the width of right Shift, the modifiers beside the spacebar and the row profiles for Home and End. Two boards with the same key count can need different caps."
                 }
             }
         ]
@@ -397,62 +436,80 @@
                     <span class="inline-block px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-full text-sm font-semibold mb-4">75% LAYOUT PICKS</span>
                     <h1 class="text-3xl md:text-5xl font-bold mb-4">Best 75% Mechanical Keyboards</h1>
                     <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-                        A 75% keyboard is the compact productivity sweet spot: smaller than TKL, easier to adapt to than 60% or 65%, and still equipped with a function row plus dedicated arrow keys.
+                        A 75% mechanical keyboard keeps a function row and dedicated arrows, drops the number pad and moves navigation keys closer to Enter. If you use F1–F12 every day, check where Home and End land before picking a board.
                     </p>
-                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">
-                        This layout works especially well for programmers, office workers, students, gamers who still use F1-F12 shortcuts, and first mechanical keyboard buyers who want a smaller desk footprint without losing familiar controls.
-                    </p>
+                    <nav aria-label="On this page" class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-3 text-cyan-300 underline">
+                        <a href="#layout">Layout diagrams</a><a href="#models">Compare key positions</a><a href="#picks">Four picks</a><a href="#shortcuts">Everyday shortcuts</a>
+                    </nav>
+
+
                 </div>
 
-                <!-- Quick Decision Module -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Quick Decision</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                        <div class="decision-card p-6">
-                            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 border border-cyan-300/30 flex items-center justify-center text-cyan-200 mb-4"><i class="fas fa-check"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Choose 75% if...</h3>
-                            <ul class="space-y-2 text-gray-300 text-sm">
-                                <li>You use F1-F12 shortcuts regularly.</li>
-                                <li>You want dedicated arrow keys.</li>
-                                <li>You want a smaller footprint than TKL.</li>
-                                <li>You type or work for long sessions.</li>
-                            </ul>
+                <section id="layout" aria-labelledby="count-heading" class="mb-12">
+                    <div class="layout75 mx-auto">
+                        <h2 id="count-heading" class="text-2xl md:text-3xl font-bold mb-3">How many keys are on a 75% keyboard?</h2>
+                        <p class="text-gray-300 mb-5">The four US layouts below have 80, 81 or 84 keys. A knob, a screen or a different bottom row can change the count. Switch between two examples to see which keys move.</p>
+                        <input id="spaced75" type="checkbox" autocomplete="off">
+                        <label for="spaced75" class="cursor-pointer ml-1 text-cyan-200">Show the spaced 81-key layout</label>
+                        <div class="flex flex-wrap gap-x-5 gap-y-1 my-4 text-sm font-semibold">
+                            <span class="text-cyan-200">F1–F12</span><span class="text-amber-300">Navigation</span><span class="text-emerald-300">Arrows</span>
                         </div>
-                        <div class="decision-card warning p-6">
-                            <div class="w-10 h-10 rounded-lg bg-amber-500/20 border border-amber-300/30 flex items-center justify-center text-amber-200 mb-4"><i class="fas fa-keyboard"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Choose TKL instead if...</h3>
-                            <ul class="space-y-2 text-gray-300 text-sm">
-                                <li>You want standard spacing.</li>
-                                <li>Desk space is not a problem.</li>
-                                <li>You dislike compact navigation clusters.</li>
-                            </ul>
+                        <figure class="map84">
+                            <svg viewBox="0 0 812 328" role="img" aria-label="84 keys with a continuous function row and Delete, Home, End, Page Up and Page Down along the right edge">
+                                <g transform="translate(0 0)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Esc</text></g><g transform="translate(50 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F1</text></g><g transform="translate(100 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F2</text></g><g transform="translate(150 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F3</text></g><g transform="translate(200 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F4</text></g><g transform="translate(250 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F5</text></g><g transform="translate(300 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F6</text></g><g transform="translate(350 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F7</text></g><g transform="translate(400 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F8</text></g><g transform="translate(450 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F9</text></g><g transform="translate(500 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F10</text></g><g transform="translate(550 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F11</text></g><g transform="translate(600 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F12</text></g><g transform="translate(650 0)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Prt</text></g><g transform="translate(700 0)"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">Pause</text></g><g transform="translate(750 0)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28">Del</text></g>
+                                <g transform="translate(0 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">`</text></g><g transform="translate(50 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">1</text></g><g transform="translate(100 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">2</text></g><g transform="translate(150 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">3</text></g><g transform="translate(200 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">4</text></g><g transform="translate(250 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">5</text></g><g transform="translate(300 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">6</text></g><g transform="translate(350 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">7</text></g><g transform="translate(400 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">8</text></g><g transform="translate(450 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">9</text></g><g transform="translate(500 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">0</text></g><g transform="translate(550 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">-</text></g><g transform="translate(600 50)"><rect width="46" height="46" rx="7"/><text x="23" y="28">=</text></g><g transform="translate(650 50)"><rect width="96" height="46" rx="7"/><text x="48" y="28">Back</text></g><g transform="translate(750 50)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">Home</text></g>
+                                <g transform="translate(0 100)"><rect width="71" height="46" rx="7"/><text x="35.5" y="28">Tab</text></g><g transform="translate(75 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Q</text></g><g transform="translate(125 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">W</text></g><g transform="translate(175 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">E</text></g><g transform="translate(225 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">R</text></g><g transform="translate(275 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">T</text></g><g transform="translate(325 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Y</text></g><g transform="translate(375 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">U</text></g><g transform="translate(425 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">I</text></g><g transform="translate(475 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">O</text></g><g transform="translate(525 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">P</text></g><g transform="translate(575 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">[</text></g><g transform="translate(625 100)"><rect width="46" height="46" rx="7"/><text x="23" y="28">]</text></g><g transform="translate(675 100)"><rect width="71" height="46" rx="7"/><text x="35.5" y="28">\</text></g><g transform="translate(750 100)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28">End</text></g>
+                                <g transform="translate(0 150)"><rect width="83.5" height="46" rx="7"/><text x="41.75" y="28">Caps</text></g><g transform="translate(87.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">A</text></g><g transform="translate(137.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">S</text></g><g transform="translate(187.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">D</text></g><g transform="translate(237.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">F</text></g><g transform="translate(287.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">G</text></g><g transform="translate(337.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">H</text></g><g transform="translate(387.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">J</text></g><g transform="translate(437.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">K</text></g><g transform="translate(487.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">L</text></g><g transform="translate(537.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">;</text></g><g transform="translate(587.5 150)"><rect width="46" height="46" rx="7"/><text x="23" y="28">'</text></g><g transform="translate(637.5 150)"><rect width="108.5" height="46" rx="7"/><text x="54.25" y="28">Enter</text></g><g transform="translate(750 150)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">PgUp</text></g>
+                                <g transform="translate(0 200)"><rect width="108.5" height="46" rx="7"/><text x="54.25" y="28">Shift</text></g><g transform="translate(112.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Z</text></g><g transform="translate(162.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">X</text></g><g transform="translate(212.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">C</text></g><g transform="translate(262.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">V</text></g><g transform="translate(312.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">B</text></g><g transform="translate(362.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">N</text></g><g transform="translate(412.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">M</text></g><g transform="translate(462.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">,</text></g><g transform="translate(512.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">.</text></g><g transform="translate(562.5 200)"><rect width="46" height="46" rx="7"/><text x="23" y="28">/</text></g><g transform="translate(612.5 200)"><rect width="83.5" height="46" rx="7"/><text x="41.75" y="28">Shift</text></g><g transform="translate(700 200)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">↑</text></g><g transform="translate(750 200)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">PgDn</text></g>
+                                <g transform="translate(0 250)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Ctrl</text></g><g transform="translate(62.5 250)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Win</text></g><g transform="translate(125 250)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Alt</text></g><g transform="translate(187.5 250)"><rect width="308.5" height="46" rx="7"/><text x="154.25" y="28">Space</text></g><g transform="translate(500 250)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Alt</text></g><g transform="translate(550 250)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Fn</text></g><g transform="translate(600 250)"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">Ctrl</text></g><g transform="translate(650 250)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">←</text></g><g transform="translate(700 250)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">↓</text></g><g transform="translate(750 250)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">→</text></g>
+                            </svg>
+                            <figcaption class="text-gray-300 mt-3"><strong>84 keys · compact layout.</strong> The top row runs straight through to Delete. Find Home just below it, then End, Page Up and Page Down. The arrow keys sit flush against the surrounding keys.</figcaption>
+                        </figure>
+                        <figure class="map81">
+                            <svg viewBox="0 0 812 328" role="img" aria-label="81 keys with gaps between function groups and an OLED panel above Insert, Delete, Page Up and Page Down">
+                                <g transform="translate(0 0)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Esc</text></g><g transform="translate(75 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F1</text></g><g transform="translate(125 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F2</text></g><g transform="translate(175 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F3</text></g><g transform="translate(225 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F4</text></g><g transform="translate(300 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F5</text></g><g transform="translate(350 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F6</text></g><g transform="translate(400 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F7</text></g><g transform="translate(450 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F8</text></g><g transform="translate(525 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F9</text></g><g transform="translate(575 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F10</text></g><g transform="translate(625 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F11</text></g><g transform="translate(675 0)" class="function"><rect width="46" height="46" rx="7"/><text x="23" y="28">F12</text></g>
+                                <g transform="translate(0 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">`</text></g><g transform="translate(50 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">1</text></g><g transform="translate(100 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">2</text></g><g transform="translate(150 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">3</text></g><g transform="translate(200 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">4</text></g><g transform="translate(250 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">5</text></g><g transform="translate(300 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">6</text></g><g transform="translate(350 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">7</text></g><g transform="translate(400 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">8</text></g><g transform="translate(450 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">9</text></g><g transform="translate(500 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">0</text></g><g transform="translate(550 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">-</text></g><g transform="translate(600 64)"><rect width="46" height="46" rx="7"/><text x="23" y="28">=</text></g><g transform="translate(650 64)"><rect width="96" height="46" rx="7"/><text x="48" y="28">Back</text></g><g transform="translate(762.5 64)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28">Ins</text></g>
+                                <g transform="translate(0 114.00000000000001)"><rect width="71" height="46" rx="7"/><text x="35.5" y="28">Tab</text></g><g transform="translate(75 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Q</text></g><g transform="translate(125 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">W</text></g><g transform="translate(175 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">E</text></g><g transform="translate(225 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">R</text></g><g transform="translate(275 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">T</text></g><g transform="translate(325 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Y</text></g><g transform="translate(375 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">U</text></g><g transform="translate(425 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">I</text></g><g transform="translate(475 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">O</text></g><g transform="translate(525 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">P</text></g><g transform="translate(575 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">[</text></g><g transform="translate(625 114.00000000000001)"><rect width="46" height="46" rx="7"/><text x="23" y="28">]</text></g><g transform="translate(675 114.00000000000001)"><rect width="71" height="46" rx="7"/><text x="35.5" y="28">\</text></g><g transform="translate(762.5 114.00000000000001)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28">Del</text></g>
+                                <g transform="translate(0 164)"><rect width="83.5" height="46" rx="7"/><text x="41.75" y="28">Caps</text></g><g transform="translate(87.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">A</text></g><g transform="translate(137.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">S</text></g><g transform="translate(187.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">D</text></g><g transform="translate(237.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">F</text></g><g transform="translate(287.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">G</text></g><g transform="translate(337.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">H</text></g><g transform="translate(387.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">J</text></g><g transform="translate(437.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">K</text></g><g transform="translate(487.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">L</text></g><g transform="translate(537.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">;</text></g><g transform="translate(587.5 164)"><rect width="46" height="46" rx="7"/><text x="23" y="28">'</text></g><g transform="translate(637.5 164)"><rect width="108.5" height="46" rx="7"/><text x="54.25" y="28">Enter</text></g><g transform="translate(762.5 164)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">PgUp</text></g>
+                                <g transform="translate(0 214)"><rect width="108.5" height="46" rx="7"/><text x="54.25" y="28">Shift</text></g><g transform="translate(112.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Z</text></g><g transform="translate(162.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">X</text></g><g transform="translate(212.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">C</text></g><g transform="translate(262.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">V</text></g><g transform="translate(312.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">B</text></g><g transform="translate(362.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">N</text></g><g transform="translate(412.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">M</text></g><g transform="translate(462.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">,</text></g><g transform="translate(512.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">.</text></g><g transform="translate(562.5 214)"><rect width="46" height="46" rx="7"/><text x="23" y="28">/</text></g><g transform="translate(612.5 214)"><rect width="83.5" height="46" rx="7"/><text x="41.75" y="28">Shift</text></g><g transform="translate(708.5 222.5)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">↑</text></g><g transform="translate(762.5 214)" class="navigation"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">PgDn</text></g>
+                                <g transform="translate(0 264)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Ctrl</text></g><g transform="translate(62.5 264)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Win</text></g><g transform="translate(125 264)"><rect width="58.5" height="46" rx="7"/><text x="29.25" y="28">Alt</text></g><g transform="translate(187.5 264)"><rect width="308.5" height="46" rx="7"/><text x="154.25" y="28">Space</text></g><g transform="translate(500 264)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Alt</text></g><g transform="translate(550 264)"><rect width="46" height="46" rx="7"/><text x="23" y="28">Fn</text></g><g transform="translate(600 264)"><rect width="46" height="46" rx="7"/><text x="23" y="28" font-size="14">Ctrl</text></g><g transform="translate(658.5 272.5)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">←</text></g><g transform="translate(708.5 272.5)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">↓</text></g><g transform="translate(758.5 272.5)" class="arrow"><rect width="46" height="46" rx="7"/><text x="23" y="28">→</text></g>
+                                <g transform="translate(734 0)" class="display"><rect width="74" height="46" rx="7"/><text x="37" y="28">OLED</text></g>
+                            </svg>
+                            <figcaption class="text-gray-300 mt-3"><strong>81 keys · spaced layout.</strong> Gaps separate the F-key groups. A display takes the upper-right corner. The column below it has Insert, Delete, Page Up and Page Down. Home and End have no dedicated keys in this example.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+                <section id="models" class="mb-12" aria-labelledby="models-title">
+                    <h2 id="models-title" class="text-2xl md:text-3xl font-bold mb-3">Where are Home, End and Delete on these 75% keyboards?</h2>
+                    <p class="text-gray-300 mb-5">Find the right arrow, then look up the column above it. The lists below read from top to bottom. Counts come from the US product photos for these picks and exclude knobs and displays. Check the exact version before buying, especially if you use a different regional layout.</p>
+                    <div class="rounded-xl bg-white/5">
+                        <div class="model75">
+                            <h3><a class="font-bold text-cyan-200 underline" href="#best-75-most-people">AULA F75 Pro</a><span class="block text-gray-300">80 keys + knob</span></h3>
+                            <p class="font-semibold text-amber-200">Delete → PgUp → PgDn → End</p>
+                            <p class="text-gray-300">The knob sits above Delete. End is next to ↑. Check the keymap if you also need Home.</p>
                         </div>
-                        <div class="decision-card warning p-6">
-                            <div class="w-10 h-10 rounded-lg bg-amber-500/20 border border-amber-300/30 flex items-center justify-center text-amber-200 mb-4"><i class="fas fa-compress"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Choose 65% instead if...</h3>
-                            <ul class="space-y-2 text-gray-300 text-sm">
-                                <li>Desk space is your top priority.</li>
-                                <li>You can live without a dedicated F-row.</li>
-                                <li>You mostly game and rarely use function shortcuts.</li>
-                            </ul>
+                        <div class="model75">
+                            <h3><a class="font-bold text-cyan-200 underline" href="#best-budget-75">RK Royal Kludge RK84</a><span class="block text-gray-300">84 keys</span></h3>
+                            <p class="font-semibold text-amber-200">Delete → Home → End → PgUp → PgDn</p>
+                            <p class="text-gray-300">Use Home and End just below Delete. This pair sits two rows higher than on the K2.</p>
                         </div>
-                        <div class="decision-card stop p-6">
-                            <div class="w-10 h-10 rounded-lg bg-rose-500/20 border border-rose-300/30 flex items-center justify-center text-rose-200 mb-4"><i class="fas fa-ban"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Avoid 75% if...</h3>
-                            <ul class="space-y-2 text-gray-300 text-sm">
-                                <li>You need a numpad.</li>
-                                <li>You are sensitive to keycap compatibility.</li>
-                                <li>You do not want any adaptation period.</li>
-                            </ul>
+                        <div class="model75">
+                            <h3><a class="font-bold text-cyan-200 underline" href="#best-mac-75">Keychron K2</a><span class="block text-gray-300">84 keys</span></h3>
+                            <p class="font-semibold text-amber-200">Light → PgUp → PgDn → Home → End</p>
+                            <p class="text-gray-300">Delete sits one key left of the light control. End sits directly above →.</p>
+                        </div>
+                        <div class="model75">
+                            <h3><a class="font-bold text-cyan-200 underline" href="#best-premium-75">ASUS ROG Azoth</a><span class="block text-gray-300">81 keys + OLED panel</span></h3>
+                            <p class="font-semibold text-amber-200">Insert → Delete → PgUp → PgDn</p>
+                            <p class="text-gray-300">The display sits above Insert. Check the mapping for Home and End if you rely on both.</p>
                         </div>
                     </div>
-                </div>
-
+                </section>
                 <!-- Featured Picks -->
-                <div class="mb-16">
+                <div id="picks" class="mb-16">
                     <div class="mb-8">
                         <h2 class="text-3xl font-bold">Featured Picks</h2>
-                        <p class="text-gray-400 mt-2">Each pick matches a different 75% keyboard buyer, not just a rating or spec sheet.</p>
+                        <p class="text-gray-400 mt-2">Start with your budget, the devices you switch between and the keys you want within reach.</p>
                     </div>
                     <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -515,7 +572,7 @@
                 <div class="mb-16">
                     <h2 class="text-3xl font-bold mb-8 text-center">75% vs Other Layouts</h2>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                        <a href="/75_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition">
+                        <a href="#layout" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition">
                             <div class="text-sm text-cyan-300 font-semibold mb-2">75%</div>
                             <h3 class="text-xl font-bold mb-3">Compact with F-row</h3>
                             <p class="text-gray-300">Keeps the function row and dedicated arrows while compressing the navigation area. This is the balanced layout for work and compact desks.</p>
@@ -523,7 +580,7 @@
                         <a href="/65_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition">
                             <div class="text-sm text-cyan-300 font-semibold mb-2">65%</div>
                             <h3 class="text-xl font-bold mb-3">Smaller, no F-row</h3>
-                            <p class="text-gray-300">A 65% keyboard is easier to fit in tight spaces, but you give up the dedicated F-row and rely more on shortcuts.</p>
+                            <p class="text-gray-300">A 65% keeps the arrows and usually puts F1–F12 on the number row.</p>
                         </a>
                         <a href="/tkl.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition">
                             <div class="text-sm text-cyan-300 font-semibold mb-2">TKL</div>
@@ -532,8 +589,8 @@
                         </a>
                         <a href="/60_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition">
                             <div class="text-sm text-cyan-300 font-semibold mb-2">60%</div>
-                            <h3 class="text-xl font-bold mb-3">Smallest, highest learning cost</h3>
-                            <p class="text-gray-300">A 60% keyboard maximizes mouse space, but missing arrows and F-row keys make it the hardest compact layout to learn.</p>
+                            <h3 class="text-xl font-bold mb-3">More room for the mouse</h3>
+                            <p class="text-gray-300">A typical 60% saves desk space by putting arrows and F1–F12 on a function layer.</p>
                         </a>
                     </div>
                     <p class="text-gray-400 mt-6 max-w-3xl mx-auto text-center">
@@ -541,29 +598,15 @@
                     </p>
                 </div>
 
-                <!-- Who Should Buy -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Who Should Buy a 75% Keyboard</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Programmers</h3><p class="text-gray-300">If your editor or terminal workflow uses F-key shortcuts, arrows, and modifier-heavy navigation, 75% gives you a smaller board without making coding feel like a shortcut puzzle.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Office workers</h3><p class="text-gray-300">A 75% board clears desk space for notebooks, documents, or a mouse while keeping the familiar keys used for spreadsheets, browser tabs, media controls, and daily shortcuts.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Students</h3><p class="text-gray-300">Students often move between homework, writing, research, and light gaming. 75% is compact enough for small desks but not so minimal that every assignment requires learning layers.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Gamers who still need F-row</h3><p class="text-gray-300">If you want more mouse room but still bind game actions, overlays, or media controls to F1-F12, 75% is usually safer than jumping straight to 60%.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10 md:col-span-2"><h3 class="text-xl font-bold mb-3 text-cyan-300">First mechanical keyboard buyers</h3><p class="text-gray-300">For a first mechanical keyboard, 75% feels compact without being extreme. You get most of the keys people miss on 60% and 65%, while avoiding the width of a full-size board.</p></div>
+                <section id="shortcuts" class="mb-12" aria-labelledby="shortcuts-title">
+                    <h2 id="shortcuts-title" class="text-3xl font-bold mb-6">Try your everyday shortcuts before choosing</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold text-cyan-200 mb-3">Debugging in VS Code</h3><p class="text-gray-300">During a Windows debugging session, use F5 to continue and F10 to step over a line. If you find F5 by touch, look for a gap after F4. The spaced layout gives you a clear starting point.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold text-cyan-200 mb-3">Editing a spreadsheet</h3><p class="text-gray-300">In Excel for Windows, F2 edits the active cell and Ctrl + Page Down switches to the next sheet. Look for an easy-to-reach PgDn. For long runs of numeric input, consider a <a class="underline text-cyan-300" href="/full-size.html">full-size keyboard</a>.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold text-cyan-200 mb-3">Writing and revising</h3><p class="text-gray-300">In a Windows text editor, Shift + End selects the rest of a line. Compare the RK84 and K2 above. Both have 84 keys, but your finger lands in a different row for End.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold text-cyan-200 mb-3">Gaming on a small desk</h3><p class="text-gray-300">If you bind actions to F1–F4, try reaching them from WASD. If you never use that row, compare the <a class="underline text-cyan-300" href="/65_percent.html#layout">65% layout</a>. It saves space front to back. Check case width separately for mouse room.</p></div>
                     </div>
-                </div>
-
-                <!-- Who Should Not Buy -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Who Should NOT Buy a 75% Keyboard</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">You need a numpad</h3><p class="text-gray-300">Accounting, data entry, and spreadsheet-heavy workflows usually benefit from full-size or 96% layouts instead.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">You dislike compact navigation keys</h3><p class="text-gray-300">The right side of a 75% board can feel crowded. If you use Insert, Delete, Page Up, and Page Down constantly, TKL may feel calmer.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">You want standard spacing</h3><p class="text-gray-300">TKL preserves a more familiar separation between arrow keys, navigation keys, and the main typing area.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">You are strict about keycap compatibility</h3><p class="text-gray-300">Many 75% keyboards use compact right-side keys or non-standard rows, so replacement keycap sets need closer checking.</p></div>
-                    </div>
-                </div>
-
+                </section>
                 <!-- How to Choose -->
                 <div class="mb-16">
                     <h2 class="text-3xl font-bold mb-8 text-center">How to Choose a 75% Keyboard</h2>
@@ -583,11 +626,14 @@
                 <div class="mb-16">
                     <h2 class="text-3xl font-bold mb-8 text-center">FAQ</h2>
                     <div class="space-y-4 max-w-4xl mx-auto">
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 75% keyboard good for programming?</summary><p class="text-gray-300 mt-3">Yes. A 75% keyboard is often a strong programming layout because it keeps the function row and dedicated arrow keys while using less desk space than TKL. It is especially useful if your editor, terminal, or IDE workflow relies on F-key shortcuts.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What is the difference between a 75% and a TKL keyboard?</summary><p class="text-gray-300 mt-3">Both layouts remove the numpad, but TKL keeps more standard spacing and a wider navigation cluster. A 75% keyboard compresses those keys into a smaller footprint while still keeping the function row and arrows.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Do 75% keyboards work with Mac?</summary><p class="text-gray-300 mt-3">Many 75% keyboards work with Mac, but the experience depends on key legends, Mac mode support, Bluetooth reliability, and remapping software. Keychron-style layouts are often easier for Mac users because they commonly include Mac-friendly keycaps and system switching.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Are 75% keyboards good for gaming?</summary><p class="text-gray-300 mt-3">75% keyboards are good for gamers who want more mouse room than a full-size or TKL keyboard but still use the F-row for games, shortcuts, or media controls. Players who only care about maximum mouse space may prefer 60% or 65% instead.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Why do 75% keyboards have fewer keycap options?</summary><p class="text-gray-300 mt-3">75% keyboards often use compact right-side keys and non-standard bottom rows. That can require extra keycap sizes, so not every replacement set will cover the layout cleanly.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">How many keys does a 75% keyboard have?</summary><p class="text-gray-300 mt-3">The US layouts compared here have 80, 81 or 84 physical keys. The RK84 and Keychron K2 both have 84. We count the AULA F75 Pro knob separately from its 80 keys.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What is the difference between compact and spaced 75% layouts?</summary><p class="text-gray-300 mt-3">Compact boards place the rows close together. Spaced layouts, sometimes called exploded layouts, add gaps around groups such as the function keys or arrows. Check the case dimensions if space is tight.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What keys are missing on a 75% keyboard?</summary><p class="text-gray-300 mt-3">There is no separate number pad. Some models also omit dedicated Insert, Home or End keys. Look for those labels in the right column and along the function row.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 75% keyboard good for programming?</summary><p class="text-gray-300 mt-3">Yes, especially if you use F5 or F10 to debug. If you select text with Shift + Home or Shift + End, look for both keys on the base layer.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">How does a 75% keyboard compare with TKL?</summary><p class="text-gray-300 mt-3">Both usually keep the function row and dedicated arrows. A traditional TKL has a separate six-key navigation block. A 75% saves width by moving or combining some of those keys.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Do 75% keyboards work with Mac?</summary><p class="text-gray-300 mt-3">Many do. Check for a Mac mode, the positions of Command and Option, and whether the top row sends media commands or function keys by default.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 75% keyboard good for gaming?</summary><p class="text-gray-300 mt-3">It works well for games that use F-key bindings. For wide mouse movements, compare the actual width of the case with the space available on your desk.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Will a standard keycap set fit a 75% keyboard?</summary><p class="text-gray-300 mt-3">Check the width of right Shift, the modifiers beside the spacebar and the row profiles for Home and End. Two boards with the same key count can need different caps.</p></details>
                     </div>
                 </div>
 

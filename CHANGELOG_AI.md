@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-B 75% keyboard layout
+
+Type: Preview
+Completed items:
+- Added a CSS-only layout switch, navigation comparison, everyday shortcuts and eight matching FAQs. Preserved featured cards, product scripts, title, H1 and canonical.
+- Counted physical keys and read legends from the four US product photos. Cross-checked [F75 Pro](https://www.aulagaming.com/pages/aula-f75-pro-details), [RK84](https://rkgamingstore.com/collections/84-keys/products/rk84-75-percent-keyboard), [K2](https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard) and [Azoth](https://rog.asus.com/articles/gaming-keyboards-gaming-mice/the-rog-azoth-is-a-fully-customizable-premium-mechanical-gaming-keyboard/). F75 Pro listings vary. Counted the knob separately.
+- Corrected the layout guide heading and fixed key count. Added three contextual links and updated lastmod for the two substantively revised pages. No indexing request.
+
 ### 2026-12-18 - R3-B11-A production release
 
 Type: User-approved Production release
