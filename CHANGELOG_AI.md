@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C5 Logitech production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 225be3d to bc3900d1f5cbe358e943466be196b9b4425b8e2d. Vercel dpl_AwBr9ftJnDiTqVYMwBGdGHfwz1QC reached READY.
+- The live Logitech page and sitemap returned HTTP 200 and matched the reviewed source byte for byte. Verified one canonical sitemap entry dated 2026-12-18, 12 internal destinations, both layout anchors and backlinks from the brand directory, TKL and full-size pages.
+- Local Chromium with the downloaded production HTML passed eight widths, seven series filters, eight listing jumps, FAQ parity and no-script listing visibility. All 20 titles, image tags and Amazon URLs matched the prior page. External assets and Amazon offers excluded. No GSC submission.
+
 ### 2026-12-18 - R3-C5 Logitech keyboard selection guide
 
 Type: Preview
