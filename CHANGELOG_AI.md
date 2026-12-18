@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E1 Connection modes
+
+Type: Product data trust
+Completed items:
+- Applied ASIN-specific input modes and nullable wireless evidence to Compare, Search and catalog cards. Removed 25 unsubstantiated 2.4 GHz labels from 105 previous Compare claims. Kept USB-C charging separate from wired input.
+- Checked 4,736 catalog occurrences against 467 searchable listings. Compare has 439 entries including 119 unknown connections. Search index check passed. Raw data, links, exclusions and URL structure unchanged.
+- Preview only. Production approval pending.
+
 ### 2026-12-18 - R2-D3 Production confirmation
 
 Type: User-approved release

@@ -11,6 +11,12 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-E1 连接方式治理（2026-12-18，待 Preview 验收）
+
+- 仅按 ASIN 维护 product-quarantine.js 中的 connectionModes。优先查看准确型号的说明书及厂商规格，其次核对同一商品标题明确列出的输入方式。无线未指明协议时只标 Wireless (mode unspecified)。仅有接口、充电或接收器字样不认定为有线输入。缺失、冲突和未审核的 ASIN 保留 null。模式未列出不代表不支持。
+- 对比、搜索与分类页使用相同展示记录。原始快照包含旧连接值，不得直接用于展示。新增商品先审核连接模式，复查 scripts/sync-search-index.mjs --check 和 Compare。保留 D3 隔离、购买链接与索引范围。
+- 重点型号资料见 [K2](https://www.keychron.com/products/keychron-k2-wireless-mechanical-keyboard)、[K3 V2](https://www.keychron.com/products/keychron-k3-wireless-mechanical-keyboard)、[K6](https://www.keychron.com/products/keychron-k6-wireless-mechanical-keyboard)、[K10 HE](https://www.keychron.com/products/keychron-k10-he-wireless-magnetic-switch-keyboard)、[MX Mechanical](https://www.logitech.com/en-us/shop/p/mx-mechanical.920-010551)。KN85 B0DBZGH5XM 采用同款[经销商资料](https://www.desertcart.jp/products/671400711-kn85-wireless-mechanical-keyboard-75-layout-bluetooth-2-4ghz-usb)。未逐一核验 Amazon 在售变体。
+
 ### R2-D3 正式上线（2026-12-18）
 
 正式提交 4eed44241506c95442b495456df0f949e4109d7a，Vercel dpl_EjBQGKZxggVHir4y7dRCFkEYbWfn READY。正式站 15 个变更文件与批准提交一致。526 条索引中 59 条仍排除，467 个独立 ASIN 均可精确检索。407 个带联盟标签的购买入口，60 条只展示信息。439 条 Compare 规格一致，8 款裸套件均可搜索。390、768、1440 像素下 416 条 keyboard 结果无标题截断及横向溢出。未核验 Amazon 实时变体及库存。

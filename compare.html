@@ -296,7 +296,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2d3"></script>
+    <script src="/product-quarantine.js?v=r2e1"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12807,7 +12807,7 @@
                     if (spec.key === 'switch_type' && p.barebones) {
                         return '<td class="p-4 text-center text-amber-200">Barebones — no switches included</td>';
                     }
-                    if (spec.key === 'layout' || spec.key === 'switch_type') val = val || 'Unknown';
+                    if (['layout', 'switch_type', 'connectivity'].includes(spec.key)) val = val || 'Unknown';
                     if (spec.bool) {
                         if (val === true) return '<td class="p-4 text-center compare-check">Yes</td>';
                         if (val === false) return '<td class="p-4 text-center compare-x">No</td>';
@@ -12844,7 +12844,7 @@
 	                    else if (p.layout === 'Full Size') verdict += '📝 Office/Numpad';
 	                    else verdict = '—';
 
-	                    if (p.connectivity?.includes('Bluetooth')) verdict += '<br>📡 Wireless';
+	                    if (p.hasWireless === true) verdict += '<br>📡 Wireless';
 
 	                    return `<td class="p-4 text-center"><div class="text-sm">${verdict}</div></td>`;
 	                }).join('')}

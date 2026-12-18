@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2d3"></script>
+    <script src="/product-quarantine.js?v=r2e1"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -314,6 +314,9 @@
 
     function normalizeTerms(value) {
         return value.toLowerCase()
+            .replace(/\b2\.4\s*(?:ghz|g)?\b/g, '2.4ghz')
+            .replace(/\bbt\b/g, 'bluetooth')
+            .replace(/\b(?:usb|type)[ -]?c\b/g, 'usbc')
             .replace(/\bhot[\s-]*swap(?:pable)?\b/g, 'hotswap')
             .replace(/\bbare[\s-]*bones?\b/g, 'barebones')
             .replace(/\btenkeyless\b/g, 'tkl')
@@ -335,12 +338,13 @@
                 index.set(asin, null);
                 continue;
             }
+            const modeTerms = normalizeTerms(product.connectivity || '').split(' ');
             const terms = normalizeTerms([product.name, product.brand !== 'Other' && product.brand,
                 product.switch_type, product.layout, product.barebones && 'barebones kit',
                 product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
                 product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
                 product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
-            index.set(asin, {...product, searchAsin: asin, terms});
+            index.set(asin, {...product, searchAsin: asin, terms, modeTerms});
         }
         const listings = [...index.values()].filter(Boolean);
         const counts = new Map();
@@ -351,6 +355,11 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        // Match transport queries against reviewed input modes, not charging ports.
+        if (term === 'wireless') return product.hasWireless === true;
+        if (['bluetooth', 'wired', '2.4ghz', 'usbc', 'bolt', 'lightspeed'].includes(term)) {
+            return product.modeTerms.includes(term);
+        }
         if (term === 'rgb') return product.rgb === true;
         if (term === 'hotswap') return product.hot_swap === true;
         if (term === 'barebones') return product.barebones;
@@ -439,7 +448,7 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            const labels = [product.brand !== 'Other' && product.brand, product.layout,
+            const labels = [product.brand !== 'Other' && product.brand, product.layout, product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
                 /\(renewed\)/i.test(title) && 'Renewed',
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
