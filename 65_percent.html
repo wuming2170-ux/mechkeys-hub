@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best 65% Mechanical Keyboards: Compact with Arrow Keys | MechKeysHub</title>
-    <meta name="description" content="Compare four 65% mechanical keyboard picks for everyday use, budget buyers, wireless setups, and premium typing, plus 60% and 75% layout differences.">
+    <meta name="description" content="See where the arrow keys sit on a 65% keyboard, compare four models by their Delete and navigation keys, and decide between 60%, 65% and 75% layouts.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="65% mechanical keyboard, compact keyboard with arrow keys, 65% keyboard review">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/65_percent.html">
     <meta property="og:title" content="Best 65% Mechanical Keyboards: Compact with Arrow Keys | MechKeysHub">
-    <meta property="og:description" content="Compare four 65% keyboard picks and learn when a compact layout with dedicated arrow keys makes more sense than 60% or 75%.">
+    <meta property="og:description" content="See where the arrow keys sit on a 65% keyboard, compare four models by their Delete and navigation keys, and decide between 60%, 65% and 75% layouts.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/65_percent.html">
     <meta name="twitter:title" content="Best 65% Mechanical Keyboards: Compact with Arrow Keys | MechKeysHub">
-    <meta name="twitter:description" content="Compare four 65% keyboard picks and learn when a compact layout with dedicated arrow keys makes more sense than 60% or 75%.">
+    <meta name="twitter:description" content="See where the arrow keys sit on a 65% keyboard, compare four models by their Delete and navigation keys, and decide between 60%, 65% and 75% layouts.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -53,7 +53,19 @@
             pointer-events: none;
         }
         .decision-card.warning::before { border-top-color: rgba(251, 191, 36, 0.75); }
-
+        #layout, #navigation-keys, #featured-picks-heading, #workflows { scroll-margin-top: 7rem; }
+        .keymap { container-type: inline-size; max-width: 56rem; margin: auto; }
+        .keymap input { accent-color: #67e8f9; width: 1rem; height: 1rem; vertical-align: middle; }
+        .keymap input:checked ~ .wide-map, .keymap input:not(:checked) ~ .short-map { display: none; }
+        .keymap figure { margin-top: 1rem; }
+        .keymap .row-map { display: flex; font: 600 1.8cqw/1 system-ui; }
+        .row-map kbd { display: grid; place-items: center; flex: var(--u,1) 0 0; min-width: 0; height: 6.25cqw; border: .26cqw solid #0f172a; border-radius: .95cqw; background: #334155; color: #f1f5f9; box-shadow: inset 0 -.36cqw #0003; font: inherit; }
+        .row-map .direction { background: #67e8f9; color: #083344; font-size: 2.9cqw; }
+        .row-map .side-key { background: #fcd34d; color: #451a03; }
+        .short-map .keys { width: 93.75%; }
+        .right-keys { display: grid; grid-template-columns: 1fr 1.25fr 1.5fr; align-items: center; gap: 1rem; padding: 1.2rem; border-top: 1px solid #ffffff24; }
+        .right-keys kbd { display: inline-block; border-radius: .4rem; background: #fcd34d; color: #451a03; font: 600 .85rem system-ui; padding: .35rem .45rem; }
+        @media(max-width: 880px) { .right-keys { grid-template-columns: 1fr; gap: .65rem; } }
         /* Mobile Navigation */
         .mobile-menu-btn { display: none; }
         .mobile-nav { display: none; }
@@ -219,10 +231,26 @@
         "mainEntity": [
             {
                 "@type": "Question",
+                "name": "How many keys does a 65% keyboard have?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Many 65% keyboards have 67 or 68 keys. The count varies with the bottom row and the number of keys along the right edge."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do 65% keyboards have arrow keys?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. A typical 65% keyboard has four dedicated arrow keys near the right Shift key. You can press them directly, even when holding Shift or Ctrl."
+                }
+            },
+            {
+                "@type": "Question",
                 "name": "Is a 65% keyboard good for gaming?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. A 65% keyboard leaves more mouse room than a 75% or TKL while keeping dedicated arrow keys. It is a strong gaming layout if you do not need a physical function row."
+                    "text": "Yes, especially for mouse-heavy games. A compact case leaves room for wide swipes. If your game uses F1–F12 for abilities, consider a 75% layout."
                 }
             },
             {
@@ -230,7 +258,7 @@
                 "name": "What keys are missing from a 65% keyboard?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Most 65% keyboards remove the number pad and physical F1–F12 row. They usually keep arrow keys and a small selection of navigation keys, with less-used commands available through an Fn layer."
+                    "text": "Most 65% keyboards omit the number pad and the physical function row. Home, End, Insert and Delete may share a key with another command."
                 }
             },
             {
@@ -238,7 +266,7 @@
                 "name": "What is the difference between 60% and 65% keyboards?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "A 65% keyboard adds dedicated arrow keys and usually a few navigation keys. A 60% keyboard is slightly narrower but places those commands on a function layer."
+                    "text": "A typical 65% adds a column of keys and makes room for arrows by shortening right Shift. Most 60% boards put arrows on a function layer."
                 }
             },
             {
@@ -246,7 +274,7 @@
                 "name": "Should I choose a 65% or 75% keyboard?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Choose 65% for a narrower desk footprint and dedicated arrows. Choose 75% if you use the physical function row often and accept a little more width."
+                    "text": "Choose 65% if you use arrows daily and rarely need function keys. Choose 75% if you want a separate F1–F12 row."
                 }
             },
             {
@@ -254,7 +282,7 @@
                 "name": "Can I use a 65% keyboard for programming?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Dedicated arrow keys make editing and navigation practical, but programmers who rely heavily on F-keys or a full navigation cluster may prefer a 75% or TKL layout."
+                    "text": "Yes. Dedicated arrows help with editing. Check how to type a backtick and reach Home, End and Delete on the exact model you plan to buy."
                 }
             }
         ]
@@ -406,31 +434,66 @@
                 <div class="text-center mb-12">
                     <span class="inline-block px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-full text-sm font-semibold mb-4">65% LAYOUT PICKS</span>
                     <h1 class="text-3xl md:text-5xl font-bold mb-4">Best 65% Mechanical Keyboards</h1>
-                    <p class="text-xl text-gray-300 max-w-3xl mx-auto">65% mechanical keyboards provide dedicated arrow keys while retaining a compact footprint. They are the practical middle ground for buyers who find 60% too dependent on layers but do not need the physical function row of a 75% board.</p>
-                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">Four focused picks for everyday use, budget flexibility, wireless work, and premium typing.</p>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">A 65% keyboard keeps dedicated arrow keys and a few navigation keys in a compact layout. You can move the cursor without holding Fn, but F1–F12 usually share the number row. Start with the keys you use most.</p>
+                    <nav aria-label="On this page" class="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-3 text-cyan-300 underline">
+                        <a href="#layout">Layout diagram</a><a href="#navigation-keys">Compare navigation keys</a><a href="#featured-picks-heading">Four picks</a><a href="#workflows">Daily shortcuts</a>
+                    </nav>
                 </div>
 
-                <!-- Quick Decision -->
-                <div class="mb-16" aria-labelledby="quick-decision-heading">
-                    <h2 id="quick-decision-heading" class="text-3xl font-bold mb-8 text-center">Quick Decision</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                        <div class="decision-card p-6">
-                            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 border border-cyan-300/30 flex items-center justify-center text-cyan-200 mb-4"><i class="fas fa-check"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Choose 65%</h3>
-                            <p class="text-gray-300">You want dedicated arrows, a narrow board, and can use an Fn layer for F1–F12. This is the best balance for most compact-keyboard buyers.</p>
+                <section id="layout" class="mb-12" aria-labelledby="diagram-title">
+                    <h2 id="diagram-title" class="text-2xl md:text-3xl font-bold mb-4 text-center">65% keyboard layout and arrow keys</h2>
+                    <div class="keymap">
+                        <input type="checkbox" id="compare-60">
+                        <label for="compare-60" class="cursor-pointer text-cyan-200 ml-1">Show a 60% layout for comparison</label>
+                        <figure class="wide-map">
+                            <div class="keys" aria-hidden="true">
+                                <div class="row-map"><kbd>Esc</kbd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd><kbd>7</kbd><kbd>8</kbd><kbd>9</kbd><kbd>0</kbd><kbd>-</kbd><kbd>=</kbd><kbd style="--u:2">Back</kbd><kbd class="side-key">Del</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.5">Tab</kbd><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd><kbd>U</kbd><kbd>I</kbd><kbd>O</kbd><kbd>P</kbd><kbd>[</kbd><kbd>]</kbd><kbd style="--u:1.5">\</kbd><kbd class="side-key">PgUp</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.75">Caps</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd>F</kbd><kbd>G</kbd><kbd>H</kbd><kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>;</kbd><kbd>'</kbd><kbd style="--u:2.25">Enter</kbd><kbd class="side-key">PgDn</kbd></div>
+                                <div class="row-map"><kbd style="--u:2.25">Shift</kbd><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>N</kbd><kbd>M</kbd><kbd>,</kbd><kbd>.</kbd><kbd>/</kbd><kbd style="--u:1.75">Shift</kbd><kbd class="direction">↑</kbd><kbd class="side-key">End</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.25">Ctrl</kbd><kbd style="--u:1.25">Win</kbd><kbd style="--u:1.25">Alt</kbd><kbd style="--u:6.25">Space</kbd><kbd>Alt</kbd><kbd>Fn</kbd><kbd>Menu</kbd><kbd class="direction">←</kbd><kbd class="direction">↓</kbd><kbd class="direction">→</kbd></div>
+                            </div>
+                            <figcaption class="mt-4 text-gray-300">In this 68-key example, the <strong class="text-cyan-200">four arrow keys</strong> form an inverted T beside a shorter right Shift. The <strong class="text-amber-200">extra column</strong> holds Delete, Page Up, Page Down and End. Its contents vary by model.</figcaption>
+                        </figure>
+                        <figure class="short-map">
+                            <div class="keys" aria-hidden="true">
+                                <div class="row-map"><kbd>Esc</kbd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd><kbd>7</kbd><kbd>8</kbd><kbd>9</kbd><kbd>0</kbd><kbd>-</kbd><kbd>=</kbd><kbd style="--u:2">Back</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.5">Tab</kbd><kbd>Q</kbd><kbd class="direction">W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd><kbd>U</kbd><kbd>I</kbd><kbd>O</kbd><kbd>P</kbd><kbd>[</kbd><kbd>]</kbd><kbd style="--u:1.5">\</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.75">Caps</kbd><kbd class="direction">A</kbd><kbd class="direction">S</kbd><kbd class="direction">D</kbd><kbd>F</kbd><kbd>G</kbd><kbd>H</kbd><kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>;</kbd><kbd>'</kbd><kbd style="--u:2.25">Enter</kbd></div>
+                                <div class="row-map"><kbd style="--u:2.25">Shift</kbd><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>N</kbd><kbd>M</kbd><kbd>,</kbd><kbd>.</kbd><kbd>/</kbd><kbd style="--u:2.75">Shift</kbd></div>
+                                <div class="row-map"><kbd style="--u:1.25">Ctrl</kbd><kbd style="--u:1.25">Win</kbd><kbd style="--u:1.25">Alt</kbd><kbd style="--u:6.25">Space</kbd><kbd style="--u:1.25">Alt</kbd><kbd class="direction" style="--u:1.25">Fn</kbd><kbd style="--u:1.25">Menu</kbd><kbd style="--u:1.25">Ctrl</kbd></div>
+                            </div>
+                            <figcaption class="mt-4 text-gray-300">A typical 61-key layout saves one key of width. On the wired Redragon K617 Fizz, hold <strong class="text-cyan-200">Fn and press W, A, S or D</strong> for up, left, down or right. Other models can use different shortcuts. <a class="underline text-cyan-300" href="/60_percent.html#arrow-keys">See the 60% arrow shortcuts</a>.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="navigation-keys" class="mb-12" aria-labelledby="column-title">
+                    <h2 id="column-title" class="text-3xl font-bold mb-4">Which 65% keyboards have a dedicated Delete key?</h2>
+                    <p class="text-gray-300 mb-5">Three of these four examples show Delete in the top right. The K6 Pro has a lighting key there. Read each row from left to right for the keys above the right arrow, starting at the top. These are printed legends on the US versions shown in product photos. Check your exact edition and keymap before buying.</p>
+                    <div class="rounded-xl bg-white/5">
+                        <div class="right-keys">
+                            <h3 class="text-lg font-semibold">Glorious GMMK 2 Compact</h3>
+                            <p><kbd>Del</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd> <kbd>End</kbd></p>
+                            <p class="text-gray-300">End sits beside ↑. In a Windows text editor you can jump to the end of a line with one press.</p>
                         </div>
-                        <div class="decision-card warning p-6">
-                            <div class="w-10 h-10 rounded-lg bg-amber-500/20 border border-amber-300/30 flex items-center justify-center text-amber-200 mb-4"><i class="fas fa-compress"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Consider 60%</h3>
-                            <p class="text-gray-300">Maximum mouse room and portability matter more than dedicated arrows. Expect to learn more layer shortcuts.</p>
+                        <div class="right-keys">
+                            <h3 class="text-lg font-semibold">Redragon K631 PRO</h3>
+                            <p><kbd>Del</kbd> <kbd>`~</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd></p>
+                            <p class="text-gray-300">The strap version puts the backtick below Delete. Look one row lower for Page Up.</p>
                         </div>
-                        <div class="decision-card warning p-6">
-                            <div class="w-10 h-10 rounded-lg bg-amber-500/20 border border-amber-300/30 flex items-center justify-center text-amber-200 mb-4"><i class="fas fa-keyboard"></i></div>
-                            <h3 class="text-xl font-bold mb-3">Consider 75%</h3>
-                            <p class="text-gray-300">You regularly use F-keys for work, games, or creative software and can accept a slightly wider footprint.</p>
+                        <div class="right-keys">
+                            <h3 class="text-lg font-semibold">Keychron K6 Pro</h3>
+                            <p><kbd>Lighting</kbd> <kbd>Home</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd></p>
+                            <p class="text-gray-300">Home has its own key. If you use forward Delete often, check the keymap for your operating system.</p>
+                        </div>
+                        <div class="right-keys">
+                            <h3 class="text-lg font-semibold">Ducky One 3 SF Daybreak</h3>
+                            <p><kbd>Del</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd></p>
+                            <p class="text-gray-300">A gap separates Page Down from →. You can feel where the navigation keys stop.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
                 <!-- Featured Picks -->
                 <div class="mb-16" aria-labelledby="featured-picks-heading">
@@ -491,36 +554,24 @@
                 <!-- 65% vs Other Layouts -->
                 <div class="mb-16" aria-labelledby="layout-comparison-heading">
                     <h2 id="layout-comparison-heading" class="text-3xl font-bold mb-8 text-center">65% vs Other Layouts</h2>
-                    <p class="text-gray-400 mb-8 max-w-3xl mx-auto text-center">The deciding question is not how many keys a board has—it is which commands you want without holding Fn.</p>
+                    <p class="text-gray-400 mb-8 max-w-3xl mx-auto text-center">Compare the commands you can reach with one press. Check case dimensions separately, since some 75% boards add height with little extra width.</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                        <a href="/60_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">60%</div><h3 class="text-xl font-bold mb-3">Maximum mouse room</h3><p class="text-gray-400 text-sm mb-3">Dedicated arrows: No · Physical F-row: No</p><p class="text-gray-300">Maximum mouse room and portability.</p></a>
+                        <a href="/60_percent.html#layout" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">60%</div><h3 class="text-xl font-bold mb-3">Maximum mouse room</h3><p class="text-gray-400 text-sm mb-3">Dedicated arrows: Usually no · Physical F-row: No</p><p class="text-gray-300">Maximum mouse room and portability.</p></a>
                         <div class="bg-white/5 rounded-xl p-6 border border-cyan-400/30"><div class="text-sm text-cyan-300 font-semibold mb-2">65%</div><h3 class="text-xl font-bold mb-3">Compact with arrows</h3><p class="text-gray-400 text-sm mb-3">Dedicated arrows: Yes · Physical F-row: No</p><p class="text-gray-300">Compact everyday use with easier navigation.</p></div>
                         <a href="/75_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">75%</div><h3 class="text-xl font-bold mb-3">Arrows plus F-row</h3><p class="text-gray-400 text-sm mb-3">Dedicated arrows: Yes · Physical F-row: Yes</p><p class="text-gray-300">Frequent F-key use without full TKL width.</p></a>
                         <a href="/tkl.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">TKL</div><h3 class="text-xl font-bold mb-3">Traditional spacing</h3><p class="text-gray-400 text-sm mb-3">Dedicated arrows: Yes · Physical F-row: Yes</p><p class="text-gray-300">Traditional spacing and a full navigation cluster.</p></a>
                     </div>
                 </div>
 
-                <!-- Who Should Buy -->
-                <div class="mb-16" aria-labelledby="who-should-buy-heading">
-                    <h2 id="who-should-buy-heading" class="text-3xl font-bold mb-8 text-center">Who Should Buy a 65% Keyboard</h2>
+                <section id="workflows" class="mb-16" aria-labelledby="who-should-buy-heading">
+                    <h2 id="who-should-buy-heading" class="text-3xl font-bold mb-8 text-center">Will a 65% keyboard fit your daily shortcuts?</h2>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Mouse-focused gamers</h3><p class="text-gray-300">Gamers who want more mouse space but still use arrow keys.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Portable everyday setups</h3><p class="text-gray-300">Writers and students who want a portable board with familiar navigation.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">60% users who miss arrows</h3><p class="text-gray-300">60% users who are tired of using Fn shortcuts for arrows.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Compact desk owners</h3><p class="text-gray-300">Minimalist desk owners who rarely use F1–F12.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold mb-3 text-cyan-300">Excel on Windows</h3><p class="text-gray-300">Ctrl + → jumps to the edge of a data region. On the wired K617 Fizz, the same move takes Ctrl + Fn + D. If you enter long columns of figures, consider a separate number pad or a full-size board.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold mb-3 text-cyan-300">Writing and editing</h3><p class="text-gray-300">Hold Shift and tap ← to select one character at a time. If you also use Shift + End to select the rest of a line, check for a dedicated End key on the <a href="#navigation-keys" class="text-cyan-300 underline">right edge</a>.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold mb-3 text-cyan-300">Coding and debugging</h3><p class="text-gray-300">Arrows make small cursor movements easy. If you repeatedly press F5 to continue and F10 to step over code in VS Code on Windows, a <a class="underline text-cyan-300" href="/75_percent.html">75% board with a function row</a> saves a layer change.</p></div>
+                        <div class="decision-card p-6"><h3 class="text-xl font-bold mb-3 text-cyan-300">FPS games on a small desk</h3><p class="text-gray-300">Mark the right edge of the keyboard on your desk and try a long mouse swipe. If the mouse hits the board, compare case widths. A <a class="underline text-cyan-300" href="/60_percent.html#layout">60% layout</a> can free up another key width if you rarely use arrows.</p></div>
                     </div>
-                </div>
-
-                <!-- Who Should Not Buy -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Who Should NOT Buy a 65% Keyboard</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Numpad-dependent workflows</h3><p class="text-gray-300">Spreadsheet users who need a number pad.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Frequent F-key users</h3><p class="text-gray-300">Developers or creators who use F-keys constantly and dislike layers.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Traditional navigation users</h3><p class="text-gray-300">Buyers who want a full, traditionally spaced navigation cluster.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Macro and media power users</h3><p class="text-gray-300">Anyone who needs dedicated media or macro keys more than desk space.</p></div>
-                    </div>
-                </div>
+                </section>
 
                 <!-- How to Choose -->
                 <div class="mb-16" aria-labelledby="how-to-choose-heading">
@@ -539,11 +590,13 @@
                 <div class="mb-16" aria-labelledby="faq-heading">
                     <h2 id="faq-heading" class="text-3xl font-bold mb-8 text-center">FAQ</h2>
                     <div class="space-y-4 max-w-4xl mx-auto">
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 65% keyboard good for gaming?</summary><p class="text-gray-300 mt-3">Yes. A 65% keyboard leaves more mouse room than a 75% or TKL while keeping dedicated arrow keys. It is a strong gaming layout if you do not need a physical function row.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What keys are missing from a 65% keyboard?</summary><p class="text-gray-300 mt-3">Most 65% keyboards remove the number pad and physical F1–F12 row. They usually keep arrow keys and a small selection of navigation keys, with less-used commands available through an Fn layer.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What is the difference between 60% and 65% keyboards?</summary><p class="text-gray-300 mt-3">A 65% keyboard adds dedicated arrow keys and usually a few navigation keys. A 60% keyboard is slightly narrower but places those commands on a function layer.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Should I choose a 65% or 75% keyboard?</summary><p class="text-gray-300 mt-3">Choose 65% for a narrower desk footprint and dedicated arrows. Choose 75% if you use the physical function row often and accept a little more width.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Can I use a 65% keyboard for programming?</summary><p class="text-gray-300 mt-3">Yes. Dedicated arrow keys make editing and navigation practical, but programmers who rely heavily on F-keys or a full navigation cluster may prefer a 75% or TKL layout.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">How many keys does a 65% keyboard have?</summary><p class="text-gray-300 mt-3">Many 65% keyboards have 67 or 68 keys. The count varies with the bottom row and the number of keys along the right edge.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Do 65% keyboards have arrow keys?</summary><p class="text-gray-300 mt-3">Yes. A typical 65% keyboard has four dedicated arrow keys near the right Shift key. You can press them directly, even when holding Shift or Ctrl.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 65% keyboard good for gaming?</summary><p class="text-gray-300 mt-3">Yes, especially for mouse-heavy games. A compact case leaves room for wide swipes. If your game uses F1–F12 for abilities, consider a 75% layout.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What keys are missing from a 65% keyboard?</summary><p class="text-gray-300 mt-3">Most 65% keyboards omit the number pad and the physical function row. Home, End, Insert and Delete may share a key with another command.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What is the difference between 60% and 65% keyboards?</summary><p class="text-gray-300 mt-3">A typical 65% adds a column of keys and makes room for arrows by shortening right Shift. Most 60% boards put arrows on a function layer.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Should I choose a 65% or 75% keyboard?</summary><p class="text-gray-300 mt-3">Choose 65% if you use arrows daily and rarely need function keys. Choose 75% if you want a separate F1–F12 row.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Can I use a 65% keyboard for programming?</summary><p class="text-gray-300 mt-3">Yes. Dedicated arrows help with editing. Check how to type a backtick and reach Home, End and Delete on the exact model you plan to buy.</p></details>
                     </div>
                 </div>
 

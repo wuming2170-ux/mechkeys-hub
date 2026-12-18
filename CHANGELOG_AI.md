@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-C 65% keyboard layout
+
+Type: Preview
+Completed items:
+- Added a CSS-only layout comparison, right-column key legends, practical shortcuts and seven matching FAQ entries. Preserved the title, H1, canonical, product cards and catalog.
+- Checked US legends against the GMMK 2 and K6 Pro card photos, [K631 PRO strap edition](https://redragonshop.com/products/castor-k631-pro-detachable-strap-version) and [One 3 SF Daybreak](https://mechanicalkeyboards.com/products/Ducky-One-3-SF-Daybreak?variant=47607601955116).
+- Linked from the beginner guide, gaming, portable and 60 vs 75 pages. Updated only the 65% sitemap date. Production requires separate approval.
+
 ### 2026-12-18 - R3-B9-B production release
 
 Type: User-approved Production release
