@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-A1 非联盟商品链接（商品图已恢复，正式站验收通过）
+Current Phase: R3-A2 GA4 与 Amazon 点击统计（预览，尚未启用）
+
+### R3-A2（2026-12-18）
+
+- 正式站仍为 R3-A1。当前账号仅显示“开始衡量”。待站长确认本站 GA4 数据流，核对增强型衡量配置，关闭自动出站、站内搜索、表单及浏览器历史自动浏览事件，避免重复和原始查询泄露。再填写 site-analytics.js 中的 measurementId 并重新预览。正式发布须单独批准，之后核验实时报告。
+- 预览在 URL 末尾加 #analytics-test 可本地模拟。正式站仅在访客同意后加载。页面地址不含查询串和片段，来源仅保留 origin。此方案不提供完整 UTM 归因。
+- 在 GA4 注册事件维度 asin 和 page_type。按页面路径和 ASIN 分组，点击率为 amazon_first_click 次数除以 amazon_impression 次数，分母为零时不计算。同一次页面加载的同款商品只记一次曝光（链接至少一半进入视口或发生点击）和一次首次点击，amazon_click 记录所有有效点击。仅代表参与统计访客的购买意向，不代表订单。
 
 ### R3-A1 联盟暂停期间的购买入口（2026-12-18）
 

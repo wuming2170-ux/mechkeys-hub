@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A2 GA4 and Amazon intent events
+
+Type: Preview only
+Completed items:
+- Added a deferred first-party loader to 50 pages. No live GA4 ID configured. No measurement until the owner's stream is verified and visitors opt in. No changes to links, images or catalog records.
+- Tested event dispatch with a mock, including duplicate products, repeated clicks, dynamic inserts, consent withdrawal and search query omission. Preview #analytics-test uses local counters only. Live collection and reports are pending.
+
 ### 2026-12-18 - R3-A1 product images restored in Production
 
 Type: User-approved Production release
