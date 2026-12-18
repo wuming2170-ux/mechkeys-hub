@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B6 brand directory release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 6f35b63 to 16b4a8b1fe77b74b1e6d1313765c2073b744d045. Vercel deployment dpl_EeJPAFMyRDE6ARf1CxtQSX1fm6ZH reached READY on mechkeyshub.com.
+- Verified /brands.html, /brand/index.html and /brand each returned 308 to /brand/ (200), preserving ?ref=b6. Validated 48 distinct sitemap URLs, 23 brand card targets and return links, search and 404, totaling 50 successful HTML checks.
+- Checked mobile links in markup only. Preview browser test recorded one simulated view. No live GA4 events or GSC indexing requests were initiated for production verification.
+
 ### 2026-12-18 - R3-B6 Brand directory URL consolidation
 
 Type: Preview
