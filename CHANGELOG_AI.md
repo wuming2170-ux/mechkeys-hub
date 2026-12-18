@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B4 Leopold guide released
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to 6f35b63ddeeae17bfd7c388ed8bb833d29a13330. Vercel dpl_FYDhQYUymuGoR38geGoDeQkBGq57 READY on mechkeyshub.com. All five HTML pages, the sitemap and the 1200 × 630 PNG returned HTTP 200 and matched the release.
+- Verified canonical, four featured models, four official links, four matching FAQ entries, mobile anchor and FAQ interaction. No overflow at 320, 390, 768, 819, 820 and 1280 px. Confirmed all three new links and navigation from the wireless guide. No Amazon purchase buttons on the brand page. Google recrawl pending.
+
 ### 2026-12-18 - R3-B4 Leopold keyboard guide
 
 Type: Preview
