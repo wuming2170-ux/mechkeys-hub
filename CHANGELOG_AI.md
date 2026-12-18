@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-B production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to 2cbb14559dc8c79aca262a7666051feb3d2d5c1d. Vercel dpl_9nisK1b5RgNpmqsdoE7KtBiqUpXF reached READY.
+- Production HTML and sitemap returned HTTP 200 and matched the approved preview. Checked canonical, 61 keys, 22 mappings, six FAQ entries and four product links.
+- Verified the picks and layout anchors and toggled Fn on and off at 1363 px. Mobile enlargement remains unverified due to a browser connection error. No GSC requests submitted.
+
 ### 2026-12-18 - R3-B9-B 60% keyboard layout and shortcut guide
 
 Type: Preview
