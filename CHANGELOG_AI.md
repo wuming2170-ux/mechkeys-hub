@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A1 product images restored in Production
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to 47e1183d25f61727f0f8c8bd5f52a1181a6b7535. Vercel dpl_EaxdVL2cxuAhwcyw7ERbAEe6LG1x READY on mechkeyshub.com. All 50 HTML pages, the catalog script and search index returned HTTP 200 and matched release length and checksum.
+- Verified visible photos, direct untagged links and no-commission notices on home, SOLAKAKA, Compare (two A75 variants and Meidosa AK96) and mobile AK96 search. All four search images loaded. Image rights remain independently unverified.
+
 ### 2026-12-18 - R3-A1 product photo restoration
 
 Type: Preview
