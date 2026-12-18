@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-A production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 0bcdee9 to 215d32a869aac4cf81b278fa327d91ef3c409294. Vercel deployment dpl_AzMwLvNMASxySMpwg9otctSF8ZWj reached READY.
+- Verified all 16 changed runtime files on mechkeyshub.com against Preview. Confirmed WIN60 HE on the 60% page, WIN68 HE at 65% on the AULA card, and unchanged 65% featured picks.
+- Ran index sync checks and executed downloaded Search and Compare code in Node with 467 searchable and 439 comparable products. WIN68 HE matched 65% only and compared correctly against WIN60 HE. No GSC write.
+
 ### 2026-12-18 - R3-B9-A AULA WIN68 HE layout correction
 
 Type: Preview

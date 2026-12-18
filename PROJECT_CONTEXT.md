@@ -1,9 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B9-A AULA WIN68 HE 布局校正（预览待验收）
+Current Phase: R3-B9-A AULA WIN68 HE 布局校正（正式站验收通过）
 
 ### R3-B9-A（2026-12-18）
+
+- 正式站 215d32a。16 个部署文件与预览一致，使用下载的正式站脚本和数据验证了搜索筛选、比较表及索引同步。
 
 - 仅对 B0DT43NNNF 校正为 65%（68 键）。[AULA 官方规格](https://aulagear.com/products/aula-win68-he-series) 明确为 65%，[同 ASIN 记录](https://www.u-buy.co.uk/product/PRW12YU5C-aula-win68-he-mechanical-gaming-keyboard-60-hall-effect-magnetic-switch-rapid-trigger-mode-adjustable-actuation-8000hz-polling-rate-rgb-backlit) 标明 68 键，站内对应商品图可见独立方向键和右侧导航列。零售标题中的 60% 与配列冲突。未直接读取 Amazon 当前详情页。
 - 60% 竞技位换为 [AULA WIN60 HE](https://aulagear.com/products/aula-win60he-max)（B0DSMWJD6M，61 键，站内对应图无独立方向键），保留 WIN68 HE 品牌卡、图片、搜索与比较入口。未改 65% 四款精选。历史内嵌数据保留，由 product-quarantine.js 按 ASIN 校正。
