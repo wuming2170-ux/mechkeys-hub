@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A1 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main to 4712583c3ff0a277a30aaa15e7e8bdc420a7b664. Vercel dpl_Dv9EAmvFXs3rHKsVReuJa8NTna2Q READY on mechkeyshub.com. All 50 HTML pages, the catalog script and search index returned HTTP 200 and matched the release. No old tracking tag or paid-link wording found in these files.
+- Verified ordinary product links on the homepage, Compare, Filco, 75%, Best Value, static comparison and Search. Checked distinct A75 targets and the unavailable renewed listing. The first keyboard search showed a temporary failure. Versioned files matched and four subsequent queries succeeded, including 416 keyboard results with 368 links. Cause unconfirmed.
+- No Associates application or credential rotation performed.
+
 ### 2026-12-18 - R3-A1 Non-affiliate shopping links
 
 Type: Shopping links and disclosures

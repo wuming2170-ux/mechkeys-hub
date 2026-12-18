@@ -1,9 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-A1 非联盟商品链接（Preview 阶段）
+Current Phase: R3-A1 非联盟商品链接（已正式上线）
 
 ### R3-A1 联盟暂停期间的购买入口（2026-12-18）
+
+- main 与正式域名均为 `4712583c3ff0a277a30aaa15e7e8bdc420a7b664`，52 个线上资源与发布版本一致。搜索首测暂时不可用，随后四次查询成功，后续留意加载稳定性。历史密钥仍需账户持有人轮换。
 
 - 基于正式站 fec46cf 与 R2 结项记录 6cb554a。当前不参加 Amazon 联盟，不使用历史追踪标签、佣金声明或外部商品图。历史日志中的旧要求仅作追溯。
 - 确认过的购买目标使用 https://www.amazon.com/dp/{ASIN}/，保留 nofollow 和 noopener。索引原有的广告跳转只保留商品标识，不新增购买入口。sourceImageId 是历史去重标识，不是图片地址。
