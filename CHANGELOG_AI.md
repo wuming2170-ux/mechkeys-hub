@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C3 production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from cb356a9 to 4de9fc5816759af135f0a48613557f15ef5631e6. Vercel dpl_JAK52rEGZPPxRTxX4DmVCQVDaSio reached READY.
+- All 15 changed pages on mechkeyshub.com returned HTTP 200 without redirects and matched Preview byte for byte. Sitemap and product trust script matched baseline.
+- Local Chromium with downloaded production files passed 90 viewport checks. Verified all 30 links at 390 px, 15 section landing positions and 16 featured ASIN matches. Existing cards, links, image sources and head metadata were preserved. No GSC submission.
+
 ### 2026-12-18 - R3-C3 Contextual links between keyboard layouts and brands
 
 Type: Preview
