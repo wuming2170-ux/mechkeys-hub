@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B7 Search descriptions and social previews
+
+Type: Preview
+Completed items:
+- Removed duplicate descriptions on 17 pages and promoted the existing homepage hero to H1 without changing its text or classes.
+- Supplied a 1200 × 630 default JPEG with dimensions and alt text. Added social cards to the directory and 22 brand pages while retaining the Leopold image.
+- Preserved canonical URLs, noindex on search, brand redirects, scripts, product data and sitemap. Production pending approval.
+
 ### 2026-12-18 - R3-B6 brand directory release
 
 Type: User-approved Production release
