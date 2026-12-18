@@ -1,7 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B12-B Full Size 布局页 SEO 优化（正式站已发布）
+Current Phase: R3-C2 品牌页基础可信度、比较文案及移动端修复（Preview）
+
+### R3-C2（2026-12-18）
+
+- 19 个品牌详情页更新介绍、分享摘要、比较入口和小屏排版，品牌目录同步短句。HyperX 归属和 GMMK 展开错误已纠正。未更改商品、ASIN、链接、站点地图及索引设置。65% 精选与品牌目录的版本覆盖差异仍待单独核实。待预览确认。
 
 ### R3-B12-B（2026-12-18）
 

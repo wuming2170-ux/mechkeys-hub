@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C2 Brand information, Compare prompts and mobile headers
+
+Type: Preview
+Completed items:
+- Replaced unsupported promotional language and stale model references in brand summaries. Corrected the [HyperX acquisition](https://investor.hp.com/news-events/news/news-details/2021/HP-Inc.-Completes-Acquisition-of-HyperX/default.aspx) and removed the incorrect GMMK expansion. Updated brand directory captions and social descriptions.
+- Clarified manual selection of two or three keyboards on 19 brand pages. Made the product count wrap and the header stack on small screens. No new product listings or changes to links, analytics, robots or sitemap.
+- Local Chromium checked 23 brand pages and their directory at 320, 360, 375, 390, 768 and 1440 px. No horizontal overflow. Verified 424 unchanged articles, 420 image sources and 416 Amazon links. Compare offered 439 choices, displayed two and three selections and blocked a fourth.
+
 ### 2026-12-18 - R3-B12-B production release
 
 Type: User-approved Production release
