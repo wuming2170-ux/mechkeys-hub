@@ -26,7 +26,8 @@ function add(row, page) {
     const asin = identity(row);
     const prev = byId.get(asin);
     if (prev) {
-        if (!page || prev.brand !== row.brand || prev.sourceImageId !== row.sourceImageId ||
+        const imageId = url => (url || '').split('._')[0];
+        if (!page || prev.brand !== row.brand || imageId(prev.image) !== imageId(row.image) ||
             ['name', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity'].some(k => prev[k] !== row[k])) {
             throw Error('Review duplicate or conflicting source for ' + asin);
         }
@@ -38,7 +39,7 @@ function add(row, page) {
     const eligible = page === 'compare.html' && !row.purchasePaused &&
         row.brand !== 'Leopold' && !hold.has(asin) && direct && direct[1].toUpperCase() === asin;
     additions.push({
-        source, amazon_asin: asin, name: row.name.trim(), brand: row.brand, sourceImageId: row.sourceImageId,
+        source, amazon_asin: asin, name: row.name.trim(), brand: row.brand, image: row.image,
         url: eligible ? 'https://www.amazon.com/dp/' + asin + '/' : '',
         layout: row.layout, switch_type: row.switch_type,
         ...(row.purchasePaused ? {purchasePaused: true} : {})
@@ -62,7 +63,7 @@ if (displayed.length !== byId.size || new Set(displayed.map(identity)).size !== 
 }
 for (const row of displayed) {
     const ref = byId.get(identity(row));
-    if (['name', 'brand', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity', 'sourceImageId'].some(k => row[k] !== ref[k])) {
+    if (['name', 'brand', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity', 'image'].some(k => row[k] !== ref[k])) {
         throw Error('Search presentation drift for ' + identity(row));
     }
 }

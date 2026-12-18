@@ -181,7 +181,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3a1"></script>
+    <script src="/product-quarantine.js?v=r3a1img"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -283,6 +283,10 @@
 
     <template id="result-card">
         <article class="product-card rounded-2xl p-5 card-hover border border-white/10">
+            <div class="aspect-video bg-white rounded-xl mb-4 flex items-center justify-center overflow-hidden">
+                <img loading="lazy" class="w-full h-full object-contain p-2" alt="">
+                <span hidden class="text-sm text-slate-600">Image unavailable</span>
+            </div>
             <p data-brand class="mb-2 text-sm font-semibold text-indigo-300"></p>
             <h3 class="mb-5 text-base font-semibold leading-snug text-slate-100"></h3>
             <div class="mt-auto">
@@ -379,7 +383,7 @@
     // Load search index
     async function loadSearchIndex() {
         try {
-            const response = await fetch('/search-index.json?v=r3a1');
+            const response = await fetch('/search-index.json?v=r3a1img');
             if (!response.ok) throw new Error('Search index HTTP error');
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Invalid search index');
@@ -453,6 +457,19 @@
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
+
+            const image = card.querySelector('img');
+            const showFallback = () => {
+                image.nextElementSibling.hidden = false;
+                image.remove();
+            };
+            image.alt = title;
+            if (product.image) {
+                image.addEventListener('error', showFallback, {once: true});
+                image.src = product.image;
+            } else {
+                showFallback();
+            }
 
             const link = card.querySelector('a');
             const notice = card.querySelector('[data-unavailable]');

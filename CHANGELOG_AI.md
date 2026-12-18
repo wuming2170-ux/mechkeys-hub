@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A1 product photo restoration
+
+Type: Preview
+Completed items:
+- Restored the prior product images in static cards, catalog views, Search and Compare at the owner's request. Kept untagged purchase URLs, unavailable states and the no-commission notice. Separate rights to the existing images have not been verified.
+- Checked index regeneration, 467 searchable entries, 439 Compare choices, 59 exclusions and prior photo mappings. Production remains at 4712583 pending review.
+
 ### 2026-12-18 - R3-A1 Production confirmation
 
 Type: User-approved release
