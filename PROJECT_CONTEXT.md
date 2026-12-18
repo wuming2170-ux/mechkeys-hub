@@ -1,11 +1,16 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-C6 Razer 品牌页 SEO 深度重构（Preview）
+Current Phase: R3-C7 Corsair 品牌页 SEO 深度重构（Preview）
+
+### R3-C7（2026-12-18）
+
+- Corsair 品牌页新增 10 款配置对照，说明 K70 PRO TKL 混合轴体、GALLEON 数字区和 K65 布局差异。新增系列与布局筛选、搜索、面包屑及七条 FAQ。保留 16 条商品、图片和购买链接。Sitemap 仅更新此页日期。等待上线确认。
+- R3-C6 发布后，Razer 页在 GSC 显示已编入索引，已请求重新编入索引一次，Google 确认加入优先抓取队列。
 
 ### R3-C6（2026-12-18）
 
-- Razer 品牌页新增 BlackWidow 与 Huntsman 分布局对照、8KHz 版本说明、系列和轴体筛选、搜索、面包屑及七条 FAQ。两款 Huntsman Mini 标题和图片说明移除未核实功能。保留 19 条商品、图片地址和购买链接。Sitemap 仅更新此页日期。等待上线确认。
+- Razer 品牌页新增 BlackWidow 与 Huntsman 分布局对照、8KHz 版本说明、系列和轴体筛选、搜索、面包屑及七条 FAQ。两款 Huntsman Mini 标题和图片说明移除未核实功能。保留 19 条商品、图片地址和购买链接。Sitemap 仅更新此页日期。正式站已发布 b42b45e，页面和站点地图均与已审核源码一致。12 个站内目标和两个布局锚点已验证。下载正式页面后通过八档屏宽和筛选测试。未提交 GSC 请求。
 - R3-C5 发布后，Logitech 页已通过 GSC 请求编入索引一次，Google 已确认加入优先抓取队列。
 
 ### R3-C5（2026-12-18）
