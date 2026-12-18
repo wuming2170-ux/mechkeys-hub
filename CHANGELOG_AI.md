@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B6 Brand directory URL consolidation
+
+Type: Preview
+Completed items:
+- Pointed navigation, the 404 page, brand return links and sitemap.xml to /brand/. Made all 23 directory card URLs root-relative.
+- Configured permanent redirects from /brands.html, /brand/index.html and /brand to /brand/. Replaced the legacy page with a direct fallback for static hosts without redirect support.
+- Preserved all brand detail URLs, product content and GA4 settings. Production pending approval.
+
 ### 2026-12-18 - R3-B4 Leopold keyboard guide
 
 Type: Preview

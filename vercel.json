@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    { "source": "/brands.html", "destination": "/brand/", "permanent": true },
+    { "source": "/brand/index.html", "destination": "/brand/", "permanent": true },
+    { "source": "/brand", "destination": "/brand/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

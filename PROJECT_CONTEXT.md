@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B4 Leopold 品牌选购指南（预览待验收）
+Current Phase: R3-B6 品牌目录入口统一（预览待验收）
+
+### R3-B6（2026-12-18）
+
+- 正式站基线 6f35b63。GSC 已选择 /brand/ 为规范网址。导航、404 页面、品牌返回链接和站点地图统一到 /brand/，保留 23 个品牌详情地址。
+- 预览需验证 /brand、/brand/index.html 和 /brands.html 单跳到 /brand/，并检查品牌卡片、查询参数和浏览统计。
 
 ### R3-B4（2026-12-18）
 
