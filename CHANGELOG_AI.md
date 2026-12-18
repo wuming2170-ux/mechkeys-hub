@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-A AULA WIN68 HE layout correction
+
+Type: Preview
+Completed items:
+- Corrected B0DT43NNNF to 65% in the shared display rules, search index and AULA card. Retained historical inputs. Updated cache versions on the 13 consumers.
+- Replaced the 60% competitive pick, image, copy, link and exclusion ID with the existing 61-key WIN60 HE (B0DSMWJD6M). Preserved the WIN68 HE image and purchase link on the brand page.
+- Verified index sync, layout searches and comparison output. All nine changed runtime catalog entries belong to the same ASIN. Production pending approval.
+
 ### 2026-12-18 - R3-B7 production release
 
 Type: User-approved Production release

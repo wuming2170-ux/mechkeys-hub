@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3a1img"></script>
+    <script src="/product-quarantine.js?v=r3b9a"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -388,7 +388,7 @@
     // Load search index
     async function loadSearchIndex() {
         try {
-            const response = await fetch('/search-index.json?v=r3a1img');
+            const response = await fetch('/search-index.json?v=r3b9a');
             if (!response.ok) throw new Error('Search index HTTP error');
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Invalid search index');

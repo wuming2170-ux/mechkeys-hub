@@ -681,6 +681,8 @@
     ]);
 
     const layoutOverrides = specIndex([
+        // WIN68 HE: AULA specifies 65%, verified against the 68-key listing photo.
+        ["65%", 'B0DT43NNNF'],
         // AK96 key count is known. Neither percentage layout follows from it.
         ['96-key', 'B0FDW8TNWL B0FGYBW71Y'],
         ['96%', 'B09YZ3BNYP B08JCVPZPQ'],
@@ -885,6 +887,7 @@
     // R2-D3: retain condition from the longer same-ASIN title. Drop broken
     // trailing fragments without inferring missing words or variants.
     const catalogTitles = Object.freeze({
+        "B0DT43NNNF": "AULA WIN68 HE 65% Wired Gaming Keyboard, 68 Keys, Hall Effect Magnetic Switches, Dedicated Arrow Keys, RGB, Black",
         // R2-E3: omit unsupported layout and sound claims from search terms.
         "B0FDW8TNWL": "GEEZER AK96 96-Key Wired Mechanical Gaming Keyboard – Pre-Lubed Red Switches, LED Backlighting, Volume Knob for PC, Mac and Windows",
         "B0FGYBW71Y": "Meidosa AK96 96-Key Wired Mechanical Gaming Keyboard – LED Backlighting, Volume Knob for PC, Mac and Windows (Grey)",
