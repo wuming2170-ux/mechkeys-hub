@@ -265,7 +265,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2e1"></script>
+    <script src="/product-quarantine.js?v=r2e2"></script>
     </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12817,8 +12817,8 @@ const topProducts = [
                 <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
                 <span class="text-6xl hidden items-center justify-center">⌨️</span>
             </div>
-            <h3 class="text-xl font-bold mb-2">${p.name}</h3>
-            <p class="text-gray-400 text-sm mb-4">${p.tagline || ''}</p>
+            <h3 class="text-xl font-bold mb-2 break-words">${p.name}</h3>
+            ${p.tagline ? `<p class="text-gray-400 text-sm mb-4">${p.tagline}</p>` : ''}
             ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
             <a rel="sponsored noopener" href="${p.url}" target="_blank" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
                 Check Price on Amazon →

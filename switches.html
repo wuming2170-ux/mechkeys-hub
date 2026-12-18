@@ -269,7 +269,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2e1"></script>
+    <script src="/product-quarantine.js?v=r2e2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -12847,7 +12847,7 @@
                         <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
                         <span class="text-6xl hidden items-center justify-center">⌨️</span>
                     </div>
-                    <h3 class="text-lg font-bold mb-2 line-clamp-2">${p.name}</h3>
+                    <h3 class="text-lg font-bold mb-2 break-words">${p.name}</h3>
                     ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 line-clamp-3">${p.description[0]}</p>` : ''}
                     ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                     <a href="${p.url}" target="_blank" rel="sponsored noopener" class="block w-full py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-center text-sm font-semibold transition">

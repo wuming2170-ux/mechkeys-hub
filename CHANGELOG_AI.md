@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E2 Product titles and layout corrections
+
+Type: Product data trust
+Completed items:
+- Reconciled 138 Compare titles including 75 mid-word cuts, removed duplicate legacy excerpts and aligned brand headings and image alt text with the same ASIN. Allowed wrapping on 343 previously single-line brand headings and in dynamic cards.
+- Corrected B09YZ3BNYP and B08JCVPZPQ to 96% and removed conflicting full-size labels. Search now returns 32 for 96% and 88 for Full Size.
+- Checked 4,736 dynamic occurrences and 417 brand cards with ASINs. Search index check passed for 467 available listings, 59 exclusions and 407 purchase links. Preserved E1 connection data.
+- Preview only. Production approval pending.
+
 ### 2026-12-18 - R2-E1 Production confirmation
 
 Type: User-approved release

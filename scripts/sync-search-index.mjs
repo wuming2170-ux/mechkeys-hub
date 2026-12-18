@@ -28,7 +28,7 @@ function add(row, page) {
     if (prev) {
         const imageId = url => (url || '').split('._')[0];
         if (!page || prev.brand !== row.brand || imageId(prev.image) !== imageId(row.image) ||
-            ['layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity'].some(k => prev[k] !== row[k])) {
+            ['name', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity'].some(k => prev[k] !== row[k])) {
             throw Error('Review duplicate or conflicting source for ' + asin);
         }
         return;
@@ -63,7 +63,7 @@ if (displayed.length !== byId.size || new Set(displayed.map(identity)).size !== 
 }
 for (const row of displayed) {
     const ref = byId.get(identity(row));
-    if (['brand', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity', 'image'].some(k => row[k] !== ref[k])) {
+    if (['name', 'brand', 'layout', 'switch_type', 'hot_swap', 'rgb', 'barebones', 'connectivity', 'image'].some(k => row[k] !== ref[k])) {
         throw Error('Search presentation drift for ' + identity(row));
     }
 }

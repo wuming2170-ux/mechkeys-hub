@@ -234,7 +234,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r2e1"></script>
+    <script src="/product-quarantine.js?v=r2e2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -15635,7 +15635,7 @@ document.addEventListener('click', function(e) {
                 <div class="more-product-image bg-slate-900/80 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5">
                     <img loading="lazy" src="${escapeHtml(product.image)}" alt="${escapeHtml(meta.name)}" class="product-image">
                 </div>
-                <h3 class="product-title-clamp text-lg font-bold mb-2">${escapeHtml(meta.name)}</h3>
+                <h3 class="break-words text-lg font-bold mb-2">${escapeHtml(meta.name)}</h3>
                 <p class="text-gray-400 text-sm mb-5">${escapeHtml(meta.note)}</p>
                 <a href="https://www.amazon.com/dp/${meta.asin}/?tag=mechkeyshub-20" target="_blank" rel="sponsored noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a><span class="mt-2 block text-center text-xs text-slate-300">Paid link</span>
             </article>

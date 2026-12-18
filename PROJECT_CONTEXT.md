@@ -11,6 +11,12 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
+### R2-E2 商品标题和布局（2026-12-18，Preview 阶段）
+
+- 按同一 ASIN 的完整目录标题校正旧摘要，保留套件与翻新提醒。品牌卡和分类页允许标题换行。新增商品请复核同一 ASIN 的标题、变体、图片与布局，并运行 node scripts/sync-search-index.mjs --check。
+- B09YZ3BNYP 和 B08JCVPZPQ 归入 96%，退出 Full Size。依据为 [Glorious GMMK 2 96% 产品指南](https://www.gloriousgaming.com/en-de/pages/guide-gmmk2-96) 及 RK100 对应 ASIN 记录中的 96% 和 100 键标注。未按整个型号系列批量更改。
+- 基于正式版 674fce9 和验收记录 5a331dd。保留 E1 连接方式、原始历史记录、链接和隔离范围。未逐一核实 Amazon 在售变体。
+
 ### R2-E1 连接方式治理（2026-12-18，已正式上线）
 
 - main 与 Production 均为 `674fce9f2e0d94d42b49716ba271ac1ef4505223`。正式域名 16 个变更文件与 Preview 一致，搜索和 Compare 验收通过。129 条搜索记录和 119 条 Compare 记录的连接方式仍未知，按证据逐项补充。

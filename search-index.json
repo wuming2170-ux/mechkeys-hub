@@ -3220,7 +3220,7 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B0DZ28ZGYL",
-    "name": "AULA S99 Gaming Keyboard, Wireless Computer Keyboards, Tri-Mode Bluetooth/2.4GHz/USB-C Custom Creamy",
+    "name": "AULA S99 Gaming Keyboard, Wireless Computer Keyboards, Tri-Mode Bluetooth/2.4GHz/USB-C",
     "brand": "AULA",
     "image": "https://m.media-amazon.com/images/I/61r9aziJGFL._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B0DZ28ZGYL/?tag=mechkeyshub-20",
@@ -3320,7 +3320,7 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B07KXS9N69",
-    "name": "FC750R PD Mechanical Keyboard with Cherry MX Red Switch for Windows/Mac (Tenkeyless/TKL, Black Case, Black/Dark Gray PBT Doubleshot Keycaps, 87 Keys",
+    "name": "FC750R PD Mechanical Keyboard with Cherry MX Red Switch for Windows/Mac (Tenkeyless/TKL, Black Case, Black/Dark Gray PBT Doubleshot Keycaps, 87 Keys)",
     "brand": "Leopold",
     "image": "https://m.media-amazon.com/images/I/71kjYtuPCWL._AC_UY218_.jpg",
     "url": "",
@@ -3360,7 +3360,7 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B0DBZGH5XM",
-    "name": "Kisnt KN85 Wireless Mechanical Gaming Keyboard, 75% Layout with RGB Backlit, Custom Hot Swappable, Creamy",
+    "name": "Kisnt KN85 Wireless Mechanical Gaming Keyboard, 75% Layout with RGB Backlit, Custom Hot Swappable",
     "brand": "Kisnt",
     "image": "https://m.media-amazon.com/images/I/714ycqhrb5L._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B0DBZGH5XM/?tag=mechkeyshub-20",
@@ -3380,7 +3380,7 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B09TR4Y91J",
-    "name": "RisoPhy Mechanical Gaming Keyboard, RGB 104 Keys Ultra-Slim LED Backlit USB Wired Keyboard with Blue",
+    "name": "RisoPhy Mechanical Gaming Keyboard, RGB 104 Keys Ultra-Slim LED Backlit USB Wired Keyboard",
     "brand": "RisoPhy",
     "image": "https://m.media-amazon.com/images/I/71T1WQSxp9L._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B09TR4Y91J/?tag=mechkeyshub-20",
@@ -4640,11 +4640,11 @@
   {
     "source": "catalog-v1",
     "amazon_asin": "B08JCVPZPQ",
-    "name": "RK ROYAL KLUDGE RK100 Wireless Mechanical Keyboard RGB Backlit Bluetooth5.1/2.4G/Wired 96% Full Size 100-Key Hot Swappable Gaming Keyboard Brown Switch Carbon",
+    "name": "RK Royal Kludge RK100 96% Wireless Mechanical Keyboard – 100 Keys, Bluetooth 5.1 / 2.4G / Wired, RGB, Hot-Swappable Brown Switches, Carbon",
     "brand": "RK Royal Kludge",
     "image": "https://m.media-amazon.com/images/I/713MMRAIaUL._AC_UY218_.jpg",
     "url": "https://www.amazon.com/dp/B08JCVPZPQ/?tag=mechkeyshub-20",
-    "layout": "Full Size",
+    "layout": "96%",
     "switch_type": "Tactile Brown"
   },
   {
