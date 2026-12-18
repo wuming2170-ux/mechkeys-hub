@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-C production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 2cbb145 to 64f0f7c149c9fd4b4c34da8ba506c3bd41106709. Vercel dpl_DuYxa3yQXyHNDeF8TeujUtt8HtYm reached READY.
+- Five HTML pages and sitemap.xml returned HTTP 200 and matched Preview byte for byte on mechkeyshub.com. Verified canonical, four inbound links, four product destinations and seven visible FAQ entries against JSON-LD.
+- Verified the 68/61-key toggle and navigation link at 2560px and 390px in the production browser. No GSC request submitted.
+
 ### 2026-12-18 - R3-B9-C 65% keyboard layout
 
 Type: Preview
