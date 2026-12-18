@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C2 production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 590711c to cb356a9396ff79510df3a7b0d05268ab091c8682. Vercel dpl_H5nDZB5zaK3CsngaiyH92Pt6NHmF reached READY.
+- All 20 modified pages returned HTTP 200 from mechkeyshub.com and matched Preview byte for byte. The four unchanged brand pages, Compare and product trust script matched the test baseline.
+- Local Chromium with downloaded production files passed 144 viewport checks. All 424 articles, 420 image sources and 416 Amazon links were retained. Compare displayed two and three selections and blocked a fourth. External images and Amazon listings were not tested. No GSC submissions.
+
 ### 2026-12-18 - R3-C2 Brand information, Compare prompts and mobile headers
 
 Type: Preview
