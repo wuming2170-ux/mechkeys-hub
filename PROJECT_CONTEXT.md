@@ -1,6 +1,6 @@
 # PROJECT_CONTEXT.md
 
-Last Updated: 2026-12-17
+Last Updated: 2026-12-18
 Current Phase: Product Data Trust Audit & Remediation
 
 ## 开发进度与接续计划（2026-12-17）
@@ -10,6 +10,10 @@ Current Phase: Product Data Trust Audit & Remediation
 - 13 个页面已接入商品隔离。B08TVN6M4K、B07QXVCNZZ、B0B3SDTHC8 继续隔离，原始证据保留。恢复前需核实同一 ASIN 的实际变体并单独获批。过滤中断时清空整批，搜索索引故障时显示提示。
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
+
+### R2-D3 正式上线（2026-12-18）
+
+正式提交 4eed44241506c95442b495456df0f949e4109d7a，Vercel dpl_EjBQGKZxggVHir4y7dRCFkEYbWfn READY。正式站 15 个变更文件与批准提交一致。526 条索引中 59 条仍排除，467 个独立 ASIN 均可精确检索。407 个带联盟标签的购买入口，60 条只展示信息。439 条 Compare 规格一致，8 款裸套件均可搜索。390、768、1440 像素下 416 条 keyboard 结果无标题截断及横向溢出。未核验 Amazon 实时变体及库存。
 
 ### R2-D3 搜索索引覆盖和商品一致性（2026-12-17）
 

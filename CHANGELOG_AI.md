@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-D3 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main from 90104da1647bae8fec647067b9b18bc42e541f0e to 4eed44241506c95442b495456df0f949e4109d7a. Vercel dpl_EjBQGKZxggVHir4y7dRCFkEYbWfn READY on mechkeyshub.com.
+- All 15 changed site files matched the approved commit over HTTP 200. Tested the deployed index and matching logic. Each of 467 eligible ASINs matched once. All 59 exclusions stayed out. All 439 Compare entries matched search on brand, layout, switch, kit, RGB and hot-swap fields.
+- Confirmed 407 tagged purchase links, 213 new, plus 60 information-only listings. No live Amazon variant or inventory checks.
+- Checked 416 keyboard results at 390, 768 and 1440 px without title clipping or page overflow. Tested 8 kits, 11 renewed listings, 12 Keychron 75% hot-swap results, restricted and unavailable cases, homepage navigation, Compare, Razer and Glorious.
+
 ### 2026-12-17 - R2-D3 search coverage and listing consistency
 
 Type: Product search, Preview only. Production approval pending.
