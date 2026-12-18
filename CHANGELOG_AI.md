@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-C production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from c040537 to 0dedb7f43288686c9924f0e5b4a3cd4d9a8b9880. Vercel dpl_A7mwRNA1u96QPsGL7KyTPYp488Zw reached READY.
+- Four live HTML pages and sitemap.xml returned HTTP 200 and matched Preview byte for byte. Verified canonical, three inbound links, seven FAQ entries, breadcrumb and 87/104 key counts. No ItemList.
+- Tested downloaded production files in local Chromium at 320, 390, 768 and 1440 px. Layout switch, anchors, FAQ, catalog filter and failed trust-script protection passed. The four picks and 53 additional products preserved the 57 image URLs and purchase destinations. No GSC request submitted.
+
 ### 2026-12-18 - R3-B11-C TKL layout and buying guide
 
 Type: Preview
