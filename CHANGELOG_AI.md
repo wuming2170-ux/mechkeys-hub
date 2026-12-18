@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B12-A1 production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 0dedb7f to 73e284110c890e6a8d557ffff3d5cdf6b83f906b. Vercel dpl_wgNMpBacYoWAPBnYt8iNHPU2gvGi reached READY.
+- All 18 changed site assets returned HTTP 200 from mechkeyshub.com and matched the approved preview files byte for byte.
+- Local Chromium with downloaded production assets at 390 and 1440 px verified 79 Full Size cards, 79 image elements and 77 purchase links. Checked GALLEON, Renewed, Keychron wired searches, three brand pages and Compare. No uncaught page errors. External image loads and Amazon offers were not tested. No GSC request.
+
 ### 2026-12-18 - R3-B12-A1 Full Size product trust
 
 Type: Preview
