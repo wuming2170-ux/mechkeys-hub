@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B12-A1 Full Size product trust
+
+Type: Preview
+Completed items:
+- Reclassified B0G3PN1VS4 as Custom / Stream Deck. Removed the office/numpad verdict and clarified the missing traditional keypad in Search and on the brand page. See [Corsair support](https://help.corsair.com/hc/en-us/articles/43225050091665-Keyboard-GALLEON-100-SD-Detailed-Information).
+- Preserved B0DCHR635V's Renewed listing and image with a condition warning. Paused its purchase links based on the existing listing title. No live Amazon offer verification.
+- Added USB-C wired alongside Bluetooth and 2.4 GHz for [K10 Max](https://www.keychron.com/products/keychron-k10-max-qmk-wireless-mechanical-keyboard) B0D631D7N9 and B0D62Z6BJY and [V6 Max](https://www.keychron.com/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard) B0D14L7VZ6 and B0DMCXJ9VB.
+- Refreshed shared script and search index versions. Index check passed. Only six ASINs changed in the runtime catalog comparison. Local Chromium at 390 and 1440 px showed 79 Full Size cards, 79 image elements and 77 purchase links. Checked Search, Compare and three brand pages.
+
 ### 2026-12-18 - R3-B11-C production release
 
 Type: User-approved Production release

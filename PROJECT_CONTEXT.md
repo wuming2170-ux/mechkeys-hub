@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B11-C TKL 布局页重构（正式站已发布）
+Current Phase: R3-B12-A1 Full Size 商品可信度修复（Preview）
+
+### R3-B12-A1（2026-12-18）
+
+- GALLEON 100 SD 改为 Custom / Stream Deck，保留搜索、品牌和对比展示。Glorious 黑色 GMMK 3 Renewed 保留图片与翻新说明，暂停购买。K10 Max 和 V6 Max 各两个变体补齐 USB-C 有线连接。
+- 本地 Chromium 验证 Full Size 79 张商品卡、79 张图片、77 个购买链接。Cherry KC200 维持暂停。搜索 full size 包含套件等，85 条。等待预览确认。
 
 ### R3-B11-C（2026-12-18）
 

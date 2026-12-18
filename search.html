@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3b9a"></script>
+    <script src="/product-quarantine.js?v=r3b12a1"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -388,7 +388,7 @@
     // Load search index
     async function loadSearchIndex() {
         try {
-            const response = await fetch('/search-index.json?v=r3b9a');
+            const response = await fetch('/search-index.json?v=r3b12a1');
             if (!response.ok) throw new Error('Search index HTTP error');
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Invalid search index');
@@ -456,7 +456,8 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            const labels = [product.brand !== 'Other' && product.brand, product.layout, product.connectivity,
+            const labels = [product.brand !== 'Other' && product.brand, product.layout,
+                product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
                 /\(renewed\)/i.test(title) && 'Renewed',
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
