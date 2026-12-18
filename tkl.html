@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best TKL Mechanical Keyboards 2026 - Tenkeyless Reviews | MechKeys Hub</title>
-    <meta name="description" content="Compare tenkeyless mechanical keyboards for typing and gaming. See how TKL keeps the function row, arrows and navigation keys while freeing up mouse space.">
+    <title>Best TKL Mechanical Keyboards | Tenkeyless Layout &amp; Picks</title>
+    <meta name="description" content="Compare four TKL mechanical keyboards, see how 87-key and 88-key layouts differ, and toggle the number pad to compare tenkeyless with full size.">
 
     <!-- SEO Meta Tags -->
-    <meta name="keywords" content="TKL mechanical keyboard, tenkeyless keyboard, 80% keyboard, TKL keyboard review, best TKL keyboard, gaming keyboard without numpad, 87 key mechanical keyboard">
+
     <link rel="canonical" href="https://mechkeyshub.com/tkl.html">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/tkl.html">
-    <meta property="og:title" content="Best TKL Mechanical Keyboards 2026 - Tenkeyless | MechKeys Hub">
-    <meta property="og:description" content="Compare tenkeyless mechanical keyboards for typing and gaming. See how TKL keeps the function row, arrows and navigation keys while freeing up mouse space.">
+    <meta property="og:title" content="Best TKL Mechanical Keyboards | Tenkeyless Layout &amp; Picks">
+    <meta property="og:description" content="Compare four TKL mechanical keyboards, see how 87-key and 88-key layouts differ, and toggle the number pad to compare tenkeyless with full size.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/tkl.html">
-    <meta name="twitter:title" content="Best TKL Mechanical Keyboards 2026 - Tenkeyless | MechKeys Hub">
-    <meta name="twitter:description" content="Compare tenkeyless mechanical keyboards for typing and gaming. See how TKL keeps the function row, arrows and navigation keys while freeing up mouse space.">
+    <meta name="twitter:title" content="Best TKL Mechanical Keyboards | Tenkeyless Layout &amp; Picks">
+    <meta name="twitter:description" content="Compare four TKL mechanical keyboards, see how 87-key and 88-key layouts differ, and toggle the number pad to compare tenkeyless with full size.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -36,7 +36,28 @@
     <style>
         body { font-family: 'Inter', system-ui, sans-serif; }
         .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
-
+        main [id] { scroll-margin-top: 7rem; }
+        .tkl-panel { background: #ffffff08; border: 1px solid #ffffff21; border-radius: 1rem; padding: clamp(1rem, 2vw, 1.5rem); }
+        .tkl-link { color: #67e8f9; text-decoration: underline; text-underline-offset: .25em; }
+        .tkl-map { max-width: 66rem; margin: auto; }
+        .tkl-map input { width: 1.1rem; height: 1.1rem; vertical-align: middle; accent-color: #67e8f9; }
+        .tkl-map label { cursor: pointer; margin-left: .35rem; }
+        .board { width: 100%; height: auto; font: 600 16px system-ui; text-anchor: middle; }
+        .board rect { fill: #334155; }
+        .board text { fill: #f1f5f9; }
+        .board .nav6 rect { fill: #fcd34d; }
+        .board .arrows rect { fill: #67e8f9; }
+        .board .arrows text { font-size: 24px; }
+        .board .pad17 rect { fill: #c4b5fd; }
+        .board :is(.nav6,.arrows,.pad17) text { fill: #0f172a; }
+        .board .free-area rect { fill: #164e6355; stroke: #67e8f9; stroke-width: 2; stroke-dasharray: 7 6; }
+        .board .free-area text { fill: #a5f3fc; font-size: 19px; }
+        #pad-switch:not(:checked) ~ figure :is(.pad17,.full-caption),
+        #pad-switch:checked ~ figure :is(.free-area,.tkl-caption) { display: none; }
+        .nav-block { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .4rem; }
+        .nav-block kbd { background: #fcd34d; color: #422006; text-align: center; padding: .6rem 0; border-radius: .45rem; border-bottom: 3px solid #b45309; font: 600 .95rem system-ui; }
+        .pick-photo img { width: 100%; height: 10rem; object-fit: contain; background: #fff; border-radius: .75rem; margin-bottom: 1rem; }
+        .tkl-panel[hidden], #products article[hidden] { display: none; }
         /* Mobile Navigation */
         .mobile-menu-btn { display: none; }
         .mobile-nav { display: none; }
@@ -157,7 +178,7 @@
         "@type": "WebSite",
         "name": "MechKeys Hub",
         "url": "https://mechkeyshub.com/",
-        "description": "Expert reviews and buying guides for the best mechanical keyboards of 2026. Compare switches, layouts, and find your perfect keyboard.",
+        "description": "Mechanical keyboard buying guides, layout comparisons and switch guides.",
         "publisher": {
             "@type": "Organization",
             "name": "MechKeys Hub",
@@ -185,11 +206,80 @@
                 "position": 1,
                 "name": "Home",
                 "item": "https://mechkeyshub.com/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "TKL Keyboards",
+                "item": "https://mechkeyshub.com/tkl.html"
             }
         ]
     }
     </script>
-
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What does TKL mean on a keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "TKL stands for tenkeyless. The separate numeric keypad is gone, but you can still type numbers using the row above the letters."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is TKL the same as an 80% keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Usually. Both labels commonly describe a keyboard with a function row, dedicated arrows and a separate navigation block. Check the actual layout if you need specific keys."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How many keys does a TKL keyboard have?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A traditional US ANSI TKL has 87 keys. A UK ISO TKL usually has 88, including an extra key next to left Shift. Media buttons and custom layouts can change the total."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Why does tenkeyless remove 17 keys instead of ten?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The name refers to the ten digits on the keypad. A typical US keypad also has Num Lock, four arithmetic operators, a decimal key and Enter."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Should I choose TKL or 75% for programming?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose TKL if you reach for Home, End and Delete by touch. A 75% board also keeps the function row and arrows, but it can move or omit individual navigation keys."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is a TKL keyboard good for gaming?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It gives the mouse more space than a comparable full-size board. Check your bindings first if you use numpad keys for a simulator or custom controls."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Will full-size keycaps fit a TKL keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Many traditional TKL layouts use the same caps as the matching full-size version. Check ANSI or ISO, the bottom row, spacebar length and switch stems, especially on low-profile boards."
+                }
+            }
+        ]
+    }
+    </script>
     <style>
         .nav-link {
             padding: 0.5rem 0.75rem;
@@ -296,7 +386,7 @@
                 <ol class="flex items-center gap-2 text-sm text-gray-400">
                     <li><a href="/" class="hover:text-white transition">Home</a></li>
                     <li><i class="fas fa-chevron-right text-xs"></i></li>
-                    <li class="text-white" id="breadcrumb-current">Tkl</li>
+                    <li class="text-white" id="breadcrumb-current">TKL Keyboards</li>
                 </ol>
             </nav>
 
@@ -327,60 +417,142 @@
             }
         });
     </script>
-<section class="py-12 px-4">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-12">
-                <h1 class="text-3xl md:text-5xl font-bold mb-4">🎮 Best TKL Mechanical Keyboards</h1>
-                <p class="text-xl text-gray-400 max-w-2xl mx-auto">
-                    Full keyboard feel without the numpad. Function keys, arrow keys, and navigation cluster all preserved — just tighter on your desk.
-                </p>
-            </div>
+    <main class="max-w-7xl mx-auto px-4 pt-8">
+        <header class="text-center mb-10">
+            <p class="text-cyan-300 font-semibold text-sm tracking-widest mb-3">TENKEYLESS · 80% LAYOUT</p>
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">Best TKL Mechanical Keyboards</h1>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto">A tenkeyless (TKL) keyboard removes the number pad while keeping F1–F12, the arrow keys and a separate navigation block. Choose it if you want more mouse room without moving Home, End or Delete.</p>
+            <nav aria-label="On this page" class="flex flex-wrap justify-center gap-x-6 gap-y-3 mt-5">
+                <a class="tkl-link" href="#layout">TKL vs full size</a>
+                <a class="tkl-link" href="#picks">Four picks</a>
+                <a class="tkl-link" href="#navigation">Navigation keys</a>
+                <a class="tkl-link" href="#faq">FAQ</a>
+                <a class="tkl-link" href="#catalog">More keyboards</a>
+            </nav>
+        </header>
 
-            <!-- What is TKL -->
-            <div class="bg-white/5 rounded-2xl p-8 mb-12 border border-white/10">
-                <h2 class="text-xl md:text-2xl font-bold mb-4">What is a TKL Keyboard?</h2>
-                <p class="text-gray-300 mb-4">
-                    A TKL (Tenkeyless) keyboard removes only the numpad, keeping everything else: the function row (F1–F12), arrow keys, and the full navigation cluster (Home, End, Page Up, Page Down, Delete, Insert). At 87–88 keys, TKL keyboards are typically about 80% the width of a full-size board. The learning curve is nearly zero — every key is in exactly the position you expect. TKL is one of the most popular layouts for both office users and gamers because it gives you more mouse room than full-size without asking you to relearn your shortcuts.
-                </p>
+        <section class="tkl-map mb-14" id="layout" aria-labelledby="layout-title">
+            <h2 id="layout-title" class="text-2xl md:text-3xl font-bold mb-3">What changes from full size to TKL?</h2>
+            <p class="text-gray-300 mb-4">A standard US full-size keyboard has 104 keys. Remove the 17 keys on the number pad and you get 87. The number row above the letters stays in place. Toggle the pad to compare both layouts at the same scale.</p>
+            <input type="checkbox" id="pad-switch" autocomplete="off">
+            <label for="pad-switch" class="text-cyan-200 font-semibold">Show the full-size number pad</label>
+            <figure class="mt-5">
+                    <svg viewBox="0 0 1104 312" aria-hidden="true" class="board">
+                        <g transform="translate(0 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Esc</text></g><g transform="translate(96 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F1</text></g><g transform="translate(144 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F2</text></g><g transform="translate(192 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F3</text></g><g transform="translate(240 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F4</text></g><g transform="translate(312 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F5</text></g><g transform="translate(360 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F6</text></g><g transform="translate(408 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F7</text></g><g transform="translate(456 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F8</text></g><g transform="translate(528 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F9</text></g><g transform="translate(576 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F10</text></g><g transform="translate(624 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F11</text></g><g transform="translate(672 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F12</text></g>
+                        <g transform="translate(0 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">`</text></g><g transform="translate(48 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">1</text></g><g transform="translate(96 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">2</text></g><g transform="translate(144 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">3</text></g><g transform="translate(192 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">4</text></g><g transform="translate(240 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">5</text></g><g transform="translate(288 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">6</text></g><g transform="translate(336 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">7</text></g><g transform="translate(384 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">8</text></g><g transform="translate(432 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">9</text></g><g transform="translate(480 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">0</text></g><g transform="translate(528 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">-</text></g><g transform="translate(576 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">=</text></g><g transform="translate(624 72)"><rect width="92" height="44" rx="6"/><text x="46" y="27">Back</text></g>
+                        <g transform="translate(0 120)"><rect width="68" height="44" rx="6"/><text x="34" y="27">Tab</text></g><g transform="translate(72 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Q</text></g><g transform="translate(120 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">W</text></g><g transform="translate(168 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">E</text></g><g transform="translate(216 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">R</text></g><g transform="translate(264 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">T</text></g><g transform="translate(312 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Y</text></g><g transform="translate(360 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">U</text></g><g transform="translate(408 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">I</text></g><g transform="translate(456 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">O</text></g><g transform="translate(504 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">P</text></g><g transform="translate(552 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">[</text></g><g transform="translate(600 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">]</text></g><g transform="translate(648 120)"><rect width="68" height="44" rx="6"/><text x="34" y="27">\</text></g>
+                        <g transform="translate(0 168)"><rect width="80" height="44" rx="6"/><text x="40" y="27">Caps</text></g><g transform="translate(84 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">A</text></g><g transform="translate(132 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">S</text></g><g transform="translate(180 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">D</text></g><g transform="translate(228 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F</text></g><g transform="translate(276 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">G</text></g><g transform="translate(324 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">H</text></g><g transform="translate(372 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">J</text></g><g transform="translate(420 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">K</text></g><g transform="translate(468 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">L</text></g><g transform="translate(516 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">;</text></g><g transform="translate(564 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">'</text></g><g transform="translate(612 168)"><rect width="104" height="44" rx="6"/><text x="52" y="27">Enter</text></g>
+                        <g transform="translate(0 216)"><rect width="104" height="44" rx="6"/><text x="52" y="27">Shift</text></g><g transform="translate(108 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Z</text></g><g transform="translate(156 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">X</text></g><g transform="translate(204 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">C</text></g><g transform="translate(252 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">V</text></g><g transform="translate(300 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">B</text></g><g transform="translate(348 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">N</text></g><g transform="translate(396 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">M</text></g><g transform="translate(444 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">,</text></g><g transform="translate(492 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">.</text></g><g transform="translate(540 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">/</text></g><g transform="translate(588 216)"><rect width="128" height="44" rx="6"/><text x="64" y="27">Shift</text></g>
+                        <g transform="translate(0 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Ctrl</text></g><g transform="translate(60 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Win</text></g><g transform="translate(120 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Alt</text></g><g transform="translate(180 264)"><rect width="296" height="44" rx="6"/><text x="148" y="27">Space</text></g><g transform="translate(480 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Alt</text></g><g transform="translate(540 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Fn</text></g><g transform="translate(600 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Menu</text></g><g transform="translate(660 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Ctrl</text></g>
+                        <g transform="translate(744 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Prt</text></g><g transform="translate(792 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">ScrL</text></g><g transform="translate(840 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">Pause</text></g>
+                        <g class="nav6">
+                            <g transform="translate(744 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Ins</text></g><g transform="translate(792 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">Home</text></g><g transform="translate(840 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">PgUp</text></g>
+                            <g transform="translate(744 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Del</text></g><g transform="translate(792 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">End</text></g><g transform="translate(840 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">PgDn</text></g>
+                        </g>
+                        <g class="arrows"><g transform="translate(792 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">↑</text></g><g transform="translate(744 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">←</text></g><g transform="translate(792 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">↓</text></g><g transform="translate(840 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">→</text></g></g>
+                        <g class="pad17">
+                            <g transform="translate(912 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Num</text></g><g transform="translate(960 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">/</text></g><g transform="translate(1008 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">*</text></g><g transform="translate(1056 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">−</text></g>
+                            <g transform="translate(912 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">7</text></g><g transform="translate(960 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">8</text></g><g transform="translate(1008 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">9</text></g><g transform="translate(1056 120)"><rect width="44" height="92" rx="6"/><text x="22" y="51">+</text></g>
+                            <g transform="translate(912 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">4</text></g><g transform="translate(960 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">5</text></g><g transform="translate(1008 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">6</text></g>
+                            <g transform="translate(912 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">1</text></g><g transform="translate(960 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">2</text></g><g transform="translate(1008 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">3</text></g><g transform="translate(1056 216)"><rect width="44" height="92" rx="6"/><text x="22" y="51" font-size="14">Enter</text></g>
+                            <g transform="translate(912 264)"><rect width="92" height="44" rx="6"/><text x="46" y="27">0</text></g><g transform="translate(1008 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">.</text></g>
+                        </g>
+                        <g class="free-area"><rect x="912" y="72" width="188" height="236" rx="14"/>
+                            <path d="M1006 133v27m-35 0h70m-35-27c-45 0-45 90 0 90s45-90 0-90Z" fill="none" stroke="#67e8f9" stroke-width="4"/>
+                            <text x="1006" y="265">Mouse space</text>
+                        </g>
+                    </svg>
+                <figcaption class="mt-3 text-gray-300" aria-live="polite">
+                    <span class="tkl-caption"><strong class="text-white">TKL · 87 keys.</strong> The dashed area shows where you can bring your mouse closer.</span>
+                    <span class="full-caption"><strong class="text-white">Full size · 104 keys.</strong> The purple pad adds a second Enter key and a dedicated set of digits and operators.</span>
+                    The <strong class="text-amber-300">six navigation keys</strong> and <strong class="text-cyan-200">four arrows</strong> stay put.
+                </figcaption>
+            </figure>
+            <p class="mt-4 text-gray-300"><strong class="text-white">Why do some TKL boards have 88 keys?</strong> A typical UK ISO board has a taller Enter key and an extra key beside a shorter left Shift. The diagram shows US ANSI. The term “80%” is a size category, so check the case width before measuring mouse space.</p>
+        </section>
+        <section id="picks" class="mb-14" aria-labelledby="picks-title">
+            <h2 id="picks-title" class="text-3xl font-bold mb-3">Four TKL keyboards for different desks</h2>
+            <p class="text-gray-300 mb-3">These picks compare layout, switch feel and connection options. Check the exact switch and regional layout on the listing.</p>
+            <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
+            <div id="featured-products" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+                <article class="tkl-panel flex flex-col" data-pick="B07YMHGP86">
+                    <div class="pick-photo"></div>
+                    <p class="font-semibold text-cyan-300 text-sm mb-2">Gaming with linear switches</p>
+                    <h3 class="font-bold text-xl mb-3">HyperX Alloy Origins Core</h3>
+                    <p class="text-gray-200 mb-3">The HyperX Red version has a smooth press with no tactile bump. Pick it if you use the number row for weapons and the F-row for extra bindings.</p>
+                    <p class="text-gray-300 text-sm mb-5">If you like a distinct bump when a key registers, try a tactile switch.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="tkl-panel flex flex-col" data-pick="B0DYHH8ZXC">
+                    <div class="pick-photo"></div>
+                    <p class="font-semibold text-cyan-300 text-sm mb-2">Switching between devices</p>
+                    <h3 class="font-bold text-xl mb-3">Keychron K8 Max</h3>
+                    <p class="text-gray-200 mb-3">Use the 2.4 GHz receiver on a desktop, Bluetooth on a laptop or a USB cable at your desk. QMK lets you customize shortcuts.</p>
+                    <p class="text-gray-300 text-sm mb-5">If you only use one computer, you may have little use for the extra connection modes.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="tkl-panel flex flex-col" data-pick="B0D1DN9GR2">
+                    <div class="pick-photo"></div>
+                    <p class="font-semibold text-cyan-300 text-sm mb-2">Moving from a laptop</p>
+                    <h3 class="font-bold text-xl mb-3">Logitech G515 LIGHTSPEED TKL</h3>
+                    <p class="text-gray-200 mb-3">The white tactile version pairs low-profile keys with a separate navigation block. It suits a shallow typing position and a preference for feedback.</p>
+                    <p class="text-gray-300 text-sm mb-5">Check low-profile keycap compatibility before buying a replacement set.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="tkl-panel flex flex-col" data-pick="B07KXS9N69">
+                    <div class="pick-photo"></div>
+                    <p class="font-semibold text-cyan-300 text-sm mb-2">Traditional typing layout</p>
+                    <h3 class="font-bold text-xl mb-3">Leopold FC750R PD</h3>
+                    <p class="text-gray-200 mb-3">This 87-key version pairs Cherry MX Red switches with double-shot PBT caps. Consider it if you want familiar key positions and a light linear press.</p>
+                    <p class="text-gray-300 text-sm mb-5">For Bluetooth, check the FC750RBT separately. The similar model names make them easy to confuse.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+            </div>
                 <p class="text-gray-300 mt-3">Need the same function row on a wired desk and a Bluetooth setup? Compare the <a href="/brand/leopold.html" class="text-cyan-300 underline">Leopold FC750R series</a> to see which version supports each connection.</p>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-                    <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-emerald-400 mb-2">✓ Pros</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• Function row fully accessible — no Fn layer for F1–F12</li>
-                            <li>• Arrow keys and full nav cluster preserved</li>
-                            <li>• More mouse room than full-size — better gaming and desk ergonomics</li>
-                            <li>• Standard keycap compatibility — works with nearly any keycap set</li>
-                            <li>• Zero layout learning curve for users coming from full-size</li>
-                        </ul>
-                    </div>
-                    <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-red-400 mb-2">✗ Cons</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• No numpad — not suitable for heavy data entry or accounting</li>
-                            <li>• Wider than 75%, 65%, and 60% layouts</li>
-                            <li>• Less compact than alternatives if desk space is very limited</li>
-                            <li>• Not as portable as smaller layouts</li>
-                        </ul>
-                    </div>
-                    <div class="bg-indigo-500/10 border border-indigo-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-indigo-400 mb-2">🎯 Best For</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• Office workers who use F-keys and nav cluster but rarely touch the numpad</li>
-                            <li>• Programmers who rely on function keys and arrow navigation daily</li>
-                            <li>• Gamers who want a familiar full-function layout with more mouse space</li>
-                            <li>• First-time mechanical keyboard buyers who want zero adjustment period</li>
-                        </ul>
-                    </div>
+        </section>
+        <section id="navigation" class="mb-14" aria-labelledby="nav-title">
+            <h2 id="nav-title" class="text-3xl font-bold mb-5">When do six separate navigation keys matter?</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="tkl-panel">
+                    <h3 class="font-bold text-xl mb-4">Find the middle column by touch</h3>
+                    <div class="nav-block mb-5"><kbd>Insert</kbd><kbd>Home</kbd><kbd>PgUp</kbd><kbd>Delete</kbd><kbd>End</kbd><kbd>PgDn</kbd></div>
+                    <p class="text-gray-300">In a Windows text editor, press Home to move to the start of a line, then Shift + End to select it. On a traditional TKL, your finger moves down one row. On some 75% boards, one of those commands needs a layer.</p>
+                </div>
+                <div class="tkl-panel">
+                    <h3 class="font-bold text-xl mb-3">Test a typical work session</h3>
+                    <p class="text-gray-300 mb-4"><strong>Excel for Windows.</strong> Ctrl + PgUp and Ctrl + PgDn switch worksheets. If you spend more time entering invoice totals than moving between sheets, a <a class="tkl-link" href="/full-size.html">full-size keyboard</a> keeps the number pad close.</p>
+                    <p class="text-gray-300"><strong>VS Code on Windows.</strong> F5 and F10 work on either layout during debugging. If you rarely use the six-key block, a <a class="tkl-link" href="/75_percent.html#models">75% keyboard</a> may fit a narrow desk better.</p>
                 </div>
             </div>
+            <p class="mt-5 text-gray-300">Still deciding? <a class="tkl-link" href="/compare/tkl-vs-75-keyboard.html">Compare TKL and 75% for your daily shortcuts</a>.</p>
+        </section>
 
-            <!-- Products Grid -->
+        <section id="faq" class="mb-14" aria-labelledby="faq-title">
+            <h2 class="text-3xl font-bold mb-5" id="faq-title">TKL keyboard FAQ</h2>
+            <div class="space-y-3">
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">What does TKL mean on a keyboard?</summary><p class="mt-3 text-gray-300">TKL stands for tenkeyless. The separate numeric keypad is gone, but you can still type numbers using the row above the letters.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">Is TKL the same as an 80% keyboard?</summary><p class="mt-3 text-gray-300">Usually. Both labels commonly describe a keyboard with a function row, dedicated arrows and a separate navigation block. Check the actual layout if you need specific keys.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">How many keys does a TKL keyboard have?</summary><p class="mt-3 text-gray-300">A traditional US ANSI TKL has 87 keys. A UK ISO TKL usually has 88, including an extra key next to left Shift. Media buttons and custom layouts can change the total.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">Why does tenkeyless remove 17 keys instead of ten?</summary><p class="mt-3 text-gray-300">The name refers to the ten digits on the keypad. A typical US keypad also has Num Lock, four arithmetic operators, a decimal key and Enter.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">Should I choose TKL or 75% for programming?</summary><p class="mt-3 text-gray-300">Choose TKL if you reach for Home, End and Delete by touch. A 75% board also keeps the function row and arrows, but it can move or omit individual navigation keys.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">Is a TKL keyboard good for gaming?</summary><p class="mt-3 text-gray-300">It gives the mouse more space than a comparable full-size board. Check your bindings first if you use numpad keys for a simulator or custom controls.</p></details>
+                <details class="tkl-panel"><summary class="cursor-pointer font-semibold">Will full-size keycaps fit a TKL keyboard?</summary><p class="mt-3 text-gray-300">Many traditional TKL layouts use the same caps as the matching full-size version. Check ANSI or ISO, the bottom row, spacebar length and switch stems, especially on low-profile boards.</p></details>
+            </div>
+        </section>
+
+        <section id="catalog" aria-labelledby="catalog-title">
+            <h2 id="catalog-title" class="text-3xl font-bold mb-4">More tenkeyless keyboards</h2>
+            <div id="catalog-tools" hidden class="mb-5">
+                <label for="catalog-query" class="block font-semibold mb-2">Filter the remaining models by name or switch</label>
+                <input id="catalog-query" type="search" autocomplete="off" placeholder="Try Ducky or Brown" class="w-full max-w-md rounded-lg border border-white/30 bg-slate-900 p-3">
+                <p id="catalog-status" class="mt-2 text-sm text-gray-300" role="status"></p>
+            </div>
+            <noscript>Enable JavaScript to browse the full product list and see purchase links.</noscript>
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="products">
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <script>
 const topProducts = [
@@ -12651,7 +12823,7 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
         const productsHtml = filtered.map(p => `
             <article class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-indigo-500/50 transition">
                 <div class="aspect-[16/10] bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
-                    <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
+                    <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
                     <span class="text-5xl hidden items-center justify-center">⌨️</span>
                 </div>
                 <h3 class="text-xl font-bold mb-2 break-words">${p.name}</h3>
@@ -12673,27 +12845,52 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
             </article>
         `).join('');
 
-        document.getElementById('products').innerHTML = productsHtml;
+        // Keep editorial copy in HTML. Only attach images and purchase links from approved cards.
+        const catalog = document.getElementById('products');
+        catalog.innerHTML = productsHtml;
+        const rendered = Array.from(catalog.children);
+        for (const pick of document.querySelectorAll('[data-pick]')) {
+            const index = filtered.findIndex(product => product.amazon_asin === pick.dataset.pick);
+            const card = rendered[index];
+            const image = card?.querySelector('img');
+            const link = card?.querySelector('a');
+            if (!image || !link || filtered[index].purchasePaused) {
+                pick.hidden = true;
+                continue;
+            }
+            image.alt = pick.querySelector('h3').textContent;
+            image.onerror = () => { image.hidden = true; };
+            pick.querySelector('.pick-photo').append(image);
+            pick.querySelector('.pick-link').append(link);
+            card.remove();
+        }
+
+        if (ProductTrust.ready()) {
+            const query = document.getElementById('catalog-query');
+            const cards = Array.from(catalog.children);
+            const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
+                .map(el => el.textContent).join(' ').toLowerCase());
+            function filterCatalog() {
+                const words = query.value.toLowerCase().trim().split(/\s+/);
+                let matches = 0;
+                cards.forEach((card, index) => {
+                    card.hidden = !words.every(word => labels[index].includes(word));
+                    if (!card.hidden) matches++;
+                });
+                document.getElementById('catalog-status').textContent = matches
+                    ? `Showing ${matches} of ${cards.length} additional keyboards`
+                    : 'No matches. Clear the search or try another model.';
+            }
+            document.getElementById('catalog-tools').hidden = false;
+            query.addEventListener('input', filterCatalog);
+            filterCatalog();
+        }
     </script>
-
-
-
-
-
-
-
-
-    <footer class="py-8 px-4 border-t border-white/10 mt-12">
-        <div class="max-w-7xl mx-auto text-center text-gray-500 text-sm">
-            <p>© 2026 MechKeys Hub.</p>
-        </div>
-    </footer>
 
     <!-- Related Links -->
     <section class="py-12 px-4 bg-slate-900/50">
         <div class="max-w-7xl mx-auto">
-            <h3 class="text-xl font-bold mb-6">Explore More</h3>
-            <p class="text-gray-300 mb-6">Still deciding how compact to go? <a href="/compare/tkl-vs-75-keyboard.html" class="text-indigo-300 underline underline-offset-4 hover:text-indigo-200">Compare TKL and 75% layouts</a> before choosing your board.</p>
+            <h2 class="text-xl font-bold mb-6">Explore More</h2>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <a href="/60_percent.html" class="p-4 bg-white/5 hover:bg-white/10 rounded-xl transition border border-white/10">
                     <div class="text-2xl mb-2">⌨️</div>
@@ -12714,6 +12911,12 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
             </div>
         </div>
     </section>
+
+    <footer class="py-8 px-4 border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto text-center text-gray-500 text-sm">
+            <p>© 2026 MechKeys Hub.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

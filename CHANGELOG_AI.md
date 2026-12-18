@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-C TKL layout and buying guide
+
+Type: Preview
+Completed items:
+- Replaced dated reviews metadata and generic pros and cons with an ANSI TKL/full-size diagram, ISO explanation, shortcut examples, four editorial picks and a searchable remaining catalog. Added a current-page breadcrumb and seven FAQ entries. No ItemList.
+- Kept the existing product data and trust filter. Featured images and links come from the filtered list. Compared [HyperX](https://hyperx.com/collections/gaming-keyboards/products/hyperx-alloy-origins-core-mechanical-gaming-keyboard), [Keychron](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard), [Logitech](https://www.logitechg.com/en-us/shop/p/g515-tkl-wireless-keyboard.920-012423) and the FC750R PD catalog entry. [Layout reference](https://www.keychron.com/blogs/news/qwerty-keyboard-layout).
+- Added TKL links to the beginner, gaming and full-size pages. Updated the TKL sitemap date. Production and indexing remain pending.
+
 ### 2026-12-18 - R3-B11-B production release
 
 Type: User-approved Production release
