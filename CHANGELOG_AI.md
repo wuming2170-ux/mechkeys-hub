@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B12-B production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 73e2841 to 590711c65c4643bb5160930adc7ea79f9b1c37ea. Vercel dpl_7mBEmuQ5e6nTabHZ9eSg8riQYCd5 reached READY.
+- Live full-size.html and sitemap.xml matched Preview byte for byte. Verified canonical, single sitemap entry dated 2026-12-18 and HTTP 200 for three related guides and the product trust script.
+- Tested downloaded production assets in local Chromium at 320, 390, 768 and 1440 px. Passed 104/87-key toggle, calculator, filter, anchors, six FAQ pairs, breadcrumb and missing trust-script checks. Preserved all 79 image URLs and 77 purchase links. External image delivery and Amazon offers were not tested. No GSC request.
+
 ### 2026-12-18 - R3-B12-B Full Size layout and buying guide
 
 Type: Preview
