@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best 60% Mechanical Keyboards: Compact for Gaming &amp; Portability | MechKeysHub</title>
-    <meta name="description" content="Four 60% keyboard picks for gaming, competitive play, budget hot-swap, and wireless setups. Understand Fn layer trade-offs, who 60% is right for, and who should choose 65% or 75% instead.">
+    <title>Best 60% Keyboards: Layout, Arrow Keys &amp; Fn Shortcuts</title>
+    <meta name="description" content="Explore a 61-key layout, see how to use arrow keys and Fn shortcuts, and compare four 60% mechanical keyboards for gaming, typing and travel.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="60% mechanical keyboard, compact mechanical keyboard, portable keyboard, 60% keyboard review, best 60% keyboard">
@@ -13,8 +13,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/60_percent.html">
-    <meta property="og:title" content="Best 60% Mechanical Keyboards: Compact for Gaming &amp; Portability | MechKeysHub">
-    <meta property="og:description" content="Four 60% keyboard picks for gaming, competitive play, budget hot-swap, and wireless setups. Understand Fn layer trade-offs, who 60% is right for, and who should choose 65% or 75% instead.">
+    <meta property="og:title" content="Best 60% Keyboards: Layout, Arrow Keys &amp; Fn Shortcuts">
+    <meta property="og:description" content="Explore a 61-key layout, see how to use arrow keys and Fn shortcuts, and compare four 60% mechanical keyboards for gaming, typing and travel.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,14 +25,45 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/60_percent.html">
-    <meta name="twitter:title" content="Best 60% Mechanical Keyboards: Compact for Gaming &amp; Portability | MechKeysHub">
-    <meta name="twitter:description" content="Four 60% keyboard picks for gaming, competitive play, budget hot-swap, and wireless setups. Understand Fn layer trade-offs, who 60% is right for, and who should choose 65% or 75% instead.">
+    <meta name="twitter:title" content="Best 60% Keyboards: Layout, Arrow Keys &amp; Fn Shortcuts">
+    <meta name="twitter:description" content="Explore a 61-key layout, see how to use arrow keys and Fn shortcuts, and compare four 60% mechanical keyboards for gaming, typing and travel.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+        .layout-guide {max-width: 960px; margin: 0 auto 3rem; scroll-margin-top: 7rem}
+        .layout-guide a, .workflow-grid a {color:#fcd34d;text-decoration:underline;text-underline-offset:3px}
+        .layout-guide p,.workflow-grid p {line-height:1.65;color:#cbd5e1}
+        .layout-guide kbd {font:600 .92em ui-monospace,monospace;color:#e0f2fe}
+        .keymap {background:#10192e;border:1px solid #354564;border-radius:18px;padding:clamp(8px,2vw,22px);margin:1rem 0}
+        .keymap svg {display:block;width:100%;background:#060d1d;border-radius:12px;padding:1%;margin:.65rem auto}
+        .keymap rect {fill:#293956;stroke:#526684;stroke-width:1.25}
+        .keymap text {fill:#f1f5f9;text-anchor:middle;font-family:system-ui,sans-serif;font-weight:600}
+        .keymap .arrow rect {fill:#67e8f9}
+        .keymap .hold rect {fill:#fcd34d}
+        .keymap .arrow text,.keymap .hold text {fill:#0f172a}
+        .keymap .func rect,.keymap .navkey rect {fill:#41447d}
+        .keymap label {display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-weight:600;gap:.5rem}
+        #fn-map,#map-zoom {width:1.2rem;height:1.2rem;vertical-align:middle;accent-color:#67e8f9;margin:0 .4rem}
+        #map-zoom,#map-zoom + label {display:none}
+        .map-window {overflow-x:auto}
+        @media (max-width:760px) {
+            #map-zoom {display:inline-block;margin-left:1rem}
+            #map-zoom + label {display:inline-flex}
+            #map-zoom:checked ~ .map-window svg {width:740px;max-width:none}
+            .keymap label {font-size:.875rem}
+        }
+        #map-zoom:focus-visible,#fn-map:focus-visible {outline:3px solid #fcd34d;outline-offset:3px}
+        .keymap .secondary,#fn-map:checked ~ .map-window svg .primary {display:none}
+        #fn-map:checked ~ .map-window svg .secondary {display:inline}
+        #fn-map:checked ~ .map-window svg .func rect,#fn-map:checked ~ .map-window svg .navkey rect {fill:#c7d2fe}
+        #fn-map:checked ~ .map-window svg .func text,#fn-map:checked ~ .map-window svg .navkey text {fill:#111827}
+        .layout-guide summary {cursor:pointer;padding:.85rem 0;color:#a5f3fc;font-weight:600}
+        .layout-guide details {border-top:1px solid #394361}
+        .layout-guide details p {padding-bottom:1rem}
+        #picks,#workflows,#arrow-keys {scroll-margin-top:7rem}
         body { font-family: 'Inter', system-ui, sans-serif; }
         .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
         .featured-card { scroll-margin-top: 6.5rem; }
@@ -241,7 +272,15 @@
                 "name": "What keys are missing from a 60% keyboard?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Most 60% keyboards remove the dedicated function row, arrow cluster, navigation cluster, and numpad. Those commands are commonly accessed through an Fn layer."
+                    "text": "Most 60% boards omit the separate arrow cluster, F-row, navigation block and number pad. A function layer can restore many commands, but a numpad layer is not guaranteed."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I use arrow keys on a 60% keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "On the wired Redragon K617 Fizz, hold Fn and use W for up, A for left, S for down and D for right. Other keyboards may use a toggle or different keys. Check the markings or manual for your version."
                 }
             },
             {
@@ -406,9 +445,103 @@
                 <div class="text-center mb-12">
                     <span class="inline-block px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-full text-sm font-semibold mb-4">60% LAYOUT PICKS</span>
                     <h1 class="text-3xl md:text-5xl font-bold mb-4">Best 60% Mechanical Keyboards</h1>
-                    <p class="text-xl text-gray-300 max-w-3xl mx-auto">A 60% keyboard prioritizes mouse room, portability, and a clean desk by moving arrows, the function row, navigation keys, and numpad commands onto layers.</p>
-                    <p class="text-gray-400 max-w-3xl mx-auto mt-4">This layout works best for gamers and minimalists who accept a learning curve. Programmers, spreadsheet users, and anyone who relies on dedicated navigation keys should compare larger layouts before buying.</p>
+                    <p class="text-xl text-gray-300 max-w-3xl mx-auto">A 60% keyboard leaves more room for your mouse by dropping the separate arrow keys and function row on most models. If you edit text as often as you play, try the arrow shortcuts below before choosing a board.</p>
+                    <nav aria-label="On this page" class="flex flex-wrap justify-center gap-x-5 mt-5 text-cyan-200 font-semibold">
+                        <a class="py-3 hover:underline" href="#layout">Layout &amp; Fn map</a>
+                        <a class="py-3 hover:underline" href="#arrow-keys">Arrow keys</a>
+                        <a class="py-3 hover:underline" href="#picks">Four picks</a>
+                        <a class="py-3 hover:underline" href="#workflows">Use cases</a>
+                    </nav>
                 </div>
+
+                <section class="layout-guide" id="layout" aria-labelledby="layout-title">
+                    <h2 id="layout-title" class="text-3xl font-bold mb-3">60% keyboard layout explained</h2>
+                    <p>On a typical 61-key US layout, the number row sits directly above QWERTY. There’s no separate F-row, arrow cluster, navigation block or number pad. Hold Fn to give selected keys a second job.</p>
+                    <figure class="keymap">
+                        <input type="checkbox" id="fn-map" aria-describedby="map-note"><label for="fn-map">Show Fn shortcuts</label>
+                        <input id="map-zoom" type="checkbox"><label for="map-zoom">Enlarge</label>
+                        <div class="map-window" tabindex="0" role="group" aria-label="Keyboard diagram, scroll horizontally when enlarged">
+                        <svg viewBox="-1 -1 897 297" role="img" aria-labelledby="map-title map-desc" xmlns="http://www.w3.org/2000/svg">
+                            <title id="map-title">60% keyboard layout with 61 keys</title>
+                            <desc id="map-desc">Redragon K617 Fizz wired example. Fn sits immediately right of the right Alt key. With Fn held, W, A, S and D move up, left, down and right. The number row through equals supplies F1 to F12.</desc>
+                            <g class="plain" transform="translate(0 0)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="21">Esc</text></g>
+                            <g class="func" transform="translate(60 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">1</text><text class="secondary" x="27.5" y="33" font-size="24">F1</text></g>
+                            <g class="func" transform="translate(120 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">2</text><text class="secondary" x="27.5" y="33" font-size="24">F2</text></g>
+                            <g class="func" transform="translate(180 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">3</text><text class="secondary" x="27.5" y="33" font-size="24">F3</text></g>
+                            <g class="func" transform="translate(240 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">4</text><text class="secondary" x="27.5" y="33" font-size="24">F4</text></g>
+                            <g class="func" transform="translate(300 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">5</text><text class="secondary" x="27.5" y="33" font-size="24">F5</text></g>
+                            <g class="func" transform="translate(360 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">6</text><text class="secondary" x="27.5" y="33" font-size="24">F6</text></g>
+                            <g class="func" transform="translate(420 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">7</text><text class="secondary" x="27.5" y="33" font-size="24">F7</text></g>
+                            <g class="func" transform="translate(480 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">8</text><text class="secondary" x="27.5" y="33" font-size="24">F8</text></g>
+                            <g class="func" transform="translate(540 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">9</text><text class="secondary" x="27.5" y="33" font-size="24">F9</text></g>
+                            <g class="func" transform="translate(600 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">0</text><text class="secondary" x="27.5" y="33" font-size="21">F10</text></g>
+                            <g class="func" transform="translate(660 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">-</text><text class="secondary" x="27.5" y="33" font-size="21">F11</text></g>
+                            <g class="func" transform="translate(720 0)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">=</text><text class="secondary" x="27.5" y="33" font-size="21">F12</text></g>
+                            <g class="plain" transform="translate(780 0)"><rect width="115" height="55" rx="8"/><text class="fixed-label" x="57.5" y="33" font-size="24">Back</text></g>
+                            <g class="plain" transform="translate(0 60)"><rect width="85" height="55" rx="8"/><text class="fixed-label" x="42.5" y="33" font-size="24">Tab</text></g>
+                            <g class="plain" transform="translate(90 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">Q</text></g>
+                            <g class="arrow" transform="translate(150 60)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">W</text><text class="secondary" x="27.5" y="33" font-size="34">↑</text></g>
+                            <g class="plain" transform="translate(210 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">E</text></g>
+                            <g class="plain" transform="translate(270 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">R</text></g>
+                            <g class="plain" transform="translate(330 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">T</text></g>
+                            <g class="plain" transform="translate(390 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">Y</text></g>
+                            <g class="plain" transform="translate(450 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">U</text></g>
+                            <g class="plain" transform="translate(510 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">I</text></g>
+                            <g class="plain" transform="translate(570 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">O</text></g>
+                            <g class="plain" transform="translate(630 60)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">P</text></g>
+                            <g class="navkey" transform="translate(690 60)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">[</text><text class="secondary" x="27.5" y="33" font-size="21">Ins</text></g>
+                            <g class="navkey" transform="translate(750 60)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">]</text><text class="secondary" x="27.5" y="33" font-size="21">Del</text></g>
+                            <g class="plain" transform="translate(810 60)"><rect width="85" height="55" rx="8"/><text class="fixed-label" x="42.5" y="33" font-size="24">\</text></g>
+                            <g class="plain" transform="translate(0 120)"><rect width="100" height="55" rx="8"/><text class="fixed-label" x="50" y="33" font-size="24">Caps</text></g>
+                            <g class="arrow" transform="translate(105 120)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">A</text><text class="secondary" x="27.5" y="33" font-size="34">←</text></g>
+                            <g class="arrow" transform="translate(165 120)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">S</text><text class="secondary" x="27.5" y="33" font-size="34">↓</text></g>
+                            <g class="arrow" transform="translate(225 120)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">D</text><text class="secondary" x="27.5" y="33" font-size="34">→</text></g>
+                            <g class="plain" transform="translate(285 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">F</text></g>
+                            <g class="plain" transform="translate(345 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">G</text></g>
+                            <g class="plain" transform="translate(405 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">H</text></g>
+                            <g class="plain" transform="translate(465 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">J</text></g>
+                            <g class="plain" transform="translate(525 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">K</text></g>
+                            <g class="plain" transform="translate(585 120)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">L</text></g>
+                            <g class="navkey" transform="translate(645 120)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">;</text><text class="secondary" x="27.5" y="33" font-size="18">Home</text></g>
+                            <g class="navkey" transform="translate(705 120)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">'</text><text class="secondary" x="27.5" y="33" font-size="21">End</text></g>
+                            <g class="plain" transform="translate(765 120)"><rect width="130" height="55" rx="8"/><text class="fixed-label" x="65" y="33" font-size="24">Enter</text></g>
+                            <g class="plain" transform="translate(0 180)"><rect width="130" height="55" rx="8"/><text class="fixed-label" x="65" y="33" font-size="24">Shift</text></g>
+                            <g class="plain" transform="translate(135 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">Z</text></g>
+                            <g class="plain" transform="translate(195 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">X</text></g>
+                            <g class="plain" transform="translate(255 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">C</text></g>
+                            <g class="plain" transform="translate(315 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">V</text></g>
+                            <g class="plain" transform="translate(375 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">B</text></g>
+                            <g class="plain" transform="translate(435 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">N</text></g>
+                            <g class="plain" transform="translate(495 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">M</text></g>
+                            <g class="plain" transform="translate(555 180)"><rect width="55" height="55" rx="8"/><text class="fixed-label" x="27.5" y="33" font-size="24">,</text></g>
+                            <g class="navkey" transform="translate(615 180)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">.</text><text class="secondary" x="27.5" y="33" font-size="18">PgUp</text></g>
+                            <g class="navkey" transform="translate(675 180)"><rect width="55" height="55" rx="8"/><text class="primary" x="27.5" y="33" font-size="24">/</text><text class="secondary" x="27.5" y="33" font-size="18">PgDn</text></g>
+                            <g class="plain" transform="translate(735 180)"><rect width="160" height="55" rx="8"/><text class="fixed-label" x="80" y="33" font-size="24">Shift</text></g>
+                            <g class="plain" transform="translate(0 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="18">Ctrl</text></g>
+                            <g class="plain" transform="translate(75 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="21">Win</text></g>
+                            <g class="plain" transform="translate(150 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="21">Alt</text></g>
+                            <g class="plain" transform="translate(225 240)"><rect width="370" height="55" rx="8"/><text class="fixed-label" x="185" y="33" font-size="24">Space</text></g>
+                            <g class="plain" transform="translate(600 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="21">Alt</text></g>
+                            <g class="hold" transform="translate(675 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="24">Fn</text></g>
+                            <g class="plain" transform="translate(750 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="18">Menu</text></g>
+                            <g class="plain" transform="translate(825 240)"><rect width="70" height="55" rx="8"/><text class="fixed-label" x="35" y="33" font-size="18">Ctrl</text></g>
+                        </svg>
+                        </div>
+                        <figcaption id="map-note" class="text-sm text-slate-300"><strong class="text-white">Redragon K617 Fizz wired</strong> · Selected shortcuts from the <a href="https://manuals.plus/m/f7d2ff57bbd1e4fea298569cce8174d9c1eb12981a44489a776ba50a27f7f3f0_optim.pdf">K617 manual</a>. The switch above changes the diagram only. Check your model and revision before trying these combinations.</figcaption>
+                    </figure>
+                    <h3 id="arrow-keys" class="font-bold text-xl mb-2">How to use arrow keys on a 60% keyboard</h3>
+                    <p>On the wired K617 Fizz, hold <kbd>Fn</kbd> with your right hand. Tap <kbd>W</kbd> for up, <kbd>A</kbd> for left, <kbd>S</kbd> for down or <kbd>D</kbd> for right. Release <kbd>Fn</kbd> to type letters again.</p>
+                    <div class="grid sm:grid-cols-2 gap-4 my-5">
+                        <div class="bg-white/5 rounded-xl p-4"><h4 class="text-indigo-200 font-bold mb-1">Function keys</h4><p>Hold <kbd>Fn</kbd> and press <kbd>1</kbd> through <kbd>0</kbd> for F1–F10. Use <kbd>Fn + -</kbd> for F11 and <kbd>Fn + =</kbd> for F12.</p></div>
+                        <div class="bg-white/5 rounded-xl p-4"><h4 class="text-indigo-200 font-bold mb-1">Editing and navigation</h4><p>Use <kbd>Fn + [</kbd> for Insert and <kbd>Fn + ]</kbd> for Delete. Keep <kbd>Fn</kbd> held and press <kbd>;</kbd> for Home, <kbd>'</kbd> for End, <kbd>.</kbd> for Page Up and <kbd>/</kbd> for Page Down.</p></div>
+                    </div>
+                    <details><summary>Using an RK61? Check arrow mode first</summary>
+                        <p>On the version in <a href="https://rkgamingstore.com/blogs/community/rk61-key-combinations">Royal Kludge’s shortcut guide</a>, <kbd>Fn + Enter</kbd> toggles arrow mode. If the slash key moves the cursor up, press the combination again to restore punctuation.</p>
+                    </details>
+                    <details><summary>Using an Apex Pro Mini or WIN60 HE?</summary>
+                        <p>For supported Apex Pro Mini keyboards, the <a href="https://steelseries.com/en-au/blog/how-to-enable-arrow-keys-on-apex-pro-mini">SteelSeries Mini Arrow Key profile</a> turns four bottom-right keys into arrows while active. That includes right Shift, so check which shortcuts you’ll lose. For the AULA WIN60 HE, check your current key bindings before assuming the K617 shortcuts apply.</p>
+                    </details>
+                </section>
 
                 <!-- Quick Decision Module -->
                 <div class="mb-16">
@@ -423,7 +556,7 @@
                 </div>
 
                 <!-- Featured Picks -->
-                <div class="mb-16">
+                <div id="picks" class="mb-16">
                     <div class="mb-8"><h2 class="text-3xl font-bold">Featured Picks</h2><p class="text-gray-400 mt-2">Each pick matches a distinct 60% buyer need, from a straightforward wired board to competitive, budget hot-swap, and wireless options.</p></div>
                     <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -480,7 +613,7 @@
                 <div class="mb-16">
                     <h2 class="text-3xl font-bold mb-8 text-center">60% vs Other Layouts</h2>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                        <a href="/60_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">60%</div><h3 class="text-xl font-bold mb-3">Maximum mouse space</h3><p class="text-gray-300">The smallest mainstream compact layout, with arrows and F-keys usually moved to layers.</p></a>
+                        <a href="#layout" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">60%</div><h3 class="text-xl font-bold mb-3">Maximum mouse space</h3><p class="text-gray-300">See where the arrows and F-keys go on a 61-key layout.</p></a>
                         <a href="/65_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">65%</div><h3 class="text-xl font-bold mb-3">Compact with arrows</h3><p class="text-gray-300">Adds dedicated arrow keys while staying close to the footprint of a 60% board.</p></a>
                         <a href="/75_percent.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">75%</div><h3 class="text-xl font-bold mb-3">Arrows plus F-row</h3><p class="text-gray-300">A safer compact option for work, coding, and games that use function keys.</p></a>
                         <a href="/tkl.html" class="bg-white/5 hover:bg-white/10 rounded-xl p-6 border border-white/10 transition"><div class="text-sm text-cyan-300 font-semibold mb-2">TKL</div><h3 class="text-xl font-bold mb-3">Familiar spacing</h3><p class="text-gray-300">Keeps arrows, F-row, and navigation keys in a conventional layout while removing only the numpad.</p></a>
@@ -488,27 +621,16 @@
                     <p class="text-gray-400 mt-6 max-w-3xl mx-auto text-center">For the closest decision, read the <a href="/compare/60-vs-75-keyboard.html" class="text-amber-300 hover:text-amber-200 font-semibold">60% vs 75% keyboard comparison</a>.</p>
                 </div>
 
-                <!-- Who Should Buy -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Who Should Buy a 60% Keyboard</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Mouse-focused gamers</h3><p class="text-gray-300">A smaller keyboard leaves more room for low-sensitivity mouse movement and lets you keep your shoulders in a more neutral position.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Portable setups</h3><p class="text-gray-300">The compact body is easier to carry between a dorm, office, tournament, or shared workstation.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Minimalist desks</h3><p class="text-gray-300">A 60% board keeps the visual footprint small and frees space for a notebook, microphone, drawing tablet, or larger mousepad.</p></div>
-                        <div class="bg-white/5 rounded-xl p-6 border border-white/10"><h3 class="text-xl font-bold mb-3 text-cyan-300">Layer-comfortable users</h3><p class="text-gray-300">If Fn shortcuts already feel natural, the missing physical keys are less disruptive and the smaller footprint becomes easier to enjoy.</p></div>
+                <section class="mb-16 workflow-grid" id="workflows" aria-labelledby="workflow-title">
+                    <h2 id="workflow-title" class="text-3xl font-bold mb-6 text-center">Will a 60% keyboard fit your routine?</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="bg-white/5 rounded-xl p-6"><h3 class="text-xl font-bold mb-2 text-cyan-200">FPS gaming</h3><p>Try a wide mouse sweep with your keyboard in its usual position. If the case gets in the way, 60% buys room without moving WASD. Check any F-key binds before you switch.</p></div>
+                        <div class="bg-white/5 rounded-xl p-6"><h3 class="text-xl font-bold mb-2 text-cyan-200">Programming</h3><p>If your IDE uses F5 to start debugging and F10 to step over a line, the K617 turns those into Fn + 5 and Fn + 0. For long debugging sessions, a <a href="/75_percent.html">75% keyboard</a> keeps both keys one press away.</p></div>
+                        <div class="bg-white/5 rounded-xl p-6"><h3 class="text-xl font-bold mb-2 text-cyan-200">Spreadsheets</h3><p>In Excel for Windows, Ctrl + Right jumps to the edge of a data region. On the K617 that takes Ctrl + Fn + D. Choose <a href="/65_percent.html">65% for dedicated arrows</a> or <a href="/full-size.html">full-size for a number pad</a>.</p></div>
+                        <div class="bg-white/5 rounded-xl p-6"><h3 class="text-xl font-bold mb-2 text-cyan-200">Study and writing</h3><p>A 60% board leaves space for a notebook on a small desk. Try selecting a sentence with Shift and the arrows. If you keep reaching for a separate arrow cluster, the extra width of 65% may be worth it.</p></div>
                     </div>
-                </div>
+                </section>
 
-                <!-- Who Should Not Buy -->
-                <div class="mb-16">
-                    <h2 class="text-3xl font-bold mb-8 text-center">Who Should NOT Buy a 60% Keyboard</h2>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Heavy spreadsheet users</h3><p class="text-gray-300">Frequent number entry and familiar navigation usually justify a larger layout such as <a href="/tkl.html" class="text-amber-300 hover:text-amber-200 font-semibold">TKL</a>.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Arrow-key-dependent workflows</h3><p class="text-gray-300">Editing text, timelines, code, or documents can feel slower when every arrow command requires a layer; a <a href="/65_percent.html" class="text-amber-300 hover:text-amber-200 font-semibold">65% keyboard</a> keeps dedicated arrows.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Frequent F-key users</h3><p class="text-gray-300">Debugging, programming shortcuts, and game binds are easier with the dedicated F-row on a <a href="/75_percent.html" class="text-amber-300 hover:text-amber-200 font-semibold">75% keyboard</a>.</p></div>
-                        <div class="bg-rose-500/10 rounded-xl p-6 border border-rose-400/20"><h3 class="text-xl font-bold mb-3 text-rose-200">Anyone who dislikes layers</h3><p class="text-gray-300">If memorizing Fn combinations sounds frustrating, 65%, 75%, or TKL will be easier to live with.</p></div>
-                    </div>
-                </div>
 
                 <!-- How to Choose -->
                 <div class="mb-16">
@@ -529,7 +651,8 @@
                     <div class="space-y-4 max-w-4xl mx-auto">
                         <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is a 60% keyboard good for gaming?</summary><p class="text-gray-300 mt-3">Yes. A 60% keyboard gives your mouse more room and keeps the main gaming keys in a compact footprint. The trade-off is that arrows, the function row, and navigation commands usually move to a secondary layer.</p></details>
                         <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Can you use a 60% keyboard for programming?</summary><p class="text-gray-300 mt-3">You can, especially if you are comfortable with layers and remapping. Programmers who frequently use arrow keys, navigation keys, or F-key debugging shortcuts may find a 65%, 75%, or TKL keyboard easier.</p></details>
-                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What keys are missing from a 60% keyboard?</summary><p class="text-gray-300 mt-3">Most 60% keyboards remove the dedicated function row, arrow cluster, navigation cluster, and numpad. Those commands are commonly accessed through an Fn layer.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">What keys are missing from a 60% keyboard?</summary><p class="text-gray-300 mt-3">Most 60% boards omit the separate arrow cluster, F-row, navigation block and number pad. A function layer can restore many commands, but a numpad layer is not guaranteed.</p></details>
+                        <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">How do I use arrow keys on a 60% keyboard?</summary><p class="text-gray-300 mt-3">On the wired Redragon K617 Fizz, hold Fn and use W for up, A for left, S for down and D for right. Other keyboards may use a toggle or different keys. Check the markings or manual for your version.</p></details>
                         <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Is 60% or 65% better?</summary><p class="text-gray-300 mt-3">Choose 60% for maximum mouse space and portability. Choose 65% if you want dedicated arrow keys with only a small increase in width.</p></details>
                         <details class="bg-white/5 rounded-xl p-6 border border-white/10"><summary class="font-bold cursor-pointer">Should a 60% keyboard be hot-swappable?</summary><p class="text-gray-300 mt-3">Hot-swap is useful if you want to change switches or replace a faulty switch without soldering. It is optional if you already know which switch type you want and do not plan to customize the board.</p></details>
                     </div>

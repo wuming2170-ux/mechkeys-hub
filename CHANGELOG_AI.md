@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B9-B 60% keyboard layout and shortcut guide
+
+Type: Preview
+Completed items:
+- Added a 61-key diagram with a switchable K617 Fizz Fn layer, mobile enlargement, model-specific arrow instructions and source links.
+- Replaced repetitive buyer lists with four concrete workflows. Corrected number pad guidance and aligned six visible FAQs with JSON-LD.
+- Updated title, description, social metadata and this page’s sitemap date. Preserved four picks, product records, shopping links, disclosure and analytics. Production pending approval.
+
 ### 2026-12-18 - R3-B9-A production release
 
 Type: User-approved Production release
