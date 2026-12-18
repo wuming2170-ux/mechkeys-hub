@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A2 dedicated GA4 stream
+
+Type: GA4 configuration and Preview
+Completed items:
+- Created MechKeysHub and its web property after owner acceptance. Verified stream 16575543359 for https://mechkeyshub.com and registered event-scoped asin and page_type. Enhanced measurement is off. Reporting time is China time and currency is USD.
+- Configured G-0F2Y8C8SJN in the consent-gated loader. The production origin check and isolated preview counters remain in place. Live traffic verification is pending a separately approved release.
+
 ### 2026-12-18 - R3-A2 GA4 and Amazon intent events
 
 Type: Preview only

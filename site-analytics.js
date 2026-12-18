@@ -1,7 +1,7 @@
-// MechKeysHub. Leave empty until the site's GA4 web stream is verified.
+// MechKeysHub production web stream. Only load after opt-in on the canonical origin.
 (() => {
   'use strict';
-  const measurementId = '';
+  const measurementId = 'G-0F2Y8C8SJN';
   const production = location.origin === 'https://mechkeyshub.com';
   const test = !production && location.hostname.endsWith('.vercel.app') &&
     location.hash === '#analytics-test';
