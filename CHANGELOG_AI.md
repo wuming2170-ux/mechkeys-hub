@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-B production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to c040537db31b96d83583ea054fff74c56ca8e234. Vercel dpl_BPs2tPmHtwSi6sszHTRf2oHNfziR reached READY.
+- Four live HTML pages and sitemap.xml returned HTTP 200 and matched Preview byte for byte. Verified the canonical, three inbound links, eight FAQ entries, both map counts and twelve distinct product destinations.
+- After a browser connection failure, tested downloaded production HTML and product script in local Chromium at 320, 390, 768 and 1440 px. Both layouts, four anchors and twelve cards passed without horizontal overflow. Remote images and analytics were excluded. No GSC request submitted.
+
 ### 2026-12-18 - R3-B11-B 75% keyboard layout
 
 Type: Preview
