@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: Product Data Trust Audit & Remediation
+Current Phase: R2 Product Data Trust completed
 
 ## 开发进度与接续计划（2026-12-17）
 
@@ -11,11 +11,13 @@ Current Phase: Product Data Trust Audit & Remediation
 - 上线复核覆盖 13 页、首页 30 个购买入口、搜索和比较交互。104 项过滤和 10 项搜索检查为脚本模拟。六页手机、平板完整测试在 Preview 完成。Switches 既有报错仍在。
 - A、B1–B3 已有分阶段审计，未完成全库逐条认证。主数据当时为 625 条、606 个不同 ASIN。内嵌数组、搜索索引、静态品牌卡、编辑推荐独立维护。勿用旧生成脚本覆盖人工内容。Leopold V1 保留四款型号指南，未恢复购买按钮。
 
-### R2-E3 AK96 布局和轴体收尾（2026-12-18，Preview 阶段）
+### R2-E3 AK96 布局和轴体收尾（2026-12-18，正式上线，R2 已结项）
+
+- main 与 Production 均为 `fec46cfb0735bbc8a369f95283fdcd94539b3d3b`，13 个变更站点文件与批准版本一致。正式站搜索、Compare、品牌、轴体和全尺寸页验收通过。467 个可搜 ASIN，439 款可比较，59 条排除记录。
 
 - 仅修正 B0FDW8TNWL 和 B0FGYBW71Y。两者均为 96 键，不据此推断 96% 或 100%。MOFII 两条同名 AK96 不变。搜索区分键数与布局，red 仅匹配独立单词。
 - GEEZER 同一 [ASIN 资料](https://device.report/geezer/ak-96) 标明预润红轴，[型号资料](https://pcgaminguniverse.com/best-budget-mechanical-keyboards-under-50/) 标明线性红轴。Meidosa 同一 ASIN 的 [Desertcart](https://angola.desertcart.com/products/766314392-ak96-mechanical-keyboard-smart-display-and-knob-top-mount-96) 和 [Ubuy](https://www.ubuy.fi/en/product/QPV21CPJQ-ak96-smart-mechanical-keyboard-gaming-96-keys-full-size-with-led-colorful-backlit-clicky-creamy-sounding-usb-wired-computer-keyboard-with-volume) 轴体资料冲突，留空并退出轴体分类。未直接确认 Amazon 当前在售变体。
-- 基于 cd912c7 和验收记录 f18b88c。保留隔离和购买目标。R2 正式结项待批准上线并复测。SOLAKAKA A75 同名商品区分留作低优先级体验项。
+- 基于 cd912c7 和验收记录 f18b88c。保留隔离和购买目标。R2 最终审计两项重点问题已处理。SOLAKAKA A75 同名商品区分留作低优先级体验项。
 
 ### R2-E2 商品标题和布局（2026-12-18，已正式上线）
 

@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E3 Production confirmation and R2 closeout
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main to fec46cfb0735bbc8a369f95283fdcd94539b3d3b. Vercel dpl_84nGiNf2yHLQACe11xxSSAJUNGta READY on mechkeyshub.com. All 13 changed site files returned HTTP 200 and matched the approved Preview.
+- Production Compare showed 96-key and Wired for both listings, Linear Red for GEEZER and Unknown for Meidosa at 390, 768 and 1440 px. Both affiliate tags present. Brand, linear, clicky and full-size pages passed. AK96 returned four results, AK96 red one and AK96 clicky zero. 96-key returned two, 96% returned 32 and 100% returned 86.
+- Closed R2 product data trust remediation. Preserve unknowns pending reliable evidence. SOLAKAKA A75 name differentiation remains a low-priority UX item. No live Amazon variant or inventory certification.
+
 ### 2026-12-18 - R2-E3 AK96 layout and switch review
 
 Type: Product data trust
