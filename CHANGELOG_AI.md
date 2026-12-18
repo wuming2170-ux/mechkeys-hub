@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B11-A production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to b17abf3127568e9096a95fa4e8e80856aa9b51ea. Vercel dpl_2mC88rbXrnyXmFDhiBcJohvNmur6 reached READY.
+- Both live pages returned HTTP 200 and matched Preview byte for byte. Verified self-canonicals, WebSite and BreadcrumbList with no stale ItemList.
+- Browser connection failed. Replayed the deployed catalog and quarantine scripts offline. TKL rendered 57 cards and Full Size rendered 80, including the renewed Cherry KC 200 MX with its purchase link intentionally disabled. No indexing request submitted.
+
 ### 2026-12-18 - R3-B11-A TKL and Full Size structured data
 
 Type: Preview

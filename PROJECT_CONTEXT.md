@@ -1,12 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B11-A TKL 与 Full Size 结构化数据修复（Preview）
+Current Phase: R3-B11-A TKL 与 Full Size 结构化数据修复（正式站已发布）
 
 ### R3-B11-A（2026-12-18）
 
 - 仅移除 tkl.html 和 full-size.html 中共用的过期 ItemList。两页均声明 30 项、实际仅列出相同的 3 项。保留 WebSite、BreadcrumbList、商品目录和渲染逻辑。
-- 正式站仍需单独批准，未提交索引请求。
+- 正式站已发布 b17abf3。两页均与预览逐字节一致，线上脚本离线渲染 TKL 57 张、Full Size 80 张商品卡。未提交索引请求。
 
 ### R3-B9-C（2026-12-18）
 
