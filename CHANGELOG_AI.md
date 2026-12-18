@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R2-E2 Production confirmation
+
+Type: User-approved release
+Completed items:
+- Fast-forwarded main to cd912c7897311c8d6b955c17f37b7625e3e6c601. Vercel dpl_9ERGDHAtWWJ7hGwZmFUkY5Y7S9k4 READY on mechkeyshub.com. All 36 changed site files returned HTTP 200 and matched the approved Preview.
+- Tested 439 Compare labels and 416 keyboard search titles at 390, 768 and 1440 px without clipping or page overflow. Both corrected products showed 96% in Compare with unchanged connections. Mobile Glorious and RK brand pages passed. The 96% search included both products among 32 results and Full Size excluded both among 88 results.
+
 ### 2026-12-18 - R2-E2 Product titles and layout corrections
 
 Type: Product data trust
