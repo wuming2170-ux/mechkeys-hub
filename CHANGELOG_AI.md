@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A2 page view correction verified in Production
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to f58aa38a1000f65b7f8788e713c33f6b6f886edb, Vercel dpl_4ma5UW3TqstT4nMBeaG8c5mhpdGS READY. Verified 54 URLs including the versioned analytics script. All returned 200 and matched.
+- GA4 realtime totals increased from 4 to 7 page views for three visits (switch guide, layout guide and AK96 search), 12 to 16 impressions and 1 to 2 each for amazon_first_click and amazon_click. Verified the direct product target and withdrew test consent. Exclude both rounds of QA when assessing organic intent. Earlier duplicate events remain in GA4.
+
 ### 2026-12-18 - R3-A2 single page-view source
 
 Type: Preview

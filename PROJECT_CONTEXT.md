@@ -1,11 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-A2 GA4 与 Amazon 点击统计（已发布，浏览量去重修正待验收）
+Current Phase: R3-A2 GA4 与 Amazon 点击统计（已发布，浏览量去重与实时事件复测通过）
 
 ### R3-A2（2026-12-18）
 
-- 正式站为 R3-A2 2adc855。MechKeysHub 账号 421410726，媒体资源 570862812，MechKeysHub Web 数据流 16575543359（https://mechkeyshub.com，G-0F2Y8C8SJN）。增强型衡量关闭。已注册事件级维度 asin 和 page_type。实测两次访问产生四次浏览，商品曝光和点击已收到。修正预览仅由 config 发送浏览，正式站复测前不使用浏览量评估增长。
+- 正式站为 R3-A2 f58aa38。MechKeysHub 账号 421410726，媒体资源 570862812，MechKeysHub Web 数据流 16575543359（https://mechkeyshub.com，G-0F2Y8C8SJN）。增强型衡量关闭。已注册事件级维度 asin 和 page_type。修正后实测三次访问新增三次浏览、四次曝光、一次首次点击和一次点击。12 月 18 日两轮验收包含 7 次浏览（含 2 次重复）、16 次曝光及 2 次点击，不作为自然增长依据。
 - 预览在 URL 末尾加 #analytics-test 可本地模拟。正式站仅在访客同意后加载。页面地址不含查询串和片段，来源仅保留 origin。此方案不提供完整 UTM 归因。
 - 按页面路径和 ASIN 分组，点击率为 amazon_first_click 次数除以 amazon_impression 次数，分母为零时不计算。同一次页面加载的同款商品只记一次曝光（链接至少一半进入视口或发生点击）和一次首次点击，amazon_click 记录所有有效点击。仅代表参与统计访客的购买意向，不代表订单。
 
