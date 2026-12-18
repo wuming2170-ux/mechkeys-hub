@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Full Size Mechanical Keyboards 2026 - With Numpad | MechKeys Hub</title>
-    <meta name="description" content="Compare full-size mechanical keyboards with a dedicated number pad for spreadsheets, data entry and gaming. Check switches, connectivity and desk space.">
+    <title>Best Full-Size Mechanical Keyboards With a Numpad</title>
+    <meta name="description" content="Compare four full-size mechanical keyboards with a numpad, explore the 104-key layout and calculate how much desk space you’ll have left for your mouse.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="full size mechanical keyboard, keyboard with numpad, 100% keyboard, full keyboard review, mechanical keyboard with numpad, 104 key mechanical keyboard, best keyboard for office">
@@ -13,8 +13,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/full-size.html">
-    <meta property="og:title" content="Best Full Size Mechanical Keyboards 2026 - With Numpad | MechKeys Hub">
-    <meta property="og:description" content="Compare full-size mechanical keyboards with a dedicated number pad for spreadsheets, data entry and gaming. Check switches, connectivity and desk space.">
+    <meta property="og:title" content="Best Full-Size Mechanical Keyboards With a Numpad">
+    <meta property="og:description" content="Compare four full-size mechanical keyboards with a numpad, explore the 104-key layout and calculate how much desk space you’ll have left for your mouse.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/full-size.html">
-    <meta name="twitter:title" content="Best Full Size Mechanical Keyboards 2026 - With Numpad | MechKeys Hub">
-    <meta name="twitter:description" content="Compare full-size mechanical keyboards with a dedicated number pad for spreadsheets, data entry and gaming. Check switches, connectivity and desk space.">
+    <meta name="twitter:title" content="Best Full-Size Mechanical Keyboards With a Numpad">
+    <meta name="twitter:description" content="Compare four full-size mechanical keyboards with a numpad, explore the 104-key layout and calculate how much desk space you’ll have left for your mouse.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -37,6 +37,32 @@
         body { font-family: 'Inter', system-ui, sans-serif; }
         .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
 
+        main [id] { scroll-margin-top: 7rem; }
+        .fs-panel { background: #ffffff08; border: 1px solid #ffffff21; border-radius: 1rem; padding: clamp(1rem, 2vw, 1.5rem); }
+        .fs-link { color: #67e8f9; text-decoration: underline; text-underline-offset: .25em; }
+        .fs-map { max-width: 66rem; margin-inline: auto; }
+        .fs-map input { width: 1.1rem; height: 1.1rem; vertical-align: middle; accent-color: #67e8f9; }
+        .fs-map label { cursor: pointer; margin-left: .35rem; }
+        .board { width: 100%; height: auto; font: 600 16px system-ui; text-anchor: middle; }
+        .board rect { fill: #334155; }
+        .board text { fill: #f1f5f9; }
+        .board .nav6 rect { fill: #fcd34d; }
+        .board .arrows rect { fill: #67e8f9; }
+        .board .arrows text { font-size: 24px; }
+        .board .pad17 rect { fill: #c4b5fd; }
+        .board :is(.nav6,.arrows,.pad17) text { fill: #0f172a; }
+        .board .free-area rect { fill: #164e6355; stroke: #67e8f9; stroke-width: 2; stroke-dasharray: 7 6; }
+        .board .free-area text { fill: #a5f3fc; font-size: 19px; }
+        #pad-switch:not(:checked) ~ figure :is(.pad17,.full-caption),
+        #pad-switch:checked ~ figure :is(.free-area,.tkl-caption) { display: none; }
+        .pick-photo img { width: 100%; height: 10rem; object-fit: contain; background: #fff; border-radius: .75rem; margin-bottom: 1rem; }
+        .fs-panel[hidden], #products article[hidden] { display: none; }
+        .fs-panel h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .65rem; }
+        .fs-panel p { color: #cbd5e1; }
+        #desk input { width: 100%; display: block; padding: .65rem; margin-top: .4rem; border-radius: .55rem; background: #0f172a; border: 1px solid #64748b; }
+        #faq summary { cursor: pointer; font-weight: 600; padding: 1rem 0; }
+        #faq details { border-bottom: 1px solid #ffffff24; }
+        #faq p { color: #cbd5e1; padding-bottom: 1rem; }
         /* Mobile Navigation */
         .mobile-menu-btn { display: none; }
         .mobile-nav { display: none; }
@@ -157,7 +183,7 @@
         "@type": "WebSite",
         "name": "MechKeys Hub",
         "url": "https://mechkeyshub.com/",
-        "description": "Expert reviews and buying guides for the best mechanical keyboards of 2026. Compare switches, layouts, and find your perfect keyboard.",
+        "description": "Mechanical keyboard buying guides, layout comparisons and switch guides.",
         "publisher": {
             "@type": "Organization",
             "name": "MechKeys Hub",
@@ -174,7 +200,6 @@
     }
     </script>
 
-    <!-- BreadcrumbList Schema -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -185,6 +210,68 @@
                 "position": 1,
                 "name": "Home",
                 "item": "https://mechkeyshub.com/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Full Size",
+                "item": "https://mechkeyshub.com/full-size.html"
+            }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How many keys does a full-size keyboard have?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A standard US ANSI board has 104 keys. UK ISO commonly has 105, with a taller Enter and an extra key beside the shorter left Shift. Media buttons and macro keys can change the total."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is a 96% keyboard the same as full size?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Both usually have a number pad. A 96% board brings the blocks closer together and can move or omit navigation keys. Check the width of the zero key and the positions of Delete, Home and End before switching."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do I need a numpad for Excel?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "You can use the top number row for formulas and occasional edits. A keypad earns its space when you enter columns of amounts and use decimal and Enter repeatedly with one hand."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is a full-size keyboard good for gaming?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The keypad can hold extra bindings in a simulator. For shooters, measure a wide mouse sweep first. If you hit the case during a turn, a TKL board leaves more room."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Why does my number pad move the cursor?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "On many Windows keyboards, Num Lock switches the keypad between digits and navigation. Try Num Lock and type in a blank document. If the mouse pointer moves, check the Mouse Keys accessibility setting."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I use a separate number pad with a smaller keyboard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. A separate USB or wireless pad can sit on the left or move off the desk after billing. Allow space for another device and check which ports or wireless connections it needs."
+                }
             }
         ]
     }
@@ -296,7 +383,7 @@
                 <ol class="flex items-center gap-2 text-base text-gray-400">
                     <li><a href="/" class="hover:text-white transition">Home</a></li>
                     <li><i class="fas fa-chevron-right text-xs md:text-xs"></i></li>
-                    <li class="text-white" id="breadcrumb-current">Full size</li>
+                    <li class="text-white" id="breadcrumb-current" aria-current="page">Full Size</li>
                 </ol>
             </nav>
 
@@ -327,59 +414,135 @@
             }
         });
     </script>
-<section class="py-12 px-4">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-12">
-                <h1 class="text-3xl md:text-5xl font-bold mb-4">🎮 Best Full Size Mechanical Keyboards</h1>
-                <p class="text-xl text-gray-400 max-w-2xl mx-auto">
-                    The complete keyboard. Every key, every function — including the numpad. No Fn layers, no compromises, no learning curve.
-                </p>
+    <main class="max-w-7xl mx-auto px-4 pt-8">
+        <header class="text-center mb-10">
+            <p class="text-cyan-300 font-semibold text-sm tracking-widest mb-3">100% LAYOUT · DEDICATED NUMPAD</p>
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">Best Full-Size Mechanical Keyboards</h1>
+            <p class="text-lg text-gray-300 max-w-3xl mx-auto">A full-size keyboard keeps the number pad, arrow keys and navigation block separate. If you enter invoice totals every day, the extra Enter key may be worth the reach to your mouse.</p>
+            <nav aria-label="On this page" class="flex flex-wrap justify-center gap-x-6 gap-y-3 mt-5">
+                <a class="fs-link" href="#layout">104-key layout</a>
+                <a class="fs-link" href="#picks">Four picks</a>
+                <a class="fs-link" href="#desk">Desk calculator</a>
+                <a class="fs-link" href="#sizes">Compare sizes</a>
+                <a class="fs-link" href="#faq">FAQ</a>
+                <a class="fs-link" href="#catalog">More keyboards</a>
+            </nav>
+        </header>
+        <section class="fs-map mb-14" id="layout" aria-labelledby="layout-title">
+            <h2 id="layout-title" class="text-2xl md:text-3xl font-bold mb-3">What does a 100% keyboard look like?</h2>
+            <p class="text-gray-300 mb-4">On this US ANSI layout, find the wide zero below 1 and 2 and the tall Enter beside 3. Hide the purple block to see exactly what a tenkeyless keyboard removes.</p>
+            <input type="checkbox" id="pad-switch" checked autocomplete="off">
+            <label for="pad-switch" class="text-cyan-200 font-semibold">Show the 17-key numpad</label>
+            <figure class="mt-5">
+                    <svg viewBox="0 0 1104 312" aria-hidden="true" class="board">
+                        <g transform="translate(0 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Esc</text></g><g transform="translate(96 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F1</text></g><g transform="translate(144 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F2</text></g><g transform="translate(192 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F3</text></g><g transform="translate(240 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F4</text></g><g transform="translate(312 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F5</text></g><g transform="translate(360 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F6</text></g><g transform="translate(408 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F7</text></g><g transform="translate(456 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F8</text></g><g transform="translate(528 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F9</text></g><g transform="translate(576 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F10</text></g><g transform="translate(624 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F11</text></g><g transform="translate(672 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F12</text></g>
+                        <g transform="translate(0 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">`</text></g><g transform="translate(48 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">1</text></g><g transform="translate(96 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">2</text></g><g transform="translate(144 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">3</text></g><g transform="translate(192 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">4</text></g><g transform="translate(240 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">5</text></g><g transform="translate(288 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">6</text></g><g transform="translate(336 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">7</text></g><g transform="translate(384 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">8</text></g><g transform="translate(432 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">9</text></g><g transform="translate(480 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">0</text></g><g transform="translate(528 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">-</text></g><g transform="translate(576 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">=</text></g><g transform="translate(624 72)"><rect width="92" height="44" rx="6"/><text x="46" y="27">Back</text></g>
+                        <g transform="translate(0 120)"><rect width="68" height="44" rx="6"/><text x="34" y="27">Tab</text></g><g transform="translate(72 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Q</text></g><g transform="translate(120 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">W</text></g><g transform="translate(168 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">E</text></g><g transform="translate(216 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">R</text></g><g transform="translate(264 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">T</text></g><g transform="translate(312 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Y</text></g><g transform="translate(360 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">U</text></g><g transform="translate(408 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">I</text></g><g transform="translate(456 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">O</text></g><g transform="translate(504 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">P</text></g><g transform="translate(552 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">[</text></g><g transform="translate(600 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">]</text></g><g transform="translate(648 120)"><rect width="68" height="44" rx="6"/><text x="34" y="27">\</text></g>
+                        <g transform="translate(0 168)"><rect width="80" height="44" rx="6"/><text x="40" y="27">Caps</text></g><g transform="translate(84 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">A</text></g><g transform="translate(132 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">S</text></g><g transform="translate(180 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">D</text></g><g transform="translate(228 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">F</text></g><g transform="translate(276 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">G</text></g><g transform="translate(324 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">H</text></g><g transform="translate(372 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">J</text></g><g transform="translate(420 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">K</text></g><g transform="translate(468 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">L</text></g><g transform="translate(516 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">;</text></g><g transform="translate(564 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">'</text></g><g transform="translate(612 168)"><rect width="104" height="44" rx="6"/><text x="52" y="27">Enter</text></g>
+                        <g transform="translate(0 216)"><rect width="104" height="44" rx="6"/><text x="52" y="27">Shift</text></g><g transform="translate(108 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Z</text></g><g transform="translate(156 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">X</text></g><g transform="translate(204 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">C</text></g><g transform="translate(252 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">V</text></g><g transform="translate(300 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">B</text></g><g transform="translate(348 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">N</text></g><g transform="translate(396 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">M</text></g><g transform="translate(444 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">,</text></g><g transform="translate(492 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">.</text></g><g transform="translate(540 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">/</text></g><g transform="translate(588 216)"><rect width="128" height="44" rx="6"/><text x="64" y="27">Shift</text></g>
+                        <g transform="translate(0 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Ctrl</text></g><g transform="translate(60 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Win</text></g><g transform="translate(120 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Alt</text></g><g transform="translate(180 264)"><rect width="296" height="44" rx="6"/><text x="148" y="27">Space</text></g><g transform="translate(480 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Alt</text></g><g transform="translate(540 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Fn</text></g><g transform="translate(600 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Menu</text></g><g transform="translate(660 264)"><rect width="56" height="44" rx="6"/><text x="28" y="27">Ctrl</text></g>
+                        <g transform="translate(744 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Prt</text></g><g transform="translate(792 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">ScrL</text></g><g transform="translate(840 0)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">Pause</text></g>
+                        <g class="nav6">
+                            <g transform="translate(744 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Ins</text></g><g transform="translate(792 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">Home</text></g><g transform="translate(840 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">PgUp</text></g>
+                            <g transform="translate(744 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Del</text></g><g transform="translate(792 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">End</text></g><g transform="translate(840 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27" font-size="14">PgDn</text></g>
+                        </g>
+                        <g class="arrows"><g transform="translate(792 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">↑</text></g><g transform="translate(744 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">←</text></g><g transform="translate(792 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">↓</text></g><g transform="translate(840 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">→</text></g></g>
+                        <g class="pad17">
+                            <g transform="translate(912 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">Num</text></g><g transform="translate(960 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">/</text></g><g transform="translate(1008 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">*</text></g><g transform="translate(1056 72)"><rect width="44" height="44" rx="6"/><text x="22" y="27">−</text></g>
+                            <g transform="translate(912 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">7</text></g><g transform="translate(960 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">8</text></g><g transform="translate(1008 120)"><rect width="44" height="44" rx="6"/><text x="22" y="27">9</text></g><g transform="translate(1056 120)"><rect width="44" height="92" rx="6"/><text x="22" y="51">+</text></g>
+                            <g transform="translate(912 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">4</text></g><g transform="translate(960 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">5</text></g><g transform="translate(1008 168)"><rect width="44" height="44" rx="6"/><text x="22" y="27">6</text></g>
+                            <g transform="translate(912 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">1</text></g><g transform="translate(960 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">2</text></g><g transform="translate(1008 216)"><rect width="44" height="44" rx="6"/><text x="22" y="27">3</text></g><g transform="translate(1056 216)"><rect width="44" height="92" rx="6"/><text x="22" y="51" font-size="14">Enter</text></g>
+                            <g transform="translate(912 264)"><rect width="92" height="44" rx="6"/><text x="46" y="27">0</text></g><g transform="translate(1008 264)"><rect width="44" height="44" rx="6"/><text x="22" y="27">.</text></g>
+                        </g>
+                        <g class="free-area"><rect x="912" y="72" width="188" height="236" rx="14"/>
+                            <path d="M1006 133v27m-35 0h70m-35-27c-45 0-45 90 0 90s45-90 0-90Z" fill="none" stroke="#67e8f9" stroke-width="4"/>
+                            <text x="1006" y="265">Mouse space</text>
+                        </g>
+                    </svg>
+                <figcaption class="mt-3 text-gray-300" aria-live="polite">
+                    <span class="tkl-caption"><strong class="text-white">TKL · 87 keys.</strong> The dashed area shows where you can bring your mouse closer.</span>
+                    <span class="full-caption"><strong class="text-white">Full size · 104 keys.</strong> The purple pad adds a second Enter key and a dedicated set of digits and operators.</span>
+                    The <strong class="text-amber-300">six navigation keys</strong> and <strong class="text-cyan-200">four arrows</strong> stay put.
+                </figcaption>
+            </figure>
+        </section>
+        <section id="picks" class="mb-14" aria-labelledby="picks-title">
+            <h2 id="picks-title" class="text-3xl font-bold mb-3">Four full-size keyboards with a numpad</h2>
+            <p class="text-gray-300 mb-3">We selected these variants by switch feel, connection options and intended use. These recommendations are based on published specifications. We haven’t measured noise or gaming latency.</p>
+            <p class="mb-5 text-sm text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
+            <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+                <article class="fs-panel flex flex-col" data-pick="B0D62Z6BJY">
+                    <div class="pick-photo"></div>
+                    <div class="text-cyan-300 text-sm font-semibold mb-1">Two computers</div>
+                    <h3>Keychron K10 Max</h3>
+                    <p class="mb-5">The Red version has a smooth linear press. Use USB-C at your main desk and Bluetooth on a laptop, or use the 2.4 GHz receiver. Choose a tactile switch if you rely on a bump to register each digit.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="fs-panel flex flex-col" data-pick="B0D14L7VZ6">
+                    <div class="pick-photo"></div>
+                    <div class="text-cyan-300 text-sm font-semibold mb-1">Repeated data entry</div>
+                    <h3>Keychron V6 Max</h3>
+                    <p class="mb-5">The Brown variant adds a tactile bump under each finger. It offers the same three connection modes as the K10 Max above. Check the switch option before ordering because the V6 Max also comes in linear versions.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="fs-panel flex flex-col" data-pick="B09RYYLRDQ">
+                    <div class="pick-photo"></div>
+                    <div class="text-cyan-300 text-sm font-semibold mb-1">Shared office</div>
+                    <h3>Ducky One 3 Matcha</h3>
+                    <p class="mb-5">Look for Cherry MX Silent Red if coworkers sit nearby. These damped linear switches soften the sound of repeated keystrokes. The wide zero key and spacebar can still make noise.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
+                <article class="fs-panel flex flex-col" data-pick="B08Z6X4NK3">
+                    <div class="pick-photo"></div>
+                    <div class="text-cyan-300 text-sm font-semibold mb-1">Work and gaming</div>
+                    <h3>Logitech G413 SE</h3>
+                    <p class="mb-5">Pick the full-size tactile version if you use the keypad for invoices by day and simulator controls at night. Check the model name carefully. The G413 TKL SE drops the keypad.</p>
+                    <div class="pick-link mt-auto"></div>
+                </article>
             </div>
-
-            <!-- What is Full Size -->
-            <div class="bg-white/5 rounded-2xl p-8 mb-12 border border-white/10">
-                <h2 class="text-xl md:text-2xl font-bold mb-4">What is a Full-Size Keyboard?</h2>
-                <p class="text-gray-300 mb-4">
-                    A traditional full-size (100%) keyboard has 104 keys in a US ANSI layout or 105 in a UK ISO layout. It includes F1–F12, arrow keys, a navigation block and a numeric keypad on the right. Choose full size if you enter numbers frequently. If you rarely touch the keypad, <a href="/tkl.html#layout" class="text-cyan-300 underline">compare TKL and full size at the same scale</a> to see how much room you could free up.
-                </p>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-                    <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-emerald-400 mb-2">✓ Pros</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• Full numpad for fast number entry — essential for accounting and data work</li>
-                            <li>• Every key directly accessible — no Fn layers or remapping</li>
-                            <li>• Zero learning curve — familiar to virtually all desktop keyboard users</li>
-                            <li>• Best compatibility with all keycap sets</li>
-                            <li>• Typically the most affordable layout option</li>
-                        </ul>
-                    </div>
-                    <div class="bg-red-500/10 border border-red-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-red-400 mb-2">✗ Cons</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• Largest footprint — takes up the most desk space</li>
-                            <li>• Mouse must be positioned further from the keyboard — less ergonomic for gaming</li>
-                            <li>• Heavier and not practical for travel or portable setups</li>
-                            <li>• The numpad goes unused by most people who own one</li>
-                        </ul>
-                    </div>
-                    <div class="bg-indigo-500/10 border border-indigo-500/30 rounded-xl p-4">
-                        <h3 class="font-bold text-indigo-400 mb-2">🎯 Best For</h3>
-                        <ul class="text-sm text-gray-300 space-y-1">
-                            <li>• Accountants and finance professionals who use the numpad daily</li>
-                            <li>• Data entry workers and spreadsheet-heavy office workflows</li>
-                            <li>• Users who want every key in the exact position they have always known</li>
-                            <li>• Desktop setups where desk space is not a constraint</li>
-                        </ul>
-                    </div>
-                </div>
+        </section>
+        <section id="desk" class="fs-panel mb-14" aria-labelledby="desk-title">
+            <h2 id="desk-title" class="text-2xl md:text-3xl font-bold mb-3">Will a full-size keyboard fit your desk?</h2>
+            <p>Measure the clear strip between obstacles where you actually type. Enter the case width from the model’s specifications and the space you use for a wide mouse sweep. The starting values are examples.</p>
+            <div class="grid md:grid-cols-3 gap-4 my-5">
+                <label>Clear desk width (cm)<input type="number" step="any" min="0.1" max="1000" required id="width-clear" value="80"></label>
+                <label>Keyboard width (cm)<input type="number" step="any" min="0.1" max="1000" required id="width-case" value="45"></label>
+                <label>Mouse area width (cm)<input type="number" step="any" min="0.1" max="1000" required id="width-mouse" value="30"></label>
             </div>
-
-            <!-- Products Grid -->
+            <output id="fit" for="width-clear width-case width-mouse" class="block font-semibold text-cyan-200" aria-live="polite"></output>
+            <noscript>Subtract the keyboard and mouse widths from the clear desk width. A negative result means you need more space.</noscript>
+            <p class="mt-3">Mark the keyboard edges with tape and center the letter keys in front of you. Try a quick turn in a game or drag across a wide spreadsheet. Even a setup that fits on paper can leave too little room on your mouse side.</p>
+        </section>
+        <section id="sizes" class="mb-14" aria-labelledby="sizes-title">
+            <h2 id="sizes-title" class="text-3xl font-bold mb-5">Full size vs 96% vs TKL</h2>
+            <div class="grid lg:grid-cols-3 gap-4">
+                <article class="fs-panel"><h3>Full size for daily entries</h3><p>Type a few amounts such as 103.50 and 2040.00, pressing Enter after each. If your hand stays over the keypad, keep the familiar spacing. For shared desks, compare <a class="fs-link" href="/silent-linear-vs-silent-tactile.html">silent linear and tactile switches</a>.</p></article>
+                <article class="fs-panel"><h3>96% for a narrow desk</h3><p>Keep the digits and trim the gaps. Look closely at the arrow cluster and the bottom row. A narrower zero key can put your thumb over the right arrow when you enter a price.</p></article>
+                <article class="fs-panel"><h3>TKL for more mouse room</h3><p>Keep separate navigation keys on a <a class="fs-link" href="/tkl.html">TKL keyboard</a> and bring the mouse closer. If you rarely use the six-key navigation block, a <a class="fs-link" href="/75_percent.html">75% layout</a> saves a little more space.</p></article>
+            </div>
+        </section>
+        <section id="faq" class="mb-14" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="text-3xl font-bold mb-4">Full-size keyboard FAQ</h2>
+            <details><summary>How many keys does a full-size keyboard have?</summary><p>A standard US ANSI board has 104 keys. UK ISO commonly has 105, with a taller Enter and an extra key beside the shorter left Shift. Media buttons and macro keys can change the total.</p></details>
+            <details><summary>Is a 96% keyboard the same as full size?</summary><p>Both usually have a number pad. A 96% board brings the blocks closer together and can move or omit navigation keys. Check the width of the zero key and the positions of Delete, Home and End before switching.</p></details>
+            <details><summary>Do I need a numpad for Excel?</summary><p>You can use the top number row for formulas and occasional edits. A keypad earns its space when you enter columns of amounts and use decimal and Enter repeatedly with one hand.</p></details>
+            <details><summary>Is a full-size keyboard good for gaming?</summary><p>The keypad can hold extra bindings in a simulator. For shooters, measure a wide mouse sweep first. If you hit the case during a turn, a TKL board leaves more room.</p></details>
+            <details><summary>Why does my number pad move the cursor?</summary><p>On many Windows keyboards, Num Lock switches the keypad between digits and navigation. Try Num Lock and type in a blank document. If the mouse pointer moves, check the Mouse Keys accessibility setting.</p></details>
+            <details><summary>Can I use a separate number pad with a smaller keyboard?</summary><p>Yes. A separate USB or wireless pad can sit on the left or move off the desk after billing. Allow space for another device and check which ports or wireless connections it needs.</p></details>
+        </section>
+        <section id="catalog" aria-labelledby="catalog-title">
+            <h2 id="catalog-title" class="text-3xl font-bold mb-4">More full-size mechanical keyboards</h2>
+            <div id="catalog-tools" hidden class="mb-5">
+                <label for="catalog-query" class="block font-semibold mb-2">Filter the remaining models by name, switch or connection</label>
+                <input id="catalog-query" type="search" autocomplete="off" placeholder="Try Keychron or Silent Red" class="w-full max-w-md rounded-lg border border-white/30 bg-slate-900 p-3">
+                <p id="catalog-status" class="mt-2 text-sm text-gray-300" role="status"></p>
+            </div>
+            <noscript>Enable JavaScript to browse the full product list and see purchase links.</noscript>
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="products">
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <script>
 const topProducts = [
@@ -12643,14 +12806,12 @@ const topProducts = [
 ];
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 
-
-
 const filtered = topProducts.filter(p => p.layout === 'Full Size');
 
         const productsHtml = filtered.map(p => `
             <article class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-indigo-500/50 transition">
                 <div class="aspect-[16/10] bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
-                    <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
+                    <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
                     <span class="text-5xl hidden items-center justify-center">⌨️</span>
                 </div>
                 <h3 class="text-xl font-bold mb-2 break-words">${p.name}</h3>
@@ -12672,21 +12833,64 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size');
             </article>
         `).join('');
 
-        document.getElementById('products').innerHTML = productsHtml;
+        const catalog = document.getElementById('products');
+        catalog.innerHTML = productsHtml;
+        const rendered = Array.from(catalog.children);
+        for (const pick of document.querySelectorAll('[data-pick]')) {
+            const index = filtered.findIndex(product => product.amazon_asin === pick.dataset.pick);
+            const card = rendered[index];
+            const image = card?.querySelector('img');
+            const link = card?.querySelector('a');
+            if (!image || !link || filtered[index].purchasePaused) {
+                pick.hidden = true;
+                continue;
+            }
+            image.alt = pick.querySelector('h3').textContent;
+            image.onerror = () => { image.hidden = true; };
+            pick.querySelector('.pick-photo').append(image);
+            pick.querySelector('.pick-link').append(link);
+            card.remove();
+        }
+
+        if (ProductTrust.ready()) {
+            const query = document.getElementById('catalog-query');
+            const cards = Array.from(catalog.children);
+            const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
+                .map(el => el.textContent).join(' ').toLowerCase());
+            function filterCatalog() {
+                const words = query.value.toLowerCase().trim().split(/\s+/);
+                let matches = 0;
+                cards.forEach((card, index) => {
+                    card.hidden = !words.every(word => labels[index].includes(word));
+                    if (!card.hidden) matches++;
+                });
+                document.getElementById('catalog-status').textContent = matches
+                    ? `Showing ${matches} of ${cards.length} additional keyboards`
+                    : 'No matches. Clear the search or try another model.';
+            }
+            document.getElementById('catalog-tools').hidden = false;
+            query.addEventListener('input', filterCatalog);
+            filterCatalog();
+        }
+
+        const widths = Array.from(document.querySelectorAll('#desk input'));
+        const fit = document.getElementById('fit');
+        function measureDesk() {
+            if (widths.some(field => !field.validity.valid)) {
+                fit.textContent = 'Enter three widths from 0.1 to 1,000 cm.';
+                return;
+            }
+            const [desk, keyboard, mouse] = widths.map(field => field.valueAsNumber);
+            const spare = desk - keyboard - mouse;
+            const cm = value => Number(value.toFixed(2)) + ' cm';
+            fit.textContent = 'Room beside the keyboard: ' + cm(Math.max(0, desk - keyboard)) +
+                (Math.abs(spare) < 0.005 ? '. No extra clearance.' : spare > 0
+                    ? '. Spare width: ' + cm(spare) + '.'
+                    : '. Extra width needed: ' + cm(-spare) + '.');
+        }
+        widths.forEach(field => field.addEventListener('input', measureDesk));
+        measureDesk();
     </script>
-
-
-
-
-
-
-
-
-    <footer class="py-8 px-4 border-t border-white/10 mt-12">
-        <div class="max-w-7xl mx-auto text-center text-gray-500 text-sm">
-            <p>© 2026 MechKeys Hub.</p>
-        </div>
-    </footer>
 
     <!-- Related Links -->
     <section class="py-12 px-4 bg-slate-900/50">
@@ -12713,5 +12917,10 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size');
         </div>
     </section>
 
+    <footer class="py-8 px-4 border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto text-center text-gray-500 text-sm">
+            <p>© 2026 MechKeys Hub.</p>
+        </div>
+    </footer>
 </body>
 </html>

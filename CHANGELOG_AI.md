@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B12-B Full Size layout and buying guide
+
+Type: Preview
+Completed items:
+- Updated the title, description, sharing metadata, H1, breadcrumb and Full Size sitemap date. Six FAQ entries share their content with visible answers. No ItemList.
+- Added an ANSI 104/87-key toggle, desk clearance calculator, size comparisons and contextual links to TKL, 75% and silent switches.
+- Selected K10 Max Red, V6 Max Brown, One 3 Matcha Silent Red and G413 SE from existing cards. Retained all 79 image sources and 77 purchase links across four picks and 75 filterable listings.
+- Local Chromium checks at 320, 390, 768 and 1440 px passed. Tested calculator, layout, anchors, FAQ, filter and missing trust script. Search index check passed. No change to product data, analytics or affiliate settings.
+
 ### 2026-12-18 - R3-B12-A1 production release
 
 Type: User-approved Production release

@@ -1,7 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B12-A1 Full Size 商品可信度修复（正式站已发布）
+Current Phase: R3-B12-B Full Size 布局页 SEO 优化（Preview）
+
+### R3-B12-B（2026-12-18）
+
+- full-size.html 新增 104/87 键切换、桌面空间计算器、四款分场景推荐、尺寸对比、六条 FAQ 和剩余 75 款筛选。保留 A1 的商品校验及购买暂停状态。Sitemap 只修改此页日期。等待上线确认。
 
 ### R3-B12-A1（2026-12-18）
 
