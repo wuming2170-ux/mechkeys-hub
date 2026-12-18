@@ -1,16 +1,16 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-B2 静音轴对比页 SEO 优化（预览待验收）
+Current Phase: R3-B2 静音轴对比页 SEO 优化（已上线，正式站验收通过）
 
 ### R3-B2（2026-12-18）
 
-- 正式站基线 f58aa38，开发基于 R3-A2 结项记录 21f31d3。保留静音轴对比页路径，更新搜索摘要、按下与回弹说明、外部试听、场景、移动端表格及 FAQ。新增 guides.html、guide-switches.html、switches.html 三处入口。
+- 当前正式站为 1d762fdd5c5ab1d86e4cad995a7bcb9521f37306，发布前基线 f58aa38，开发基于 R3-A2 结项记录 21f31d3。保留静音轴对比页路径，更新搜索摘要、按下与回弹说明、外部试听、场景、移动端表格及 FAQ。新增 guides.html、guide-switches.html、switches.html 三处入口。
 - GSC 单页基线 2026-11-19 至 12-16，729 次展示、3 次点击、平均排名 14.7。发布后用完整 28 天对照，关注直接比较词与泛品类词，保留小样本提示。
 
 ### R3-A2（2026-12-18）
 
-- 正式站为 R3-A2 f58aa38。MechKeysHub 账号 421410726，媒体资源 570862812，MechKeysHub Web 数据流 16575543359（https://mechkeyshub.com，G-0F2Y8C8SJN）。增强型衡量关闭。已注册事件级维度 asin 和 page_type。修正后实测三次访问新增三次浏览、四次曝光、一次首次点击和一次点击。12 月 18 日两轮验收包含 7 次浏览（含 2 次重复）、16 次曝光及 2 次点击，不作为自然增长依据。
+- R3-A2 当时发布版本为 f58aa38。MechKeysHub 账号 421410726，媒体资源 570862812，MechKeysHub Web 数据流 16575543359（https://mechkeyshub.com，G-0F2Y8C8SJN）。增强型衡量关闭。已注册事件级维度 asin 和 page_type。修正后实测三次访问新增三次浏览、四次曝光、一次首次点击和一次点击。12 月 18 日两轮验收包含 7 次浏览（含 2 次重复）、16 次曝光及 2 次点击，不作为自然增长依据。
 - 预览在 URL 末尾加 #analytics-test 可本地模拟。正式站仅在访客同意后加载。页面地址不含查询串和片段，来源仅保留 origin。此方案不提供完整 UTM 归因。
 - 按页面路径和 ASIN 分组，点击率为 amazon_first_click 次数除以 amazon_impression 次数，分母为零时不计算。同一次页面加载的同款商品只记一次曝光（链接至少一半进入视口或发生点击）和一次首次点击，amazon_click 记录所有有效点击。仅代表参与统计访客的购买意向，不代表订单。
 

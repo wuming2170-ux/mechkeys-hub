@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B2 silent switch guide release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main to 1d762fdd5c5ab1d86e4cad995a7bcb9521f37306. Vercel dpl_4M4bmjUsVnFANaMbM4Pgmu9UWdWK READY on mechkeyshub.com. Four HTML pages and sitemap.xml returned HTTP 200 and matched the approved files.
+- Checked all three inbound links, navigation from Guides, canonical, anchor, FAQ interaction and seven matching FAQ entries. The comparison fit at 320, 390, 768, 819, 820 and 1280 px. No indexing request was submitted. Monitor GSC separately after recrawl.
+
 ### 2026-12-18 - R3-B2 silent switch guide
 
 Type: Preview
