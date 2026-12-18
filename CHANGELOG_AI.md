@@ -6,6 +6,22 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C5 Logitech keyboard selection guide
+
+Type: Preview
+Completed items:
+- Compared eight Logitech models by layout, connection and use case with manufacturer references and listing jumps. Added series filtering, search, six FAQ answers, breadcrumbs and matching JSON-LD.
+- Retained 20 listing titles, images, Amazon destinations and both layout links. Updated only the Logitech sitemap date.
+- Checked eight widths in local Chromium, series filters, empty results, listing jumps and the no-script catalog. External assets and live Amazon offers excluded.
+
+### 2026-12-18 - R3-C4 production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 4de9fc5 to 225be3dd1883af8314a1c41fe8c45efe8c00e141. Vercel dpl_G6ZKDCnYk8aP3xgnYQvfqnaVdSxQ reached READY.
+- Keychron and sitemap.xml returned HTTP 200 from mechkeyshub.com and matched Preview byte for byte. Verified 13 internal destinations, section targets and the links back from 75%, TKL and Full Size. The sitemap lists Keychron once with lastmod 2026-12-18.
+- Local Chromium using downloaded production files passed eight viewport checks, filters, frame toggle, five model jumps, FAQ parity and the no-script catalog. Preserved 77 cards, image URLs and Amazon links. No live Amazon offer or external image validation. No GSC submission.
+
 ### 2026-12-18 - R3-C4 Keychron series and layout guide
 
 Type: Preview
