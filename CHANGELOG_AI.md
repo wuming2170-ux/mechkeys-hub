@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-B7 production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 16b4a8b to 0bcdee9ceccf47344dcd3edca3fc19d00f14e99f. Vercel dpl_5Qwjk9ohNWt3Ctjy8XjhQTpSxTnD reached READY.
+- Verified all 48 sitemap URLs, search and 404 pages on mechkeyshub.com. Each had a unique description, one H1 and a self-canonical URL. Search retained noindex,follow.
+- Verified 49 social cards and both 1200 × 630 images against the preview files. Three legacy brand paths still redirect directly to /brand/ with HTTP 308. External platform caches were not tested. No indexing requests submitted.
+
 ### 2026-12-18 - R3-B7 Search descriptions and social previews
 
 Type: Preview
