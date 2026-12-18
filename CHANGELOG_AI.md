@@ -6,6 +6,19 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-A2 single page-view source
+
+Type: Preview
+Completed items:
+- Use the GA4 config command for production page views and limit manual page_view to the local preview counter. Mock checks verified one config, no manual production page_view, query removal, repeat clicks and opt-out. Recheck live counts after approval.
+
+### 2026-12-18 - R3-A2 production deployment
+
+Type: User-approved Production release
+Completed items:
+- Released 2adc855e245cd58ce3f7d43ac0405653f1b93fb2 to mechkeyshub.com, deployment dpl_DyCmeiCmm1Wdt8jSYoctbAYvymkf. All 53 resources matched. Verified consent gating and withdrawal.
+- QA traffic on SOLAKAKA and AK96 search generated 12 impressions, one Amazon first click and one click with asin. Two visits yielded four page views. Duplicate reporting remains open. Do not treat QA as organic traffic.
+
 ### 2026-12-18 - R3-A2 dedicated GA4 stream
 
 Type: GA4 configuration and Preview

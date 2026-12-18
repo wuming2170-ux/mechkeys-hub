@@ -56,9 +56,10 @@
     tag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied',
       ad_user_data: 'denied', ad_personalization: 'denied' });
     tag('js', new Date());
-    tag('config', measurementId, { ...page, send_page_view: false,
+    // The config command owns page views. Never send a second manual event.
+    tag('config', measurementId, { ...page, send_page_view: true,
       allow_google_signals: false, allow_ad_personalization_signals: false });
-    tag('event', 'page_view', page);
+    if (test) tag('event', 'page_view', page);
     if (!test) {
       const script = document.createElement('script');
       script.async = true;
