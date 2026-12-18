@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C4 Keychron series and layout guide
+
+Type: Preview
+Completed items:
+- Reworked the Keychron page with a frame-width toggle, five linked model examples, K/V/Q comparisons, HE compatibility notes and six manufacturer references. Added a three-step breadcrumb and seven visible FAQ answers with matching JSON-LD.
+- Kept all 77 listings, images, Amazon URLs and R3-C3 links. Added model search and series and layout filters. Listings remain readable without JavaScript. Updated only the Keychron lastmod in sitemap.xml.
+- Local Chromium verified eight widths from 320 to 1440 px, every filter group, empty results, five product jumps after filtering, FAQ parity and the no-script catalog. External image availability and live Amazon offers were not tested.
+
 ### 2026-12-18 - R3-C3 production release
 
 Type: User-approved Production release

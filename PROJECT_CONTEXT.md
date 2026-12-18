@@ -1,7 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-18
-Current Phase: R3-C3 品牌页与布局页上下文内链建设（正式站已发布）
+Current Phase: R3-C4 Keychron 品牌页 SEO 深度重构（Preview）
+
+### R3-C4（2026-12-18）
+
+- Keychron 品牌页新增三款机身宽度示意、五款配置对比、K/V/Q 选择与磁轴版本说明、筛选、面包屑及七条 FAQ。保留原有 77 条商品、图片和购买链接及 R3-C3 正文内链。Sitemap 仅修改此页日期。等待上线确认。
 
 ### R3-C3（2026-12-18）
 
