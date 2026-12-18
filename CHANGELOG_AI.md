@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-18 - R3-C6 Razer production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from bc3900d to b42b45e2c537c488558ec7e4b9f676f6698bbd9c. Vercel dpl_9LGr8KjvhRyhMHAnfQheaAdhY4Fc reached READY.
+- Production Razer HTML and sitemap both returned HTTP 200 and matched the approved source byte for byte. Verified one canonical and one sitemap entry dated 2026-12-18, 12 internal destinations and two layout anchors.
+- Local Chromium using downloaded production HTML passed eight widths, family and switch filters, search, seven listing jumps, FAQ parity and no-script catalog visibility. Preserved 19 image URLs and Amazon destinations. External media, live offers and GSC submission were outside this release.
+
 ### 2026-12-18 - R3-C6 Razer BlackWidow vs Huntsman
 
 Type: Preview
