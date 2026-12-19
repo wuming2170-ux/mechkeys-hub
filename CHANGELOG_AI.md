@@ -6,6 +6,22 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-C8 SteelSeries Apex keyboard guide
+
+Type: Preview
+Completed items:
+- Compared Apex 5, 7, 9 and Pro across three sizes with seven manufacturer references, actuation guidance, layout links, seven FAQs, breadcrumbs and matching JSON-LD.
+- Added model search and family and layout filters. Removed conflicting Mini wording from the Apex 9 TKL title and alt text. Preserved 11 listings, image URLs, Amazon destinations and the 60% arrow guide link. Updated only the SteelSeries sitemap date.
+- Local Chromium passed eight widths, filters, search, eight listing jumps, FAQ parity and no-script catalog visibility. External media and live Amazon offers excluded.
+
+### 2026-12-18 - R3-C7 Corsair production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from b42b45e to 00447e1f699c369880ac752c927e786b2ea41f3a. Vercel dpl_8vJrzNcwiSFJJiVg8SZe6TvncX8h reached READY.
+- Production Corsair HTML and sitemap returned HTTP 200 and matched the approved source byte for byte. Verified one canonical, one sitemap entry dated 2026-12-18, 12 internal destinations and two layout anchors.
+- Local Chromium using downloaded production HTML passed eight widths, family and layout filters, search, ten listing jumps, FAQ parity and no-script catalog visibility. All 16 listing titles, image tags and Amazon links matched the previous page. External media and live Amazon offers were excluded. No GSC request submitted.
+
 ### 2026-12-18 - R3-C7 Corsair keyboard guide
 
 Type: Preview
