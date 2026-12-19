@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AE production release
+
+Type: Approved production release
+Completed items:
+- Released approved Preview 000e8c1 against production baseline b869844. Verified 15 Preview pages, both scripts and the search index against tested files after excluding Vercel feedback injection.
+- Added 18 B and 6 C listings. Search now has 355 graded records out of 467. Compare retains 437 records. Preserved eight purchase pauses and the search-only RK98 restriction.
+- Distinguished model suffixes, 108-key layouts and separate macro banks. Updated connection and switch guidance. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-AE fifteenth catalog review, suffixes and macro keys
 
 Type: Product trust, search and comparison
