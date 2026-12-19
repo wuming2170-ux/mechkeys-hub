@@ -186,7 +186,7 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1ae"></script>
+    <script src="/product-quarantine.js?v=r3d1ag"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -347,6 +347,8 @@
 
     function normalizeTerms(value) {
         return KeyCounts.normalize(value.toLowerCase())
+            // Preserve negation before punctuation is split into search terms.
+            .replace(/\b(?:non|not|no)[\s_‐‑–—-]*silent\b/g, 'nonsilent')
             .replace(/\b2\.4\s*(?:ghz|g)?\b/g, '2.4ghz')
             .replace(/\bbt\b/g, 'bluetooth')
             .replace(/\b(?:usb|type)[ -]?c\b/g, 'usbc')
@@ -396,6 +398,14 @@
         if (/^\d+macro$/.test(term)) return product.macroKeys === parseInt(term, 10);
         if (term === 'macro' || term === 'macros') return !!product.macroKeys || /\bmacros?\b/.test(product.terms);
         if (term === 'renewed' || term === 'refurbished') return product.condition === 'Renewed';
+        // Unknown noise levels are not evidence of either switch option.
+        if (term === 'silent' || term === 'nonsilent') {
+            if (product.reviewGrade === 'C' || product.barebones) return false;
+            const words = normalizeTerms(product.switch_type || '').split(' ');
+            const negative = product.silentSwitch === false || words.includes('nonsilent') || product.terms.split(' ').includes('nonsilent');
+            if (term === 'nonsilent') return negative;
+            return !negative && (product.silentSwitch === true || words.includes('silent'));
+        }
         const switchResult = ProductQuarantine.switchMatch(product, term);
         if (switchResult !== null) return switchResult;
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
@@ -487,7 +497,7 @@
             .replace(/\bmacro keys?\b/g, 'macro')
             .split(' ').filter(Boolean);
         const terms = tokens.filter(t => !/^switch(es)?$/.test(t) ||
-            !tokens.some(ProductQuarantine.isSwitchWord));
+            !tokens.some(w => w === 'silent' || w === 'nonsilent' || ProductQuarantine.isSwitchWord(w)));
         const guideCount = showGuidePicks(terms);
         const results = terms.length ? searchIndex.filter(p => {
             // Hybrid Blue is a model identifier here. A generic Blue or Clicky search stays mechanical.

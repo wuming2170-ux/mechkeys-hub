@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AG sixteenth catalog review
+
+Type: Product trust, search and comparison
+Completed items:
+- Graded 14 B and 10 C against AF. Search covers 379 graded records out of 467. Compare retains 437 records. No new automatic recommendations.
+- Separated silent and non-silent variants, corrected key counts and layout filters, documented switch types and socket limits. Updated SOLAKAKA and Other brand cards.
+- Paused B0GL6Y4MVQ, B0DF2KPGJ3, B0GKB2HVGC and B0FR54RGQN across purchase surfaces. Kept eight existing pauses and earlier search restrictions.
+- Checked 50 pages locally and verified batch search and comparison at three viewport widths. See docs/R3-D1-AG.md for evidence and limitations.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-AE production release
 
 Type: Approved production release
