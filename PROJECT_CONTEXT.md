@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-E 第二批商品纠偏及推荐资格（Preview）
+Current Phase: R3-D1-G 第三批商品纠偏及轴体兼容性（Preview）
+
+### R3-D1-G（2026-12-19）
+
+- 生产基线 7c6e1cd。第三批 24 款见 docs/R3-D1-G.md。新增 20 B、4 C，累计 58 B、14 C。美国站具体变体未直接验证。F99 Pro、K8、K552、V5 8K 只用于浏览核对，购买权限不变。
+- 用 swapScope 表达 K3 V2 光轴、K3 V3 和 Air75 V2 矮机械轴、K10 HE 磁轴适配范围，排除通用换轴匹配。MX 3.1 搜索不开放直购，不加入对比库。
 
 ### R3-D1-E（2026-12-19）
 

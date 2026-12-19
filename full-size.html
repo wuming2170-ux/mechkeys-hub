@@ -330,7 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1e"></script>
+    <script src="/product-quarantine.js?v=r3d1g"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -476,21 +476,21 @@
                     <div class="text-cyan-300 text-sm font-semibold mb-1">Two computers</div>
                     <h3>Keychron K10 Max</h3>
                     <p class="mb-5">The Red version has a smooth linear press. Use USB-C at your main desk and Bluetooth on a laptop, or use the 2.4 GHz receiver. Choose a tactile switch if you rely on a bump to register each digit.</p>
-                    <div class="pick-link mt-auto"></div>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">Select the assembled hot-swappable Super Red option if you want linear keys and a replaceable switch under each key.</p><div class="pick-link mt-auto"></div>
                 </article>
                 <article class="fs-panel flex flex-col" data-pick="B0D14L7VZ6">
                     <div class="pick-photo"></div>
                     <div class="text-cyan-300 text-sm font-semibold mb-1">Repeated data entry</div>
                     <h3>Keychron V6 Max</h3>
                     <p class="mb-5">The Brown variant adds a tactile bump under each finger. It offers the same three connection modes as the K10 Max above. Check the switch option before ordering because the V6 Max also comes in linear versions.</p>
-                    <div class="pick-link mt-auto"></div>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">For wireless number entry with tactile feedback, select the assembled V6 Max with Brown switches. A barebones kit needs switches and keycaps.</p><div class="pick-link mt-auto"></div>
                 </article>
                 <article class="fs-panel flex flex-col" data-pick="B09RYYLRDQ">
                     <div class="pick-photo"></div>
                     <div class="text-cyan-300 text-sm font-semibold mb-1">Shared office</div>
                     <h3>Ducky One 3 Matcha</h3>
                     <p class="mb-5">Look for Cherry MX Silent Red if coworkers sit nearby. These damped linear switches soften the sound of repeated keystrokes. The wide zero key and spacebar can still make noise.</p>
-                    <div class="pick-link mt-auto"></div>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">Check for DKON2108 and Cherry MX Silent Red. This wired full-size model keeps the number pad and supports switch replacement.</p><div class="pick-link mt-auto"></div>
                 </article>
                 <article class="fs-panel flex flex-col" data-pick="B08Z6X4NK3">
                     <div class="pick-photo"></div>
@@ -12827,7 +12827,7 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size');
                     <span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.connectivity || 'Unknown'}</span>
                     ${p.hot_swap === true ? '<span class="text-xs bg-indigo-600 px-2 py-1 rounded">Hot-swap</span>' : ''}
                 </div>
-                ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
+                ${p.amazon_asin === 'B0C8QYB8W6' ? '<a class="text-indigo-300 underline" href="/brand/razer.html">Compare Razer layouts</a>' : p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition mb-2">
                     Check Price on Amazon →
                 </a>
