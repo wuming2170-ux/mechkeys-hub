@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-C8 SteelSeries production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 00447e1 to 812c9e723255a26e85f5df242caca2e666b056cf. Vercel dpl_6RPng9G4vyQRoHnQqgBzSoRpW9se reached READY.
+- Production SteelSeries HTML and sitemap returned HTTP 200 and matched the approved source byte for byte. Verified one canonical, one sitemap entry dated 2026-12-19, 12 internal destinations and three layout anchors.
+- Local Chromium using downloaded production HTML passed eight widths, family and layout filters, search, eight listing jumps, FAQ parity and no-script catalog visibility. Preserved 11 image URLs and Amazon destinations. External media and live Amazon offers excluded. No GSC request submitted.
+
 ### 2026-12-19 - R3-C8 SteelSeries Apex keyboard guide
 
 Type: Preview

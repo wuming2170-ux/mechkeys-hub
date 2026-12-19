@@ -1,11 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-C8 SteelSeries 品牌页 SEO 深度重构（Preview）
+Current Phase: R3-C8 SteelSeries 品牌页 SEO 深度重构（正式站已发布）
 
 ### R3-C8（2026-12-19）
 
-- SteelSeries 品牌页按 TKL、全尺寸及 Mini 对比 Apex 5、7、9 和 Pro，新增系列及布局筛选、搜索、面包屑和七条 FAQ。纠正 Apex 9 TKL 标题和图片说明中的 Mini 混用。保留 11 条商品、图片地址、购买链接及 60% 方向键内链。Sitemap 仅更新此页日期。等待上线确认。
+- SteelSeries 品牌页按 TKL、全尺寸及 Mini 对比 Apex 5、7、9 和 Pro，新增系列及布局筛选、搜索、面包屑和七条 FAQ。纠正 Apex 9 TKL 标题和图片说明中的 Mini 混用。保留 11 条商品、图片地址、购买链接及 60% 方向键内链。Sitemap 仅更新此页日期。正式站已发布 812c9e7，页面和站点地图与审核源码一致。已验证 12 个站内目标和三个布局锚点。下载正式页面后通过八档屏宽、筛选和商品跳转测试。未提交 GSC 请求。
 - R3-C7 发布后，Corsair 页在 GSC 显示已抓取但未编入索引，已请求编入索引一次，Google 确认加入优先抓取队列。
 
 ### R3-C7（2026-12-18）
