@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-W production release
+
+Type: Approved production release
+Completed items:
+- Released tested Preview c2e78cc from baseline 28d282e. Verified 19 Preview pages, shared rules and search data against the tested files, excluding the Vercel feedback script.
+- Added 19 B and 5 C listings. Corrected DARK MOUNT input modes, BlackWidow trigger labels and switch compatibility. Preserved purchase restrictions and automatic recommendation eligibility. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-W eleventh catalog review and input corrections
 
 Type: Product identity, connectivity, switch compatibility and recommendation eligibility
