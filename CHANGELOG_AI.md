@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-Y twelfth catalog review and Alice layout support
+
+Type: Catalog identity, switch search and purchase controls
+Completed items:
+- Applied R3-D1-X to 24 search and 23 comparison records on c521594. Added 16 B and 8 C grades without granting automatic recommendations. US child selections remain unverified. See docs/R3-D1-Y.md.
+- Paused B0C49N4MKS and B0DD4Z4PMG. Kept six conflicting variants out of precise switch matches. Qualified two tactile Banana listings, K2 Bluetooth, K510 feel, Q6 Max kit contents and Q13 Max Alice geometry.
+- Compared 50 local pages with the baseline for metadata and purchase targets. Tested search, comparison and filters in Chromium at 390, 768 and 1440 px with third-party requests blocked.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-W production release
 
 Type: Approved production release

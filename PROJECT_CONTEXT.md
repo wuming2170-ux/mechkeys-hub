@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-W 第十一批商品纠偏与连接、触发功能核对（Production）
+Current Phase: R3-D1-Y 第十二批纠偏、Banana 搜索和 Alice 配列（Preview）
+
+### R3-D1-Y（2026-12-19）
+
+- 基线 c521594。新增 16 B、8 C，累计 219 B（含 5 条指南专属）、69 C。搜索 467 条含 283 条已分级，对比 438 条。新增暂停 B0C49N4MKS、B0DD4Z4PMG，累计暂停 7 条。美国站实际子款未直接核实。
+- 白色 Q5 Pro、K2 V3 的 Banana 轴和 K510 可按段落手感检索。6 条冲突版本保留核对提示。Q13 Max 兼容 96% 和 Alice 筛选。Q6 Max 白色套件需另购键帽与轴体，B0CSXYG85H 维持仅搜索无直链。详见 docs/R3-D1-Y.md。
 
 ### R3-D1-W（2026-12-19）
 
