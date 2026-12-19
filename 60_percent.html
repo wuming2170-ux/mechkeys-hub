@@ -355,7 +355,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1g"></script>
+    <script src="/product-quarantine.js?v=r3d1i"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12977,6 +12977,7 @@ const topProducts = [
                     <img loading="lazy" src="${product.image || ''}" alt="${product.name || '60% mechanical keyboard'}" class="product-image" onerror="this.style.display='none';">
                 </div>
                 <h3 class="break-words text-base font-bold mb-2">${product.name}</h3>
+                ${product.reviewGrade ? `<p class="text-sm text-slate-300 mb-3">${product.tagline}</p>` : ''}
                 <div class="flex flex-wrap gap-2 mb-4">
                     ${(product.switch || product.switch_type) ? `<span class="text-xs bg-slate-700 px-2 py-1 rounded">${product.switch || product.switch_type}</span>` : ''}
                 </div>

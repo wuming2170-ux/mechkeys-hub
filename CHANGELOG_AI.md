@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-I fourth keyboard review and variant identification
+
+Type: Product trust and buying guides
+Completed items:
+- Applied the R3-D1-H review to 24 search and comparison records. See docs/R3-D1-I.md for 20 B and 4 C decisions. No direct US selection verification or new automatic recommendations.
+- Distinguished A75 and K673 PRO listings by ASIN with separate color checks. Qualified K10 Max Banana, FC660MBT and C3 Pro 8K claims. Preserved the F75 Max browse position and Leopold search restriction.
+- Checked 50 page snapshots, 390/768/1440 px layouts, both variant pairs in search and comparison, switch filters, metadata and purchase targets. Search retained 467 rows and 406 direct links. Compare retained 439 rows and 435 direct links.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-G third keyboard review and switch compatibility
 
 Type: Product trust and buying guides
