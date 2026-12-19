@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-AC 第十四批纠偏、薄膜隔离和键数搜索（Preview）
+Current Phase: R3-D1-AC 第十四批纠偏、薄膜隔离和键数搜索（Production）
 
 ### R3-D1-AC（2026-12-19）
 

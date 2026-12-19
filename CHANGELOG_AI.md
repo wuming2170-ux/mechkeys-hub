@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AC production release
+
+Type: Approved production release
+Completed items:
+- Released Preview da60779 from production baseline 007356d. Verified 20 Preview HTML files, two scripts and the search index against the tested files after excluding Vercel feedback injection.
+- Added 13 B and 11 C records, isolated the S99 membrane listing and separated physical counts from model numbers and layout percentages. Search has 331 graded records out of 467. Compare retains 437. Eight purchase pauses remain in effect. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-AC fourteenth catalog review and physical key counts
 
 Type: Product trust, search and comparison
