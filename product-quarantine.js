@@ -1137,6 +1137,31 @@
         ["B0FGJ6MHCT", {"grade": "B", "priority": false, "name": "wegear GK1 – Black, 104 keys, Blue switches", "note": "Look for GK1-black. Lighting presets alone do not establish per-key color control.", "fields": {}}],
         ["B0FP55LLSJ", {"grade": "B", "priority": false, "name": "NuPhy Halo65 V2 – Black, Blush switches", "note": "Confirm the black Blush option. The HE version uses a different switch system.", "fields": {}}],
         ["B0GKCCP1MD", {"grade": "B", "priority": false, "name": "Ducky OK-M 65 – Wine Red switches", "note": "Match the 65% Wine Red variant and check where the lighting is located.", "fields": {}}],
+        // R3-D1-E. See docs/R3-D1-E.md. Guide-only rows remain outside the catalog.
+        ["B0DY17T591", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron K8 HE – Black, TKL", "note": "Use Gateron Double-Rail magnetic switches with this K8 HE. Standard MX switches do not fit. Adjust actuation in Keychron Launcher.", "fields": {"hot_swap": null, "magneticSwap": "Gateron Double-Rail magnetic only"}}],
+        ["B0CG7BWG7J", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Razer Huntsman V3 Pro TKL – Black", "note": "Look for RZ03-04980200-R3U1 on the original wired model with analog optical switches. The 8 kHz edition has a separate model number.", "fields": {"connectivity": "USB-C wired", "rgb": true, "hasWireless": false}}],
+        ["B0F1C924S2", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "F75 – Reaper listing, 75%", "note": "The title names AULA and the brand field lists LEOBOG. Confirm the box label and key map, counting the knob separately.", "fields": {"switch_type": null, "hot_swap": null, "rgb": null, "connectivity": null, "brand": "Other", "hasWireless": null}}],
+        ["B0DCVQBMVP", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron K2 HE – Black, double-rail magnetic switches", "note": "Check the revision before buying switches. Version 1 takes Gateron Double-Rail magnetic switches. Version 2 supports Keychron Ultra-Fast Lime magnetic switches.", "fields": {}}],
+        ["B0G4M99132", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "Keychron Q1 Ultra 8K – Black, Silk POM Brown", "note": "This model runs ZMK firmware. Use Keychron Launcher to remap keys. Check the layout photo for the exact key count.", "fields": {"switch_type": "Silk POM Brown (tactile)"}}],
+        ["B089GN2KBT", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "RK Royal Kludge RK61 – White, wired Red switches", "note": "Look for the wired 61-key version. Check the label before installing firmware or ordering replacement switches.", "fields": {}}],
+        ["B0CMWK8YGY", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "EPOMAKER × AJAZZ AK820 Pro", "note": "The purple model is listed with Gift switches. Check the selected switch option and look for the Pro suffix.", "fields": {}}],
+        ["B0CR16KS3F", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron V1 Max – Jupiter Red", "note": "Select the assembled version for linear Jupiter Red switches. The Jupiter Banana option has a tactile bump.", "fields": {"switch_type": "Jupiter Red (linear)"}}],
+        ["B0CR1JHZ6R", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron Q1 Max", "note": "Check the switch label on the white Q1 Max. Listings disagree about Jupiter Red and Jupiter Banana, which feel different.", "fields": {}}],
+        ["B0FR478KBZ", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Redragon K631 PRO", "note": "For 2.4 GHz use, confirm the PRO suffix and included receiver on this 68-key model.", "fields": {}}],
+        ["B09MNC15FF", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron K6 Pro", "note": "Select the assembled Brown switch version for Bluetooth and wired use. A barebones kit needs switches and keycaps.", "fields": {}}],
+        ["B09RLMCVJT", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Ducky One 3 SF Daybreak – Brown", "note": "Check the box for Cherry MX Brown and DKON2167ST-BUSPDDBBHHC1. Daybreak also comes with other switches.", "fields": {}}],
+        ["B09RLXG4KW", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Ducky One 3 SF Daybreak – Switch option unconfirmed", "note": "We could not confirm Silent Red for this listing. Check the switch option and box label before buying for a quiet desk.", "fields": {"switch_type": null, "hot_swap": null, "rgb": null}}],
+        ["B0F2GVF5HC", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "Razer Huntsman Mini – Black, Linear Optical", "note": "This is the wired linear optical model RZ03-03393200-R3U1. The Mini Analog is a separate model with different actuation features.", "fields": {"connectivity": "USB-C wired", "hasWireless": false}}],
+        ["B07YMHGP86", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "HyperX Alloy Origins Core – Black, HyperX Red", "note": "Check for HX-KB7RDX-US if you need the US TKL layout. HyperX Red switches have a smooth linear press.", "fields": {"connectivity": "USB-C wired", "rgb": true, "hasWireless": false}}],
+        ["B0D83KCLPR", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "AULA F75 Pro – Gradient Blue, linear switches", "note": "Check the Enter key shape, left Shift and legend language in the selected layout. The Gradient Blue listing uses side-printed keycaps.", "fields": {}}],
+        ["B0DSMWJD6M", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "WIN60 HE – Wired magnetic keyboard", "note": "The listing names CORBOBO as the brand and AULA as the manufacturer. Check the box and driver source before installing software. Use compatible magnetic switches only.", "fields": {"brand": "Other", "hot_swap": null, "switch_type": "Magnetic/Hall Effect"}}],
+        ["B09LK1P1RD", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "Logitech MX Mechanical – Full-size, Tactile Quiet", "note": "Connect via Bluetooth or the Logi Bolt receiver. USB-C is for charging only. Look for 920-010547 for the tactile option.", "fields": {}}],
+        ["B0B16JFF54", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "SteelSeries Apex Pro Mini Wireless – OmniPoint 2.0", "note": "Use the 2.4 GHz receiver for play or Bluetooth 5.0 to keep a USB port free. Look for model 64842.", "fields": {"connectivity": "Bluetooth / 2.4 GHz", "hasWireless": true}}],
+        ["B0D83TJ5RB", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair K70 PRO TKL – Black, North American layout", "note": "On the ANSI layout, 61 MGX magnetic keys have adjustable actuation and 23 MLX mechanical keys have fixed actuation.", "fields": {"switch_type": "MGX magnetic + MLX mechanical"}}],
+        ["B08Z6X4NK3", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Logitech G413 SE – Full-size, tactile", "note": "The full-size 920-010433 has a number pad, a fixed USB cable and white LED backlighting.", "fields": {"connectivity": "USB wired", "rgb": false, "hasWireless": false}}],
+        ["B07KXS9N69", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Leopold FC750R PD – Cherry MX Red listing", "note": "Check the TKL navigation block and PD suffix. Published key counts disagree. The Bluetooth model has an RBT suffix.", "fields": {}}],
+        ["B0BSP4RDYL", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Ducky One 3 Mini Aura White – Silent Red", "note": "Check for DKON2161ST-SUSPDAWWWWC1. The compact 60% layout uses a function layer for arrows.", "fields": {"connectivity": "Wired", "hasWireless": false}}],
+        ["B0CF1Q4WHT", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Akko Black and Silver 5075B Plus – V3 Cream Yellow Pro", "note": "Match the Black and Silver version and the Pro switch suffix. Other colorways can ship with different switches.", "fields": {"connectivity": "Bluetooth / 2.4 GHz / USB-C wired", "switch_type": "V3 Cream Yellow Pro (linear)", "hasWireless": true}}],
     ]);
 
     function reviewFor(product) {
@@ -1154,7 +1179,8 @@
         const review = reviewFor(product);
         if (!review) return;
         const {grade, priority, name, note, fields} = review;
-        const label = grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
+        if (review.auditPriority) product.auditPriority = review.auditPriority;
+        const label = review.auditPriority && grade === 'C' ? 'Listing check.' : grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
         Object.assign(product, fields, {name, reviewGrade: grade, reviewPriority: priority,
             reviewedAt: '2026-12-19', reviewNote: note, tagline: label + ' ' + note});
         product.switch = product.switch_type;
@@ -1233,7 +1259,7 @@
         ['B09RLMCVJT', 'Ducky One 3 SF Daybreak', '65%', '/65_percent.html#pick-ducky-daybreak'],
         ['B0CMWK8YGY', 'Ajazz AK820 Pro', '75%', '/compare/60-vs-75-keyboard.html#pick-ak820-pro'],
         ['B0CR1JHZ6R', 'Keychron Q1 Max', '75%', '/compare/60-vs-75-keyboard.html#pick-q1-max']
-    ].map(([asin, name, layout, href]) => Object.freeze({asin, name, layout, href})));
+    ].map(([asin, name, layout, href]) => Object.freeze({asin, name, layout, href, reviewGrade: pilot.get(asin).grade, reviewNote: pilot.get(asin).note, auditPriority: pilot.get(asin).auditPriority, reviewedAt: "2026-12-19"})));
 
     function purchaseUrl(product, surface) {
         if (!['search', 'compare'].includes(surface) || !isAllowed(product) || product.purchasePaused) return null;

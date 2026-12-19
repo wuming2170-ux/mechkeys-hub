@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1c"></script>
+    <script src="/product-quarantine.js?v=r3d1e"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -334,7 +334,10 @@
             link.href = pick.href;
             link.className = 'block py-2 text-cyan-300 underline underline-offset-4';
             link.textContent = pick.name + ' · ' + pick.layout + ' guide →';
-            box.append(link);
+            const detail = document.createElement('p');
+            detail.textContent = pick.reviewNote;
+            detail.className = 'mb-2 text-sm text-slate-300';
+            box.append(link, detail);
         }
         box.hidden = false;
         return picks.length;
@@ -387,7 +390,10 @@
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
         if (product.reviewGrade === 'C') {
             if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','red','blue','brown','linear','tactile','clicky','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
-            return normalizeTerms(product.name + ' ' + product.brand).includes(term);
+            // Match the original listing name without asserting its disputed brand.
+            const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
+                product.searchAsin === 'B0DSMWJD6M' ? 'AULA CORBOBO' : product.brand;
+            return normalizeTerms(product.name + ' ' + alias).includes(term);
         }
         if (product.searchAsin === 'B0F1CGBP44' && term.endsWith('%')) return false;
         // Match transport queries against reviewed input modes, not charging ports.

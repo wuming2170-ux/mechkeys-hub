@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-C 首批商品纠偏及推荐资格（Preview）
+Current Phase: R3-D1-E 第二批商品纠偏及推荐资格（Preview）
+
+### R3-D1-E（2026-12-19）
+
+- 基线 R3-D1-C 已发布 472bc6c。第二批 24 个 ASIN 的证据见 docs/R3-D1-E.md。19 款 B（含 5 个指南专属记录）、5 款 C。两批累计 38 B、10 C。美国站在售子款仍未直接核验，无 A 级自动推荐。
+- 不把指南项加入商品库，不按 ASIN 恢复购买权限。F75 Reaper、WIN60 HE、Daybreak Silent Red 保留核对提示；品牌或版本未确认前不可恢复强推荐。普通机械热插拔与专用磁轴分开。Q1 Ultra 8K 使用 ZMK 和 Launcher，普通 Huntsman Mini 不承诺 Rapid Trigger，MX Mechanical 的 USB-C 只用于充电。
 
 ### R3-D1-C（2026-12-19）
 

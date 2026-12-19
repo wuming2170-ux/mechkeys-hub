@@ -300,7 +300,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1c"></script>
+    <script src="/product-quarantine.js?v=r3d1e"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
@@ -12819,11 +12819,15 @@
                 <td class="p-4 text-slate-400 font-medium">${spec.label}</td>
                 ${selectedProducts.map(p => {
                     let val = p[spec.key];
+                    if (spec.key === 'brand' && p.reviewGrade === 'C' && val === 'Other') val = 'Check listing';
                     if (spec.key === 'layout' && p.reviewGrade && ProductQuarantine.listingTargets(p)[0] === 'B0F1CGBP44') val = '99 keys with number pad';
                     if (spec.key === 'switch_type' && p.barebones) {
                         return '<td class="p-4 text-center text-amber-200">Barebones — no switches included</td>';
                     }
                     if (['layout', 'switch_type', 'connectivity'].includes(spec.key)) val = val || 'Unknown';
+                    if (spec.key === 'hot_swap' && p.magneticSwap) {
+                        return '<td class="p-4 text-center">' + p.magneticSwap + '</td>';
+                    }
                     if (spec.bool) {
                         if (val === true) return '<td class="p-4 text-center compare-check">Yes</td>';
                         if (val === false) return '<td class="p-4 text-center compare-x">No</td>';

@@ -344,7 +344,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1c"></script>
+    <script src="/product-quarantine.js?v=r3d1e"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -514,13 +514,11 @@
                     <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <article id="best-75-most-people" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
-                            <div class="inline-flex self-start items-center px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-sm font-semibold mb-4">Best 75% Keyboard for Most People</div>
+                            <div class="inline-flex self-start items-center px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-sm font-semibold mb-4">Side-printed keycaps</div>
                             <div class="featured-image bg-slate-900/80 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5"><img loading="lazy" src="https://m.media-amazon.com/images/I/61m5GGx5j5L._AC_UY218_.jpg" alt="AULA F75 Pro Wireless Mechanical Keyboard" class="product-image"></div>
                             <h3 class="text-xl font-bold mb-3">AULA F75 Pro Wireless Mechanical Keyboard</h3>
-                            <ul class="space-y-2 text-gray-400 text-sm mb-4"><li>✓ Wireless 75% layout with F-row and arrows</li><li>✓ Hot-swap support for future switch changes</li><li>✓ PBT keycaps and pre-lubed linear switches</li></ul>
-                            <p class="text-gray-300 mb-3"><span class="font-semibold text-white">Choose this if...</span> you want one balanced 75% board for work, study, gaming, and everyday typing without jumping to a more minimal layout like 60% or 65%.</p>
-                            <p class="text-gray-400 text-sm mb-4"><span class="font-semibold text-amber-300">Honest trade-off:</span> the compact right-side cluster still takes a little adjustment, and linear switches may feel too soft if you prefer tactile feedback.</p>
-                            <p class="text-gray-500 text-sm mb-5"><span class="font-semibold text-gray-300">Not for:</span> buyers who need a numpad or full standard spacing.</p>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-4">The function row and arrow keys stay accessible while the number pad is omitted. Side legends are easier to see from a seated angle than from directly above.</p>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-4">Check the Enter key shape, left Shift and legend language in the selected layout. The Gradient Blue listing uses side-printed keycaps.</p>
                             <a href="https://www.amazon.com/dp/B0D83KCLPR/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
                         </article>
 
@@ -12952,7 +12950,7 @@ const preferredMoreProducts = preferredMoreAsins
     .map(asin => eligibleMoreProducts.find(p => p.amazon_asin === asin))
     .filter(Boolean);
 const fallbackMoreProducts = eligibleMoreProducts
-    .filter(p => !preferredMoreAsins.includes(p.amazon_asin) && !p.purchasePaused && p.url && p.image && p.name);
+    .filter(p => !preferredMoreAsins.includes(p.amazon_asin) && !p.reviewGrade && !p.purchasePaused && p.url && p.image && p.name);
 const filtered = [...preferredMoreProducts, ...fallbackMoreProducts].slice(0, 8);
 
         const productsHtml = filtered.map(p => `
@@ -12966,7 +12964,7 @@ const filtered = [...preferredMoreProducts, ...fallbackMoreProducts].slice(0, 8)
                     <img loading="lazy" src="${p.image || ''}" alt="${p.name || '75% mechanical keyboard'}" class="product-image" onerror="this.style.display='none';">
                 </div>
                 <h3 class="break-words text-base font-bold mb-2">${p.name || '75% Mechanical Keyboard'}</h3>
-                <p class="text-gray-400 text-sm mb-4">${p.brand ? `${p.brand} 75% option` : 'Additional 75% keyboard option'}</p>
+                <p class="text-gray-400 text-sm mb-4">${p.reviewGrade ? p.tagline : p.brand ? `${p.brand} 75% option` : 'Additional 75% keyboard option'}</p>
                 <div class="flex flex-wrap gap-2 mb-4">
                     ${p.switch_type ? `<span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.switch_type}</span>` : ''}
                     ${p.connectivity ? `<span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.connectivity}</span>` : ''}

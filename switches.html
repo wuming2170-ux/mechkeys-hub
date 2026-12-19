@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1c"></script>
+    <script src="/product-quarantine.js?v=r3d1e"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12828,11 +12828,11 @@
         let filtered = topProducts;
 
         if (hash === '#linear') {
-            filtered = topProducts.filter(p => getSwitchCategory(p.switch_type) === 'linear');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'linear');
         } else if (hash === '#tactile') {
-            filtered = topProducts.filter(p => getSwitchCategory(p.switch_type) === 'tactile');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'tactile');
         } else if (hash === '#clicky') {
-            filtered = topProducts.filter(p => getSwitchCategory(p.switch_type) === 'clicky');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'clicky');
         }
 
         const grid = document.getElementById('keyboard-grid');

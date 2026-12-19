@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-E second keyboard review and purchase copy
+
+Type: Product trust and buying guides
+Completed items:
+- Updated 19 catalog products and five guide-only references from R3-D1-D. Recorded evidence in docs/R3-D1-E.md. Batch totals are 19 B and 5 C. No new automatic recommendation, direct US listing verification or purchase permissions.
+- Corrected Q1 Ultra software, Huntsman Mini claims and MX Mechanical charging. Qualified F75, WIN60 HE and Daybreak Silent Red listings. Separated magnetic compatibility from generic hot-swap matches, clarified mixed K70 switches, and replaced product superlatives with variant checks.
+- Regression checks covered 50 HTML snapshots, all 24 identifiers, guide links, filter behavior, blocked script and widths 390, 768 and 1440. Search retained 467 records and 406 direct links. Compare retained 439 records and 435 direct links. Preserved SEO metadata and purchase destinations.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-C pilot catalog corrections and recommendation eligibility
 
 Type: Catalog and product trust
