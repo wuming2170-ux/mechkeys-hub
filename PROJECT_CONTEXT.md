@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-AI 第十七批纠偏、型号后缀搜索与料号冲突隔离（Preview）
+Current Phase: R3-D1-AI 第十七批纠偏、型号后缀搜索与料号冲突隔离（Production）
 
 ### R3-D1-AI（2026-12-19）
 
