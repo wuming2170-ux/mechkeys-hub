@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-Y 第十二批纠偏、Banana 搜索和 Alice 配列（Production）
+Current Phase: R3-D1-AA 第十三批纠偏、轴体冲突及三模与热插拔搜索（Preview）
+
+### R3-D1-AA（2026-12-19）
+
+- 生产基线 21dae84。本批 15 B、9 C，累计 234 B（含 5 条指南专属）、78 C。搜索 467 条含 307 条已分级，对比 438 条。保留七项暂停、搜索直购 401 条和对比直购 430 条。美国站所选子款未核实。
+- 九个争议版本保留型号与核对提示。A75 补三模、线性与 Alice 键帽提示，CHERRY MX 2.0S 补全尺寸，不开放新的分类购买位。HK GAMING GK61 v3 机械版与 Geeky 分开。Keychron 品牌页统一热插拔写法，复古 C2 红轴仍按编号区分。详见 docs/R3-D1-AA.md。
 
 ### R3-D1-Y（2026-12-19）
 

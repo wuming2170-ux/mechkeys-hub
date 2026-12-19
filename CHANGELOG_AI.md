@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AA thirteenth catalog review and switch compatibility
+
+Type: Product identity, connection filters and hot-swap search
+Completed items:
+- Applied R3-D1-Z to 24 search and 23 comparison records on 21dae84. Added 15 B and 9 C grades. Preserved seven purchase pauses and all existing search and comparison targets. US child selections remain unverified. See docs/R3-D1-AA.md.
+- Excluded nine disputed variants from exact switch filters. Added A75 input modes, clarified GK61 socket differences, normalized Keychron hot-swap terms and guarded new layout and switch placements.
+- Compared 50 local pages with baseline metadata and purchase targets. Exercised search, comparison and brand controls at 390, 768 and 1440 px in Chromium with third-party requests blocked.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-Y production release
 
 Type: Approved production release
