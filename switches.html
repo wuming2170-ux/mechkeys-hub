@@ -239,7 +239,7 @@
     // Fail closed even when the shared quarantine configuration cannot load.
     window.ProductTrust = {
         failed: false,
-        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forDisplay === 'function'); },
+        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.groupCatalog === 'function' && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forComparison === 'function'); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
         filter: function (products) {
             if (!Array.isArray(products) || !this.ready()) return [];
@@ -247,7 +247,7 @@
             // Discard the entire batch if any check failed during filtering.
             if (!this.ready()) return [];
             try {
-                return filtered.map(window.ProductQuarantine.forDisplay).filter(Boolean);
+                return filtered.map(window.ProductQuarantine.forComparison).filter(Boolean);
             } catch (_) { this.failed = true; return []; }
         },
         notice: function () {
@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1s"></script>
+    <script src="/product-quarantine.js?v=r3d1u"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -380,6 +380,9 @@
                 </a>
                 <a href="switches.html#clicky" class="filter-btn px-6 py-3 rounded-xl font-semibold transition bg-slate-700 hover:bg-slate-600" data-filter="clicky">
                     🔵 Clicky (Blue)
+                </a>
+                <a href="switches.html#hybrid" class="filter-btn px-6 py-3 rounded-xl font-semibold transition bg-slate-700 hover:bg-slate-600" data-filter="hybrid">
+                    Hybrid (membrane contact)
                 </a>
             </div>
 
@@ -12815,7 +12818,9 @@
         const hash = window.location.hash || '';
         let filtered = topProducts;
 
-        if (hash === '#renewed') {
+        if (hash === '#hybrid') {
+            filtered = topProducts.filter(p => p.hybrid);
+        } else if (hash === '#renewed') {
             filtered = topProducts.filter(p => p.condition === 'Renewed');
         } else if (hash === '#linear') {
             filtered = topProducts.filter(p => !p.excludeSwitchGrid && p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'linear');
@@ -12857,7 +12862,7 @@
                     `}
                 </article>
             `).join('');
-            ProductQuarantine.groupRenewed(grid, filtered);
+            ProductQuarantine.groupCatalog(grid, filtered);
         }
 
         updateFilterButtons();

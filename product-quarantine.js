@@ -1337,6 +1337,31 @@
         ["B09966HJT6", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK PRO – White barebones kit", "note": "Confirm the finish and buy switches and keycaps separately.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
         ["B0DP2W7BRF", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "LOFREE Flow Lite84 – Off-White, Specter", "note": "Check the Specter compatibility list for Flow Lite84.", "fields": {"swapScope": "Low-profile sockets. Check Flow Lite84 compatibility separately from Flow2."}}],
         ["B0FKVBZ2PD", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Glorious GMBK 75% – Membrane keyboard", "note": "Membrane keyboard with MX-compatible keycaps. Switches cannot be swapped.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "referenceOnly": true, "switch_type": "Membrane", "hot_swap": false, "purchasePaused": true, "url": "", "link": ""}}],
+        // R3-D1-U. Listing evidence and compatibility limits in docs/R3-D1-U.md.
+        ["B0G1SJCCP9", {"name": "Redragon CASTOR K631 HE – 68 keys, strap edition", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Check for the wired HE model with 68 keys and a strap.", "fields": {"hot_swap": null, "swapScope": "Check K631 HE magnetic switch compatibility."}}],
+        ["B098785CL3", {"name": "Redragon HORUS K618 – Low-profile Red", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Some sellers use K618 PRO. Match the model label and low-profile Red switches.", "fields": {"hot_swap": null, "swapScope": "Verify the K618 low-profile socket before ordering switches.", "searchAlias": "K618 PRO"}}],
+        ["B0DBV65LH9", {"name": "Keychron K3 V3 – RGB, low-profile Red", "grade": "B", "priority": true, "auditPriority": "P0", "note": "Check K3X-H1 and the RGB hot-swap option. Use low-profile Red switches.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Keychron Milk POM or compatible Gateron or Keychron mechanical switches. Optical switches will not fit."}}],
+        ["B08LSJ4RHH", {"name": "Keychron K3 V2 – White backlight, low-profile Brown", "grade": "B", "priority": false, "auditPriority": "P1", "note": "K3A3 originally used Gateron Brown. Confirm the maker on the box before buying.", "fields": {"hot_swap": null, "swapScope": "Check the mechanical edition. The optical hot-swap socket is different."}}],
+        ["B0DM8QFPWG", {"name": "Keychron K3 V3 – RGB, check Banana option", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Verify the Banana switch and hot-swap option separately on K3X-B4.", "fields": {"hot_swap": null, "swapScope": "Check the exact K3X-B4 PCB before swapping switches.", "switch_type": "Low-profile mechanical"}}],
+        ["B08QTXDBJ8", {"name": "Razer Huntsman V2 Analog – Black", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Check RZ03-0361. The wrist rest attaches magnetically. The switches are analog optical.", "fields": {"hot_swap": null, "swapScope": "Analog optical switches. Check V2 Analog compatibility.", "layout": "Full Size", "connectivity": "Wired", "hasWireless": false}}],
+        ["B0FFJDH7GM", {"name": "Razer Huntsman Mini – Mercury, linear optical", "grade": "B", "priority": false, "auditPriority": "P2", "note": "Match Mercury and Linear Optical on the 60% Mini box.", "fields": {"hot_swap": null, "swapScope": "Check compatibility with Huntsman Mini optical switches.", "connectivity": "USB-C wired", "hasWireless": false}}],
+        ["B07ZGDD6B1", {"name": "SteelSeries Apex 5 – Hybrid Blue, membrane actuation", "grade": "C", "priority": true, "auditPriority": "P0", "note": "Hybrid Blue combines a mechanical click with membrane actuation. Check the regional layout.", "fields": {"hot_swap": null, "swapScope": "Hybrid membrane actuation. Standard MX switches will not fit.", "layout": "Full Size", "connectivity": "Wired", "hasWireless": false, "hybrid": true, "switch_type": "Hybrid Blue (membrane actuation)"}}],
+        ["B0G3TGDDNW", {"name": "ProtoArc K310 Pro – Low-profile Red", "grade": "B", "priority": false, "auditPriority": "P2", "note": "Use Bluetooth or the 2.4 GHz receiver. The USB-C port is listed for charging.", "fields": {"hot_swap": null, "swapScope": "Verify the K310 Pro low-profile switch assembly."}}],
+        ["B09G9SZTZZ", {"name": "CHERRY MX 10.0N RGB – US, Low Profile Speed", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Match G8A-25010LVBUS-2 and the low-profile Speed switch.", "fields": {"hot_swap": null, "swapScope": "Check the MX Low Profile Speed footprint.", "layout": "Full Size", "connectivity": "Wired", "hasWireless": false}}],
+        ["B0BZWLX9VN", {"name": "CHERRY MV 3.0 – White, VIOLA", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Look for MV 3.0 and VIOLA on the box before buying replacement parts.", "fields": {"hot_swap": null, "swapScope": "Check VIOLA compatibility before ordering parts."}}],
+        ["B0FJRGTFF3", {"name": "TMKB T68-C HE – 68 keys with dedicated arrows", "grade": "C", "priority": true, "auditPriority": "P0", "note": "Check the 68-key layout and dedicated arrows instead of relying on the percentage.", "fields": {"hot_swap": null, "swapScope": "Check T68-C magnetic switch compatibility.", "connectivity": "USB-C wired", "hasWireless": false, "layout": "68-key", "switch_type": "Hall Effect magnetic"}}],
+        ["B0DB1WY5L9", {"name": "Logitech G915 X LIGHTSPEED – Black, GL Red", "grade": "B", "priority": false, "auditPriority": "P2", "note": "Check for 920-012696 and LIGHTSPEED on the linear version.", "fields": {"hot_swap": null, "swapScope": "Verify the low-profile GL switch assembly.", "layout": "Full Size"}}],
+        ["B0G4TZN7NJ", {"name": "LEOBOG A80 RT – 75% magnetic", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Check the RT suffix and sensor compatibility before choosing magnetic switches.", "fields": {"hot_swap": null, "swapScope": "Check the A80 RT magnetic sensor and switch pairing."}}],
+        ["B0D1G3NYJJ", {"name": "Logitech G915 X – Wired, GL Brown", "grade": "B", "priority": false, "auditPriority": "P2", "note": "Match 920-012937 and the wired GL Tactile version.", "fields": {"hot_swap": null, "swapScope": "Verify the low-profile GL switch assembly.", "layout": "Full Size", "switch_type": "GL Brown (tactile)"}}],
+        ["B0FYDG91JK", {"name": "Keychron J1 (KJ1) – White, low-profile Red", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Check the full KJ1 part code for the white J1 with Red switches.", "fields": {"hot_swap": null, "swapScope": "Low-profile mechanical. Check the J1 PCB for hot-swap support.", "brand": "Keychron"}}],
+        ["B0FYDFJGHK", {"name": "Keychron J1 (KJ1) – Black, low-profile Red", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Match the black J1 with Red switches and verify the full KJ1 code.", "fields": {"hot_swap": null, "swapScope": "Low-profile mechanical. Check the J1 PCB for hot-swap support.", "brand": "Keychron"}}],
+        ["B0GK8ZFLVJ", {"name": "Keychron K3 Max SE – Low-profile, tri-mode", "grade": "B", "priority": true, "auditPriority": "P0", "note": "A Banana option is listed. Check the switch on the box before choosing a replacement.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap. Check K3 Max SE compatibility before ordering replacement switches.", "connectivity": "Bluetooth / 2.4 GHz / USB-C wired", "hasWireless": true, "switch_type": "Low-profile mechanical"}}],
+        ["B07MNNC2VJ", {"name": "Filco Stingray Ninja – Verify model and key count", "grade": "C", "priority": true, "auditPriority": "P0", "note": "The listing could refer to an 87-key or 104-key version. Verify FKBS87XMRL/EFB or FKBS104XMRL/EFB on the label.", "fields": {"hot_swap": null, "swapScope": "Verify the exact Stingray model first.", "purchasePaused": true, "layout": null, "switch_type": null, "link": "", "url": ""}}],
+        ["B0D4RKYZJ5", {"name": "SteelSeries Apex Pro Gen 3 – Full size", "grade": "B", "priority": false, "auditPriority": "P1", "note": "OmniPoint 3.0 covers the main typing area. The number pad, arrows and function keys use standard Red switches.", "fields": {"hot_swap": null, "swapScope": "Mixed switch types. Confirm the key position before ordering parts.", "layout": "Full Size", "connectivity": "Wired", "hasWireless": false, "switch_type": "OmniPoint 3.0 (main typing area)"}}],
+        ["B07SVJJCP3", {"name": "SteelSeries Apex Pro – Check model 64626", "grade": "C", "priority": true, "auditPriority": "P0", "note": "Verify 64626 and the hardware generation. Firmware features alone cannot identify the edition.", "fields": {"hot_swap": null, "swapScope": "Verify the OmniPoint generation before ordering parts.", "layout": "Full Size", "connectivity": "Wired", "hasWireless": false}}],
+        ["B0CG7FQML2", {"name": "Razer Huntsman V3 Pro – Full size", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Match the full-size V3 Pro and check the exact model before assuming an 8K edition.", "fields": {"hot_swap": null, "swapScope": "Check compatibility with Gen-2 analog optical switches.", "layout": "Full Size", "connectivity": "USB-C wired", "hasWireless": false, "switch_type": "Analog Optical Gen-2"}}],
+        ["B0FH7V1TRN", {"name": "Razer BlackWidow V4 Low-profile HyperSpeed – Yellow", "grade": "B", "priority": false, "auditPriority": "P1", "note": "Select Wired mode for USB input and check for low-profile Yellow switches.", "fields": {"hot_swap": null, "swapScope": "Check for the low-profile Yellow assembly.", "layout": "Full Size", "switch_type": "Low-profile Yellow (linear)", "excludeSwitchGrid": true, "connectivity": "Bluetooth / 2.4 GHz / USB wired", "hasWireless": true}}],
+        ["B09LK63PKB", {"name": "Logitech MX Mechanical Mini for Mac – Pale Gray", "grade": "B", "priority": false, "auditPriority": "P2", "note": "Check for the pale gray Mac edition with Tactile Quiet switches. USB-C is listed for charging.", "fields": {"hot_swap": null, "swapScope": "Verify the Mac edition and low-profile switch assembly."}}],
     ]);
 
     function reviewFor(product) {
@@ -1353,7 +1378,7 @@
 
     // Positive eligibility only. Unreviewed rows have no automatic recommendation permission.
     function canRecommend(product) {
-        return !product?.barebones && !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
+        return !product?.hybrid && !product?.barebones && !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
     }
 
     function applyReview(product) {
@@ -1372,6 +1397,12 @@
 
     // Reference-only devices can be identified in search but never enter a mechanical grid.
     function forDisplay(product, index, rows) {
+        const item = forComparison(product, index, rows);
+        return item?.hybrid ? null : item;
+    }
+
+    // Comparison and switch browsing have dedicated hybrid sections.
+    function forComparison(product, index, rows) {
         const item = forSearch(product, index, rows);
         return item?.referenceOnly ? null : item;
     }
@@ -1446,7 +1477,7 @@
         'B0B87N1714 B0BHSSZ8NJ B0BSP3XGQY B0BTDGXZ9V B0BWZLQFL4 B0C9THQ36P',
         'B0CP5SZ2JB B0CSXYG85H B0CWGR5KM9 B0D82LCXWP B0DBV65LH9 B0DCHR635V',
         'B0DP9X3FQT B0DRHV9BGN B0DRNHQG82 B0F3MKVPPT B0FR55BYWP B0G24YWPPM',
-        'B0G3TGDDNW B0FKVBZ2PD B0DCHKHZNS',
+        'B0G3TGDDNW B0FKVBZ2PD B0DCHKHZNS B07MNNC2VJ',
     ].join(' ').split(' '));
 
     // Guide references are discoverable separately. Never create catalog rows from them.
@@ -1479,7 +1510,6 @@
             'silent k pro red', 'mx2a red', 'cherry mx low profile red', 'mx speed',
             'cherry mx silver', 'cherry silver', 'mlx red v2'].includes(label)) return 'linear';
         if (label === 'optical brown') return 'tactile';
-        if (label === 'hybrid blue') return 'clicky';
         return '';
     }
 
@@ -1495,28 +1525,45 @@
         return product.switch_type.toLowerCase().split(/[^a-z0-9]+/).includes(word);
     }
 
-    // Keep renewed offers discoverable without mixing them into the regular grid.
+    // Capture DOM rows before moving any cards into separate groups.
+    function groupCatalog(grid, items) {
+        const cards = Array.from(grid.children);
+        const hybrids = cards.filter((_, i) => items[i]?.hybrid && !items[i]?.condition);
+        groupRenewed(grid, items);
+        if (hybrids.length) {
+            groupCards(grid, hybrids, 'hybrid', 'Hybrid keyboards',
+                'A mechanical click and a membrane contact work together. Check the switch design before choosing replacement parts.',
+                hybrids.length === cards.length);
+        }
+    }
+
     function groupRenewed(grid, items, expanded = false) {
         const cards = Array.from(grid.children);
         const renewed = cards.filter((_, i) => items[i]?.condition === 'Renewed');
         if (!renewed.length) return;
+        return groupCards(grid, renewed, 'renewed', 'Renewed keyboards',
+            'These listings describe refurbished units. Check the seller warranty, return window and included accessories.',
+            expanded || cards.length === renewed.length);
+    }
+
+    function groupCards(grid, entries, kind, heading, message, expanded) {
         const panel = document.createElement('details');
         panel.className = 'col-span-full rounded-xl border border-amber-300/30 bg-amber-950/20 p-4';
-        panel.dataset.renewed = '';
-        panel.open = expanded || cards.length === renewed.length;
+        panel.dataset[kind] = '';
+        panel.open = expanded;
         const title = document.createElement('summary');
         title.className = 'cursor-pointer font-semibold text-amber-200';
-        title.textContent = 'Renewed keyboards (' + renewed.length + ')';
+        title.textContent = heading + ' (' + entries.length + ')';
         const note = document.createElement('p');
         note.className = 'my-3 text-sm text-slate-300';
-        note.textContent = 'These listings describe refurbished units. Check the seller warranty, return window and included accessories.';
+        note.textContent = message;
         const list = document.createElement('div');
         list.className = 'grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3';
-        list.append(...renewed);
+        list.append(...entries);
         panel.append(title, note, list);
         grid.prepend(panel);
         return panel;
     }
 
-    root.ProductQuarantine = Object.freeze({groupRenewed, getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, forSearch, listingTargets, purchaseUrl, guidePicks, canRecommend});
+    root.ProductQuarantine = Object.freeze({groupCatalog, groupRenewed, forComparison, getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, forSearch, listingTargets, purchaseUrl, guidePicks, canRecommend});
 })(globalThis);

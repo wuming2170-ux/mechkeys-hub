@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-S 第九批商品纠偏与矮轴兼容性（Production）
+Current Phase: R3-D1-U 第十批纠偏与混合轴隔离（Preview）
+
+### R3-D1-U（2026-12-19）
+
+- 生产基线 96e1bbf。本批 20 B、4 C，累计 184 B（含 5 条指南专属）、56 C。证据和回归范围见 docs/R3-D1-U.md。美国站子款尚未直接核实。Filco B07MNNC2VJ 无可靠编号匹配，暂停所有直购并保留版本核对。保留原有四项购买暂停。
+- 搜索 forSearch、对比和轴体页 forComparison 分组展示 Apex 5，普通机械目录 forDisplay 排除混合触发。T68-C 按 68 键展示。两款 K3 限定矮轴兼容。全尺寸补录不开放新购买位，BlackWidow 矮黄轴不增加线性购买位。
+- 黑色 J1 从 Other 移至 Keychron（78 / 61），搜索仍无直购。搜索 467 条含 235 条已分级，对比 438 条。
 
 ### R3-D1-S（2026-12-19）
 

@@ -151,7 +151,7 @@
     // Fail closed even when the shared quarantine configuration cannot load.
     window.ProductTrust = {
         failed: false,
-        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forSearch === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
+        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.groupCatalog === 'function' && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forSearch === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
         filter: function (products) {
             if (!Array.isArray(products) || !this.ready()) return [];
@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1s"></script>
+    <script src="/product-quarantine.js?v=r3d1u"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -373,7 +373,7 @@
             }
             const modeTerms = normalizeTerms(product.connectivity || '').split(' ');
             const terms = normalizeTerms([product.name, product.brand !== 'Other' && product.brand,
-                product.switch_type, product.layout, product.swapScope?.startsWith('Low-profile') && 'low profile', product.barebones && 'barebones kit',
+                product.switch_type, product.layout, product.searchAlias, product.swapScope?.startsWith('Low-profile') && 'low profile', product.barebones && 'barebones kit',
                 product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
                 product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
                 product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
@@ -479,6 +479,12 @@
             !tokens.some(ProductQuarantine.isSwitchWord));
         const guideCount = showGuidePicks(terms);
         const results = terms.length ? searchIndex.filter(p => {
+            // Hybrid Blue is a model identifier here. A generic Blue or Clicky search stays mechanical.
+            if (p.hybrid) {
+                const explicit = terms.includes('apex') && terms.includes('5') ||
+                    terms.some(t => ['hybrid', 'membrane', 'apex5', p.searchAsin.toLowerCase()].includes(t));
+                return explicit && terms.every(t => t === 'apex5' || t === 'blue' || matchesTerm(p, t));
+            }
             if (p.referenceOnly) {
                 // Require the model or ASIN. A broad brand or feature search must stay mechanical.
                 return query === p.searchAsin.toLowerCase() || /^(glorious )?gmbk( 75%?)?( membrane)?$/.test(terms.join(' '));
@@ -549,7 +555,7 @@
             fragment.append(card);
         }
         container.replaceChildren(fragment);
-        ProductQuarantine.groupRenewed(container, results);
+        ProductQuarantine.groupCatalog(container, results);
     }
 
     const searchForm = document.getElementById('search-page-form');

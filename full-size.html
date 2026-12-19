@@ -330,7 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1s"></script>
+    <script src="/product-quarantine.js?v=r3d1u"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12813,7 +12813,11 @@ const topProducts = [
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 
 // Reclassification alone cannot create a new purchase placement.
-const noNewPlacement = new Set(['B07W86N3JV', 'B0CK43NCL2', 'B08M38ZWPS', 'B08HR74WV4']);
+// R3-D1-U: correcting a layout cannot open a new purchase surface.
+const noNewPlacement = new Set([
+    'B08QTXDBJ8', 'B07ZGDD6B1', 'B09G9SZTZZ', 'B0DB1WY5L9', 'B0D1G3NYJJ',
+    'B0D4RKYZJ5', 'B07SVJJCP3', 'B0CG7FQML2', 'B0FH7V1TRN',
+    'B07W86N3JV', 'B0CK43NCL2', 'B08M38ZWPS', 'B08HR74WV4']);
 const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
     !ProductQuarantine.listingTargets(p).some(id => noNewPlacement.has(id)));
 

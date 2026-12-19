@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-U tenth catalog review and hybrid switch separation
+
+Type: Catalog identity, purchase eligibility and compatibility
+Completed items:
+- Applied R3-D1-T to 24 search and 22 comparison records. Added 20 B and 4 C grades. No automatic recommendation grants. US child variants remain unconfirmed. See docs/R3-D1-U.md.
+- Paused the unresolved Filco Stingray Ninja across all purchase surfaces. Kept four existing pauses. Moved the black J1 card from Other to Keychron without changing its search purchase restriction.
+- Separated Apex 5 membrane actuation from standard mechanical filters, corrected T68-C key count, clarified special sockets and kept nine full-size corrections out of new purchase placements.
+- Compared 50 local pages with 96e1bbf for metadata and purchase links. Exercised search, comparison, switch and brand controls at 390, 768 and 1440 px in Chromium with external requests blocked.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-S production release
 
 Type: Approved production release
