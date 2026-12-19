@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-O seventh keyboard review and switch search
+
+Type: Product data, search and switch compatibility
+Completed items:
+- Applied R3-D1-N to 24 search and comparison records. See docs/R3-D1-O.md for 20 B and 4 C decisions. Exact US selections remain unverified. No new purchase or automatic recommendation permissions.
+- Matched switch names separately from feel and connectivity in search, two layout catalogs and five brand filters. Blue returned 27 records, including GX Blue and tactile Cream Blue. Preserved the GMMK 3 HE dual socket and withheld nine ungraded optical or magnetic listings from general hot-swap results pending confirmation.
+- Separated the conflicting Apex 7 layout and flagged the Q6 Ultra switch code. Checked 50 snapshots, all purchase targets, 390/768/1440 px views, missing trust script handling and 24 comparison records.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-M production release
 
 Type: Approved production release

@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-M 第六批商品纠偏及便携页分区（Production）
+Current Phase: R3-D1-O 第七批商品纠偏、轴体搜索及特殊轴兼容性（Preview）
+
+### R3-D1-O（2026-12-19）
+
+- 生产基线 8aae5b7。第七批 24 个 ASIN 见 docs/R3-D1-O.md。新增 20 B、4 C，累计 133 B（含 5 个指南专属记录）、35 C。美国站具体子款待核，无新增自动推荐或购买权限。
+- 搜索及配列页使用 ProductQuarantine.switchMatch，五个可搜索品牌页的 data-switch-terms 需与展示轴名和分级同步。Blue 为轴名，clicky 为手感，Bluetooth 单独匹配。九款未分级的特殊轴仅收紧通用换轴展示。保留 GMMK 3 HE 的机械轴兼容性。Apex 7 料号冲突单列，Q6 Ultra Banana 需先核对包装。
 
 ### R3-D1-M（2026-12-19）
 

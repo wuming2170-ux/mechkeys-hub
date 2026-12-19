@@ -333,7 +333,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1m"></script>
+    <script src="/product-quarantine.js?v=r3d1o"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12824,7 +12824,9 @@ const topProducts = [
 
 
 
-const filtered = topProducts.filter(p => p.layout === 'TKL');
+// Keep the original listing accessible outside the confirmed TKL catalog.
+const filtered = topProducts.filter(p => p.layout === 'TKL' ||
+    (p.reviewGrade === 'C' && ProductQuarantine.listingTargets(p)[0] === 'B07RWDX9TW'));
 
         const productsHtml = filtered.map(p => `
             <article class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-indigo-500/50 transition">
@@ -12856,6 +12858,15 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
         const catalog = document.getElementById('products');
         catalog.innerHTML = productsHtml;
         const rendered = Array.from(catalog.children);
+        const uncertain = rendered.find((card, i) => !filtered[i].layout);
+        if (uncertain) {
+            const section = document.createElement('section');
+            section.className = 'mt-10 max-w-xl';
+            section.innerHTML = '<h2 class="text-xl font-bold mb-3">Layout still to verify</h2>';
+            section.append(uncertain);
+            catalog.after(section);
+        }
+        const cardProducts = new Map(rendered.map((card, i) => [card, filtered[i]]));
         for (const pick of document.querySelectorAll('[data-pick]')) {
             const index = filtered.findIndex(product => product.amazon_asin === pick.dataset.pick);
             const card = rendered[index];
@@ -12878,10 +12889,11 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
             const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
                 .map(el => el.textContent).join(' ').toLowerCase());
             function filterCatalog() {
-                const words = query.value.toLowerCase().trim().split(/\s+/);
+                const tokens = query.value.toLowerCase().trim().split(/\s+/);
+                const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(ProductQuarantine.isSwitchWord));
                 let matches = 0;
                 cards.forEach((card, index) => {
-                    card.hidden = !words.every(word => labels[index].includes(word));
+                    card.hidden = !words.every(word => ProductQuarantine.switchMatch(cardProducts.get(card), word) ?? labels[index].includes(word));
                     if (!card.hidden) matches++;
                 });
                 document.getElementById('catalog-status').textContent = matches

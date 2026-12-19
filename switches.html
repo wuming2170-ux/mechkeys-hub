@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1m"></script>
+    <script src="/product-quarantine.js?v=r3d1o"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12793,19 +12793,6 @@
 ];
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 
-    function getSwitchCategory(switchType) {
-        // Match explicit feel or a known variant, never a substring of a switch name.
-        const label = (switchType || '').trim().toLowerCase();
-        const feel = label.match(/\b(linear|tactile|clicky)\b/);
-        if (feel) return feel[1];
-        if (['gateron red', 'optical red', 'outemu red', 'jupiter red', 'silk pom red',
-            'silent k pro red', 'mx2a red', 'cherry mx low profile red', 'mx speed',
-            'cherry mx silver', 'cherry silver', 'mlx red v2'].includes(label)) return 'linear';
-        if (label === 'optical brown') return 'tactile';
-        if (label === 'hybrid blue') return 'clicky';
-        return '';
-    }
-
     function updateFilterButtons() {
         const hash = window.location.hash || '';
         document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -12828,11 +12815,11 @@
         let filtered = topProducts;
 
         if (hash === '#linear') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'linear');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'linear');
         } else if (hash === '#tactile') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'tactile');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'tactile');
         } else if (hash === '#clicky') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && getSwitchCategory(p.switch_type) === 'clicky');
+            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'clicky');
         }
 
         const grid = document.getElementById('keyboard-grid');
@@ -12854,6 +12841,7 @@
                         <span class="text-6xl hidden items-center justify-center">⌨️</span>
                     </div>
                     <h3 class="text-lg font-bold mb-2 break-words">${p.name}</h3>
+                    ${p.swapScope ? `<p class="mb-3 text-sm text-cyan-200">${p.swapScope}</p>` : ''}
                     ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 ${p.condition ? "text-amber-200" : "line-clamp-3"}">${p.description[0]}</p>` : ''}
                     ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                     <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-center text-sm font-semibold transition">

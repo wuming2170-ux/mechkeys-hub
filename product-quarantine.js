@@ -1262,6 +1262,31 @@
         ["B08HR68MQZ", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair K100 RGB – US, MX Speed Silver", "note": "Check CH-912A014-NA for the North American Cherry MX Speed version. Verify the switch label before choosing a K100.", "fields": {"connectivity": "USB wired", "hasWireless": false}}],
         ["B0CLHC34YW", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "CHERRY KC 200 MX – MX2A Brown, Black/Bronze", "note": "Look for G80-3950LIBUS-2 for the black and bronze US model with tactile MX2A Brown switches.", "fields": {"connectivity": "USB-A wired", "rgb": false, "hasWireless": false}}],
         ["B0CLH96LY4", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "CHERRY KC 200 MX – MX2A Silent Red, White/Silver", "note": "Choose G80-3950LHBUS-1 for MX2A Silent Red switches. Silver describes the finish on this white US model.", "fields": {"connectivity": "USB-A wired", "rgb": false, "hasWireless": false}}],
+        // R3-D1-O. See docs/R3-D1-O.md. Keep seller aliases separate from verified features.
+        ["B0DXZPH1GN", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "Keychron K10 HE – verify magnetic edition", "note": "Check for Double-Rail Nebula or Lime before ordering spares. Match the keyboard edition to its approved magnetic switches.", "fields": {"hot_swap": null, "swapScope": "Edition-specific magnetic switches only"}}],
+        ["B0DXZF4D4S", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "Keychron K10 HE – White, wood trim", "note": "The white frame does not identify the socket. Match replacement magnetic switches to the exact K10 HE edition.", "fields": {"hot_swap": null, "swapScope": "Edition-specific magnetic switches only"}}],
+        ["B0G5F43GXK", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron C3 HE – wired TKL", "note": "For C3H-H1, use only Keychron Ultra-fast Lime magnetic switches.", "fields": {"swapScope": "C3H-H1 accepts Ultra-fast Lime only"}}],
+        ["B0DCHKYNWF", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 3 – White, verify condition", "note": "Verify the condition, seller warranty and included accessories on this white GMMK 3 listing.", "fields": {"connectivity": "USB-C wired", "hot_swap": null, "rgb": null, "hasWireless": false}}],
+        ["B0DCH5GHVR", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 3 HE – Black, full size", "note": "This model accepts 3-pin and 5-pin MX mechanical switches. Use Glorious HE switches for magnetic operation.", "fields": {"connectivity": "USB-C wired", "hot_swap": true, "swapScope": "3/5-pin MX or Glorious HE", "hasWireless": false}}],
+        ["B0B169JSRT", {"grade": "B", "priority": true, "auditPriority": "P0", "name": "SteelSeries Apex 9 TKL – OptiPoint optical", "note": "Use SteelSeries OptiPoint switches only. Standard MX and other optical switches are incompatible.", "fields": {"connectivity": "USB wired", "hot_swap": null, "swapScope": "SteelSeries OptiPoint only", "switch_type": "OptiPoint optical", "hasWireless": false}}],
+        ["B0DGZLHN8G", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "SteelSeries Apex Pro TKL Gen 3 – Wired", "note": "Check for the wired Gen 3 TKL with OmniPoint 3.0 before choosing this listing.", "fields": {"connectivity": "USB-C wired", "hasWireless": false}}],
+        ["B07RWDX9TW", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "SteelSeries Apex 7 – verify layout", "note": "Listings disagree on the layout. Model 64636 has a number pad. Confirm the box and key layout before choosing a case.", "fields": {"layout": null, "switch_type": null, "hot_swap": null, "rgb": null}}],
+        ["B07VFK33Q6", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "SteelSeries Apex 7 TKL – verify 64646", "note": "Look for 64646 and the US TKL layout before choosing the Red switch option.", "fields": {"connectivity": "USB wired", "hasWireless": false}}],
+        ["B07TGQ7CNF", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "SteelSeries Apex 7 TKL – Linear Red", "note": "This wired TKL uses linear Red switches. Expect some noise when keys bottom out.", "fields": {"connectivity": "USB wired", "hasWireless": false}}],
+        ["B0FRPGVP9G", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Razer Huntsman V3 Pro TKL 8KHz – Black", "note": "Check for RZ03-0552 and the 8 kHz label. Connect with the supplied USB cable.", "fields": {"connectivity": "USB-C wired", "hasWireless": false}}],
+        ["B0FH7QJ6QQ", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Razer BlackWidow V4 Low Profile TKL HyperSpeed – Orange", "note": "For wired input, select wired mode and connect the USB cable. This listing specifies low-profile Orange switches.", "fields": {"connectivity": "Bluetooth / 2.4 GHz / USB wired", "switch_type": "Low-profile Orange (tactile)", "hasWireless": true}}],
+        ["B0CH3MRGK7", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Corsair K70 CORE RGB – US, with palm rest", "note": "Match CH-910981E-NA to the full-size keyboard with palm rest.", "fields": {}}],
+        ["B0D7J5XVXG", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Corsair K70 CORE TKL – Wired", "note": "Choose CH-911911E-NA for the wired TKL and check the US key layout.", "fields": {}}],
+        ["B0D7J3T8LH", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair K70 CORE TKL Wireless", "note": "Choose Bluetooth for device pairing, the 2.4 GHz receiver for gaming or USB for wired input.", "fields": {"connectivity": "Bluetooth / 2.4 GHz / USB wired", "hasWireless": true}}],
+        ["B07QQB9VCV", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Logitech G PRO – GX Blue Clicky", "note": "Look for 920-009388 and GX Blue Clicky. The detachable cable is for wired input.", "fields": {"connectivity": "USB wired", "switch_type": "GX Blue (clicky)", "hasWireless": false}}],
+        ["B098J8XTLG", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Logitech G PRO – League of Legends Edition", "note": "Check the League of Legends edition for tactile GX switches and a detachable cable.", "fields": {"connectivity": "USB wired", "switch_type": "GX Tactile", "hasWireless": false}}],
+        ["B0D1G53TZ2", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Logitech G915 X Wired – GL Red Linear", "note": "Check 920-012950 for the wired linear G915 X. A wireless connection requires a different model.", "fields": {}}],
+        ["B09LK2Q3HL", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Logitech MX Mechanical – Full Size, Linear", "note": "Use Bluetooth or Logi Bolt for typing. USB-C charges the keyboard.", "fields": {}}],
+        ["B0FZMMNZ95", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Bulk packaging · Logitech MX Mechanical – Tactile Quiet", "note": "Confirm the condition, seller warranty and whether a Bolt receiver is included before ordering this bulk pack.", "fields": {"hot_swap": null, "rgb": null}}],
+        ["B0G13JTSY9", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Keychron Q6 Ultra 8K – verify switch", "note": "The listing mixes switch codes. Check the box for Q6U-M4 (Banana) or Q6U-M1 (Red) before ordering.", "fields": {"switch_type": null, "hot_swap": null, "rgb": null}}],
+        ["B0G13KDQRW", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron Q6 Ultra 8K – Silk POM Brown", "note": "For Q6U-M3 Brown, use USB or 2.4 GHz for up to 8 kHz. Bluetooth runs at 125 Hz.", "fields": {"switch_type": "Silk POM Brown (tactile)"}}],
+        ["B0G13KFDFQ", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron Q6 Ultra 8K – Silk POM Red", "note": "Match Q6U-M1 to Silk POM Red. Use Keychron Launcher with the ZMK firmware. Bluetooth runs at 125 Hz.", "fields": {"switch_type": "Silk POM Red (linear)"}}],
+        ["B0G3FWCFPP", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron V6 Ultra 8K – Red", "note": "Use Keychron Launcher for the V6 Ultra. Choose wired or 2.4 GHz mode for up to 8 kHz.", "fields": {}}],
     ]);
 
     function reviewFor(product) {
@@ -1333,6 +1358,14 @@
             });
         }
         if (!conflict) applyReview(result);
+        // Hold unidentified special sockets out of general MX results. Preserve
+        // explicit dual compatibility (e.g. GMMK 3 HE) and all original inputs.
+        if (result.hot_swap === true && !result.swapScope &&
+            /\b(optical|magnetic|hall effect|omnipoint|hypermagnetic)\b/i.test(result.switch_type || '')) {
+            result.hot_swap = null;
+            result.swapScope = 'Verify compatible switches for this edition';
+            if (result.pros) result.pros = result.pros.filter(x => !/^hot-swappable/i.test(x));
+        }
         return result;
     }
     // R3-D1-A. These sets only restrict existing links. An ASIN never grants a URL.
@@ -1375,5 +1408,30 @@
         return direct === 'https://www.amazon.com/dp/' + asin + '/' ? direct : null;
     }
 
-    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
+    function getSwitchCategory(switchType) {
+        // Match explicit feel or a known variant, never a substring of a switch name.
+        const label = (switchType || '').trim().toLowerCase();
+        const feel = label.match(/\b(linear|tactile|clicky)\b/);
+        if (feel) return feel[1];
+        if (['gateron red', 'optical red', 'outemu red', 'jupiter red', 'silk pom red',
+            'silent k pro red', 'mx2a red', 'cherry mx low profile red', 'mx speed',
+            'cherry mx silver', 'cherry silver', 'mlx red v2'].includes(label)) return 'linear';
+        if (label === 'optical brown') return 'tactile';
+        if (label === 'hybrid blue') return 'clicky';
+        return '';
+    }
+
+
+    // A switch name and its feel are separate. Never use the case color or transport.
+    const switchWords = new Set('red blue brown orange yellow green purple silver linear tactile clicky'.split(' '));
+    function switchMatch(product, word) {
+        if (!switchWords.has(word)) return null;
+        if (product.reviewGrade === 'C' || product.barebones || !product.switch_type) return false;
+        if (['linear', 'tactile', 'clicky'].includes(word)) {
+            return getSwitchCategory(product.switch_type) === word;
+        }
+        return product.switch_type.toLowerCase().split(/[^a-z0-9]+/).includes(word);
+    }
+
+    root.ProductQuarantine = Object.freeze({getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
 })(globalThis);

@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1m"></script>
+    <script src="/product-quarantine.js?v=r3d1o"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -249,6 +249,7 @@
             <h1 class="text-3xl font-bold mb-2">Search Results</h1>
             <p class="text-gray-400 mb-8" id="search-summary" role="status">Searching...</p>
 
+            <p class="mb-4 text-sm text-slate-300">Search by switch name or feel. Try <a class="text-cyan-300 underline" href="?q=blue">Blue</a> for switches named Blue or <a class="text-cyan-300 underline" href="?q=clicky">clicky</a> for an audible click. Some Blue switches are tactile.</p>
             <!-- Search box -->
             <form action="/search.html" method="get" id="search-page-form" class="mb-8 max-w-3xl">
                 <div class="flex flex-col sm:flex-row gap-3">
@@ -387,9 +388,11 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        const switchResult = ProductQuarantine.switchMatch(product, term);
+        if (switchResult !== null) return switchResult;
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
         if (product.reviewGrade === 'C') {
-            if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','red','blue','brown','linear','tactile','clicky','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
+            if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
             // Match the original listing name without asserting its disputed brand.
             const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
                 product.searchAsin === 'B0DSMWJD6M' ? 'AULA CORBOBO' : product.brand;
@@ -403,7 +406,6 @@
         }
         // A count is distinct from 96% or a model suffix. "Wired" is not a red switch.
         if (term === '96key') return product.layout === '96-key';
-        if (term === 'red') return /\bred\b/.test(product.terms);
         if (term === 'rgb') return product.rgb === true;
         if (term === 'hotswap') return product.hot_swap === true;
         if (term === 'barebones') return product.barebones;
@@ -471,7 +473,9 @@
             return;
         }
 
-        const terms = normalizeTerms(query).split(' ').filter(Boolean);
+        const tokens = normalizeTerms(query).split(' ').filter(Boolean);
+        const terms = tokens.filter(t => !/^switch(es)?$/.test(t) ||
+            !tokens.some(ProductQuarantine.isSwitchWord));
         const guideCount = showGuidePicks(terms);
         const results = terms.length ? searchIndex.filter(p => terms.every(term => matchesTerm(p, term))) : [];
 
