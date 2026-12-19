@@ -495,7 +495,8 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            const labels = [product.condition === 'Renewed' && 'Renewed', product.brand !== 'Other' && product.brand, product.layout,
+            const renewed = product.condition === 'Renewed' || /\(renewed\)/i.test(title);
+            const labels = [renewed && 'Renewed', product.brand !== 'Other' && product.brand, product.layout,
                 product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
                 product.swapScope,
