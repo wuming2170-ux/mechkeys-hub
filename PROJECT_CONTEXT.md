@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-AG 第十六批纠偏、静音否定词及购买目标隔离（Production）
+Current Phase: R3-D1-AI 第十七批纠偏、型号后缀搜索与料号冲突隔离（Preview）
+
+### R3-D1-AI（2026-12-19）
+
+- 生产基线 bbacd96。本批 14 B、10 C，累计 293 B（含 5 条指南专属）、115 C。搜索已分级 403/467，对比 437 条。无新增自动推荐或配列购买位。
+- 区分 FC750R PD 与 FC750RBT、Majestouch 2 与 2SS、108 键与 8K。补充 Zero 6108 的三模连接和 3/5 脚机械轴兼容范围。FC730MBT 保留共享数字区提示。
+- 暂停两款 Matcha、Nazca 冲突版和 FILCO 红轴冲突版直购，累计暂停 16 条。未确认的子款不参与精确轴体匹配。证据与验收说明见 docs/R3-D1-AI.md。
 
 ### R3-D1-AG（2026-12-19）
 

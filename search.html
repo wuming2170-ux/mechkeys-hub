@@ -186,7 +186,7 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1ag"></script>
+    <script src="/product-quarantine.js?v=r3d1ai"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -390,6 +390,10 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        // A polling-rate token must not be the end of a physical count like 108key.
+        if (/^[1248]k$/.test(term)) return product.terms.split(' ').some(t => t === term || t === term + 'hz');
+        // Complete Leopold codes distinguish wired and Bluetooth models. Keep family prefixes searchable.
+        if (/^fc\d{3}(?:r|rbt|m|mbt|mds|mdsbt)$/.test(term)) return product.modelTerms.includes(term);
         if (term === 'pro' || term === 'se') return product.modelTerms.includes(term);
         if (/^[a-z]+\d+(?:pro|se)$/.test(term)) {
             const [, model, suffix] = term.match(/^([a-z]+\d+)(pro|se)$/);
@@ -493,6 +497,9 @@
         }
 
         const tokens = normalizeTerms(query)
+            .replace(/\b(fc\d{3}r(?:bt)?)pd\b/g, '$1 pd')
+            .replace(/\b([1248])\s*k(?:hz)?\b/g, '$1k')
+            .replace(/\btri\s*mode\b/g, 'bluetooth 2.4ghz wired')
             .replace(/\b(\d{1,2})\s*macros?(?:\s+keys?)?\b/g, '$1macro')
             .replace(/\bmacro keys?\b/g, 'macro')
             .split(' ').filter(Boolean);
@@ -512,6 +519,13 @@
                 const identity = terms.join(' ');
                 if (p.searchAsin === 'B0DZ28ZGYL') return /^(aula )?s99( membrane)?$/.test(identity);
                 return p.searchAsin === 'B0FKVBZ2PD' && /^(glorious )?gmbk( 75%?)?( membrane)?$/.test(identity);
+            }
+            // Keep the special 2SS edition separate from an explicit Majestouch 2 query.
+            if (terms.includes('majestouch') && terms.includes('2') && p.modelTerms.includes('2ss')) return false;
+            // A model lookup can retain its confirmed Bluetooth variants even when the switch is unresolved.
+            // Broad feature searches still exclude all C listings.
+            if (p.reviewGrade === 'C' && terms.includes('fc750rbt') && p.modeTerms.includes('bluetooth')) {
+                return terms.every(term => term === 'bluetooth' || matchesTerm(p, term));
             }
             return terms.every(term => matchesTerm(p, term));
         }) : [];

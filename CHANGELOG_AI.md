@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AI seventeenth catalog review
+
+Type: Product trust, search and comparison
+Completed items:
+- Reviewed 10 Ducky, 6 Leopold and 8 Filco records. Added 14 B and 10 C listings, bringing search to 403 graded records out of 467. Compare retains 437 records.
+- Separated FC750R and FC750RBT, Majestouch 2 and 2SS, and polling rates from physical key counts. Added Zero 6108 tri-mode and mechanical socket details.
+- Paused B09RYS67W9, B09RYS2BCB, B0C7C34Y6F and B0BBV2HY6F. Preserved earlier restrictions and added no automatic recommendations.
+- Verified 50 pages locally and checked search and comparison at three viewport widths. See docs/R3-D1-AI.md for evidence and US variant limitations.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-AG production release
 
 Type: Approved production release
