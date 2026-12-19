@@ -887,6 +887,7 @@
     // R2-D3: retain condition from the longer same-ASIN title. Drop broken
     // trailing fragments without inferring missing words or variants.
     const catalogTitles = Object.freeze({
+        "B0B169JSRT": "SteelSeries Apex 9 TKL – Hot-Swappable Tenkeyless Gaming Keyboard – Optical Switches – RGB Customization – Aluminum Alloy Frame – Double Shot PBT Keycaps",
         "B0DT43NNNF": "AULA WIN68 HE 65% Wired Gaming Keyboard, 68 Keys, Hall Effect Magnetic Switches, Dedicated Arrow Keys, RGB, Black",
         // R2-E3: omit unsupported layout and sound claims from search terms.
         "B0FDW8TNWL": "GEEZER AK96 96-Key Wired Mechanical Gaming Keyboard – Pre-Lubed Red Switches, LED Backlighting, Volume Knob for PC, Mac and Windows",
@@ -1024,7 +1025,7 @@
         "B0F1CGBP44": "Aula F99 Mechanical Gaming Keyboard, Wireless Creamy Keyboard Hot Swappable Custom Keyboards Rechargeable, Tri-Mode BT5.0/2.4GHz/USB-C, Pre-lubed Linear Switches, RGB Backlit, Gasket Structure",
         "B0F1T7D29Q": "F75 Pro Wireless Mechanical Keyboard with Knob,75% Hot Swappable Custom Gaming Keyboards,RGB Backlit,Pre-lubed Switches,Side Printed PBT Keycaps Creamy Sounding Computer Keyboard, Line Black",
         "B0F1XS3JCQ": "RK Royal Kludge R98 Pro Wireless Mechanical Keyboard, Creamy Bluetooth/2.4GHz/Wired RGB Gaming Keyboard with Number Pad and Knob, MDA Profile PBT Keycaps, Gasket Hot Swappable Linear Switch, Black",
-        "B0F2GVF5HC": "Huntsman Mini 60% Gaming Keyboard: Linear Optical Switches - Rapid Trigger Mode - Chroma RGB Lighting - PBT Keycaps - Onboard Memory - Snap Tap - Classic Black",
+        "B0F2GVF5HC": "Huntsman Mini 60% Gaming Keyboard: Linear Optical Switches - Chroma RGB Lighting - PBT Keycaps - Onboard Memory - Classic Black",
         "B0F2MNWCB6": "AULA F108 PRO - Wireless Mechanical Keyboard with Screen & Knob,Full Size Keyboard with 8000mAh Battery,Pre-lubed Switches,Side Printed PBT Keycaps,RGB Backlit Hot Swappable Custom Gaming Keyboards",
         "B0F43V6CW1": "C3 Pro TKL 80% Wired Mechanical Keyboard, 8K Polling Rate, QMK/VIA Programmable, Hot-Swappable, RGB Backlit Shine-Through Keycaps, Super Brown Switch, for Windows/Mac",
         "B0F598Z1QQ": "Womier 60% Percent Keyboard Pink Mechanical, QMK/VIA Creamy Gaming Keyboard Topographic, Hot Swappable Gasket Mount RGB Wired Key Board & Translucent Keycaps(VK66 PRO)",
@@ -1035,7 +1036,7 @@
         "B0FFFZ7R2K": "Air75 V3 Hot Swappable Wireless Mechanical Keyboard, 84 Keys 75% Custom Low Profile Keyboard with Knob, RGB Backlit, Gasket Mounted, Support Bluetooth/2.4GHz/USB-C,White-Blush Nano",
         "B0FFG49DGP": "NuPhy Air75 V3 Hot Swappable Wireless Mechanical Keyboard, 84 Keys 75% Custom Low Profile Keyboard with Knob, RGB Backlit, Gasket Mounted, Support Bluetooth/2.4GHz/USB-C,Black-Blush Nano",
         "B0FFGSRLR2": "Air75 V3 Hot Swappable Wireless Mechanical Keyboard, 84 Keys 75% Custom Low Profile Keyboard with Knob, RGB Backlit, Gasket Mounted, Support Bluetooth/2.4GHz/USB-C,Black-Red Nano",
-        "B0FFJDH7GM": "Huntsman Mini 60% Gaming Keyboard: Linear Optical Switches - Rapid Trigger Mode - Chroma RGB Lighting - PBT Keycaps - Onboard Memory - Snap Tap - White",
+        "B0FFJDH7GM": "Huntsman Mini 60% Gaming Keyboard: Linear Optical Switches - Chroma RGB Lighting - PBT Keycaps - Onboard Memory - White",
         "B0FG2MWXCJ": "K5 Version 2 Wireless Bluetooth 5.2 Mechanical Keyboard, Low Profile Milk POM Switch 100% Full-Size Layout QMK Programmable, White Backlight with Shine-Through Keycaps for Mac Windows Linux",
         "B0FKBJ5L2Y": "K668 Wired Gasket RGB Gaming Keyboard, 108 Keys Mechanical Keyboard w/Extra 4 Hotkeys, Upgraded Hot-swappable Socket, Sound Absorbing Foam, Mixed Color Keycaps, Custom Linear Switch",
         "B0FKLTZL13": "LOFREE Flow2 Low-Profile Mechanical Keyboard, Aluminum Alloy with Void Linear Switches, Rechargeable Wireless Keyboards with 3 Mode Connections for Windows, macOS (Silver with Silence, 100 Keys)",
@@ -1154,5 +1155,45 @@
         }
         return result;
     }
-    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets});
+    // R3-D1-A. These sets only restrict existing links. An ASIN never grants a URL.
+    // Search has no approved direct target for these 30 Compare listings.
+    const searchRestricted = new Set([
+        'B07CVDLPJG B07KXS9N69 B07W86N3JV B089GN2KBT B08PB61J5F B0B3SB6RSC',
+        'B0B3Y99WSZ B0B8FTS1WW B0B8JZ43XX B0B8JZCMJG B0BW25LPV6 B0BW4Q8QC1',
+        'B0BW4QFGYW B0BW4TR6KM B0CD31TDHZ B0D1G53TZ2 B0D437TXFM B0D9XGS2CF',
+        'B0DKNDPKV3 B0F1XS3JCQ B0F2MNWCB6 B0F62XJWMF B0F8RCNXDJ B0FFG49DGP',
+        'B0FKLTZL13 B0FR54RGQN B0FVDVR1PC B0FYDFJGHK B0FZSYY892 B0GMLLY8FK',
+    ].join(' ').split(' '));
+    // No direct destination on either surface. Includes paused and redirect-only rows.
+    const unavailable = new Set([
+        'B00NATU530 B07KFHQX8L B07Z4Z35D3 B0891L5SS3 B08CGNI2K3 B08HMNS8B3',
+        'B095ST5TSW B096S17LLZ B09Y2GV7LM B09Y2KY2NV B0B148M3TC B0B1F47J8W',
+        'B0B87N1714 B0BHSSZ8NJ B0BSP3XGQY B0BTDGXZ9V B0BWZLQFL4 B0C9THQ36P',
+        'B0CP5SZ2JB B0CSXYG85H B0CWGR5KM9 B0D82LCXWP B0DBV65LH9 B0DCHR635V',
+        'B0DP9X3FQT B0DRHV9BGN B0DRNHQG82 B0F3MKVPPT B0FR55BYWP B0G24YWPPM',
+        'B0G3TGDDNW',
+    ].join(' ').split(' '));
+
+    // Guide references are discoverable separately. Never create catalog rows from them.
+    const guidePicks = Object.freeze([
+        ['B0FR478KBZ', 'Redragon K631 PRO', '65%', '/65_percent.html#pick-k631-pro'],
+        ['B09MNC15FF', 'Keychron K6 Pro', '65%', '/65_percent.html#pick-k6-pro'],
+        ['B09RLMCVJT', 'Ducky One 3 SF Daybreak', '65%', '/65_percent.html#pick-ducky-daybreak'],
+        ['B0CMWK8YGY', 'Ajazz AK820 Pro', '75%', '/compare/60-vs-75-keyboard.html#pick-ak820-pro'],
+        ['B0CR1JHZ6R', 'Keychron Q1 Max', '75%', '/compare/60-vs-75-keyboard.html#pick-q1-max']
+    ].map(([asin, name, layout, href]) => Object.freeze({asin, name, layout, href})));
+
+    function purchaseUrl(product, surface) {
+        if (!['search', 'compare'].includes(surface) || !isAllowed(product) || product.purchasePaused) return null;
+        const targets = new Set(listingTargets(product));
+        const [asin] = targets;
+        if (targets.size !== 1 || !/^[A-Z0-9]{10}$/.test(asin) || unavailable.has(asin)) return null;
+        if (surface === 'search' && (product.searchAsin !== asin || searchRestricted.has(asin))) return null;
+        if (guidePicks.some(pick => pick.asin === asin)) return null;
+        const direct = product.url;
+        if (product.link && product.link !== direct) return null;
+        return direct === 'https://www.amazon.com/dp/' + asin + '/' ? direct : null;
+    }
+
+    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks});
 })(globalThis);

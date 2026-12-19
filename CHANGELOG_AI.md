@@ -6,6 +6,22 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-A listing identities and purchase controls
+
+Type: Preview
+Completed items:
+- Aligned three dynamic titles with SteelSeries and Razer brand cards. Added guide-only search results and exact anchors for Redragon K631 PRO, Keychron K6 Pro, Ducky One 3 SF Daybreak, Ajazz AK820 Pro and Keychron Q1 Max. Kept these five outside the product index and Compare.
+- Shared the strict direct-link check between Search and Compare. Explicitly restricted 30 Search exceptions and 31 rows without eligible direct links on either surface. Preserved the existing Search and Compare purchase sets and both paused listings. Bumped the shared script version on 13 pages.
+- Local Chromium compared 50 HTML snapshots against production, checked 416 title matches, 467 Search listings and 439 Compare options, five guide jumps at three widths and missing-script behavior. No new shopping targets, image changes, live offer validation or recommendation approvals.
+
+### 2026-12-19 - R3-C8 SteelSeries production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 00447e1 to 812c9e723255a26e85f5df242caca2e666b056cf. Vercel dpl_6RPng9G4vyQRoHnQqgBzSoRpW9se reached READY.
+- Production SteelSeries HTML and sitemap returned HTTP 200 and matched the approved source byte for byte. Verified one canonical, one sitemap entry dated 2026-12-19, 12 internal destinations and three layout anchors.
+- Local Chromium using downloaded production HTML passed eight widths, family and layout filters, search, eight listing jumps, FAQ parity and no-script catalog visibility. Preserved 11 image URLs and Amazon destinations. External media and live Amazon offers excluded. No GSC request submitted.
+
 ### 2026-12-19 - R3-C8 SteelSeries Apex keyboard guide
 
 Type: Preview

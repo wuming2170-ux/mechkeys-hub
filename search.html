@@ -151,7 +151,7 @@
     // Fail closed even when the shared quarantine configuration cannot load.
     window.ProductTrust = {
         failed: false,
-        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forDisplay === 'function'); },
+        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forDisplay === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
         filter: function (products) {
             if (!Array.isArray(products) || !this.ready()) return [];
@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3b12a1"></script>
+    <script src="/product-quarantine.js?v=r3d1a"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -263,6 +263,7 @@
             </form>
 
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
+            <section id="guide-picks" hidden class="mb-6 rounded-xl border border-cyan-400/30 bg-slate-800/60 p-5 text-sm text-slate-300"></section>
             <div id="results-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid">
                 <!-- Results will be inserted here -->
             </div>
@@ -307,13 +308,36 @@
     let searchIndexLoaded = false;
     let searchInputTimer = null;
 
-    // A listing ID identifies a result. Only a direct Amazon product path
-    // authorizes a purchase link. Never turn tracking redirects into CTAs.
     function getAmazonProductUrl(product) {
-        if (product.purchasePaused) return null;
-        const direct = (product.url || product.link || '').match(/^https:\/\/www\.amazon\.com\/(?:[^/?#]+\/)?dp\/([A-Z0-9]{10})(?:[/?#]|$)/i);
-        if (!direct || direct[1].toUpperCase() !== product.searchAsin) return null;
-        return 'https://www.amazon.com/dp/' + product.searchAsin + '/';
+        return ProductTrust.ready() ? ProductQuarantine.purchaseUrl(product, 'search') : null;
+    }
+
+    function showGuidePicks(terms) {
+        const box = document.getElementById('guide-picks');
+        box.replaceChildren();
+        box.hidden = true;
+        if (!terms.length || !ProductTrust.ready()) return 0;
+        const picks = ProductQuarantine.guidePicks.filter(pick => {
+            if (!ProductTrust.allowed(pick)) return false;
+            const words = normalizeTerms(pick.name + ' ' + pick.layout).split(' ');
+            return terms.every(t => t === pick.asin.toLowerCase() || words.includes(t));
+        });
+        if (!picks.length) return 0;
+        const heading = document.createElement('h2');
+        heading.className = 'text-lg font-semibold text-white';
+        heading.textContent = 'From our buying guides';
+        const note = document.createElement('p');
+        note.textContent = 'These versions appear in our guides only. They are not available in Compare.';
+        box.append(heading, note);
+        for (const pick of picks) {
+            const link = document.createElement('a');
+            link.href = pick.href;
+            link.className = 'block py-2 text-cyan-300 underline underline-offset-4';
+            link.textContent = pick.name + ' · ' + pick.layout + ' guide →';
+            box.append(link);
+        }
+        box.hidden = false;
+        return picks.length;
     }
 
     function normalizeTerms(value) {
@@ -427,6 +451,7 @@
         if (searchInput && searchInput.value !== visibleQuery) searchInput.value = visibleQuery;
 
         if (!query) {
+            showGuidePicks([]);
             summary.textContent = 'Enter a search term to find keyboards';
             container.innerHTML = '';
             container.classList.add('hidden');
@@ -435,14 +460,16 @@
         }
 
         const terms = normalizeTerms(query).split(' ').filter(Boolean);
+        const guideCount = showGuidePicks(terms);
         const results = terms.length ? searchIndex.filter(p => terms.every(term => matchesTerm(p, term))) : [];
 
-        summary.textContent = `Found ${results.length} result${results.length !== 1 ? 's' : ''} for "${visibleQuery}"`;
+        const guides = guideCount ? ' and ' + guideCount + ' guide pick' + (guideCount === 1 ? '' : 's') : '';
+        summary.textContent = 'Found ' + results.length + ' catalog result' + (results.length === 1 ? '' : 's') + guides + ' for “' + visibleQuery + '”';
 
         if (results.length === 0) {
             container.innerHTML = '';
             container.classList.add('hidden');
-            noResults.classList.remove('hidden');
+            noResults.classList.toggle('hidden', guideCount > 0);
             return;
         }
 
@@ -487,7 +514,7 @@
                 link.parentElement.remove();
                 notice.textContent = product.purchasePaused
                     ? 'No purchase link for this renewed listing'
-                    : 'No purchase link available';
+                    : 'No direct purchase link in search';
             }
             fragment.append(card);
         }
