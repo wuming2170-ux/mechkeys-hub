@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-G third keyboard review and switch compatibility
+
+Type: Product trust and buying guides
+Completed items:
+- Applied the R3-D1-F review to 24 further search records and 23 matching Compare records. See docs/R3-D1-G.md for 20 B and 4 C decisions. No new automatic recommendation approvals or direct US variant verification.
+- Qualified F99 Pro, K8, K552 and V5 8K. Separated low-profile optical, low-profile mechanical and edition-specific magnetic sockets from generic hot-swap matches. Updated quiet typing advice and brand cards.
+- Checked 50 page snapshots, 390/768/1440 px layouts, search and comparison behavior, unchanged metadata and Amazon destinations. Search has 467 rows and 406 purchase links. Compare has 439 rows and 435 purchase links.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-E second keyboard review and purchase copy
 
 Type: Product trust and buying guides

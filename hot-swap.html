@@ -188,7 +188,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1e"></script>
+    <script src="/product-quarantine.js?v=r3d1g"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -15498,9 +15498,9 @@ document.addEventListener('click', function(e) {
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-        // Preserve the existing F75 browse card outside the confirmed hot-swap grid.
+        // Preserve the F75 and F99 Pro browse cards outside the confirmed hot-swap grid.
         const filteredProducts = topProducts.filter(p => p.hot_swap === true ||
-            (p.amazon_asin === 'B0F1C924S2' && p.reviewGrade === 'C')).slice(0, 30);
+            (['B0F1C924S2', 'B0F8PYRDBF'].includes(p.amazon_asin) && p.reviewGrade === 'C')).slice(0, 30);
         // Preserve existing browse links and the 30-card cap. Reviewed examples have a separate section.
         const examples = filteredProducts.filter(p => p.reviewGrade && !ProductQuarantine.canRecommend(p));
         renderProducts(filteredProducts.filter(p => !examples.includes(p)));
@@ -15511,7 +15511,10 @@ document.addEventListener('click', function(e) {
             const heading = document.createElement('h2');
             heading.className = 'my-6 text-xl font-bold';
             heading.textContent = 'Check socket compatibility before buying';
-            grid.after(heading, extra);
+            const help = document.createElement('p');
+            help.className = 'mb-5 text-slate-300';
+            help.textContent = 'Check the exact socket before ordering. A K3 V2 optical switch will not fit a K3 V3 mechanical board. Match K10 HE magnetic switches to the specific edition. For a K552, check the revision and Outemu support first.';
+            grid.after(heading, help, extra);
             renderProducts(examples, extra);
         }
         if (!filteredProducts.length && ProductTrust.ready()) {
