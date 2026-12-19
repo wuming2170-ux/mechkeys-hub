@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-W eleventh catalog review and input corrections
+
+Type: Product identity, connectivity, switch compatibility and recommendation eligibility
+Completed items:
+- Applied R3-D1-V to 24 listings on 28d282e. Added 19 B and 5 C grades, with no automatic recommendation grants. US child selections remain unverified. Evidence in docs/R3-D1-W.md.
+- Corrected DARK MOUNT input modes, removed unsupported BlackWidow trigger badges, separated ambiguous Apex 7 and Filco layouts, and scoped MLX, Marble and ultra-low-profile parts.
+- Compared 50 local pages with production source for metadata and purchase targets. Tested search, pairing, switch filters and brand controls in Chromium at 390, 768 and 1440 px with external requests blocked.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-U production release
 
 Type: Approved production release

@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-U 第十批纠偏与混合轴隔离（Production）
+Current Phase: R3-D1-W 第十一批商品纠偏与连接、触发功能核对（Preview）
+
+### R3-D1-W（2026-12-19）
+
+- 生产基线 28d282e。本批 19 B、5 C，累计 203 B（含 5 条指南专属）、61 C。搜索 467 条中 259 条已分级，对比 438 条。保留原有五项购买暂停和两款 Filco 无直链状态。美国站子款未直接确认。
+- DARK MOUNT 仅有线。BlackWidow V4 绿轴及 V4 Pro 橙轴移除无依据的 Rapid Trigger 标签。配列和手感补录不增加全尺寸或手感分类购买位。证据见 docs/R3-D1-W.md。
 
 ### R3-D1-U（2026-12-19）
 
