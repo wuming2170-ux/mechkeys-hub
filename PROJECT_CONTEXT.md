@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-AI 第十七批纠偏、型号后缀搜索与料号冲突隔离（Production）
+Current Phase: R3-D1-AK 第十八批纠偏、系列与代际搜索、局部热插拔和联名识别（Preview）
+
+### R3-D1-AK（2026-12-19）
+
+- 生产基线 8862b54。本批 14 B、10 C，累计 307 B（含 5 条指南专属）、125 C。搜索已分级 427/467，对比 437 条。无新增自动推荐或分类购买位。
+- 区分 Origin、Origins、Original 和 One 2、One 3，统一 OK-M 查询。Origin 仅指定 9 个键位可换，通用热插拔筛选不收录。补充 PowerColor 联名、KTT Baby、BOX White、EC Iris V2 和 Outemu 兼容提示。
+- 暂停 Origin Vintage 茶轴、两款 OK-M、One 2 Pro Mini 白色银轴及两款 Mini Aura 冲突商品的购买入口，累计暂停 22 条。详见 docs/R3-D1-AK.md。
 
 ### R3-D1-AI（2026-12-19）
 

@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AK eighteenth catalog review
+
+Type: Product trust, search and comparison
+Completed items:
+- Reviewed 22 Ducky listings including collaborations, one TECWARE and one RisoPhy. Added 14 B and 10 C listings. Search has 427 graded records out of 467. Compare retains 437 records.
+- Separated OK-M, Origin and One series queries. Distinguished partial hot-swap from general switch replacement. Restored PowerColor names and clarified switch, connector and lighting limitations.
+- Paused B0CYCMKGXZ, B0GKDM7FRJ, B0GKCS2WFP, B0D8R1GGFS, B0BSP1Y7L4 and B0BSP3HV18. Kept previous pauses and purchase destinations.
+- Checked 50 local pages and three viewport widths. See docs/R3-D1-AK.md for evidence and US variant limitations.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-AI production release
 
 Type: Approved production release

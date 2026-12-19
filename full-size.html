@@ -330,7 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1ai"></script>
+    <script src="/product-quarantine.js?v=r3d1ak"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12815,6 +12815,8 @@ const topProducts = [
 // Reclassification alone cannot create a new purchase placement.
 // R3-D1-U: correcting a layout cannot open a new purchase surface.
 const noNewPlacement = new Set([
+    // R3-D1-AK: layout corrections do not grant new catalog placements.
+    'B0CXY7Q7F1', 'B0CXY7ZKSG', 'B0CXYB18QT', 'B0CXYBHG24', 'B0CXY9B7Y5', 'B0CYCMKGXZ', 'B0CYCPSVN2', 'B0CYCNP4GZ', 'B0DZ23N8C2', 'B0CDJFK7WG',
     // R3-D1-AI: preserve the existing catalog when adding full-size metadata.
     'B09RYS67W9', 'B0DHW5D8LM', 'B0DHW4GW5V', 'B0D47V71DS', 'B0BGKR52NX',
     'B0CF3VGQFL', 'B07VPVFJDD', 'B07G11G2X8', // K671 and two wired K580 layout corrections

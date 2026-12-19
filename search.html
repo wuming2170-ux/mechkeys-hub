@@ -186,7 +186,7 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1ai"></script>
+    <script src="/product-quarantine.js?v=r3d1ak"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -390,6 +390,16 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        // Keep short series names and generations independent of colors, counts and switch codes.
+        if (['origin', 'origins'].includes(term)) return product.modelTerms.includes(term);
+        if (product.brand === 'Ducky' && (term === '2' || term === '3')) return product.modelTerms.includes(term);
+        if (term === 'okm') return /\bok m\b/.test(product.modelTerms.join(' '));
+        if (term === 'one2' || term === 'one3') {
+            return product.modelTerms.some((word, i, words) => word === 'one' && words[i + 1] === term.slice(-1));
+        }
+        if (term === 'partialhotswap') return product.partialHotSwap === true && product.reviewGrade !== 'C';
+        // Preserve the previously reviewed 65% Wine Red entry without adding a switch-grid placement.
+        if (term === 'linear' && product.switch_type === 'Wine Red' && product.reviewGrade === 'B' && matchesTerm(product, 'okm')) return true;
         // A polling-rate token must not be the end of a physical count like 108key.
         if (/^[1248]k$/.test(term)) return product.terms.split(' ').some(t => t === term || t === term + 'hz');
         // Complete Leopold codes distinguish wired and Bluetooth models. Keep family prefixes searchable.
@@ -497,6 +507,12 @@
         }
 
         const tokens = normalizeTerms(query)
+            .replace(/\bok[\s‐‑]*m(65|75|98)\b/g, 'okm $1')
+            .replace(/\bok[\s‐‑]*m\b/g, 'okm')
+            .replace(/\bducky\s+([23])(?= |$)/g, 'ducky one$1')
+            .replace(/\bone\s*([23])\b/g, 'one$1')
+            .replace(/\bpartial hotswap\b/g, 'partialhotswap')
+            .replace(/\bpower color\b/g, 'powercolor')
             .replace(/\b(fc\d{3}r(?:bt)?)pd\b/g, '$1 pd')
             .replace(/\b([1248])\s*k(?:hz)?\b/g, '$1k')
             .replace(/\btri\s*mode\b/g, 'bluetooth 2.4ghz wired')
