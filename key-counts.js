@@ -12,6 +12,16 @@ window.KeyCounts = (() => {
         [104, 'B07W86N3JV']
     ].flatMap(([n, ids]) => ids.split(' ').map(id => [id, n])));
 
+    // Keep model qualifiers separate from switch names, software and prose.
+    function modelTerms(name) {
+        return name.toLowerCase().split(/[–—]/)[0]
+            .replace(/\bpro\s+(?:driver|software|support)\b/g, '')
+            .replace(/\bmacbook\s+pro\b/g, 'macbook')
+            .replace(/\bpro\s+keyboard\s+switch(?:es)?\b/g, 'switch')
+            .replace(/(\d)(pro|se)\b/g, '$1 $2')
+            .split(/[^a-z0-9]+/).filter(Boolean);
+    }
+
     function resolve(id, text, count) {
         const values = new Set([count, reviewed.get(id)].filter(Boolean));
         for (const hit of normalize(text).matchAll(/\b(\d{1,3})key\b/g)) values.add(Number(hit[1]));
@@ -19,6 +29,8 @@ window.KeyCounts = (() => {
     }
     function forListing(product, asin) {
         if (product.reviewGrade === 'C') return null;
+        // A macro bank is neither a physical total nor a shortcut row.
+        if (product.macroKeys) return null;
         const layout = product.layout || '';
         const title = product.name || '';
         // Unreviewed titles alone cannot establish physical counts.
@@ -31,5 +43,5 @@ window.KeyCounts = (() => {
         const text = Array.from(card.querySelectorAll('h3, span.text-xs'), node => node.textContent).join(' ');
         return resolve(id, text) === parseInt(term, 10);
     }
-    return Object.freeze({normalize, isCount, forListing, matchesCard});
+    return Object.freeze({modelTerms, normalize, isCount, forListing, matchesCard});
 })();

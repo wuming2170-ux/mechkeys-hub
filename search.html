@@ -185,8 +185,8 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/key-counts.js?v=r3d1ac"></script>
-    <script src="/product-quarantine.js?v=r3d1ac"></script>
+    <script src="/key-counts.js?v=r3d1ae"></script>
+    <script src="/product-quarantine.js?v=r3d1ae"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -377,7 +377,7 @@
                 product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
                 product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
                 product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
-            index.set(asin, {...product, searchAsin: asin, keyCount: KeyCounts.forListing(product, asin), terms, modeTerms});
+            index.set(asin, {...product, searchAsin: asin, modelTerms: KeyCounts.modelTerms(product.name), keyCount: KeyCounts.forListing(product, asin), terms, modeTerms});
         }
         const listings = [...index.values()].filter(Boolean);
         const counts = new Map();
@@ -388,6 +388,13 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        if (term === 'pro' || term === 'se') return product.modelTerms.includes(term);
+        if (/^[a-z]+\d+(?:pro|se)$/.test(term)) {
+            const [, model, suffix] = term.match(/^([a-z]+\d+)(pro|se)$/);
+            return product.modelTerms.includes(model) && product.modelTerms.includes(suffix);
+        }
+        if (/^\d+macro$/.test(term)) return product.macroKeys === parseInt(term, 10);
+        if (term === 'macro' || term === 'macros') return !!product.macroKeys || /\bmacros?\b/.test(product.terms);
         if (term === 'renewed' || term === 'refurbished') return product.condition === 'Renewed';
         const switchResult = ProductQuarantine.switchMatch(product, term);
         if (switchResult !== null) return switchResult;
@@ -475,7 +482,10 @@
             return;
         }
 
-        const tokens = normalizeTerms(query).split(' ').filter(Boolean);
+        const tokens = normalizeTerms(query)
+            .replace(/\b(\d{1,2})\s*macros?(?:\s+keys?)?\b/g, '$1macro')
+            .replace(/\bmacro keys?\b/g, 'macro')
+            .split(' ').filter(Boolean);
         const terms = tokens.filter(t => !/^switch(es)?$/.test(t) ||
             !tokens.some(ProductQuarantine.isSwitchWord));
         const guideCount = showGuidePicks(terms);
@@ -518,6 +528,8 @@
             const brand = card.querySelector('[data-brand]');
             const renewed = product.condition === 'Renewed' || /\(renewed\)/i.test(title);
             const labels = [renewed && 'Renewed', product.brand !== 'Other' && product.brand, product.layout,
+                product.macroKeys && product.standardKeys + ' standard keys + ' + product.macroKeys + ' macro keys',
+                product.shortcutKeys && product.standardKeys + ' standard + ' + product.shortcutKeys + ' shortcuts',
                 product.keyCount && !/\b\d+[ -]*keys?\b/i.test(title + ' ' + product.layout) && product.keyCount + ' keys',
                 product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,

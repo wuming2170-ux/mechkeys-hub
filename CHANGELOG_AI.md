@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AE fifteenth catalog review, suffixes and macro keys
+
+Type: Product trust, search and comparison
+Completed items:
+- Added 18 B and 6 C records for Redragon and RK. Retained all eight purchase pauses and the search-only RK98 restriction. US child selections remain unverified.
+- Matched Pro and SE as model qualifiers. Separated six 108-key boards from K580 and K550 macro banks. Corrected wired and tri-mode input, Mint Mambo feel and mechanical socket guidance.
+- Preserved purchase destinations, URLs and SEO metadata. See docs/R3-D1-AE.md for evidence and regression cases.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-AC production release
 
 Type: Approved production release
