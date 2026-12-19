@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-C pilot catalog corrections and recommendation eligibility
+
+Type: Catalog and product trust
+Completed items:
+- Applied R3-D1-B evidence to the same 24 ASINs across Search, Compare and static brand cards. Recorded sources in docs/R3-D1-C.md. 19 model-level B records include eight priority checks. Five C records are browse-only. No current US selection directly verified.
+- Added a positive recommendation check, replaced layout-derived verdicts for the pilot with specific variant checks, separated hot-swap examples, and qualified affected editorial cards. Preserved source imports, URLs, purchase permissions, SEO metadata and raw images.
+- Checked the pilot at 390, 768 and 1440 px in Chromium. Search retained 467 listings and 406 direct targets. Compare retained 439 listings and 435 direct targets.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-A listing identities and purchase controls
 
 Type: Preview

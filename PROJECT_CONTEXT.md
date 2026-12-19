@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-A 商品身份及购买权限（Preview）
+Current Phase: R3-D1-C 首批商品纠偏及推荐资格（Preview）
+
+### R3-D1-C（2026-12-19）
+
+- 以已发布的 R3-D1-A dfed95a 为基线。首批 24 款证据见 docs/R3-D1-C.md，19 款 B 级可对照型号，其中 8 款优先复核，5 款 C 级仅供浏览。美国站在售子款未直接核验，无 A 级或 D 级。
+- 新的自动推荐必须通过 ProductQuarantine.canRecommend，未分级不自动放行。保留原有浏览、比较和各入口购买权限。使用 forDisplay 后的字段，不能按原始标题恢复冲突规格。
 
 ### R3-D1-A（2026-12-19）
 

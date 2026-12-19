@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1a"></script>
+    <script src="/product-quarantine.js?v=r3d1c"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -384,6 +384,12 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        // Keep retailer-only records discoverable by name and ID without matching feature filters.
+        if (product.reviewGrade === 'C') {
+            if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','red','blue','brown','linear','tactile','clicky','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
+            return normalizeTerms(product.name + ' ' + product.brand).includes(term);
+        }
+        if (product.searchAsin === 'B0F1CGBP44' && term.endsWith('%')) return false;
         // Match transport queries against reviewed input modes, not charging ports.
         if (term === 'wireless') return product.hasWireless === true;
         if (['bluetooth', 'wired', '2.4ghz', 'usbc', 'bolt', 'lightspeed'].includes(term)) {
@@ -491,6 +497,12 @@
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
 
+            if (product.reviewGrade) {
+                const note = document.createElement('p');
+                note.className = 'mb-3 text-sm leading-relaxed text-slate-300';
+                note.textContent = product.tagline;
+                brand.after(note);
+            }
             const image = card.querySelector('img');
             const showFallback = () => {
                 image.nextElementSibling.hidden = false;

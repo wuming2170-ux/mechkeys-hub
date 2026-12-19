@@ -1111,6 +1111,57 @@
         'B0G3PTHM36 B0G3TGDDNW B0G4M99132 B0GHZ3PHXD B0GJ4WYQ5B B0GL1TWXTF B0GMR9V158'
     ].join(' ').split(' '));
 
+    // R3-D1-C. See docs/R3-D1-C.md for ASIN sources. This private map never grants a purchase URL.
+    const pilot = new Map([
+        ["B079HQM71L", {"grade": "B", "priority": true, "name": "TECWARE Phantom 87 RGB – Outemu Red", "note": "Check the USB plug before buying a replacement cable. The original Phantom and Phantom+ have different specifications.", "fields": {"connectivity": "USB wired"}}],
+        ["B08JCVPZPQ", {"grade": "C", "priority": false, "name": "RK Royal Kludge RK100 – Carbon, Brown switches", "note": "Check the 100-key Carbon version and the Brown switch option on the box.", "fields": {}}],
+        ["B08M3KPXV5", {"grade": "B", "priority": false, "name": "RK Royal Kludge RK84 – White, Brown switches", "note": "Look for the wireless RGB version. The wired and blue-backlit editions differ.", "fields": {}}],
+        ["B08QV9D8WN", {"grade": "B", "priority": true, "name": "Newmen GM610 – 61 keys, Red switches", "note": "Check for a USB receiver and removable switches. GM610 packages differ.", "fields": {"connectivity": "Bluetooth / USB-C wired", "hot_swap": null}}],
+        ["B08YRRLV25", {"grade": "B", "priority": true, "name": "CHERRY MX BOARD 3.0S RGB – Black, MX Silent Red", "note": "Look for G80-3874LWAUS-2 for the US layout. The switch generation is unconfirmed.", "fields": {}}],
+        ["B097BGS36R", {"grade": "C", "priority": false, "name": "MageGee 87-Key Mechanical Keyboard – Blue Switches", "note": "Check the MK-Star-Blue label and navigation cluster. Blue lighting alone does not establish RGB support.", "fields": {}}],
+        ["B09BVCVTBC", {"grade": "B", "priority": false, "name": "Redragon K617 Fizz – White and grey, wired Red switches", "note": "Check for the 61-key mechanical version before ordering switches. The magnetic edition differs.", "fields": {}}],
+        ["B09DK9CSTQ", {"grade": "C", "priority": false, "name": "Camiysn Typewriter – Black, 104 keys, Blue switches", "note": "Check for CPK-black and round keycaps. Individual lighting control is unconfirmed.", "fields": {"rgb": null}}],
+        ["B09TR4Y91J", {"grade": "B", "priority": true, "name": "RisoPhy 104-Key Wired Keyboard – Blue switches, rainbow backlight", "note": "Lighting effects may use fixed colors. Check the lighting controls if you need a single color.", "fields": {"rgb": null}}],
+        ["B0B1TMSGQ4", {"grade": "C", "priority": false, "name": "iLovBee i61 – Grey and white, Red switches", "note": "Check the wired 61-key version and socket compatibility before buying replacement switches.", "fields": {}}],
+        ["B0BBWL8WX7", {"grade": "B", "priority": false, "name": "Corsair K60 PRO TKL RGB – OPX, Black, North American layout", "note": "Match CH-911D01A-NA for the North American OPX model. Check optical switch compatibility.", "fields": {}}],
+        ["B0BC8S7229", {"grade": "C", "priority": false, "name": "Owpkeenthy Matcha – 68 keys, Red switches", "note": "Check the arrow cluster in the product photo. The listing uses two different layout percentages.", "fields": {"rgb": null}}],
+        ["B0BVVYW6L6", {"grade": "B", "priority": false, "name": "Womier WK61 V2 – Blue case, linear Red switches", "note": "Blue describes the case. Confirm the switch label on the V2 box.", "fields": {}}],
+        ["B0CJ8Z2FY5", {"grade": "B", "priority": true, "name": "YUNZII C68 – Pink, Milk switches", "note": "Check the key map before ordering keycaps. Published key counts differ for this model.", "fields": {}}],
+        ["B0CNT61VMZ", {"grade": "B", "priority": true, "name": "EPOMAKER × AULA F75 – Light blue, LEOBOG Reaper", "note": "Reaper switches are linear. Check the selected switch option before ordering the light blue version.", "fields": {"switch_type": "LEOBOG Reaper (linear)"}}],
+        ["B0CP6J59XB", {"grade": "B", "priority": true, "name": "ASUS ROG Azoth – Black, 75% wireless keyboard", "note": "Confirm the switch label and regional key layout on the box. Listing details disagree.", "fields": {"switch_type": null}}],
+        ["B0CR14G15Q", {"grade": "B", "priority": false, "name": "Keychron V1 Max – Knob, Jupiter Banana", "note": "Select the assembled knob version with Jupiter Banana switches. Barebones kits omit switches.", "fields": {}}],
+        ["B0CR165Y3J", {"grade": "B", "priority": false, "name": "Keychron V5 Max – Gateron Red", "note": "Confirm the assembled Red version and the number pad layout. The knob is counted separately.", "fields": {}}],
+        ["B0CRKQ1BQ9", {"grade": "B", "priority": false, "name": "NuPhy Air96 V2 – Grey, low-profile Brown switches", "note": "Check low-profile switch compatibility before swapping. Standard-height MX switches may not fit.", "fields": {"hot_swap": true}}],
+        ["B0D1DN9GR2", {"grade": "B", "priority": false, "name": "Logitech G515 LIGHTSPEED TKL – White, Tactile Brown", "note": "Look for 920-012535 and the white tactile version. The wired-only G515 is a separate model.", "fields": {"rgb": true}}],
+        ["B0F1CGBP44", {"grade": "B", "priority": true, "name": "AULA F99 – 99 keys, linear switches", "note": "Check the 99-key layout and number pad. Published layout percentages vary and the exact switch is unconfirmed.", "fields": {}}],
+        ["B0FGJ6MHCT", {"grade": "B", "priority": false, "name": "wegear GK1 – Black, 104 keys, Blue switches", "note": "Look for GK1-black. Lighting presets alone do not establish per-key color control.", "fields": {}}],
+        ["B0FP55LLSJ", {"grade": "B", "priority": false, "name": "NuPhy Halo65 V2 – Black, Blush switches", "note": "Confirm the black Blush option. The HE version uses a different switch system.", "fields": {}}],
+        ["B0GKCCP1MD", {"grade": "B", "priority": false, "name": "Ducky OK-M 65 – Wine Red switches", "note": "Match the 65% Wine Red variant and check where the lighting is located.", "fields": {}}],
+    ]);
+
+    function reviewFor(product) {
+        if (!isAllowed(product) || product.barebones || product.condition || product.purchasePaused) return null;
+        const ids = new Set(listingTargets(product));
+        return ids.size === 1 ? pilot.get([...ids][0]) : null;
+    }
+
+    // Positive eligibility only. Unreviewed rows have no automatic recommendation permission.
+    function canRecommend(product) {
+        return reviewFor(product)?.grade === 'A';
+    }
+
+    function applyReview(product) {
+        const review = reviewFor(product);
+        if (!review) return;
+        const {grade, priority, name, note, fields} = review;
+        const label = grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
+        Object.assign(product, fields, {name, reviewGrade: grade, reviewPriority: priority,
+            reviewedAt: '2026-12-19', reviewNote: note, tagline: label + ' ' + note});
+        product.switch = product.switch_type;
+        product.description = [product.tagline];
+        product.pros = [];
+    }
+
     function forDisplay(product, index, rows) {
         const item = reconcileListing(product, index, rows);
         if (!item) return null;
@@ -1153,6 +1204,7 @@
                 return true;
             });
         }
+        if (!conflict) applyReview(result);
         return result;
     }
     // R3-D1-A. These sets only restrict existing links. An ASIN never grants a URL.
@@ -1195,5 +1247,5 @@
         return direct === 'https://www.amazon.com/dp/' + asin + '/' ? direct : null;
     }
 
-    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks});
+    root.ProductQuarantine = Object.freeze({records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
 })(globalThis);

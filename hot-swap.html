@@ -188,7 +188,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1a"></script>
+    <script src="/product-quarantine.js?v=r3d1c"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -15470,8 +15470,7 @@ document.addEventListener('click', function(e) {
     }
 ]
 
-    function renderProducts(products) {
-        const grid = document.getElementById('keyboard-grid');
+    function renderProducts(products, grid = document.getElementById('keyboard-grid')) {
         if (!grid) return;
 
         grid.innerHTML = products.map(p => `
@@ -15500,7 +15499,19 @@ document.addEventListener('click', function(e) {
 
     document.addEventListener('DOMContentLoaded', function() {
         const filteredProducts = topProducts.filter(p => p.hot_swap === true).slice(0, 30);
-        renderProducts(filteredProducts);
+        // Preserve existing browse links and the 30-card cap. Reviewed examples have a separate section.
+        const examples = filteredProducts.filter(p => p.reviewGrade && !ProductQuarantine.canRecommend(p));
+        renderProducts(filteredProducts.filter(p => !examples.includes(p)));
+        if (examples.length) {
+            const grid = document.getElementById('keyboard-grid');
+            const extra = document.createElement('div');
+            extra.className = grid.className;
+            const heading = document.createElement('h2');
+            heading.className = 'my-6 text-xl font-bold';
+            heading.textContent = 'Other models to check before buying';
+            grid.after(heading, extra);
+            renderProducts(examples, extra);
+        }
         if (!filteredProducts.length && ProductTrust.ready()) {
             const grid = document.getElementById('keyboard-grid');
             if (grid) grid.textContent = 'No confirmed hot-swappable keyboards available.';

@@ -300,7 +300,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1a"></script>
+    <script src="/product-quarantine.js?v=r3d1c"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
@@ -12819,6 +12819,7 @@
                 <td class="p-4 text-slate-400 font-medium">${spec.label}</td>
                 ${selectedProducts.map(p => {
                     let val = p[spec.key];
+                    if (spec.key === 'layout' && p.reviewGrade && ProductQuarantine.listingTargets(p)[0] === 'B0F1CGBP44') val = '99 keys with number pad';
                     if (spec.key === 'switch_type' && p.barebones) {
                         return '<td class="p-4 text-center text-amber-200">Barebones — no switches included</td>';
                     }
@@ -12839,7 +12840,8 @@
 	                <td class="p-4 text-slate-400 font-medium">Key Pros</td>
 	                ${selectedProducts.map(p => `
 	                    <td class="p-4 text-center">
-	                        <ul class="text-sm text-left space-y-1">
+	                        ${p.reviewGrade ? '<span class="text-slate-400">See variant check below</span>' : ''}
+                            <ul class="text-sm text-left space-y-1">
 	                            ${(Array.isArray(p.pros) ? p.pros : []).map(pro => `<li class="text-green-400"><i class="fas fa-plus mr-1"></i>${pro}</li>`).join('')}
 	                        </ul>
 	                    </td>
@@ -12850,9 +12852,12 @@
         // Verdict
 	        const verdictRow = `
 	            <tr class="border-t border-white/10 bg-slate-900/50">
-	                <td class="p-4 text-slate-400 font-semibold">Best For</td>
+	                <td class="p-4 text-slate-400 font-semibold">${selectedProducts.some(p => p.reviewGrade) ? 'Fit and variant checks' : 'Best For'}</td>
 	                ${selectedProducts.map(p => {
 	                    if (p.barebones) return '<td class="p-4 text-center">Custom build — assembly required</td>';
+                        if (p.reviewGrade && !ProductQuarantine.canRecommend(p)) {
+                            return '<td class="p-4 text-sm text-slate-300">' + p.tagline + '</td>';
+                        }
                         let verdict = '';
 	                    if (p.layout === '60%' || p.layout === '65%') verdict += '🎮 Compact gaming';
 	                    else if (p.layout === 'TKL') verdict += '🖥️ Balanced use';
