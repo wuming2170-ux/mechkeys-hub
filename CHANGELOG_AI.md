@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-S production release
+
+Type: Approved production release
+Completed items:
+- Released tested Preview 0110300 from baseline 3be0e69. Verified 18 Preview HTML pages, shared rules and search data against the tested files, excluding the Vercel feedback script.
+- Added 22 B and 2 C records, isolated the membrane reference, paused the disputed GMMK and qualified low-profile and barebones compatibility. US listing selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-S ninth keyboard review and switch compatibility
 
 Type: Catalog identity, purchase controls and variant guidance
