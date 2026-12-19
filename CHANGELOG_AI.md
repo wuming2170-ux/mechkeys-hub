@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-Y production release
+
+Type: Approved production release
+Completed items:
+- Released tested Preview e0b3699 from baseline c521594. Verified 16 Preview pages, shared rules and search data against the tested files, excluding the Vercel feedback script.
+- Added 16 B and 8 C listings, paused B0C49N4MKS and B0DD4Z4PMG, and isolated six conflicting switch variants. Updated tactile Banana search, Alice layout filters and kit guidance. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-Y twelfth catalog review and Alice layout support
 
 Type: Catalog identity, switch search and purchase controls
