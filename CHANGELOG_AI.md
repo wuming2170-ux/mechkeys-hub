@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-Q eighth keyboard review and renewed listings
+
+Type: Catalog accuracy, condition and compatibility
+Completed items:
+- Applied R3-D1-P to 24 search and 20 comparison entries. See docs/R3-D1-Q.md for 9 B and 15 C decisions. Direct US child selection verification remains outstanding.
+- Separated renewed offers in search, comparison, switch browsing, the full-size catalog and four brand pages. Preserved paused GMMK 3 and KC 200 MX purchases. Retained 11 renewed search records with five direct targets and seven comparison records.
+- Qualified magnetic and optical compatibility, K3 RGB switch uncertainty, HERO 68 layout and Jet 75 identity. Protected against new purchase placements after layout corrections.
+- Verified 50 page snapshots, original destinations, metadata and interactions at 390, 768 and 1440 px. No new automatic recommendations.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-O production release
 
 Type: Approved production release

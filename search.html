@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1o"></script>
+    <script src="/product-quarantine.js?v=r3d1q"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -249,7 +249,7 @@
             <h1 class="text-3xl font-bold mb-2">Search Results</h1>
             <p class="text-gray-400 mb-8" id="search-summary" role="status">Searching...</p>
 
-            <p class="mb-4 text-sm text-slate-300">Search by switch name or feel. Try <a class="text-cyan-300 underline" href="?q=blue">Blue</a> for switches named Blue or <a class="text-cyan-300 underline" href="?q=clicky">clicky</a> for an audible click. Some Blue switches are tactile.</p>
+            <p class="mb-4 text-sm text-slate-300">Search by switch name or feel. Try <a class="text-cyan-300 underline" href="?q=blue">Blue</a> for switches named Blue or <a class="text-cyan-300 underline" href="?q=clicky">clicky</a> for an audible click. Some Blue switches are tactile. <a class="text-amber-200 underline" href="?q=renewed">Browse renewed keyboards</a>.</p>
             <!-- Search box -->
             <form action="/search.html" method="get" id="search-page-form" class="mb-8 max-w-3xl">
                 <div class="flex flex-col sm:flex-row gap-3">
@@ -388,6 +388,7 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        if (term === 'renewed' || term === 'refurbished') return product.condition === 'Renewed';
         const switchResult = ProductQuarantine.switchMatch(product, term);
         if (switchResult !== null) return switchResult;
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
@@ -542,6 +543,7 @@
             fragment.append(card);
         }
         container.replaceChildren(fragment);
+        ProductQuarantine.groupRenewed(container, results);
     }
 
     const searchForm = document.getElementById('search-page-form');

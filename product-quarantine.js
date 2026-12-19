@@ -1287,19 +1287,46 @@
         ["B0G13KDQRW", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron Q6 Ultra 8K – Silk POM Brown", "note": "For Q6U-M3 Brown, use USB or 2.4 GHz for up to 8 kHz. Bluetooth runs at 125 Hz.", "fields": {"switch_type": "Silk POM Brown (tactile)"}}],
         ["B0G13KFDFQ", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron Q6 Ultra 8K – Silk POM Red", "note": "Match Q6U-M1 to Silk POM Red. Use Keychron Launcher with the ZMK firmware. Bluetooth runs at 125 Hz.", "fields": {"switch_type": "Silk POM Red (linear)"}}],
         ["B0G3FWCFPP", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron V6 Ultra 8K – Red", "note": "Use Keychron Launcher for the V6 Ultra. Choose wired or 2.4 GHz mode for up to 8 kHz.", "fields": {}}],
+        // R3-D1-Q. See docs/R3-D1-Q.md. Keep seller aliases separate from verified features.
+        ["B0D4YKXSPD", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron Q1 HE – Double-Rail magnetic", "note": "Use USB-C for wired input. This Q1 HE takes Gateron Double-Rail magnetic switches only.", "fields": {"hot_swap": null, "swapScope": "Gateron Double-Rail magnetic only", "connectivity": "Bluetooth / 2.4 GHz / USB-C wired", "hasWireless": true}}],
+        ["B0FN3FZX1S", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Keychron K3 V2 – RGB, verify optical switch", "note": "Check the switch label on the RGB K3 V2. Records disagree between Optical Red and Optical Brown.", "fields": {"hot_swap": null, "swapScope": "Verify low-profile optical version", "switch_type": "Low-profile optical", "rgb": null}}],
+        ["B09GG1ZD6V", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron K3 V2 – White LED, Optical Brown", "note": "Look for K3-D3 and white backlighting. Match the original low-profile optical switch.", "fields": {"hot_swap": null, "swapScope": "K3 V2 low-profile optical only", "rgb": false}}],
+        ["B096S17LLZ", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "GK61 / SK61 – Milan, verify model", "note": "Records mention GTSP and Guffercty kred. Verify the model and Gateron Optical Yellow socket before choosing software or switches.", "fields": {"hot_swap": null, "swapScope": "Verify optical socket", "brand": "Other", "searchAlias": "GTSP Guffercty kred", "rgb": null}}],
+        ["B0DP42TFQL", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "NuPhy Air75 HE – low-profile magnetic", "note": "Match the Air75 HE to an approved low-profile magnetic switch before buying spares.", "fields": {"hot_swap": null, "swapScope": "Air75 HE low-profile magnetic only"}}],
+        ["B0GD7FLJFF", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Keychron J2 HE 8K – Ultra-fast Lime", "note": "Check the J2 HE switch list for Ultra-fast Lime before ordering replacements.", "fields": {"hot_swap": null, "swapScope": "Verify Ultra-fast Lime compatibility"}}],
+        ["B0F1D8Y8G6", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Jet 75 – White, verify maker", "note": "Listing names include JOMKIZ and MCHOSE. Verify the maker and model on the white Jet 75 before downloading software.", "fields": {"hot_swap": null, "swapScope": "Verify magnetic socket", "brand": "Other", "searchAlias": "JOMKIZ MCHOSE", "rgb": null}}],
+        ["B0F1MWG455", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Jet 75 – Black, verify maker", "note": "Listing names include JOMKIZ and MCHOSE. Check the label on the black Jet 75 and confirm the support provider.", "fields": {"hot_swap": null, "swapScope": "Verify magnetic socket", "brand": "Other", "searchAlias": "JOMKIZ MCHOSE", "rgb": null}}],
+        ["B0G4TFGJC3", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "HERO 99 – verify manufacturer", "note": "Records mention Strikonx and AULA. Confirm the manufacturer on the underside of this HERO 99 before choosing a driver.", "fields": {"hot_swap": null, "swapScope": "Verify magnetic socket", "brand": "Other", "searchAlias": "Strikonx AULA", "rgb": null}}],
+        ["B0CK43NCL2", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Renewed · Razer BlackWidow V4 – Green", "note": "Renewed BlackWidow V4. Check the wrist rest, condition and seller warranty.", "fields": {"connectivity": "USB wired", "layout": "Full Size", "condition": "Renewed", "hasWireless": false}}],
+        ["B08M38ZWPS", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Renewed · Razer BlackWidow V3 – Green", "note": "Check the number pad, Green switch label, wrist rest and seller warranty before ordering.", "fields": {"connectivity": "USB wired", "layout": "Full Size", "condition": "Renewed", "hasWireless": false}}],
+        ["B08HMNS8B3", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Renewed · HyperX Alloy Origins Core – Aqua", "note": "Check the Aqua switch label, cable and return policy. A slim case does not identify a low-profile switch.", "fields": {"connectivity": "USB wired", "condition": "Renewed", "hasWireless": false}}],
+        ["B0891L5SS3", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Renewed · HyperX Alloy Origins – verify layout", "note": "A compact chassis can still have a number pad. Verify the product code, layout and warranty.", "fields": {"layout": null, "condition": "Renewed"}}],
+        ["B095ST5TSW", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Renewed · HyperX Alloy Origins 60 – Red", "note": "For this renewed 60% model, check the USB cable, keycaps and return terms.", "fields": {"connectivity": "USB wired", "condition": "Renewed", "hasWireless": false}}],
+        ["B0DCHR635V", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Renewed · Glorious GMMK 3 – Black, full size", "note": "Renewed GMMK 3. Confirm the exact build, accessories and warranty separately.", "fields": {"connectivity": "USB wired", "condition": "Renewed", "hasWireless": false}}],
+        ["B0D82LCXWP", {"grade": "C", "priority": false, "auditPriority": "P1", "name": "Renewed · CHERRY KC 200 MX – Bronze, MX2A Brown", "note": "Check the renewed listing for MX2A Brown and verify the seller warranty.", "fields": {"connectivity": "USB wired", "condition": "Renewed", "hasWireless": false}}],
+        ["B0DQRCRS1G", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Renewed · Razer BlackWidow V4 Mini HyperSpeed – Orange", "note": "Check for the wireless receiver, socket wear and return window. Match parts to the 65% Mini.", "fields": {"connectivity": "Bluetooth / 2.4 GHz", "condition": "Renewed", "hasWireless": true}}],
+        ["B0CN1MS518", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Renewed · Logitech MX Mechanical Mini for Mac – Space Gray", "note": "Use Bluetooth for typing and USB-C for charging. Confirm the Mac key layout, included accessories and warranty.", "fields": {"connectivity": "Bluetooth", "condition": "Renewed", "hasWireless": true}}],
+        ["B0DCVPGB9N", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron K2 HE – check Black, K2H-F1", "note": "Check K2H-F1 and the original switch version before buying spares for the black board. Version 1 uses Double-Rail switches. Version 2 uses Lime.", "fields": {"hot_swap": null, "swapScope": "Version 1 Double-Rail or version 2 Lime only"}}],
+        ["B0DCVSBSQG", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Keychron K2 HE – check White, K2H-Q1", "note": "Verify the white K2 HE model code and match its magnetic switch generation. Version 1 uses Double-Rail switches. Version 2 uses Lime.", "fields": {"hot_swap": null, "swapScope": "Version 1 Double-Rail or version 2 Lime only"}}],
+        ["B0DT43NNNF", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "AULA WIN68 HE – 68 keys", "note": "Check the WIN68 HE edition and arrow cluster before choosing a keycap set.", "fields": {"hot_swap": null, "swapScope": "Verify WIN68 HE magnetic switch list"}}],
+        ["B0F191HYH2", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "AULA HERO 68 HE – verify 68-key version", "note": "AULA lists the 68-key HERO 68 HE as 65%. Check the arrow cluster and exact edition before ordering a case.", "fields": {"hot_swap": null, "swapScope": "Verify HERO 68 HE switch list", "layout": "65%", "rgb": null}}],
+        ["B08HR74WV4", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair K100 RGB – US, OPX optical", "note": "Match CH-912A01A-NA to the full-size US OPX version. The Speed Silver model uses different switches.", "fields": {"layout": "Full Size"}}],
+        ["B0FKHPRZ45", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair VANGUARD PRO 96 – MGX magnetic", "note": "Check magnetic switch compatibility for the PRO 96 and recalibrate after replacement.", "fields": {"hot_swap": null, "swapScope": "Compatible magnetic switches only. Recalibrate after replacement."}}],
     ]);
 
     function reviewFor(product) {
-        if (!isAllowed(product) || product.barebones || product.purchasePaused) return null;
+        if (!isAllowed(product) || product.barebones) return null;
         const ids = new Set(listingTargets(product));
         const review = ids.size === 1 ? pilot.get([...ids][0]) : null;
+        // A paused listing may receive a condition warning, never a purchase grant.
+        if (product.purchasePaused && !(review?.grade === 'C' && review.fields?.condition === 'Renewed')) return null;
         if (product.condition && product.condition !== review?.fields?.condition) return null;
         return review;
     }
 
     // Positive eligibility only. Unreviewed rows have no automatic recommendation permission.
     function canRecommend(product) {
-        return !product?.condition && reviewFor(product)?.grade === 'A';
+        return !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
     }
 
     function applyReview(product) {
@@ -1307,7 +1334,7 @@
         if (!review) return;
         const {grade, priority, name, note, fields} = review;
         if (review.auditPriority) product.auditPriority = review.auditPriority;
-        const label = review.auditPriority && grade === 'C' ? 'Listing check.' : grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
+        const label = fields.condition === 'Renewed' ? 'Condition check.' : review.auditPriority && grade === 'C' ? 'Listing check.' : grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
         Object.assign(product, fields, {name, reviewGrade: grade, reviewPriority: priority,
             reviewedAt: '2026-12-19', reviewNote: note, tagline: label + ' ' + note});
         product.switch = product.switch_type;
@@ -1433,5 +1460,28 @@
         return product.switch_type.toLowerCase().split(/[^a-z0-9]+/).includes(word);
     }
 
-    root.ProductQuarantine = Object.freeze({getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
+    // Keep renewed offers discoverable without mixing them into the regular grid.
+    function groupRenewed(grid, items, expanded = false) {
+        const cards = Array.from(grid.children);
+        const renewed = cards.filter((_, i) => items[i]?.condition === 'Renewed');
+        if (!renewed.length) return;
+        const panel = document.createElement('details');
+        panel.className = 'col-span-full rounded-xl border border-amber-300/30 bg-amber-950/20 p-4';
+        panel.dataset.renewed = '';
+        panel.open = expanded || cards.length === renewed.length;
+        const title = document.createElement('summary');
+        title.className = 'cursor-pointer font-semibold text-amber-200';
+        title.textContent = 'Renewed keyboards (' + renewed.length + ')';
+        const note = document.createElement('p');
+        note.className = 'my-3 text-sm text-slate-300';
+        note.textContent = 'These listings describe refurbished units. Check the seller warranty, return window and included accessories.';
+        const list = document.createElement('div');
+        list.className = 'grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3';
+        list.append(...renewed);
+        panel.append(title, note, list);
+        grid.prepend(panel);
+        return panel;
+    }
+
+    root.ProductQuarantine = Object.freeze({groupRenewed, getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
 })(globalThis);

@@ -330,7 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1o"></script>
+    <script src="/product-quarantine.js?v=r3d1q"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12813,8 +12813,9 @@ const topProducts = [
     topProducts.splice(0, topProducts.length, ...ProductTrust.filter(topProducts).filter(product => !product.barebones));
 
 // Reclassification alone cannot create a new purchase placement.
+const noNewPlacement = new Set(['B07W86N3JV', 'B0CK43NCL2', 'B08M38ZWPS', 'B08HR74WV4']);
 const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
-    !ProductQuarantine.listingTargets(p).includes('B07W86N3JV'));
+    !ProductQuarantine.listingTargets(p).some(id => noNewPlacement.has(id)));
 
         const productsHtml = filtered.map(p => `
             <article class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-indigo-500/50 transition">
@@ -12845,6 +12846,8 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
         const catalog = document.getElementById('products');
         catalog.innerHTML = productsHtml;
         const rendered = Array.from(catalog.children);
+        const renewed = ProductQuarantine.groupRenewed(catalog, filtered);
+        if (renewed) catalog.before(renewed);
         const cardProducts = new Map(rendered.map((card, i) => [card, filtered[i]]));
         for (const pick of document.querySelectorAll('[data-pick]')) {
             const index = filtered.findIndex(product => product.amazon_asin === pick.dataset.pick);

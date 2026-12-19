@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1o"></script>
+    <script src="/product-quarantine.js?v=r3d1q"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -383,6 +383,7 @@
                 </a>
             </div>
 
+            <p id="renewed" class="scroll-mt-24 mb-4 text-sm text-slate-300">Refurbished listings are separate from switch filters. <a href="#renewed" class="text-amber-200 underline">View renewed keyboards</a></p>
             <!-- Products Grid -->
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
             <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -12814,7 +12815,9 @@
         const hash = window.location.hash || '';
         let filtered = topProducts;
 
-        if (hash === '#linear') {
+        if (hash === '#renewed') {
+            filtered = topProducts.filter(p => p.condition === 'Renewed');
+        } else if (hash === '#linear') {
             filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'linear');
         } else if (hash === '#tactile') {
             filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'tactile');
@@ -12854,6 +12857,7 @@
                     `}
                 </article>
             `).join('');
+            ProductQuarantine.groupRenewed(grid, filtered);
         }
 
         updateFilterButtons();

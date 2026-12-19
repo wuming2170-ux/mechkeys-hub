@@ -314,6 +314,31 @@
         </section>
         <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
         <!-- Products Grid -->
+        <details id="renewed" class="mb-6 rounded-xl border border-amber-300/30 bg-amber-950/20 p-4">
+            <summary class="cursor-pointer font-semibold text-amber-200">Renewed keyboards (1)</summary>
+            <p class="my-3 text-sm text-slate-300">Check seller coverage, return terms and included accessories for each refurbished unit.</p>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <article data-family="MX" id="listing-11" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-blue-500/50 transition card-hover flex flex-col">
+            <div class="p-5 flex flex-1 flex-col">
+                <div class="flex items-start gap-3 mb-3">
+                    <img src="https://m.media-amazon.com/images/I/61+6kI9ATAL._AC_UY218_.jpg" alt="Renewed · Logitech MX Mechanical Mini for Mac – Space Gray" class="w-20 h-20 object-contain rounded-lg bg-white/5" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23333%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2212%22>No Image</text></svg>'">
+                    <div class="flex-1 min-w-0">
+                        <div class="flex flex-wrap gap-1 mb-1">
+                            <span class="text-xs px-2 py-1 rounded-full bg-slate-700 text-slate-300">Tactile Quiet</span>
+                            <span class="text-xs px-2 py-1 rounded-full bg-slate-700 text-slate-300">Compact</span>
+                        </div>
+                        <span class="inline-block mb-1 rounded bg-amber-900/60 px-2 py-1 text-xs text-amber-200">Renewed</span>
+                        <h3 class="font-bold text-sm leading-snug mb-1 break-words">Renewed · Logitech MX Mechanical Mini for Mac – Space Gray</h3>
+                    </div>
+                </div>
+                <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Condition check.</strong> Use Bluetooth for typing and USB-C for charging. Confirm the Mac key layout, included accessories and warranty.</p>
+                <a rel="nofollow noopener" href="https://www.amazon.com/dp/B0CN1MS518/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
+                    Check Price on Amazon →
+                </a>
+            </div>
+        </article>
+            </div>
+        </details>
         <div id="models" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
 
         <article data-switch-terms="tactile" data-family="G413" id="listing-1" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-blue-500/50 transition card-hover flex flex-col">
@@ -496,24 +521,7 @@
                 </a>
             </div>
         </article>
-        <article data-switch-terms="tactile" data-family="MX" id="listing-11" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-blue-500/50 transition card-hover flex flex-col">
-            <div class="p-5 flex flex-1 flex-col">
-                <div class="flex items-start gap-3 mb-3">
-                    <img src="https://m.media-amazon.com/images/I/61+6kI9ATAL._AC_UY218_.jpg" alt="Logitech MX Mechanical Mini for Mac Wireless Illuminated Keyboard, Low-Profile Performance Switches, Tactile Quiet Keys, Backlit, Bluetooth, USB-C, Apple, iPad - Space Grey (Renewed)" class="w-20 h-20 object-contain rounded-lg bg-white/5" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23333%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2212%22>No Image</text></svg>'">
-                    <div class="flex-1 min-w-0">
-                        <div class="flex flex-wrap gap-1 mb-1">
-                            <span class="text-xs px-2 py-1 rounded-full bg-slate-700 text-slate-300">Tactile Quiet</span>
-                            <span class="text-xs px-2 py-1 rounded-full bg-slate-700 text-slate-300">Compact</span>
-                        </div>
-                        <span class="inline-block mb-1 rounded bg-amber-900/60 px-2 py-1 text-xs text-amber-200">Renewed</span>
-                        <h3 class="font-bold text-sm leading-snug mb-1 break-words">Logitech MX Mechanical Mini for Mac Wireless Illuminated Keyboard, Low-Profile Performance Switches, Tactile Quiet Keys, Backlit, Bluetooth, USB-C, Apple, iPad - Space Grey (Renewed)</h3>
-                    </div>
-                </div>
-                <a rel="nofollow noopener" href="https://www.amazon.com/dp/B0CN1MS518/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
-                </a>
-            </div>
-        </article>
+        
         <article data-family="Alto" id="listing-12" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-blue-500/50 transition card-hover flex flex-col">
             <div class="p-5 flex flex-1 flex-col">
                 <div class="flex items-start gap-3 mb-3">
@@ -685,19 +693,26 @@
         (() => {
             const input = document.getElementById('lg-search');
             const series = document.getElementById('lg-series');
-            const cards = [...document.querySelectorAll('#models article')];
+            const panel = document.getElementById('renewed');
+            const cards = [...document.querySelectorAll('#models article, #renewed article')];
             function filter() {
                 const tokens = input.value.trim().toLowerCase().split(/\s+/);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
-                let count = 0;
+                let count = 0, renewedCount = 0;
                 cards.forEach(card => {
                     const title = (card.querySelector('h3').textContent + ' ' + Array.from(card.querySelectorAll('span.text-xs'), el => el.textContent).join(' ')).toLowerCase();
                     card.hidden = (series.value && series.value !== card.dataset.family) || !words.every(word =>
                     /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(word)
                         ? (card.dataset.switchTerms || '').split(' ').includes(word)
                         : title.includes(word));
-                    if (!card.hidden) count++;
+                    if (!card.hidden) {
+                        count++;
+                        if (panel.contains(card)) renewedCount++;
+                    }
                 });
+                panel.hidden = !renewedCount;
+                panel.querySelector('summary').textContent = 'Renewed keyboards (' + renewedCount + ')';
+                if (renewedCount && count === renewedCount) panel.open = true;
                 document.getElementById('lg-count').textContent = count ? count + ' of ' + cards.length : 'No matches. Reset or try another model.';
             }
             function reset() {
@@ -707,15 +722,20 @@
             input.addEventListener('input', filter);
             series.addEventListener('change', filter);
             document.getElementById('lg-clear').addEventListener('click', reset);
-            document.querySelectorAll('a[href^="#listing-"]').forEach(link => link.addEventListener('click', reset));
+            document.querySelectorAll('a[href^="#listing-"]').forEach(link => link.addEventListener('click', () => {
+                reset();
+                if (panel.contains(document.getElementById(link.hash.slice(1)))) panel.open = true;
+            }));
             window.addEventListener('hashchange', () => {
                 const card = document.getElementById(location.hash.slice(1));
+                if (card && panel.contains(card)) panel.open = true;
                 if (cards.includes(card) && card.hidden) {
                     reset();
                     card.scrollIntoView();
                 }
             });
             filter();
+            if (panel.contains(document.getElementById(location.hash.slice(1)))) panel.open = true;
             document.getElementById('lg-tools').hidden = false;
         })();
         </script>
