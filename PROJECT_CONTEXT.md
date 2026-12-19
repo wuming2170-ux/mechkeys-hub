@@ -1,7 +1,12 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-G 第三批商品纠偏及轴体兼容性（Preview）
+Current Phase: R3-D1-I 第四批商品纠偏及多版本识别（Preview）
+
+### R3-D1-I（2026-12-19）
+
+- 生产基线 5e76049。第四批 24 款见 docs/R3-D1-I.md。新增 20 B、4 C，累计 78 B（含 5 个指南专属记录）、18 C。美国站具体子款待核。K10 Max Banana、Leopold FC660MBT 和两个 SOLAKAKA A75 仅供浏览，不开放自动推荐。
+- A75 和 K673 PRO 使用独立 ASIN 和待核配色提示，不按标题合并。颜色线索不进入规格筛选。C3 Pro 8K 保留 QMK 和 Launcher，不承诺 VIA。Leopold 搜索直购继续受限。
 
 ### R3-D1-G（2026-12-19）
 
