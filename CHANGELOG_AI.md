@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-M production release
+
+Type: Approved production release
+Completed items:
+- Selected tested Preview 7365c56 for production from baseline 4cb6972. Preserved legacy title-based Renewed labels alongside explicit condition checks. Verified all 11 search labels at three widths and matched 25 Preview files.
+- Released the sixth review of 24 listings, magnetic switch restrictions and portable guide groups with unchanged purchase permissions. Exact US variants remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-M sixth keyboard review and portable guide
 
 Type: Product trust and buying guides
