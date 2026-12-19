@@ -333,7 +333,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1k"></script>
+    <script src="/product-quarantine.js?v=r3d1m"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12837,6 +12837,7 @@ const filtered = topProducts.filter(p => p.layout === 'TKL');
                 <div class="flex flex-wrap gap-2 mb-4">
                     <span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.switch_type || '—'}</span>
                     <span class="text-xs bg-slate-700 px-2 py-1 rounded">${p.connectivity || 'Unknown'}</span>
+                    ${p.swapScope ? `<span class="text-xs rounded bg-slate-700 px-2 py-1">${p.swapScope}</span>` : ''}
                     ${p.hot_swap === true ? '<span class="text-xs bg-indigo-600 px-2 py-1 rounded">Hot-swap</span>' : ''}
                 </div>
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `

@@ -188,7 +188,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1k"></script>
+    <script src="/product-quarantine.js?v=r3d1m"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -251,8 +251,8 @@
         <div class="max-w-4xl mx-auto">
             <span class="inline-block bg-green-500/20 text-green-400 border-green-500/30 border px-4 py-2 rounded-full text-sm font-semibold mb-6">📱 PORTABLE</span>
             <h1 class="text-3xl md:text-5xl font-bold mb-4">Best Portable Keyboards</h1>
-            <p class="text-xl text-gray-400 mb-6">Compact & Lightweight for On-the-Go</p>
-            <p class="text-gray-400 max-w-2xl mx-auto">Save desk space and take your keyboard anywhere. Our portable mechanical keyboards feature compact 60%, <a class="text-cyan-300 underline" href="/65_percent.html#layout">65%</a>, and TKL layouts with wireless connectivity options. Perfect for travel, small desks, or minimalist setups.</p>
+            <p class="text-xl text-gray-400 mb-6">Choose by the keys you need on the road</p>
+            <p class="text-gray-400 max-w-2xl mx-auto">A 60% board saves bag space but usually puts arrows on a layer. Choose <a class="text-cyan-300 underline" href="/65_percent.html#layout">65%</a> for dedicated arrows or TKL for a function row. Check case dimensions and cable clearance before packing. Compact boards can be wired only.</p>
         </div>
     </section>
 
@@ -260,7 +260,27 @@
     <section class="py-12 px-4">
         <div class="max-w-7xl mx-auto">
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
-            <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            <nav aria-label="Portable keyboard sections" class="flex flex-wrap gap-4 text-cyan-300 underline"><a href="#section-keyboard-grid">Compare compact layouts</a><a href="#section-verify">Check the exact version</a><a href="#section-renewed">Renewed keyboards</a><a href="#section-size-check">Full-size reference</a></nav>
+            <section class="mt-10 scroll-mt-24" id="section-keyboard-grid">
+                <h2 class="text-2xl font-bold">Compare compact layouts</h2>
+                <p class="my-4 text-slate-300">Check the connection before leaving your cable or receiver at home.</p>
+                <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
+            <section class="mt-10 scroll-mt-24" id="section-verify">
+                <h2 class="text-2xl font-bold">Check the exact version</h2>
+                <p class="my-4 text-slate-300">These listings have unresolved details. Match the model code and switch label before ordering.</p>
+                <div id="verify" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
+            <section class="mt-10 scroll-mt-24" id="section-renewed">
+                <h2 class="text-2xl font-bold">Renewed keyboards</h2>
+                <p class="my-4 text-slate-300">These listings describe refurbished units. Check the seller’s return window and warranty separately.</p>
+                <div id="renewed" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
+            <section class="mt-10 scroll-mt-24" id="section-size-check">
+                <h2 class="text-2xl font-bold">Full-size reference</h2>
+                <p class="my-4 text-slate-300">The Alloy Origins below has a number pad. For a smaller bag, look for the 65 or Core version and confirm its dimensions.</p>
+                <div id="size-check" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
         </div>
     </section>
 
@@ -15470,20 +15490,21 @@ document.addEventListener('click', function(e) {
     }
 ]
 
-    function renderProducts(products) {
-        const grid = document.getElementById('keyboard-grid');
+    function renderProducts(products, id) {
+        const grid = document.getElementById(id);
         if (!grid) return;
 
         grid.innerHTML = products.map(p => `
             <article class="product-card rounded-2xl p-6 card-hover border border-white/10">
                 <div class="flex items-start justify-between mb-4">
-                    <span class="switch-badge">${p.switch_type || ''}</span>
+                    <span class="switch-badge">${p.condition || p.layout || 'Verify layout'}</span>
                 </div>
                 <div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
                     <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
                     <span class="text-6xl hidden items-center justify-center">⌨️</span>
                 </div>
                 <h3 class="text-lg font-bold mb-2 break-words">${p.name}</h3>
+                <p class="text-sm mb-2 text-cyan-200">${[p.connectivity, p.switch_type, p.swapScope].filter(Boolean).join(' · ')}</p>
                 ${p.tagline ? `<p class="text-gray-400 text-sm mb-4">${p.tagline}</p>` : ''}
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
@@ -15499,8 +15520,35 @@ document.addEventListener('click', function(e) {
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-        const portableLayouts = new Set(['60%', '65%', '68-key', 'Compact', 'TKL', '80%']);
-        renderProducts(topProducts.filter(p => portableLayouts.has(p.layout)).slice(0, 30));
+        if (!ProductTrust.ready()) return;
+        // Preserve the reviewed browse set. Never infer a destination or backfill a missing item.
+        const browseIds = [
+            'B0D2XPQ9KB', 'B07M66R9DG', 'B07W3KPM97', 'B0CP5SZ2JB', 'B0DSMWJD6M',
+            'B0FX4BTD9T', 'B0F62XJWMF', 'B0DLHK9BDB', 'B0DTG6KXDB', 'B0BSP3XGQY',
+            'B0BSP4RDYL', 'B09RLXG4KW', 'B0BTDGXZ9V', 'B09RYHRD5S', 'B09Y2D5BBR',
+            'B09RYVRTFS', 'B09Y2JNTPS', 'B09Y2KY2NV', 'B0BSNZ37C9', 'B0BWZLQFL4',
+            'B09Y2F7CQ2', 'B09YZ48RQH', 'B08KGQM8D6', 'B0877DQJJR', 'B0FQBTRTFY',
+            'B0B1F47J8W', 'B07W86N3JV', 'B07YMHGP86', 'B09RB7XB8Q', 'B0D83TJ5RB',
+        ];
+        const catalog = new Map();
+        for (const product of topProducts) {
+            const ids = new Set(ProductQuarantine.listingTargets(product));
+            if (ids.size !== 1) continue;
+            const [id] = ids;
+            catalog.set(id, catalog.has(id) ? null : product);
+        }
+        const groups = {'keyboard-grid': [], verify: [], renewed: [], 'size-check': []};
+        for (const id of browseIds) {
+            const p = catalog.get(id);
+            if (!p) continue;
+            if (p.condition === 'Renewed') groups.renewed.push(p);
+            else if (p.layout === 'Full Size') groups['size-check'].push(p);
+            else if (p.reviewGrade === 'B' && ['60%', '65%', 'TKL'].includes(p.layout)) groups['keyboard-grid'].push(p);
+            else groups.verify.push(p);
+        }
+        for (const [id, items] of Object.entries(groups)) {
+            renderProducts(items, id);
+        }
     });
     </script>
 

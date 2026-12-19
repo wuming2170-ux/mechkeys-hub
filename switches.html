@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1k"></script>
+    <script src="/product-quarantine.js?v=r3d1m"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12854,7 +12854,7 @@
                         <span class="text-6xl hidden items-center justify-center">⌨️</span>
                     </div>
                     <h3 class="text-lg font-bold mb-2 break-words">${p.name}</h3>
-                    ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 line-clamp-3">${p.description[0]}</p>` : ''}
+                    ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 ${p.condition ? "text-amber-200" : "line-clamp-3"}">${p.description[0]}</p>` : ''}
                     ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                     <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-center text-sm font-semibold transition">
                         Check Price on Amazon →

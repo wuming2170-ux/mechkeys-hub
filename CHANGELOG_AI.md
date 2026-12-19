@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-M sixth keyboard review and portable guide
+
+Type: Product trust and buying guides
+Completed items:
+- Applied R3-D1-L to 24 search and 18 comparison records. See docs/R3-D1-M.md for 16 B and 8 C decisions. Exact US listing selections remain unverified. No new recommendation or purchase permissions.
+- Flagged two Renewed listings and separated edition-specific magnetic switches from generic hot-swap results. Qualified Ducky variants and corrected the HyperX Alloy Origins layout without opening a new full-size purchase placement.
+- Preserved the 30 portable browse targets across 19 model comparisons, 8 listing checks, 2 renewed offers and 1 full-size reference. Checked 50 snapshots, 390/768/1440 px layouts, filters, link parity and missing trust script handling.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-K fifth keyboard review and hot-swap guide
 
 Type: Product trust and buying guides

@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1k"></script>
+    <script src="/product-quarantine.js?v=r3d1m"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -495,10 +495,10 @@
             const title = product.name.trim();
             card.querySelector('h3').textContent = title;
             const brand = card.querySelector('[data-brand]');
-            const labels = [product.brand !== 'Other' && product.brand, product.layout,
+            const labels = [product.condition === 'Renewed' && 'Renewed', product.brand !== 'Other' && product.brand, product.layout,
                 product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
-                /\(renewed\)/i.test(title) && 'Renewed',
+                product.swapScope,
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();
