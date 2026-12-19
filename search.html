@@ -151,7 +151,7 @@
     // Fail closed even when the shared quarantine configuration cannot load.
     window.ProductTrust = {
         failed: false,
-        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forDisplay === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
+        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forSearch === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
         filter: function (products) {
             if (!Array.isArray(products) || !this.ready()) return [];
@@ -159,7 +159,7 @@
             // Discard the entire batch if any check failed during filtering.
             if (!this.ready()) return [];
             try {
-                return filtered.map(window.ProductQuarantine.forDisplay).filter(Boolean);
+                return filtered.map(window.ProductQuarantine.forSearch).filter(Boolean);
             } catch (_) { this.failed = true; return []; }
         },
         notice: function () {
@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1q"></script>
+    <script src="/product-quarantine.js?v=r3d1s"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -373,7 +373,7 @@
             }
             const modeTerms = normalizeTerms(product.connectivity || '').split(' ');
             const terms = normalizeTerms([product.name, product.brand !== 'Other' && product.brand,
-                product.switch_type, product.layout, product.barebones && 'barebones kit',
+                product.switch_type, product.layout, product.swapScope?.startsWith('Low-profile') && 'low profile', product.barebones && 'barebones kit',
                 product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
                 product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
                 product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
@@ -478,7 +478,13 @@
         const terms = tokens.filter(t => !/^switch(es)?$/.test(t) ||
             !tokens.some(ProductQuarantine.isSwitchWord));
         const guideCount = showGuidePicks(terms);
-        const results = terms.length ? searchIndex.filter(p => terms.every(term => matchesTerm(p, term))) : [];
+        const results = terms.length ? searchIndex.filter(p => {
+            if (p.referenceOnly) {
+                // Require the model or ASIN. A broad brand or feature search must stay mechanical.
+                return query === p.searchAsin.toLowerCase() || /^(glorious )?gmbk( 75%?)?( membrane)?$/.test(terms.join(' '));
+            }
+            return terms.every(term => matchesTerm(p, term));
+        }) : [];
 
         const guides = guideCount ? ' and ' + guideCount + ' guide pick' + (guideCount === 1 ? '' : 's') : '';
         summary.textContent = 'Found ' + results.length + ' catalog result' + (results.length === 1 ? '' : 's') + guides + ' for “' + visibleQuery + '”';
@@ -536,7 +542,7 @@
                 notice.remove();
             } else {
                 link.parentElement.remove();
-                notice.textContent = product.purchasePaused
+                notice.textContent = product.purchasePaused && renewed
                     ? 'No purchase link for this renewed listing'
                     : 'No direct purchase link in search';
             }

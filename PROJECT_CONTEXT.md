@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-Q 第八批商品纠偏、翻新分区与特殊轴适配（Production）
+Current Phase: R3-D1-S 第九批商品纠偏与矮轴兼容性（Preview）
+
+### R3-D1-S（2026-12-19）
+
+- 生产基线 3be0e69。第九批详见 docs/R3-D1-S.md。22 B、2 C，累计 164 B（含 5 条指南记录）、52 C。未直接验证美国站所选子款。
+- 搜索使用 forSearch，467 条含 GMBK 薄膜键盘型号说明。其余目录使用 forDisplay，排除该机型。黑色 B0DCHKHZNS 型号冲突，暂停购买并清空争议规格。两款均无购买入口，原有两项翻新暂停保持。对比 438 条。Glorious 品牌页 17 张商品卡与 2 条独立说明。
+- 7 个套件按 barebones 独立分级，排除自动推荐。NuPhy 8 个矮轴款用 swapScope 分代展示，排除通用热插拔。GMMK PRO 黑色 Fox 成品不新增轴体页手感购买位。
 
 ### R3-D1-Q（2026-12-19）
 

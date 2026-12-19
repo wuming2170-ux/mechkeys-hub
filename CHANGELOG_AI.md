@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-S ninth keyboard review and switch compatibility
+
+Type: Catalog identity, purchase controls and variant guidance
+Completed items:
+- Reviewed 24 ASINs against R3-D1-R. Added 22 B and 2 C records without automatic recommendations. See docs/R3-D1-S.md for evidence and US listing limits.
+- Isolated the GMBK membrane reference and paused the disputed black GMMK. Removed their direct links from search, comparison, switch browsing and the Glorious page. Preserved unrelated destinations and prior renewed pauses.
+- Qualified eight NuPhy low-profile listings by socket generation and seven barebones kits by socket and assembly requirements. Updated Glorious, NuPhy, Akko and Other cards and the brand directory.
+- Compared 50 local HTML snapshots against 3be0e69 for headings, metadata and Amazon destinations. Exercised search, comparison and switch filters at 390, 768 and 1440 px in Chromium with external requests blocked. Search has 467 records including the membrane reference. Comparison has 438.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-Q production release
 
 Type: Approved production release

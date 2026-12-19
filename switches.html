@@ -273,7 +273,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1q"></script>
+    <script src="/product-quarantine.js?v=r3d1s"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12818,11 +12818,11 @@
         if (hash === '#renewed') {
             filtered = topProducts.filter(p => p.condition === 'Renewed');
         } else if (hash === '#linear') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'linear');
+            filtered = topProducts.filter(p => !p.excludeSwitchGrid && p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'linear');
         } else if (hash === '#tactile') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'tactile');
+            filtered = topProducts.filter(p => !p.excludeSwitchGrid && p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'tactile');
         } else if (hash === '#clicky') {
-            filtered = topProducts.filter(p => p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'clicky');
+            filtered = topProducts.filter(p => !p.excludeSwitchGrid && p.reviewGrade !== "C" && ProductQuarantine.getSwitchCategory(p.switch_type) === 'clicky');
         }
 
         const grid = document.getElementById('keyboard-grid');
@@ -12852,7 +12852,7 @@
                     </a>
                     ` : `
                     <div class="block w-full py-2 bg-slate-700/60 rounded-lg text-center text-sm font-semibold text-slate-300">
-                        ${p.purchasePaused ? 'No purchase link for this renewed listing' : 'No purchase link available'}
+                        ${p.purchasePaused && p.condition === 'Renewed' ? 'No purchase link for this renewed listing' : 'No purchase link available'}
                     </div>
                     `}
                 </article>

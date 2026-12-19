@@ -1312,21 +1312,48 @@
         ["B0F191HYH2", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "AULA HERO 68 HE – verify 68-key version", "note": "AULA lists the 68-key HERO 68 HE as 65%. Check the arrow cluster and exact edition before ordering a case.", "fields": {"hot_swap": null, "swapScope": "Verify HERO 68 HE switch list", "layout": "65%", "rgb": null}}],
         ["B08HR74WV4", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair K100 RGB – US, OPX optical", "note": "Match CH-912A01A-NA to the full-size US OPX version. The Speed Silver model uses different switches.", "fields": {"layout": "Full Size"}}],
         ["B0FKHPRZ45", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Corsair VANGUARD PRO 96 – MGX magnetic", "note": "Check magnetic switch compatibility for the PRO 96 and recalibrate after replacement.", "fields": {"hot_swap": null, "swapScope": "Compatible magnetic switches only. Recalibrate after replacement."}}],
+        // R3-D1-S. Model and listing evidence in docs/R3-D1-S.md.
+        ["B0FFG49DGP", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Air75 V3 – Black, Blush Nano", "note": "Check for Black and Blush Nano on the V3 box.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 3.0 or NuPhy Panda Nano."}}],
+        ["B0G24YWPPM", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Node75 – Low-profile, 84 keys", "note": "Check the profile first. The gray listing mentions Blush Nano. Confirm the switch on the box.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 3.0 or NuPhy Panda Nano."}}],
+        ["B0FLDHKMWX", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Akko 5075B VIA – Black barebones kit", "note": "This VIA kit needs switches and keycaps. Check the PCB version.", "fields": {"connectivity": "Bluetooth / 2.4 GHz / USB-C wired", "hasWireless": true, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B0FKLTZL13", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "LOFREE Flow2 – Silver, 100 keys, Void", "note": "Look for the 100-key Flow2 with Void silent linear switches.", "fields": {"connectivity": "Bluetooth / 2.4 GHz / USB-C wired", "hasWireless": true, "switch_type": "Void (silent linear)", "swapScope": "Check Flow2 switch compatibility before ordering replacements."}}],
+        ["B0FFFZ7R2K", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "NuPhy Air75 V3 – White, Blush Nano", "note": "Match White and Blush Nano on the V3 label.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 3.0 or NuPhy Panda Nano."}}],
+        ["B0FFGSRLR2", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "NuPhy Air75 V3 – Black, Red Nano", "note": "Check for Red Nano on the black V3.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 3.0 or NuPhy Panda Nano."}}],
+        ["B0CMXC46KH", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Air75 V2 – Brown", "note": "Check the V2 Brown switch label before ordering replacements.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 2.0, Cowberry, Moss, Aloe or Wisteria."}}],
+        ["B0CMYYQDST", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "NuPhy Air75 V2 – White, Brown", "note": "Match the white V2 with low-profile Brown switches.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 2.0, Cowberry, Moss, Aloe or Wisteria."}}],
+        ["B0DZMLL649", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Kick75 – Low-profile, 80 keys, Blush Nano", "note": "Changing to high profile requires conversion parts.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 3.0 or NuPhy Panda Nano."}}],
+        ["B0D5PWYM8X", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Halo75 V2 – Black, Lemon 55gf", "note": "Match the black Halo75 V2 with Lemon 55gf.", "fields": {"switch_type": "Lemon 55gf"}}],
+        ["B0DGQ4XG27", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "NuPhy Air75 V2 – Black, Moss", "note": "Check for Moss on the black Air75 V2.", "fields": {"hot_swap": null, "swapScope": "Low-profile hot-swap only: Gateron 2.0, Cowberry, Moss, Aloe or Wisteria."}}],
+        ["B09YZ3BNYP", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Glorious GMMK 2 – Black, 96% Fox prebuilt", "note": "Match the 96% Fox prebuilt with a number pad.", "fields": {"switch_type": "Fox (linear)"}}],
+        ["B09963YS4P", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK PRO – Black barebones kit", "note": "The black PRO frame needs switches and keycaps.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B09YZ3WTZ8", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 2 – Black, 65% ANSI barebones kit", "note": "Check for the black 65% barebones frame.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B0DCHP3ZSD", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 3 – White, 75% wired prebuilt", "note": "Match the white wired GMMK 3 with Fox switches.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "switch_type": "Fox"}}],
+        ["B09YZ538FY", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 2 – White, 65% ANSI barebones kit", "note": "Confirm the white 65% barebones frame.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B0DCGT7P3H", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK 3 – Black, full-size barebones kit", "note": "Check for the 100% mechanical barebones version.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B0DDR3YLQS", {"grade": "B", "priority": false, "auditPriority": "P2", "name": "Glorious GMMK 3 PRO – Silver, 75% wireless MX", "note": "Check the FOX-WL-SIL-US suffix for the wireless MX model. Hall effect features require a different version.", "fields": {}}],
+        ["B0DCHKHZNS", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Glorious GMMK – Black, verify model", "note": "Records disagree between GMMK 3 and GMMK PRO. Match the part number on the box before choosing a version.", "fields": {"layout": null, "hot_swap": null, "switch_type": null, "rgb": null, "connectivity": null, "hasWireless": null, "searchAlias": "GMMK 3 GMMK PRO", "purchasePaused": true, "url": "", "link": ""}}],
+        ["B01MSVHZTT", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK – Original TKL barebones kit", "note": "Use 3-pin switches. Check the USB connector on the frame before ordering a cable.", "fields": {"connectivity": "Wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "3-pin hot-swap only", "switch_type": null}}],
+        ["B09WRSX7JX", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK PRO – Black, Fox prebuilt", "note": "The PRO prebuilt includes Fox linear switches and keycaps.", "fields": {"connectivity": "Wired", "hasWireless": false, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": "Fox (linear)", "excludeSwitchGrid": true}}],
+        ["B09966HJT6", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "Glorious GMMK PRO – White barebones kit", "note": "Confirm the finish and buy switches and keycaps separately.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "barebones": true, "hot_swap": true, "swapScope": "5-pin hot-swap sockets", "switch_type": null}}],
+        ["B0DP2W7BRF", {"grade": "B", "priority": false, "auditPriority": "P1", "name": "LOFREE Flow Lite84 – Off-White, Specter", "note": "Check the Specter compatibility list for Flow Lite84.", "fields": {"swapScope": "Low-profile sockets. Check Flow Lite84 compatibility separately from Flow2."}}],
+        ["B0FKVBZ2PD", {"grade": "C", "priority": true, "auditPriority": "P0", "name": "Glorious GMBK 75% – Membrane keyboard", "note": "Membrane keyboard with MX-compatible keycaps. Switches cannot be swapped.", "fields": {"connectivity": "USB-C wired", "hasWireless": false, "referenceOnly": true, "switch_type": "Membrane", "hot_swap": false, "purchasePaused": true, "url": "", "link": ""}}],
     ]);
 
     function reviewFor(product) {
-        if (!isAllowed(product) || product.barebones) return null;
+        if (!isAllowed(product)) return null;
         const ids = new Set(listingTargets(product));
         const review = ids.size === 1 ? pilot.get([...ids][0]) : null;
-        // A paused listing may receive a condition warning, never a purchase grant.
-        if (product.purchasePaused && !(review?.grade === 'C' && review.fields?.condition === 'Renewed')) return null;
+        // A kit must have its own review. Never apply an assembled variant to a frame.
+        if (!!product.barebones !== !!review?.fields?.barebones) return null;
+        // Repeated display passes may retain a warning, never restore a link.
+        if (product.purchasePaused && !(review?.grade === 'C' && (review.fields?.condition === 'Renewed' || review.fields?.purchasePaused))) return null;
         if (product.condition && product.condition !== review?.fields?.condition) return null;
         return review;
     }
 
     // Positive eligibility only. Unreviewed rows have no automatic recommendation permission.
     function canRecommend(product) {
-        return !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
+        return !product?.barebones && !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
     }
 
     function applyReview(product) {
@@ -1335,6 +1362,7 @@
         const {grade, priority, name, note, fields} = review;
         if (review.auditPriority) product.auditPriority = review.auditPriority;
         const label = fields.condition === 'Renewed' ? 'Condition check.' : review.auditPriority && grade === 'C' ? 'Listing check.' : grade === 'C' ? 'Retail listing only.' : 'Check the variant.';
+        if (fields.purchasePaused) product.amazon_asin = listingTargets(product)[0];
         Object.assign(product, fields, {name, reviewGrade: grade, reviewPriority: priority,
             reviewedAt: '2026-12-19', reviewNote: note, tagline: label + ' ' + note});
         product.switch = product.switch_type;
@@ -1342,11 +1370,18 @@
         product.pros = [];
     }
 
+    // Reference-only devices can be identified in search but never enter a mechanical grid.
     function forDisplay(product, index, rows) {
+        const item = forSearch(product, index, rows);
+        return item?.referenceOnly ? null : item;
+    }
+
+    function forSearch(product, index, rows) {
         const item = reconcileListing(product, index, rows);
         if (!item) return null;
         const targets = listingTargets(item);
         const conflict = targets.some(key => key !== targets[0]);
+        if (conflict && targets.some(id => pilot.get(id)?.fields.purchasePaused)) return null;
         const reviewed = listingFeatures.get(targets[0]);
         const result = {...item};
         applySpecs(result, targets[0], conflict);
@@ -1411,7 +1446,7 @@
         'B0B87N1714 B0BHSSZ8NJ B0BSP3XGQY B0BTDGXZ9V B0BWZLQFL4 B0C9THQ36P',
         'B0CP5SZ2JB B0CSXYG85H B0CWGR5KM9 B0D82LCXWP B0DBV65LH9 B0DCHR635V',
         'B0DP9X3FQT B0DRHV9BGN B0DRNHQG82 B0F3MKVPPT B0FR55BYWP B0G24YWPPM',
-        'B0G3TGDDNW',
+        'B0G3TGDDNW B0FKVBZ2PD B0DCHKHZNS',
     ].join(' ').split(' '));
 
     // Guide references are discoverable separately. Never create catalog rows from them.
@@ -1483,5 +1518,5 @@
         return panel;
     }
 
-    root.ProductQuarantine = Object.freeze({groupRenewed, getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, listingTargets, purchaseUrl, guidePicks, canRecommend});
+    root.ProductQuarantine = Object.freeze({groupRenewed, getSwitchCategory, switchMatch, isSwitchWord: word => switchWords.has(word), records, accessoryTypes, isAllowed, forDisplay, forSearch, listingTargets, purchaseUrl, guidePicks, canRecommend});
 })(globalThis);
