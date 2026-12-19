@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-Q production release
+
+Type: Approved production release
+Completed items:
+- Promoted tested Preview effdd10 from production baseline 07d9ffc. All 24 checked Preview resources matched the tested files.
+- Released the eighth review of 24 listings, separate renewed browsing and special switch compatibility guidance. Preserved both purchase pauses and existing purchase targets. US child selections still require direct verification.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-Q eighth keyboard review and renewed listings
 
 Type: Catalog accuracy, condition and compatibility

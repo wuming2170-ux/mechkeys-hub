@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-Q 第八批商品纠偏、翻新分区与特殊轴适配（Preview）
+Current Phase: R3-D1-Q 第八批商品纠偏、翻新分区与特殊轴适配（Production）
 
 ### R3-D1-Q（2026-12-19）
 
