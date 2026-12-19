@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-O production release
+
+Type: Approved production release
+Completed items:
+- Promoted tested Preview d27cfa1 from production baseline 8aae5b7. All 24 checked Preview resources matched the tested files.
+- Released the seventh review covering 24 listings, switch search and compatibility safeguards. Blue matched 27 listings in Preview. Existing purchase permissions remain unchanged. US child listings still require direct verification.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-O seventh keyboard review and switch search
 
 Type: Product data, search and switch compatibility
