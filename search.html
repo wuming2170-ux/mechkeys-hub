@@ -151,7 +151,7 @@
     // Fail closed even when the shared quarantine configuration cannot load.
     window.ProductTrust = {
         failed: false,
-        ready: function () { return !this.failed && !!(window.ProductQuarantine && typeof window.ProductQuarantine.groupCatalog === 'function' && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forSearch === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
+        ready: function () { return !this.failed && !!(window.KeyCounts && window.ProductQuarantine && typeof window.ProductQuarantine.groupCatalog === 'function' && typeof window.ProductQuarantine.isAllowed === 'function' && typeof window.ProductQuarantine.forSearch === 'function' && typeof window.ProductQuarantine.purchaseUrl === 'function' && Array.isArray(window.ProductQuarantine.guidePicks)); },
         allowed: function (product) { try { return this.ready() && window.ProductQuarantine.isAllowed(product); } catch (_) { this.failed = true; return false; } },
         filter: function (products) {
             if (!Array.isArray(products) || !this.ready()) return [];
@@ -181,11 +181,12 @@
         }
     };
     window.addEventListener('error', function (event) {
-        if ((event.filename || '').includes('/product-quarantine.js')) { ProductTrust.failed = true; event.preventDefault(); }
+        if (/\/(product-quarantine|key-counts)\.js/.test(event.filename || '')) { ProductTrust.failed = true; event.preventDefault(); }
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1aa"></script>
+    <script src="/key-counts.js?v=r3d1ac"></script>
+    <script src="/product-quarantine.js?v=r3d1ac"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -345,8 +346,7 @@
     }
 
     function normalizeTerms(value) {
-        return value.toLowerCase()
-            .replace(/\b96[\s-]*keys?\b/g, '96key')
+        return KeyCounts.normalize(value.toLowerCase())
             .replace(/\b2\.4\s*(?:ghz|g)?\b/g, '2.4ghz')
             .replace(/\bbt\b/g, 'bluetooth')
             .replace(/\b(?:usb|type)[ -]?c\b/g, 'usbc')
@@ -377,7 +377,7 @@
                 product.rgb === true && 'rgb', product.hot_swap === true && 'hotswap',
                 product.layout === 'Full Size' && '100%', product.layout === 'TKL' && '80%',
                 product.layout === '80%' && 'tkl'].filter(Boolean).join(' '));
-            index.set(asin, {...product, searchAsin: asin, terms, modeTerms});
+            index.set(asin, {...product, searchAsin: asin, keyCount: KeyCounts.forListing(product, asin), terms, modeTerms});
         }
         const listings = [...index.values()].filter(Boolean);
         const counts = new Map();
@@ -393,6 +393,7 @@
         if (switchResult !== null) return switchResult;
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
         if (product.reviewGrade === 'C') {
+            if (KeyCounts.isCount(term)) return false;
             if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
             // Match the original listing name without asserting its disputed brand.
             const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
@@ -406,13 +407,13 @@
             return product.modeTerms.includes(term);
         }
         // A count is distinct from 96% or a model suffix. "Wired" is not a red switch.
-        if (term === '96key') return product.layout === '96-key';
+        if (KeyCounts.isCount(term)) return product.keyCount === parseInt(term, 10);
         if (term === 'rgb') return product.rgb === true;
         if (term === 'hotswap') return product.hot_swap === true;
         if (term === 'barebones') return product.barebones;
         if (term === 'tkl' || term === '80%') return ['TKL', '80%'].includes(product.layout);
         if (term === 'fullsize' || term === '100%') return product.layout === 'Full Size';
-        if (/^\d{2}%$/.test(term)) return product.layout === term;
+        if (/^\d{1,3}%$/.test(term)) return product.layout === term;
         return product.terms.includes(term);
     }
 
@@ -487,7 +488,10 @@
             }
             if (p.referenceOnly) {
                 // Require the model or ASIN. A broad brand or feature search must stay mechanical.
-                return query === p.searchAsin.toLowerCase() || /^(glorious )?gmbk( 75%?)?( membrane)?$/.test(terms.join(' '));
+                if (query === p.searchAsin.toLowerCase()) return true;
+                const identity = terms.join(' ');
+                if (p.searchAsin === 'B0DZ28ZGYL') return /^(aula )?s99( membrane)?$/.test(identity);
+                return p.searchAsin === 'B0FKVBZ2PD' && /^(glorious )?gmbk( 75%?)?( membrane)?$/.test(identity);
             }
             return terms.every(term => matchesTerm(p, term));
         }) : [];
@@ -514,6 +518,7 @@
             const brand = card.querySelector('[data-brand]');
             const renewed = product.condition === 'Renewed' || /\(renewed\)/i.test(title);
             const labels = [renewed && 'Renewed', product.brand !== 'Other' && product.brand, product.layout,
+                product.keyCount && !/\b\d+[ -]*keys?\b/i.test(title + ' ' + product.layout) && product.keyCount + ' keys',
                 product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
                 product.swapScope,

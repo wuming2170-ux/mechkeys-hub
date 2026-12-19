@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AC fourteenth catalog review and physical key counts
+
+Type: Product trust, search and comparison
+Completed items:
+- Reviewed 18 AULA and six RK listings against R3-D1-AB. Added 13 B and 11 C records. Paused S99 and separated its membrane reference. Kept the other purchase restrictions.
+- Separated model names, key counts and layout percentages. Updated five brand filters, clarified three tri-mode variants and protected existing shopping placements.
+- Checked 50 pages against the baseline, all 24 search records, 23 comparison records and 15 counts in six spellings at 390, 768 and 1440 pixels. US child selections remain unverified.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-AA production release
 
 Type: Approved production release

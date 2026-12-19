@@ -1,0 +1,35 @@
+// Physical keys only. Model suffixes and layout percentages are independent.
+window.KeyCounts = (() => {
+    const normalize = value => value.replace(/\b(\d{1,3})[\s‐‑–—-]*keys?\b/gi, '$1key');
+    const isCount = term => /^\d{1,3}key$/.test(term);
+    // Earlier reviews that establish the count in a variant note, not the title.
+    const reviewed = new Map([
+        [61, 'B0877DQJJR B0CHQJK59Y B09BVCVTBC'],
+        [68, 'B0BX6B4K6S B0DDBYZG2M'],
+        [81, 'B0CLG95X4G'],
+        [84, 'B07Z4Z35D3 B0CMYYKJFN B0C3GDTYNJ B0BGPZ66VC'],
+        [87, 'B09RYVRTFS'],
+        [104, 'B07W86N3JV']
+    ].flatMap(([n, ids]) => ids.split(' ').map(id => [id, n])));
+
+    function resolve(id, text, count) {
+        const values = new Set([count, reviewed.get(id)].filter(Boolean));
+        for (const hit of normalize(text).matchAll(/\b(\d{1,3})key\b/g)) values.add(Number(hit[1]));
+        return values.size === 1 ? [...values][0] : null;
+    }
+    function forListing(product, asin) {
+        if (product.reviewGrade === 'C') return null;
+        const layout = product.layout || '';
+        const title = product.name || '';
+        // Unreviewed titles alone cannot establish physical counts.
+        if (!product.reviewGrade && (!resolve(null, layout) || !resolve(null, title))) return null;
+        return resolve(asin, layout + ' ' + title, product.keyCount);
+    }
+    function matchesCard(card, term) {
+        if (card.dataset.checkVersion || card.dataset.hybrid) return false;
+        const id = card.querySelector('a[href*="/dp/"]')?.href.match(/\/dp\/([A-Z0-9]{10})/)?.[1];
+        const text = Array.from(card.querySelectorAll('h3, span.text-xs'), node => node.textContent).join(' ');
+        return resolve(id, text) === parseInt(term, 10);
+    }
+    return Object.freeze({normalize, isCount, forListing, matchesCard});
+})();

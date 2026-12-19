@@ -1941,6 +1941,7 @@
         </div>
     </main>
 
+    <script src="/key-counts.js?v=r3d1ac"></script>
     <script>
     (() => {
         const get = id => document.getElementById(id);
@@ -1959,13 +1960,14 @@
             };
         });
         function filter() {
-            const tokens = normalize(query.value).split(/\s+/).filter(word => word && word !== 'keychron');
+            const tokens = normalize(KeyCounts.normalize(query.value)).split(/\s+/).filter(word => word && word !== 'keychron');
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
             let count = 0;
             for (const card of cards) {
                 const match = (!series.value || series.value === card.family) &&
                     (!layout.value || layout.value === card.size || (layout.value === 'Alice' && card.alice)) &&
                     words.every(word =>
+                    KeyCounts.isCount(word) ? KeyCounts.matchesCard(card.el, word) :
                     /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(word)
                         ? (card.el.dataset.switchTerms || '').split(' ').includes(word)
                         : card.text.includes(word));

@@ -571,19 +571,21 @@
             <details><summary>Is the Apex 9 TKL the same size as the Apex 9 Mini?</summary><p>No. The TKL keeps a dedicated function row, navigation block and arrows. The Mini uses a 60% layout. Check for the physical arrow cluster in the product photo if the seller uses both names.</p></details>
             <details><summary>Which Apex Pro should I choose for work and gaming?</summary><p>Choose full-size for daily number entry, TKL for dedicated arrows and F-keys with more mouse room, or Mini Wireless if you use those keys rarely. Check the generation separately. The Mini Wireless listing here uses OmniPoint 2.0, while the two Gen 3 examples use OmniPoint 3.0.</p></details>
         </section>
-        <script>
+        <script src="/key-counts.js?v=r3d1ac"></script>
+    <script>
         (() => {
             const input = document.getElementById('ss-search');
             const series = document.getElementById('ss-series');
             const layout = document.getElementById('ss-layout');
             const cards = [...document.querySelectorAll('#hybrid-models article, #models article')];
             function filter() {
-                const tokens = input.value.toLowerCase().split(/[^a-z0-9%]+/).filter(Boolean);
+                const tokens = KeyCounts.normalize(input.value.toLowerCase()).split(/[^a-z0-9%]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
                 let count = 0;
                 cards.forEach(card => {
                     const title = ((card.querySelector('h3').textContent + ' ' + Array.from(card.querySelectorAll('span.text-xs'), el => el.textContent).join(' ')) + ' ' + card.dataset.layout + ' ' + card.dataset.switch).toLowerCase();
                     card.hidden = (series.value && series.value !== card.dataset.family) || (layout.value && layout.value !== card.dataset.layout) || !words.every(word =>
+                    KeyCounts.isCount(word) ? KeyCounts.matchesCard(card, word) :
                     /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(word)
                         ? (card.dataset.hybrid && word === 'blue' && words.includes('hybrid')) || (card.dataset.switchTerms || '').split(' ').includes(word)
                         : title.split(/[^a-z0-9%]+/).some(token => token.startsWith(word)));
