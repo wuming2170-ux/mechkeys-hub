@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AA production release
+
+Type: Approved production release
+Completed items:
+- Released tested Preview 7edd18d from baseline 21dae84. Verified 16 Preview pages, shared rules and search data against the tested files, excluding the Vercel feedback script.
+- Added 15 B and 9 C listings. Isolated nine switch conflicts, corrected A75 connection filters and clarified GK61 and C2 compatibility. Retained all seven purchase pauses. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-AA thirteenth catalog review and switch compatibility
 
 Type: Product identity, connection filters and hot-swap search
