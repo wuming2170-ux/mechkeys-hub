@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-AG production release
+
+Type: Approved production release
+Completed items:
+- Released approved Preview 1b9e814 against production baseline a433b53. Verified 15 Preview pages, both scripts and the search index against tested files after excluding Vercel feedback injection.
+- Added 14 B and 10 C listings. Search now has 379 graded records out of 467. Compare retains 437 records. Four additional purchase pauses bring the total to 12.
+- Separated KI99 Pro silent and non-silent searches and corrected layout and switch guidance. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-AG sixteenth catalog review
 
 Type: Product trust, search and comparison

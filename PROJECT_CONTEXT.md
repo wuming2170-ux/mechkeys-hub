@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-19
-Current Phase: R3-D1-AG 第十六批纠偏、静音否定词及购买目标隔离（Preview）
+Current Phase: R3-D1-AG 第十六批纠偏、静音否定词及购买目标隔离（Production）
 
 ### R3-D1-AG（2026-12-19）
 
