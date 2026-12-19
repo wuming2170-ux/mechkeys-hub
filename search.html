@@ -185,7 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1i"></script>
+    <script src="/product-quarantine.js?v=r3d1k"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -393,7 +393,7 @@
             // Match the original listing name without asserting its disputed brand.
             const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
                 product.searchAsin === 'B0DSMWJD6M' ? 'AULA CORBOBO' : product.brand;
-            return normalizeTerms(product.name + ' ' + alias).includes(term);
+            return normalizeTerms(product.name + ' ' + (product.searchAlias || alias)).includes(term);
         }
         if (product.searchAsin === 'B0F1CGBP44' && term.endsWith('%')) return false;
         // Match transport queries against reviewed input modes, not charging ports.

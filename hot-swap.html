@@ -188,7 +188,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1i"></script>
+    <script src="/product-quarantine.js?v=r3d1k"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -247,20 +247,38 @@
 
 
     <!-- Hero Section -->
-    <section class="py-16 px-4 text-center">
+    <section class="pt-6 pb-3 md:pt-12 md:pb-6 px-4 text-center">
         <div class="max-w-4xl mx-auto">
-            <span class="inline-block bg-purple-500/20 text-purple-400 border-purple-500/30 border px-4 py-2 rounded-full text-sm font-semibold mb-6">🔧 HOT-SWAP</span>
-            <h1 class="text-3xl md:text-5xl font-bold mb-4">Best Hot-Swap Keyboards</h1>
-            <p class="text-xl text-gray-400 mb-6">Easy Switch Customization Without Soldering</p>
-            <p class="text-gray-400 max-w-2xl mx-auto">Want to customize your keyboard switches easily? Hot-swap mechanical keyboards let you change switches without any soldering. Perfect for enthusiasts who like to experiment with different switch types or upgrade their typing experience.</p>
+            <h1 class="text-2xl md:text-5xl font-bold mb-4">Hot-Swap Keyboard Guide</h1>
+            <p class="text-gray-300 max-w-3xl mx-auto">Check the socket before buying switches. Optical, magnetic and low-profile boards need a specific match.</p>
+            <details class="max-w-3xl mx-auto text-left mt-5 rounded-xl border border-white/10 bg-white/5 p-4">
+                <summary class="cursor-pointer font-semibold text-amber-300">How to check a replacement switch</summary>
+                <p class="mt-3 text-gray-300">Find the model and revision on the box. Compare the switch base with the socket diagram in the manual. A five-pin switch has two extra plastic locating pins. Check for matching holes before pressing it in.</p>
+                <p class="mt-3 text-gray-300">A K3 V2 optical switch will not fit a K3 V3 mechanical board. Match K10 HE magnetic switches to the exact edition. For a K552, verify the revision and Outemu support.</p>
+                <a class="inline-block mt-3 underline text-amber-200" href="/guide-hot-swap.html">Read the hot-swap guide</a>
+            </details>
         </div>
     </section>
 
     <!-- Products Grid -->
-    <section class="py-12 px-4">
+    <section class="pt-4 pb-12 px-4">
         <div class="max-w-7xl mx-auto">
             <p class="mb-5 text-sm leading-relaxed text-slate-300">Amazon links are provided for convenience. We earn no commission on purchases. Check the listing for current prices and availability.</p>
-            <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            <nav id="browse-groups" hidden aria-label="Keyboard listing sections" class="mb-6">
+                <a class="inline-block py-3 mr-5 underline text-amber-200" href="#models">Compare models</a>
+                <a class="inline-block py-3 underline text-amber-200" href="#variants">Verify versions</a>
+            </nav>
+            <section id="models" hidden class="scroll-mt-28" aria-labelledby="models-heading">
+                <h2 id="models-heading" class="text-2xl font-bold">Compare models <span class="text-gray-400"></span></h2>
+                <p class="mt-2 mb-6 text-gray-300">These models offer hot-swap configurations. Match the switch and socket to the selected version before ordering.</p>
+                <div id="keyboard-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
+            <section id="variants" hidden class="scroll-mt-28 mt-10" aria-labelledby="variants-heading">
+                <h2 id="variants-heading" class="text-2xl font-bold text-amber-200">Versions to verify <span class="text-gray-400"></span></h2>
+                <p class="mt-2 mb-6 text-gray-300">The model, switch or layout is unclear for these listings. Ask for the exact part number and socket photo before buying. Hot-swap support for the selected version is unconfirmed.</p>
+                <div id="variant-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 product-grid"></div>
+            </section>
+            <p role="status" id="empty-catalog" hidden>No models are available to compare right now.</p>
         </div>
     </section>
 
@@ -15474,9 +15492,9 @@ document.addEventListener('click', function(e) {
         if (!grid) return;
 
         grid.innerHTML = products.map(p => `
-            <article class="product-card rounded-2xl p-6 card-hover border border-white/10">
+            <article class="product-card flex flex-col rounded-2xl p-6 card-hover border border-white/10">
                 <div class="flex items-start justify-between mb-4">
-                    <span class="switch-badge">${p.switch_type || ''}</span>
+                    <span class="switch-badge">${p.reviewGrade === 'C' ? 'Verify version' : p.switch_type || 'Check switch option'}</span>
                 </div>
                 <div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl mb-4 flex items-center justify-center overflow-hidden">
                     <img loading="lazy" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';this.parentElement.style.background='linear-gradient(135deg,#1e1b4b,#0f172a)';">
@@ -15485,8 +15503,8 @@ document.addEventListener('click', function(e) {
                 <h3 class="text-lg font-bold mb-2 break-words">${p.name}</h3>
                 ${p.tagline ? `<p class="text-gray-400 text-sm mb-4">${p.tagline}</p>` : ''}
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
-                <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
-                    Check Price on Amazon →
+                <a href="${p.url}" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
+                    ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
                 </a>
                 ` : `
                 <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">
@@ -15498,29 +15516,42 @@ document.addEventListener('click', function(e) {
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-        // Preserve the F75 and F99 Pro browse cards outside the confirmed hot-swap grid.
-        const filteredProducts = topProducts.filter(p => p.hot_swap === true ||
-            (['B0F1C924S2', 'B0F8PYRDBF'].includes(p.amazon_asin) && p.reviewGrade === 'C')).slice(0, 30);
-        // Preserve existing browse links and the 30-card cap. Reviewed examples have a separate section.
-        const examples = filteredProducts.filter(p => p.reviewGrade && !ProductQuarantine.canRecommend(p));
-        renderProducts(filteredProducts.filter(p => !examples.includes(p)));
-        if (examples.length) {
-            const grid = document.getElementById('keyboard-grid');
-            const extra = document.createElement('div');
-            extra.className = grid.className;
-            const heading = document.createElement('h2');
-            heading.className = 'my-6 text-xl font-bold';
-            heading.textContent = 'Check socket compatibility before buying';
-            const help = document.createElement('p');
-            help.className = 'mb-5 text-slate-300';
-            help.textContent = 'Check the exact socket before ordering. A K3 V2 optical switch will not fit a K3 V3 mechanical board. Match K10 HE magnetic switches to the specific edition. For a K552, check the revision and Outemu support first.';
-            grid.after(heading, help, extra);
-            renderProducts(examples, extra);
+        if (!ProductTrust.ready()) return;
+        // Keep the existing browse set. IDs select records only, never authorize a purchase.
+        const browseIds = [
+            "B0FY6QGKQM", "B0DJNYH3X2", "B0DKNWS8X6", "B0DKNSSKQT", "B0CVCFFN7X",
+            "B0CJ4QSX9T", "B0CZ6SMBR4", "B0FR55BYWP", "B0DRNHQG82", "B0C9THQ36P",
+            "B0DPKQZZ5X", "B0C7KFZ5TL", "B0G1Y9TPQN", "B0F5W7VRSQ", "B0CYZHC69C",
+            "B0DKN46FXP", "B0D14N2QZF", "B0F1T7D29Q", "B0D3F69XSP", "B0CF1Q4WHT",
+            "B0D2XPQ9KB", "B0FLD91DCH", "B0CLG95X4G", "B08M3KPXV5", "B0D83KCLPR",
+            "B0F1C924S2", "B0F1CGBP44", "B0DPWX3WTL", "B0F8PYRDBF", "B0CNT61VMZ",
+        ];
+        const byId = new Map();
+        for (const product of topProducts) {
+            const id = product.amazon_asin;
+            if (!id || !browseIds.includes(id)) continue;
+            byId.set(id, byId.has(id) ? null : product);
         }
-        if (!filteredProducts.length && ProductTrust.ready()) {
-            const grid = document.getElementById('keyboard-grid');
-            if (grid) grid.textContent = 'No confirmed hot-swappable keyboards available.';
+        const models = [], variants = [];
+        for (const id of browseIds) {
+            const p = byId.get(id);
+            if (!p || p.purchasePaused || !p.url || !p.url.startsWith('https://www.amazon.com/')) continue;
+            const targets = ProductQuarantine.listingTargets(p);
+            if (!targets.length || targets.some(key => key !== id)) continue;
+            if (p.reviewGrade === 'C') variants.push(p);
+            else if (p.hot_swap === true && (p.reviewGrade === 'B' || ProductQuarantine.canRecommend(p))) models.push(p);
         }
+        function showGroup(id, items) {
+            if (!items.length) return;
+            const section = document.getElementById(id);
+            renderProducts(items, section.querySelector('.product-grid'));
+            section.querySelector('h2 span').textContent = '(' + items.length + ')';
+            section.hidden = false;
+        }
+        showGroup('models', models);
+        showGroup('variants', variants);
+        document.getElementById('browse-groups').hidden = !models.length || !variants.length;
+        document.getElementById('empty-catalog').hidden = !!(models.length || variants.length);
     });
     </script>
 

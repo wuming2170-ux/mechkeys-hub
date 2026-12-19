@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-K fifth keyboard review and hot-swap guide
+
+Type: Product trust and buying guides
+Completed items:
+- Applied R3-D1-J to 24 search and 20 comparison entries. Recorded 19 B and 5 C decisions in docs/R3-D1-K.md. US child listings remain unverified. No new recommendation or purchase permissions.
+- Kept 30 hot-swap browse targets in two groups, 23 model comparisons and 7 listings with unresolved variants. Added socket guidance and jump links. Qualified M87 Pro, K108 Pro, 5098B, F98 Pro and F99. Retained NX Snow on the ASUS 96 Wireless.
+- Checked 50 snapshots, 390/768/1440 px layouts, switch filters, both groups and unavailable trust script handling. Metadata and purchase destinations unchanged. Search retained 467 rows and 406 direct links. Compare retained 439 rows and 435 direct links.
+
+Preview or Production: Preview
+
 ### 2026-12-19 - R3-D1-I fourth keyboard review and variant identification
 
 Type: Product trust and buying guides
