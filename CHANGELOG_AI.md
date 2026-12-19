@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-A production release
+
+Type: User-approved Production release
+Completed items:
+- Fast-forwarded main from 812c9e7 to dfed95aa08b8bfeb399df8dfb566dd45f065eca7. Vercel dpl_3i9XBBdBsroFrjC24KfY3eGx4b4S reached READY.
+- The 15 changed public files and the existing search index returned HTTP 200 from mechkeyshub.com and matched the tested files byte for byte.
+- Replayed 50 local Chromium snapshots with downloaded production updates. Confirmed 416 aligned titles, 1,211 unchanged link instances, the same 406 Search and 435 Compare purchase targets, five guide jumps across three widths, malformed input rejection and missing-script protection.
+- Preserved 30 surface-specific restrictions. No GSC submission, live offer verification or new recommendation approvals.
+
 ### 2026-12-19 - R3-D1-A listing identities and purchase controls
 
 Type: Preview
