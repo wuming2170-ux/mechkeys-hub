@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-19 - R3-D1-U production release
+
+Type: Approved production release
+Completed items:
+- Released tested Preview 3e76d9b from baseline 96e1bbf. Verified 25 Preview resources against the tested files excluding Vercel feedback injection.
+- Added 20 B and 4 C reviews. Isolated Apex 5 hybrid listings, paused the unresolved Filco and preserved existing purchase restrictions. US child variants remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-U tenth catalog review and hybrid switch separation
 
 Type: Catalog identity, purchase eligibility and compatibility
