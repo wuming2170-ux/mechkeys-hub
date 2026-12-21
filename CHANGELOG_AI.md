@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-E4 first keyboard, switches and budget guides
+
+Type: Guide content and internal linking
+Completed items:
+- Rebuilt three static guides with reciprocal links, accessible breadcrumbs, Article metadata, original section anchors and a refreshed guide directory.
+- Added a local layout picker and a USD calculator for assembled boards and kits. Removed contradictory model layouts and undated offer claims. Examples are illustrative.
+- Connected the home, switch finder, value, layout and hot-swap pages to the guides. Updated four sitemap dates. Preserved URLs, analytics and product permissions.
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-E3 production release
 
 Type: Approved production release
