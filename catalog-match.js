@@ -4,6 +4,27 @@ window.CatalogMatch = (() => {
     const sameTitle = (name, query) => !!name && titleKey(name) === titleKey(query);
     const words = value => value.toLowerCase().split(/[^a-z0-9%]+/).filter(Boolean);
 
+    // Fold whole part numbers before splitting punctuation. Keep regional variants
+    // distinct and match only identifiers supplied by the reviewed record.
+    function identifiers(text) {
+        return text.toLowerCase()
+            .replace(/[\u200e\u200f]/g, '')
+            .replace(/[‐‑‒–—−]/g, '-')
+            .replace(/\b920[ -]?(\d{6})\b/g, '920$1')
+            .replace(/\bhx[ -]?kb7rdx[ -]?([a-z]{2})\b/g, 'hxkb7rdx$1')
+            .replace(/\b4p5p3aa(?:\s*#\s*|[ -])([a-z]{3})\b/g,
+                (all, suffix) => suffix === 'aba' || all.includes('#') ? '4p5p3aa' + suffix : all)
+            .replace(/\b(?:logi|logitech)[ -]*bolt(?:[ -]+receiver)?\b/g, 'bolt')
+            .replace(/\b(?:usb|type)[ -]?c\b/g, 'usbc')
+            .replace(/\b2\.4(?:[ -]*(?:ghz|g))?\b/g, '2.4ghz');
+    }
+
+    function partMatch(term, numbers) {
+        if (!/^(?:920\d{6}|hxkb7rdx[a-z]{2}|4p5p3aa(?:[a-z]{3})?)$/.test(term)) return null;
+        return Array.isArray(numbers) && numbers.some(number => identifiers(number) === term);
+    }
+
+
     // Fold only recognized part numbers. In particular, BT can be part of a model.
     function models(text) {
         return text.toLowerCase()
@@ -36,11 +57,16 @@ window.CatalogMatch = (() => {
     }
 
     function localToken(text, word, flags) {
+        const part = partMatch(word, (flags.mfrParts || '').split(' '));
+        if (part !== null) return part;
+        if (flags.inputs && ['bolt','usbc','2.4ghz','wired','bluetooth','lightspeed'].includes(word)) {
+            return flags.inputs.split(' ').includes(word);
+        }
         if (word === 'he') return !!flags.magnetic;
         if (word === 'rapidtrigger') return !!flags.rapidTrigger;
         if (word === 'trimode') return !!flags.trimode;
         return token(text, word);
     }
 
-    return Object.freeze({sameTitle, models, features, token, localQuery, localToken});
+    return Object.freeze({identifiers, partMatch, sameTitle, models, features, token, localQuery, localToken});
 })();

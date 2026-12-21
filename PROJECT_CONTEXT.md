@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AS 三模、Rapid Trigger 和 A 级准入（Production）
+Current Phase: R3-D1-AU 首批三款候选规格和料号搜索（Preview）
+
+### R3-D1-AU（2026-12-21）
+
+- 基于 3e37b20。MX Mechanical、Alloy Origins Core、G515 LIGHTSPEED 三款明确不可热插拔，只有 HyperX 补入 87 键。双料号指向同一 ASIN。
+- Logi Bolt、USB-C、2.4 GHz 按输入方式检索。Amazon 美国站当前子款和可售状态仍待确认，三款保持 B 级，未开放 A 级。
+- 证据和复验步骤见 docs/R3-D1-AU.md。运行 node tests/r3-d1-as.cjs。
 
 ### R3-D1-AS（2026-12-21）
 

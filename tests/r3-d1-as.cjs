@@ -26,6 +26,30 @@ for (const row of rows) {
 }
 assert.equal(rows.filter(p => P.purchaseUrl(p, 'search')).length, 385);
 assert.equal(rows.filter(p => p.purchasePaused).length, 27);
+// AU: keep identifiers scoped to a reviewed variant and preserve unknown counts.
+const mx = 'B09LK1P1RD', core = 'B07YMHGP86', g515 = 'B0D1DN9GR2';
+for (const [id, queries] of [
+    [mx, ['920-010547','920010547','Logitech 920 010547','920-010547 Logi Bolt receiver']],
+    [core, ['HX-KB7RDX-US','hx kb7rdx us','HXKB7RDXUS','4P5P3AA','4P5P3AA#ABA','4p5p3aa aba','HyperX 87 keys','4P5P3AA#ABA USB-C']],
+    [g515, ['920-012535','920012535','G515 USB-C','G515 Type C','G515 2.4GHz','G515 2.4 GHz','G515 2.4G','G515 tri mode']]
+]) {
+    const row = rows.find(p => p.searchAsin === id);
+    assert.equal(row.reviewGrade, 'B');
+    assert.equal(row.hot_swap, false);
+    assert.equal(row.keyCount, id === core ? 87 : null);
+    assert(!ids('hot-swap').includes(id));
+    for (const q of queries) assert.deepEqual(ids(q), [id], q);
+}
+for (const q of ['4P5P3AA#ABB','HX-KB7RDX-UK','920-010548','920-012535 87 keys',
+    '920-010547 USB-C','920-010547 wired','G515 Logi Bolt','4P5P3AA wireless','920-010547 920-012535']) {
+    assert.deepEqual(ids(q), [], q);
+}
+assert.deepEqual(ids('Logi Bolt'), ids('Bolt'));
+assert.equal(ids('Logi Bolt').length, 6);
+for (const [suffix, expected] of [['%23ABA',[core]],['#ABA',[core]],['#ABB',[]]]) {
+    context.location = new URL('https://mechkeyshub.com/search.html?q=4P5P3AA' + suffix);
+    assert.deepEqual(ids(undefined), expected);
+}
 const tri = ids('tri-mode');
 assert.equal(tri.length, 125);
 for (const q of ['3 mode', '3-mode', 'trimode', 'tri mode', 'three modes']) assert.deepEqual(ids(q), tri);
@@ -90,4 +114,4 @@ for (const change of [{approved:false},{available:false},{market:'UK'},{selectio
     Object.assign(grant, backup);
 }
 assert.equal(check(), true);
-console.log('AS regression passed: catalog, search, purchase holds and isolated recommendation fixture.');
+console.log('AS/AU regression passed: catalog, search, purchase holds and isolated recommendation fixture.');

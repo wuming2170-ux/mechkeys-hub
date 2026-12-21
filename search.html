@@ -185,9 +185,9 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/catalog-match.js?v=r3d1as"></script>
+    <script src="/catalog-match.js?v=r3d1au"></script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1as"></script>
+    <script src="/product-quarantine.js?v=r3d1au"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -255,7 +255,7 @@
             <!-- Search box -->
             <form action="/search.html" method="get" id="search-page-form" class="mb-8 max-w-3xl">
                 <div class="flex flex-col sm:flex-row gap-3">
-                    <input type="search" id="search-input" name="q" placeholder="Search keyboards, brands, layouts, or features..."
+                    <input type="search" id="search-input" name="q" placeholder="Search by model, part number, layout or feature…"
                            aria-label="Search keyboards"
                            class="min-w-0 flex-1 bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-base focus:outline-none focus:border-cyan-400 focus:bg-white/15 transition">
                     <button type="submit" class="px-6 py-3 bg-cyan-600 hover:bg-cyan-500 rounded-lg font-semibold transition">
@@ -391,6 +391,8 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        const part = CatalogMatch.partMatch(term, product.manufacturerParts);
+        if (part !== null) return part;
         if (term === 'trimode') return product.triMode === true;
         if (term === 'rapidtrigger') return product.rapidTrigger === true;
         if (term === 'rk') return product.brand === 'RK Royal Kludge';
@@ -439,7 +441,7 @@
         // Keep retailer-only records discoverable by name and ID without matching feature filters.
         if (product.reviewGrade === 'C') {
             if (KeyCounts.isCount(term)) return false;
-            if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
+            if (['rgb','hotswap','bluetooth','wireless','wired','2.4ghz','usbc','bolt','lightspeed','tkl','fullsize'].includes(term) || term.endsWith('%')) return false;
             // Match the original listing name without asserting its disputed brand.
             const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
                 product.searchAsin === 'B0DSMWJD6M' ? 'AULA CORBOBO' : product.brand;
@@ -496,7 +498,9 @@
 
     function getQueryParam(name) {
         const params = new URLSearchParams(window.location.search);
-        return params.get(name) || '';
+        const value = params.get(name) || '';
+        // A pasted regional suffix can land in the URL fragment.
+        return /\b4p5p3aa$/i.test(value) && location.hash ? value + location.hash : value;
     }
 
     function performSearch(rawQuery = getQueryParam('q')) {
@@ -523,7 +527,7 @@
         // Fold only known model suffixes. A lone E otherwise matches nearly any title.
         // Join a Leopold part number before BT becomes a transport filter.
         // Standalone BT and the full word Bluetooth retain their usual meaning.
-        const modelQuery = CatalogMatch.models(query);
+        const modelQuery = CatalogMatch.models(CatalogMatch.identifiers(query));
         const tokens = CatalogMatch.features(normalizeTerms(modelQuery))
             .replace(/\bleopold\s+[x×]\s+mk\b/g, 'leopold mk')
             .replace(/\bi\s+rocks\b/g, 'irocks')

@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AU candidate specifications and search
+
+Type: Catalog and search correction
+Completed items:
+- Added reviewed manufacturer part matching for three B listings, including both HyperX codes and a regional suffix guard.
+- Recorded three fixed-switch designs, 87 keys on Alloy Origins Core and wired USB-C plus 2.4 GHz on G515. Kept MX charging separate from Logi Bolt input.
+- Updated related cards, comparison details and regression coverage. Preserved purchase links and recommendation gates.
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AS production release
 
 Type: Approved production release

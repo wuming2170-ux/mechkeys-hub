@@ -333,8 +333,8 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/catalog-match.js?v=r3d1as"></script>
-    <script src="/product-quarantine.js?v=r3d1as"></script>
+    <script src="/catalog-match.js?v=r3d1au"></script>
+    <script src="/product-quarantine.js?v=r3d1au"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -482,7 +482,7 @@
                     <h3 class="font-bold text-xl mb-3">HyperX Alloy Origins Core</h3>
                     <p class="text-gray-200 mb-3">The HyperX Red version has a smooth press with no tactile bump. Pick it if you use the number row for weapons and the F-row for extra bindings.</p>
                     <p class="text-gray-300 text-sm mb-5">If you like a distinct bump when a key registers, try a tactile switch.</p>
-                    <p class="text-gray-300 text-sm leading-relaxed mb-4">Check for HX-KB7RDX-US if you need the US TKL layout. HyperX Red switches have a smooth linear press.</p>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">Check for HX-KB7RDX-US or 4P5P3AA#ABA on the 87-key US model. HyperX Red linear switches are soldered. The USB-C cable is detachable.</p>
                     <div class="pick-link mt-auto"></div>
                 </article>
                 <article class="tkl-panel flex flex-col" data-pick="B0DYHH8ZXC">
@@ -498,7 +498,7 @@
                     <p class="font-semibold text-cyan-300 text-sm mb-2">Moving from a laptop</p>
                     <h3 class="font-bold text-xl mb-3">Logitech G515 LIGHTSPEED TKL</h3>
                     <p class="text-gray-200 mb-3">The white tactile version pairs low-profile keys with a separate navigation block. It suits a shallow typing position and a preference for feedback.</p>
-                    <p class="text-gray-300 text-sm mb-5">Check for 920-012535 and the white tactile option. Confirm low-profile keycap compatibility before ordering a replacement set.</p>
+                    <p class="text-gray-300 text-sm mb-5">Look for 920-012535 in white with tactile switches. This model supports Bluetooth, 2.4 GHz LIGHTSPEED and USB-C wired input. The switches are not hot-swappable. The wired-only G515 is a separate model.</p>
                     <div class="pick-link mt-auto"></div>
                 </article>
                 <article class="tkl-panel flex flex-col" data-pick="B07KXS9N69">
@@ -12890,12 +12890,14 @@ const filtered = topProducts.filter(p => p.layout === 'TKL' ||
             const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
                 .map(el => el.textContent).join(' ').toLowerCase());
             function filterCatalog() {
-                const tokens = CatalogMatch.localQuery(query.value).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
+                const tokens = CatalogMatch.localQuery(CatalogMatch.identifiers(query.value)).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(ProductQuarantine.isSwitchWord));
                 let matches = 0;
                 cards.forEach((card, index) => {
                     const product = cardProducts.get(card);
                     const flags = {
+                        mfrParts: (product.manufacturerParts || []).join(" "),
+                        inputs: product.reviewGrade === "B" ? CatalogMatch.identifiers(product.connectivity || "").split(/[ /]+/).join(" ") : "unknown",
                         magnetic: product.reviewGrade === 'B' && CatalogMatch.token(product.switch_type || '', 'he'),
                         trimode: product.triMode === true,
                         rapidTrigger: product.rapidTrigger === true

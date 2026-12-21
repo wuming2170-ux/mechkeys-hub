@@ -330,8 +330,8 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/catalog-match.js?v=r3d1as"></script>
-    <script src="/product-quarantine.js?v=r3d1as"></script>
+    <script src="/catalog-match.js?v=r3d1au"></script>
+    <script src="/product-quarantine.js?v=r3d1au"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12886,12 +12886,14 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
             const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
                 .map(el => el.textContent).join(' ').toLowerCase());
             function filterCatalog() {
-                const tokens = CatalogMatch.localQuery(query.value).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
+                const tokens = CatalogMatch.localQuery(CatalogMatch.identifiers(query.value)).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(ProductQuarantine.isSwitchWord));
                 let matches = 0;
                 cards.forEach((card, index) => {
                     const product = cardProducts.get(card);
                     const flags = {
+                        mfrParts: (product.manufacturerParts || []).join(" "),
+                        inputs: product.reviewGrade === "B" ? CatalogMatch.identifiers(product.connectivity || "").split(/[ /]+/).join(" ") : "unknown",
                         magnetic: product.reviewGrade === 'B' && CatalogMatch.token(product.switch_type || '', 'he'),
                         trimode: product.triMode === true,
                         rapidTrigger: product.rapidTrigger === true
