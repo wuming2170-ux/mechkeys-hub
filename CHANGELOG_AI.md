@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AO final 16 catalog records
+
+Type: Product trust, comparison and search
+Completed items:
+- Added 6 B and 10 C records. All 467 searchable listings are graded (324 B, 143 C). Compare retains 437 rows. No new automatic recommendations.
+- Paused B0D9XGS2CF, B0B3SB6RSC and B0B8JZ43XX. Search retains 385 direct links and Compare has 410. Clarified variant checks on Other and Compare.
+- Separated Duck/Ducky, R75/Air75 and MK/TMKB. Normalized i-rocks and spaced Leopold model numbers before parsing connection terms.
+- Tested unique ASIN lookup, 11 comparison pairs and model, switch, count and transport filters. See docs/R3-D1-AO.md for evidence and US variant limits.
+
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AM production release
 
 Type: Approved production release

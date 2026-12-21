@@ -300,7 +300,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1am"></script>
+    <script src="/product-quarantine.js?v=r3d1ao"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
@@ -12795,7 +12795,7 @@
                         ${direct ? `
                         <a href="${direct}" target="_blank" rel="nofollow noopener"
                             class="inline-block mt-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-sm transition">
-                            View on Amazon <i class="fas fa-external-link-alt ml-1"></i>
+                            ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'View on Amazon'} <i class="fas fa-external-link-alt ml-1"></i>
                         </a>
                         ` : `
                         <div class="inline-block mt-2 px-4 py-2 bg-slate-700/60 rounded-lg text-sm text-slate-300">

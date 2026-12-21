@@ -186,7 +186,7 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1am"></script>
+    <script src="/product-quarantine.js?v=r3d1ao"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -393,6 +393,10 @@
         // Keep short series names and generations independent of colors, counts and switch codes.
         if (['origin', 'origins'].includes(term)) return product.modelTerms.includes(term);
         if (product.brand === 'Ducky' && (term === '2' || term === '3')) return product.modelTerms.includes(term);
+        if (term === 'r75' || term === 'duck') return product.modelTerms.includes(term);
+        // MK is a collaborator or a model prefix, not the middle of TMKB or QMK.
+        if (term === 'mk') return product.modelTerms.some(word => /^mk(?:\d|$)/.test(word));
+        if (term === 'irocks') return product.brand === 'i-rocks';
         if (term === 'akb670ub') return /\bakb 670ub\b/.test(product.terms);
         if (term === 't68se') return /\bt68 se\b/.test(product.modelTerms.join(' '));
         if (term === 't68e' || term === 't81e') return product.modelTerms.includes(term);
@@ -510,7 +514,13 @@
         }
 
         // Fold only known model suffixes. A lone E otherwise matches nearly any title.
-        const tokens = normalizeTerms(query)
+        // Join a Leopold part number before BT becomes a transport filter.
+        // Standalone BT and the full word Bluetooth retain their usual meaning.
+        const modelQuery = query.replace(/\bfc[\s‐‑–—-]*(630|650|660)[\s‐‑–—-]*(mds|m)(?:[\s‐‑–—-]*(bt))?\b/g,
+            (_, series, base, suffix) => 'fc' + series + base + (suffix || ''));
+        const tokens = normalizeTerms(modelQuery)
+            .replace(/\bleopold\s+[x×]\s+mk\b/g, 'leopold mk')
+            .replace(/\bi\s+rocks\b/g, 'irocks')
             .replace(/\bt\s*68\s*(se|e)\b/g, 't68$1')
             .replace(/\bt\s*81\s*e\b/g, 't81e')
             .replace(/\bakb\s*670\s*ub\b/g, 'akb670ub')

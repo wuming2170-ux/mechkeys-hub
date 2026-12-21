@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AM 第十九批商品纠偏、分词搜索与物理键数（Production）
+Current Phase: R3-D1-AO 最后 16 款商品纠偏、型号搜索与分级覆盖（Preview）
+
+### R3-D1-AO（2026-12-21）
+
+- 基线 ab53242。新增 6 B、10 C。搜索 467/467 已分级（324 B、143 C），另有 5 条指南专属。对比 437 条（311 B、126 C）。不新增自动推荐。
+- 暂停三款 Leopold 对比直购。搜索直购 385，对比直购 410。区分 FC660M 与 FC660MBT、FC650MDS 与 FC650MDSBT，修复 R75、Duck、MK、i-rocks 搜索。
+- 仅完成分级覆盖，Amazon 美国站实际所选子款未确认。证据及回归项见 docs/R3-D1-AO.md。待预览验收和发布授权。
 
 ### R3-D1-AM（2026-12-21）
 
