@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AW production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview 03eb820 on 6e2c8d3. Only the release log and project context changed after Preview.
+- Rechecked 467 catalog records, 437 comparison pairs, six candidate specifications, regional part matching and 27 purchase holds.
+- All six remain grade B with existing purchase permissions. US offers and fulfillment remain unconfirmed.
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AW second candidate batch
 
 Type: Catalog and search correction
