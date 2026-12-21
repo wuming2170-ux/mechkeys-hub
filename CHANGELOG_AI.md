@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-E4 production release
+
+Type: Approved production release
+Completed items:
+- Released approved Preview f660e4d on 9cad3ca with three buying guides, the refreshed guide directory, layout picker, total cost calculator and contextual links.
+- Verified the preview content, guide links, calculator inputs and mobile layouts. Only the release log and project context changed after Preview.
+Preview or Production: Production
+
 ### 2026-12-21 - R3-E4 first keyboard, switches and budget guides
 
 Type: Guide content and internal linking
