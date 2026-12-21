@@ -1,13 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AS 三模、Rapid Trigger 和 A 级准入（Preview）
+Current Phase: R3-D1-AS 三模、Rapid Trigger 和 A 级准入（Production）
 
 ### R3-D1-AS（2026-12-21）
 
 - 基线 a67d925。三模搜索 125 条，含 G515 与 G915 X LIGHTSPEED。按具体编号确认 25 条 Rapid Trigger 能力，保留键区、软件和轴体限制。未核实不等同于不支持。
 - A 级推荐按渠道、场景、证据时间及六项人工核验结果检查。准入清单为空，所有商品等级和购买权限保持不变。无自动抓取或后台监控。
-- 详见 docs/R3-D1-AS.md，回归测试 node tests/r3-d1-as.cjs。待用户批准上线。
+- 详见 docs/R3-D1-AS.md，回归测试 node tests/r3-d1-as.cjs。已批准发布预览 2e3f226。
 
 ### R3-D1-AQ（2026-12-21）
 

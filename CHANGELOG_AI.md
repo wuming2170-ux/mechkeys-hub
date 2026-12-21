@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AS production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview 2e3f226 on a67d925. Release commit updates only this log and project context.
+- Preview checks covered 125 tri-mode records, 25 Rapid Trigger records, all 467 directory identities and titles, 437 comparison pairs and isolated approval and expiry scenarios.
+- No grade promotions, new purchase permissions or background monitoring. Desktop preview tested. Mobile and tablet widths were not separately checked.
+
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AS reviewed capabilities and recommendation admission
 
 Type: Catalog matching and recommendation safeguards
