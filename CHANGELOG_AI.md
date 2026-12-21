@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AU production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview 60256fd on 3e37b20. Only the release log and project context changed since Preview.
+- Rechecked 467 catalog identities and titles, reviewed part numbers, input modes, 437 comparison pairs and 27 purchase holds.
+- All three candidates retain grade B. Amazon US variant selection and availability remain unconfirmed.
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AU candidate specifications and search
 
 Type: Catalog and search correction
