@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-E3 production release
+
+Type: Approved production release
+Completed items:
+- Released brand guide Preview 1d7bca2 on 54738b3 with six decision sections, 23 directory entries and 13 incoming contextual links.
+- Verified the preview anchors, local filtering, mobile layout and directory schema. Only the project context and release log changed after Preview.
+Preview or Production: Production
+
 ### 2026-12-21 - R3-E3 mechanical keyboard brand guide
 
 Type: Search content and internal linking

@@ -1,11 +1,11 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-E3 品牌目录选购指南（Preview）
+Current Phase: R3-E3 品牌目录选购指南（Production）
 
 ### R3-E3（2026-12-21）
 
-- 基于 54738b3。停止常规逐批补商品，优先曝光、自然点击、CTR 和排名。E2 在 12 月 21 日核验 48 个 URL，28 个已收录。
+- 已批准发布预览 1d7bca2，基于 54738b3。停止常规逐批补商品，优先曝光、自然点击、CTR 和排名。E2 在 12 月 21 日核验 48 个 URL，28 个已收录。
 - /brand/ 保留 22 个品牌和 Other Brands，增加六类场景对比和本地筛选。首页、两篇指南、四张布局或用途页及六张品牌页提供相关入口。
 - 上线后先确认 Google 抓取新版标题，再比较完整周期。12 月 13–19 日目录 112 展示、1 点击，mechanical keyboard brands 全站 99 展示、0 点击、平均排名 39.2。
 
