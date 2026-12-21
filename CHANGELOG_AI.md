@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AO production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview a45abb5 on ab53242. Verified 17 preview files, unique lookup for all 467 ASINs and 437 comparison pairs. Desktop checks covered R75, all three paused links and the wired Vapor counterpart.
+- Search now has 324 B and 143 C listings. Compare retains 437 rows with 410 purchase links. No new automatic recommendations. US child selections and mobile visual checks remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AO final 16 catalog records
 
 Type: Product trust, comparison and search
