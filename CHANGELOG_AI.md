@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-E3 mechanical keyboard brand guide
+
+Type: Search content and internal linking
+Completed items:
+- Rebuilt /brand/ around six use cases, model-specific tradeoffs, compatibility checks and an alphabetical directory. Preserved 22 brands and Other Brands.
+- Added a local filter, static CollectionPage and ItemList data, social metadata, and updated the directory lastmod.
+- Linked 13 existing entry points to relevant sections. Preserved product grades, purchase gates, analytics, URLs and canonical targets.
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AW production release
 
 Type: Approved production release

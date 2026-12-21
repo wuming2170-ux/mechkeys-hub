@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mechanical Keyboard Brands - MechKeys Hub</title>
-    <meta name="description" content="Browse mechanical keyboards by brand, from Keychron and Logitech to Filco and MageGee. Explore product listings and the Leopold model guide.">
+    <title>Mechanical Keyboard Brands Compared by Use &amp; Layout</title>
+    <meta name="description" content="Compare mechanical keyboard brands for office work, coding and gaming. Check layouts, switches and wired support, then browse 22 brands by name.">
     <link rel="canonical" href="https://mechkeyshub.com/brand/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="MechKeysHub">
     <meta property="og:url" content="https://mechkeyshub.com/brand/">
-    <meta property="og:title" content="Mechanical Keyboard Brands - MechKeys Hub">
-    <meta property="og:description" content="Browse mechanical keyboards by brand, from Keychron and Logitech to Filco and MageGee. Explore product listings and the Leopold model guide.">
+    <meta property="og:title" content="Mechanical Keyboard Brands Compared by Use &amp; Layout">
+    <meta property="og:description" content="Compare mechanical keyboard brands for office work, coding and gaming. Check layouts, switches and wired support, then browse 22 brands by name.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mechanical Keyboard Brands - MechKeys Hub">
-    <meta name="twitter:description" content="Browse mechanical keyboards by brand, from Keychron and Logitech to Filco and MageGee. Explore product listings and the Leopold model guide.">
+    <meta name="twitter:title" content="Mechanical Keyboard Brands Compared by Use &amp; Layout">
+    <meta name="twitter:description" content="Compare mechanical keyboard brands for office work, coding and gaming. Check layouts, switches and wired support, then browse 22 brands by name.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -85,8 +85,44 @@
             }
             .mobile-nav .nav-link i { width: 20px; text-align: center; }
         }
+            .brand-guide, .brand-guide * {box-sizing:border-box}
+        .brand-guide {color:#cbd5e1;line-height:1.65;overflow-wrap:anywhere}
+        .brand-guide [id] {scroll-margin-top:6rem}
+        .brand-guide :is(h1,h2,h3,strong,summary,b) {color:#f8fafc;line-height:1.24;font-weight:700}
+        .brand-guide h1 {font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.04em;margin:.35em 0}
+        .brand-guide h2 {font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.025em;margin:1.45em 0 .45em}
+        .brand-guide h3 {font-size:1.22rem}
+        .brand-guide .intro {font-size:1.15rem;max-width:66ch}
+        .brand-guide a:not(.brand-card) {color:#99f6e4;text-decoration:underline;text-underline-offset:3px}
+        .brand-guide :focus-visible {outline:3px solid #5eead4;outline-offset:4px}
+        .brand-guide .guide-path {font-size:.9rem}
+        .brand-guide .guide-jumps {display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;margin:1.4rem 0}
+        .brand-guide .guide-jumps a {display:inline-flex;align-items:center;min-height:44px}
+        .brand-guide .guide-jumps a:first-child,#brand-reset {background:#99f6e4;color:#102338;text-decoration:none;border-radius:10px;padding:10px 16px;font-weight:700}
+        .brand-guide .routes,#brand-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:14px}
+        .brand-guide .routes a,.brand-guide .brand-card {border:1px solid #414e70;border-radius:16px;background:#19243be6;padding:20px;display:block;text-decoration:none}
+        .brand-guide .routes a:hover,.brand-guide .brand-card:hover {border-color:#5eead4;background:#1d3048}
+        .routes strong,.routes span {display:block}
+        .routes strong {font-size:1.18rem;margin:8px 0}
+        .routes small {font-size:.85rem;font-weight:600}
+        .routes span,.brand-guide .brand-card :is(p,span) {color:#c5d1e3;font-size:.93rem}
+        #matchups article {display:grid;grid-template-columns:1fr 2.5fr;gap:22px;padding:26px 0;border-top:1px solid #465270}
+        #matchups article:first-of-type {margin-top:18px}
+        #matchups p+p {margin-top:.7em}
+        #matchups article:target {border-color:#5eead4}
+        #checks details {border-bottom:1px solid #475575;padding:8px 0}
+        #checks summary {padding:12px 0;cursor:pointer}
+        #checks p {max-width:80ch;margin-bottom:12px}
+        #brand-filter:not([hidden]) {display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:20px 0}
+        #brand-query {max-width:100%;width:20rem;min-height:46px;border:1px solid #64748b;background:#101a30;color:white;border-radius:10px;padding:10px}
+        #brand-grid {margin-top:20px}
+        #brand-grid [hidden] {display:none}
+        #brand-grid h3 {color:#f8fafc}
+        @media(max-width:700px){#matchups article{grid-template-columns:1fr;gap:12px}.brand-guide .guide-jumps{gap:6px 14px}#brand-filter label{width:100%}#brand-query{width:100%}}
+        @media(prefers-reduced-motion:reduce){.brand-guide .brand-card:hover{transform:none}.brand-guide .brand-card{transition:none}}
     </style>
     <script defer src="/site-analytics.js?v=r3a2"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mechanical Keyboard Brands","url":"https://mechkeyshub.com/brand/","mainEntity":{"@type":"ItemList","numberOfItems":23,"itemListElement":[{"@type":"ListItem","position":1,"name":"Akko","url":"https://mechkeyshub.com/brand/akko.html"},{"@type":"ListItem","position":2,"name":"Anne Pro","url":"https://mechkeyshub.com/brand/anne-pro.html"},{"@type":"ListItem","position":3,"name":"ASUS ROG","url":"https://mechkeyshub.com/brand/asus.html"},{"@type":"ListItem","position":4,"name":"AULA","url":"https://mechkeyshub.com/brand/aula.html"},{"@type":"ListItem","position":5,"name":"Cherry","url":"https://mechkeyshub.com/brand/cherry.html"},{"@type":"ListItem","position":6,"name":"Corsair","url":"https://mechkeyshub.com/brand/corsair.html"},{"@type":"ListItem","position":7,"name":"Ducky","url":"https://mechkeyshub.com/brand/ducky.html"},{"@type":"ListItem","position":8,"name":"Filco","url":"https://mechkeyshub.com/brand/filco.html"},{"@type":"ListItem","position":9,"name":"Glorious","url":"https://mechkeyshub.com/brand/glorious.html"},{"@type":"ListItem","position":10,"name":"HyperX","url":"https://mechkeyshub.com/brand/hyperx.html"},{"@type":"ListItem","position":11,"name":"Keychron","url":"https://mechkeyshub.com/brand/keychron.html"},{"@type":"ListItem","position":12,"name":"Leopold","url":"https://mechkeyshub.com/brand/leopold.html"},{"@type":"ListItem","position":13,"name":"Logitech","url":"https://mechkeyshub.com/brand/logitech.html"},{"@type":"ListItem","position":14,"name":"MageGee","url":"https://mechkeyshub.com/brand/magegee.html"},{"@type":"ListItem","position":15,"name":"Newmen","url":"https://mechkeyshub.com/brand/newmen.html"},{"@type":"ListItem","position":16,"name":"NuPhy","url":"https://mechkeyshub.com/brand/nuphy.html"},{"@type":"ListItem","position":17,"name":"Razer","url":"https://mechkeyshub.com/brand/razer.html"},{"@type":"ListItem","position":18,"name":"Redragon","url":"https://mechkeyshub.com/brand/redragon.html"},{"@type":"ListItem","position":19,"name":"RK Royal Kludge","url":"https://mechkeyshub.com/brand/rk-royal-kludge.html"},{"@type":"ListItem","position":20,"name":"SOLAKAKA","url":"https://mechkeyshub.com/brand/solakaka.html"},{"@type":"ListItem","position":21,"name":"SteelSeries","url":"https://mechkeyshub.com/brand/steelseries.html"},{"@type":"ListItem","position":22,"name":"TMKB","url":"https://mechkeyshub.com/brand/tmkb.html"},{"@type":"ListItem","position":23,"name":"Other Brands","url":"https://mechkeyshub.com/brand/other.html"}]}}</script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -134,109 +170,255 @@
     </header>
 
     <main class="max-w-7xl mx-auto px-4 py-10">
-        <div class="text-center mb-12">
-            <h1 class="text-4xl font-bold mb-3">Browse by Brand</h1>
-            <p class="text-slate-300 text-lg">Explore 22 brand pages and the Other Brands collection.</p>
-            <p class="mt-2 text-sm text-slate-400">420 product listings across the directory, plus 4 featured models in the Leopold guide.</p>
-        </div>
+        <div class="brand-guide">
+        <p class="guide-path"><a href="/">Home</a> / Brand guide</p>
+        <h1>Mechanical Keyboard Brands</h1>
+        <p class="intro">Which brands fit your desk? Start with the keys you use, the way you connect and what you want to change later.</p>
+        <div class="guide-jumps"><a href="#directory">Browse all 22 brands ↓</a><a href="#matchups">Compare brands</a><a href="#checks">Before you buy</a></div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            <a href="/brand/cherry.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
+        <section id="shortlist" aria-labelledby="use-title">
+            <h2 id="use-title">Where to start</h2>
+            <div class="routes">
+                <a href="#first-board"><small>01　First keyboard</small><strong>AULA or Keychron?</strong><span>Compare the complete cost</span></a>
+                <a href="#office"><small>02　Office &amp; Mac</small><strong>Logitech or Keychron?</strong><span>Switch computers or plug in</span></a>
+                <a href="#coding"><small>03　Programming</small><strong>Leopold or Keychron?</strong><span>Keep shortcuts within reach</span></a>
+                <a href="#gaming"><small>04　Gaming</small><strong>Razer, Corsair or SteelSeries?</strong><span>Check which keys are adjustable</span></a>
+                <a href="#quiet"><small>05　Shared spaces</small><strong>Ducky or Razer?</strong><span>Balance noise and layout</span></a>
+                <a href="#numbers"><small>06　Spreadsheets</small><strong>Corsair or Leopold?</strong><span>Fit a number pad beside your mouse</span></a>
+            </div>
+        </section>
+        <section id="matchups" aria-labelledby="match-title">
+            <h2 id="match-title">Mechanical keyboard brands compared</h2>
+            <p>Each comparison uses specific models from the directory. The deciding feature can change with the switch, region or model suffix.</p>
+            <article id="first-board">
+                <h3>First keyboard on a budget</h3>
+                <div><p>For a ready-to-use <a href="/75_percent.html">75% keyboard</a>, compare an assembled <a href="/brand/aula.html">AULA F75 Pro</a> with an assembled <a href="/brand/keychron.html">Keychron K2 V2</a>. Both keep arrows and the function row. The Gradient Blue F75 Pro adds a 2.4 GHz option alongside Bluetooth and USB. The K2 V2 uses Bluetooth or USB.</p>
+                <p><b>Do the checkout math.</b> If a cheaper offer says “barebones,” add the missing switches and keycaps, then shipping. Check the exact socket before budgeting for a switch swap. <a href="/guide-beginners.html">First keyboard guide</a> · <a href="/guide-budget.html">Compare budget tiers</a></p></div>
+            </article>
+            <article id="office">
+                <h3>Logitech vs Keychron for work</h3>
+                <div><p>Choose <a href="/brand/logitech.html">Logitech MX Mechanical</a> for a low-profile board that can switch between a laptop and desktop over Bluetooth or Logi Bolt. Its USB-C cable charges the board. If your office computer blocks wireless input, choose a model with wired typing such as the <a href="/brand/keychron.html">Keychron K10 Max</a>.</p>
+                <p><b>For Mac users</b>, check the actual Command and Option legends, the OS setting and the function row. A dedicated Mac edition can matter more than the brand when you switch between computers.</p></div>
+            </article>
+            <article id="coding">
+                <h3>Leopold vs Keychron for coding</h3>
+                <div><p>Try F5 to debug, then Shift + End to select the rest of a line. If you use both without looking, compare the <a href="/brand/leopold.html">Leopold FC750R</a> and <a href="/brand/keychron.html">Keychron K8 Max</a>. Both use a <a href="/tkl.html">TKL layout</a> with a separate navigation cluster. The K8 Max also gives you a choice of USB, Bluetooth and 2.4 GHz.</p>
+                <p><b>For a narrow desk</b>, the K2 V2 keeps the F row in a tighter layout. The FC660MBT saves more space by moving F keys to a layer. <a href="/compare/tkl-vs-75-keyboard.html">Compare TKL and 75% shortcuts</a>.</p></div>
+            </article>
+            <article id="gaming">
+                <h3>Razer vs Corsair vs SteelSeries for gaming</h3>
+                <div><p>For short movement taps in an FPS, check adjustable actuation on the keys you bind. Start with <a href="/brand/razer.html">Razer Huntsman V3 Pro</a> for adjustable optical switches. The regular Huntsman Mini Linear Optical is a different model.</p>
+                <p>The North American <a href="/brand/corsair.html">Corsair K70 PRO TKL</a> has 61 adjustable MGX keys and 23 fixed MLX keys. On the <a href="/brand/steelseries.html">SteelSeries Apex Pro Gen 3</a>, arrows and F keys use standard Red switches. If you play with arrows, check the key map before paying for rapid trigger. <a href="/gaming.html">Explore gaming layouts</a>.</p></div>
+            </article>
+            <article id="quiet">
+                <h3>Ducky vs Razer for a quiet desk</h3>
+                <div><p>The <a href="/brand/ducky.html">Ducky One 3 Mini Aura White</a> with Cherry MX Silent Red saves space but puts arrows on a layer. For editing documents, the <a href="/brand/razer.html">Razer BlackWidow V3 TKL</a> with damped Yellow switches keeps dedicated arrows and navigation keys.</p>
+                <p><b>Check the switch label.</b> Standard Red and Silent Red are different. A damped switch can still leave a noisy spacebar. <a href="/silent-linear-vs-silent-tactile.html">Compare silent switch feel</a> or <a href="/silent.html">browse quiet keyboards</a>.</p></div>
+            </article>
+            <article id="numbers">
+                <h3>Corsair vs Leopold for number entry</h3>
+                <div><p>For repeated amounts and Enter, start with the <a href="/brand/corsair.html">Corsair K70 CORE full-size</a>. If you keep reaching too far for the mouse, compare the compact number pad layouts on the VANGUARD 96 and <a href="/brand/leopold.html">Leopold FC730MBT</a>.</p>
+                <p><b>Before downsizing</b>, find the keypad zero, Delete and End on a photo of your regional layout. A compact number pad may change the reach you rely on. <a href="/full-size.html">Measure for a full-size keyboard</a>.</p></div>
+            </article>
+        </section>
+        <section id="checks">
+            <h2>Before you buy</h2>
+            <details><summary>Can I reuse my switches across brands?</summary><p>Match the socket, switch technology and pin support. A hot-swappable mechanical socket may accept specific 3-pin or 5-pin switches. Optical and magnetic designs have separate compatibility rules. Even within the Keychron K8 HE family, the Nebula version uses compatible Double-Rail magnetic switches and cannot take Lime or standard MX switches. <a href="/guide-hot-swap.html">Check socket types</a>.</p></details>
+            <details><summary>Does a brand name tell me which switches I get?</summary><p>Check the selected variant. A <a href="/brand/cherry.html">Cherry keyboard</a> and a board made by another brand with Cherry switches are different purchases. On the F75 Pro, Gradient Blue describes the colorway. <a href="/guide-switches.html">Learn how linear, tactile and clicky switches differ</a>.</p></details>
+            <details><summary>What should I check on an imported keyboard?</summary><p>Match the manufacturer part number to the regional layout. Check Enter, left Shift and the printed legends. Confirm the seller’s return window and where you would send the board for warranty service.</p></details>
+        </section>
+        <section id="directory" aria-labelledby="dir-title">
+            <h2 id="dir-title">Keyboard brand directory</h2>
+            <p>22 brands and one collection of other makers. Counts refer to listings, so several versions of a model can appear separately.</p>
+            <div id="brand-filter" hidden><label for="brand-query">Find a brand or series</label>
+            <input id="brand-query" type="search" placeholder="Try Keychron, RK or F75" autocomplete="off" aria-controls="brand-grid">
+            <button type="button" id="brand-reset">Clear</button><span role="status" id="brand-status"></span></div>
+            <div id="brand-grid">
+            <a href="/brand/akko.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-yellow-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🔴</div>
+                    <div class="w-14 h-14 bg-yellow-900/30 rounded-xl flex items-center justify-center text-2xl border border-yellow-500/30">⚡</div>
                     <div>
-                        <h2 class="text-xl font-bold text-red-500">Cherry</h2>
-                        <span class="text-slate-400 text-sm">12 products</span>
+                        <h3 class="text-xl font-bold text-yellow-400">Akko</h3>
+                        <span class="text-slate-400 text-sm">8 products</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">CHERRY keyboards and MX switches</p>
+                <p class="text-slate-400 text-sm">5075B Plus and MU02 keyboards</p>
             </a>
-            <a href="/brand/keychron.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-orange-500/50 transition">
+            <a href="/brand/anne-pro.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-purple-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-orange-900/30 rounded-xl flex items-center justify-center text-2xl border border-orange-500/30">⌨️</div>
+                    <div class="w-14 h-14 bg-purple-900/30 rounded-xl flex items-center justify-center text-2xl border border-purple-500/30">🍎</div>
                     <div>
-                        <h2 class="text-xl font-bold text-orange-400">Keychron</h2>
-                        <span class="text-slate-400 text-sm">78 products</span>
+                        <h3 class="text-xl font-bold text-purple-400">Anne Pro</h3>
+                        <span class="text-slate-400 text-sm">2 products</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">K, Q and V series keyboards</p>
+                <p class="text-slate-400 text-sm">Compact wireless keyboards</p>
+            </a>
+            <a href="/brand/asus.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🐉</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-red-500">ASUS ROG</h3>
+                        <span class="text-slate-400 text-sm">3 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">ROG Strix Scope and Azoth</p>
             </a>
             <a href="/brand/aula.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-indigo-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-indigo-900/30 rounded-xl flex items-center justify-center text-2xl border border-indigo-500/30">⌨️</div>
                     <div>
-                        <h2 class="text-xl font-bold text-indigo-400">AULA</h2>
+                        <h3 class="text-xl font-bold text-indigo-400">AULA</h3>
                         <span class="text-slate-400 text-sm">39 products</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">F75, F99 and WIN60 HE</p>
             </a>
-            <a href="/brand/redragon.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
+            <a href="/brand/cherry.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🎮</div>
+                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🔴</div>
                     <div>
-                        <h2 class="text-xl font-bold text-red-400">Redragon</h2>
-                        <span class="text-slate-400 text-sm">31 products</span>
+                        <h3 class="text-xl font-bold text-red-500">Cherry</h3>
+                        <span class="text-slate-400 text-sm">12 products</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">K631, K719 and K580</p>
+                <p class="text-slate-400 text-sm">CHERRY keyboards and MX switches</p>
             </a>
-            <a href="/brand/logitech.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-blue-500/50 transition">
+            <a href="/brand/corsair.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-yellow-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center text-2xl border border-blue-500/30">🖥️</div>
+                    <div class="w-14 h-14 bg-yellow-900/30 rounded-xl flex items-center justify-center text-2xl border border-yellow-500/30">⚡</div>
                     <div>
-                        <h2 class="text-xl font-bold text-blue-400">Logitech</h2>
-                        <span class="text-slate-400 text-sm">20 products</span>
+                        <h3 class="text-xl font-bold text-yellow-400">Corsair</h3>
+                        <span class="text-slate-400 text-sm">16 products</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">G413 and G515 keyboards</p>
-            </a>
-            <a href="/brand/razer.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-green-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-green-900/30 rounded-xl flex items-center justify-center text-2xl border border-green-500/30">🐍</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-green-400">Razer</h2>
-                        <span class="text-slate-400 text-sm">19 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">BlackWidow and Huntsman keyboards</p>
+                <p class="text-slate-400 text-sm">K65, K70, K100 and VANGUARD 96</p>
             </a>
             <a href="/brand/ducky.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-blue-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center text-2xl border border-blue-500/30">🦆</div>
                     <div>
-                        <h2 class="text-xl font-bold text-blue-400">Ducky</h2>
+                        <h3 class="text-xl font-bold text-blue-400">Ducky</h3>
                         <span class="text-slate-400 text-sm">41 products</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">One 3 layouts and switches</p>
             </a>
+            <a href="/brand/filco.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">⌨️</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-400">Filco</h3>
+                        <span class="text-slate-400 text-sm">11 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">Majestouch keyboards</p>
+            </a>
             <a href="/brand/glorious.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-cyan-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-cyan-900/30 rounded-xl flex items-center justify-center text-2xl border border-cyan-500/30">🔴</div>
                     <div>
-                        <h2 class="text-xl font-bold text-cyan-400">Glorious</h2>
+                        <h3 class="text-xl font-bold text-cyan-400">Glorious</h3>
                         <span class="text-slate-400 text-sm">17 products · 2 references</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">GMMK kits and assembled keyboards</p>
             </a>
+            <a href="/brand/hyperx.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">💪</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-red-400">HyperX</h3>
+                        <span class="text-slate-400 text-sm">3 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">Alloy Origins keyboards</p>
+            </a>
+            <a href="/brand/keychron.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-orange-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-orange-900/30 rounded-xl flex items-center justify-center text-2xl border border-orange-500/30">⌨️</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-orange-400">Keychron</h3>
+                        <span class="text-slate-400 text-sm">78 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">K2, K8 Max, K10 Max, V6 Max and Q6 Max</p>
+            </a>
             <a href="/brand/leopold.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-amber-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-amber-900/30 rounded-xl flex items-center justify-center text-2xl border border-amber-500/30">🏆</div>
                     <div>
-                        <h2 class="text-xl font-bold text-amber-400">Leopold</h2>
+                        <h3 class="text-xl font-bold text-amber-400">Leopold</h3>
                         <span class="text-slate-400 text-sm">4 featured models</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">Premium Korean Mechanical Keyboards</p>
+                <p class="text-slate-400 text-sm">FC660MBT, FC750R and FC730MBT layouts</p>
+            </a>
+            <a href="/brand/logitech.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-blue-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center text-2xl border border-blue-500/30">🖥️</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400">Logitech</h3>
+                        <span class="text-slate-400 text-sm">20 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">MX Mechanical, G413, G515 and G915 X</p>
+            </a>
+            <a href="/brand/magegee.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">⌨️</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-400">MageGee</h3>
+                        <span class="text-slate-400 text-sm">2 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">Mechanical gaming keyboards</p>
+            </a>
+            <a href="/brand/newmen.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-blue-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center text-2xl border border-blue-500/30">🆕</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400">Newmen</h3>
+                        <span class="text-slate-400 text-sm">4 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">GM series keyboards</p>
+            </a>
+            <a href="/brand/nuphy.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">✨</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-400">NuPhy</h3>
+                        <span class="text-slate-400 text-sm">12 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">Air75 and Kick75 keyboards</p>
+            </a>
+            <a href="/brand/razer.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-green-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-green-900/30 rounded-xl flex items-center justify-center text-2xl border border-green-500/30">🐍</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-green-400">Razer</h3>
+                        <span class="text-slate-400 text-sm">19 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">BlackWidow and Huntsman keyboards</p>
+            </a>
+            <a href="/brand/redragon.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
+                <div class="flex items-center gap-4 mb-3">
+                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🎮</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-red-400">Redragon</h3>
+                        <span class="text-slate-400 text-sm">31 products</span>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm">K631, K719 and K580</p>
             </a>
             <a href="/brand/rk-royal-kludge.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-cyan-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-cyan-900/30 rounded-xl flex items-center justify-center text-2xl border border-cyan-500/30">⌨️</div>
                     <div>
-                        <h2 class="text-xl font-bold text-cyan-400">RK Royal Kludge</h2>
+                        <h3 class="text-xl font-bold text-cyan-400">RK Royal Kludge</h3>
                         <span class="text-slate-400 text-sm">15 products</span>
                     </div>
                 </div>
@@ -246,150 +428,44 @@
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-pink-900/30 rounded-xl flex items-center justify-center text-2xl border border-pink-500/30">🎀</div>
                     <div>
-                        <h2 class="text-xl font-bold text-pink-400">SOLAKAKA</h2>
+                        <h3 class="text-xl font-bold text-pink-400">SOLAKAKA</h3>
                         <span class="text-slate-400 text-sm">8 products</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">A75 and KI99 Pro keyboards</p>
             </a>
-            <a href="/brand/akko.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-yellow-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-yellow-900/30 rounded-xl flex items-center justify-center text-2xl border border-yellow-500/30">⚡</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-yellow-400">Akko</h2>
-                        <span class="text-slate-400 text-sm">8 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">5075B Plus and MU02 keyboards</p>
-            </a>
-            <a href="/brand/nuphy.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">✨</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-400">NuPhy</h2>
-                        <span class="text-slate-400 text-sm">12 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Air75 and Kick75 keyboards</p>
-            </a>
-            <a href="/brand/hyperx.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">💪</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-red-400">HyperX</h2>
-                        <span class="text-slate-400 text-sm">3 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Alloy Origins keyboards</p>
-            </a>
-            <a href="/brand/anne-pro.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-purple-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-purple-900/30 rounded-xl flex items-center justify-center text-2xl border border-purple-500/30">🍎</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-purple-400">Anne Pro</h2>
-                        <span class="text-slate-400 text-sm">2 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Compact wireless keyboards</p>
-            </a>
-            <a href="/brand/tmkb.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-orange-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-orange-900/30 rounded-xl flex items-center justify-center text-2xl border border-orange-500/30">🎯</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-orange-400">TMKB</h2>
-                        <span class="text-slate-400 text-sm">5 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Compact gaming keyboards</p>
-            </a>
             <a href="/brand/steelseries.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-green-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-green-900/30 rounded-xl flex items-center justify-center text-2xl border border-green-500/30">🎯</div>
                     <div>
-                        <h2 class="text-xl font-bold text-green-400">SteelSeries</h2>
+                        <h3 class="text-xl font-bold text-green-400">SteelSeries</h3>
                         <span class="text-slate-400 text-sm">11 products</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">Apex gaming keyboards</p>
             </a>
-            <a href="/brand/newmen.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-blue-500/50 transition">
+            <a href="/brand/tmkb.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-orange-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center text-2xl border border-blue-500/30">🆕</div>
+                    <div class="w-14 h-14 bg-orange-900/30 rounded-xl flex items-center justify-center text-2xl border border-orange-500/30">🎯</div>
                     <div>
-                        <h2 class="text-xl font-bold text-blue-400">Newmen</h2>
-                        <span class="text-slate-400 text-sm">4 products</span>
+                        <h3 class="text-xl font-bold text-orange-400">TMKB</h3>
+                        <span class="text-slate-400 text-sm">5 products</span>
                     </div>
                 </div>
-                <p class="text-slate-400 text-sm">GM series keyboards</p>
-            </a>
-            <a href="/brand/corsair.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-yellow-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-yellow-900/30 rounded-xl flex items-center justify-center text-2xl border border-yellow-500/30">⚡</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-yellow-400">Corsair</h2>
-                        <span class="text-slate-400 text-sm">16 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">K70, K100 and Vanguard keyboards</p>
-            </a>
-            <a href="/brand/asus.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-red-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-red-900/30 rounded-xl flex items-center justify-center text-2xl border border-red-500/30">🐉</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-red-500">ASUS ROG</h2>
-                        <span class="text-slate-400 text-sm">3 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">ROG Strix Scope and Azoth</p>
-            </a>
-            <a href="/brand/filco.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">⌨️</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-400">Filco</h2>
-                        <span class="text-slate-400 text-sm">11 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Majestouch keyboards</p>
-            </a>
-            <a href="/brand/magegee.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
-                <div class="flex items-center gap-4 mb-3">
-                    <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">⌨️</div>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-400">MageGee</h2>
-                        <span class="text-slate-400 text-sm">2 products</span>
-                    </div>
-                </div>
-                <p class="text-slate-400 text-sm">Mechanical gaming keyboards</p>
+                <p class="text-slate-400 text-sm">Compact gaming keyboards</p>
             </a>
             <a href="/brand/other.html" class="brand-card bg-slate-800/50 rounded-2xl p-6 border border-white/10 hover:border-slate-500/50 transition">
                 <div class="flex items-center gap-4 mb-3">
                     <div class="w-14 h-14 bg-slate-900/30 rounded-xl flex items-center justify-center text-2xl border border-slate-500/30">🔍</div>
                     <div>
-                        <h2 class="text-xl font-bold text-slate-400">Other Brands</h2>
+                        <h3 class="text-xl font-bold text-slate-400">Other Brands</h3>
                         <span class="text-slate-400 text-sm">61 products</span>
                     </div>
                 </div>
                 <p class="text-slate-400 text-sm">Keyboards from multiple brands</p>
             </a>
-        </div>
-
-        <div class="mt-12 bg-slate-800/30 rounded-xl p-6 border border-white/10">
-            <h2 class="font-bold mb-4">Why Buy by Brand?</h2>
-            <div class="grid md:grid-cols-3 gap-6 text-sm text-slate-300">
-                <div>
-                    <h3 class="font-semibold text-white mb-2">🎯 Consistency</h3>
-                    <p>Same quality standards and familiar software across the brand's product line.</p>
-                </div>
-                <div>
-                    <h3 class="font-semibold text-white mb-2">🔧 Compatibility</h3>
-                    <p>Keycaps, switches, and accessories often work across models from the same brand.</p>
-                </div>
-                <div>
-                    <h3 class="font-semibold text-white mb-2">💡 Easier Research</h3>
-                    <p>Read multiple reviews to understand the brand's quality reputation.</p>
-                </div>
             </div>
+        </section>
         </div>
     </main>
 
@@ -425,6 +501,31 @@
                 }
             }
         });
+    </script>
+    <script>
+        (() => {
+            const input = document.getElementById('brand-query');
+            const cards = Array.from(document.querySelectorAll('#brand-grid .brand-card'));
+            const normalize = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+            const values = cards.map(card => normalize(card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent));
+            function filterBrands() {
+                const terms = normalize(input.value).split(' ');
+                let count = 0;
+                cards.forEach((card, i) => {
+                    card.hidden = !terms.every(term => values[i].split(' ').some(word => word.startsWith(term)));
+                    if (!card.hidden) count++;
+                });
+                document.getElementById('brand-status').textContent = count ? count + ' of ' + cards.length + ' entries' : 'No matches. Try a brand name or clear the filter.';
+            }
+            input.addEventListener('input', filterBrands);
+            document.getElementById('brand-reset').addEventListener('click', () => {
+                input.value = '';
+                filterBrands();
+                input.focus();
+            });
+            document.getElementById('brand-filter').hidden = false;
+            filterBrands();
+        })();
     </script>
 </body>
 </html>
