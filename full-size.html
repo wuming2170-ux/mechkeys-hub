@@ -330,7 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1ak"></script>
+    <script src="/product-quarantine.js?v=r3d1am"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12826,7 +12826,8 @@ const noNewPlacement = new Set([
     'B08FQTGFT5', 'B0C6RK64Z2', 'B0D4NMMFXB', 'B0C8QTMK43', 'B0BDMLY69R', 'B0FCVB8QNR',
     'B08QTXDBJ8', 'B07ZGDD6B1', 'B09G9SZTZZ', 'B0DB1WY5L9', 'B0D1G3NYJJ',
     'B0D4RKYZJ5', 'B07SVJJCP3', 'B0CG7FQML2', 'B0FH7V1TRN',
-    'B07W86N3JV', 'B0CK43NCL2', 'B08M38ZWPS', 'B08HR74WV4']);
+    'B07W86N3JV', 'B0CK43NCL2', 'B08M38ZWPS', 'B08HR74WV4',
+    'B0CZPRDYV2']);
 const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
     !ProductQuarantine.listingTargets(p).some(id => noNewPlacement.has(id)));
 

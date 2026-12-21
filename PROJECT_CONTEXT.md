@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AK 第十八批纠偏、系列与代际搜索、局部热插拔和联名识别（Production）
+Current Phase: R3-D1-AM 第十九批商品纠偏、分词搜索与物理键数（Preview）
+
+### R3-D1-AM（2026-12-21）
+
+- 基线 c911ae6。新增 16 B、8 C。累计 323 B（含 5 条指南专属）、133 C，搜索分级 451/467，对比保留 437 条。尚余 16 条未分级。
+- 暂停 abucow 和 iTastatur 两条冲突子款的直购。EK75 暂不确认键数，Gegago 不按线性匹配。T68 E 与 T68 SE 分开，T81E 为 82 键，X82 为 66 键。
+- 保留已确认三模，Keymatic 与 Gurjot 仅作版本提示。美国站实际所选子款未核实。详见 docs/R3-D1-AM.md。
 
 ### R3-D1-AK（2026-12-19）
 

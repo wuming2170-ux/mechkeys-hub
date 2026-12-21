@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AM nineteenth catalog review
+
+Type: Product trust, search and comparison
+Completed items:
+- Added 16 B and 8 C records. Search has 451 graded listings out of 467. Compare retains 437. No new recommendation permissions.
+- Paused B0F6N6X2MQ and B0CT4SP53Y. Updated 24 cards across Other, TMKB, Newmen and MageGee. Kept unverified options out of exact filters.
+- Matched spaced model suffixes and the compact AKB670UB spelling. Separated counts from model numbers, knobs and percentages. Added switch socket and input mode guidance.
+- Checked all 24 ASINs in Search and Compare. Evidence and verification limits in docs/R3-D1-AM.md.
+
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AK production release
 
 Type: Approved production release
