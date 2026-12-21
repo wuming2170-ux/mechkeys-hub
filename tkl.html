@@ -333,8 +333,8 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/catalog-match.js?v=r3d1au"></script>
-    <script src="/product-quarantine.js?v=r3d1au"></script>
+    <script src="/catalog-match.js?v=r3d1aw"></script>
+    <script src="/product-quarantine.js?v=r3d1aw"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -12890,12 +12890,13 @@ const filtered = topProducts.filter(p => p.layout === 'TKL' ||
             const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
                 .map(el => el.textContent).join(' ').toLowerCase());
             function filterCatalog() {
-                const tokens = CatalogMatch.localQuery(CatalogMatch.identifiers(query.value)).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
+                const tokens = CatalogMatch.localQuery(CatalogMatch.identifiers(query.value)).replace(/\bhot[ -]*swap(?:pable)?\b/g, "hotswap").replace(/\b(\d{1,3})[ -]*keys?\b/g, "$1key").trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(ProductQuarantine.isSwitchWord));
                 let matches = 0;
                 cards.forEach((card, index) => {
                     const product = cardProducts.get(card);
                     const flags = {
+                        keyCount: product.keyCount,
                         mfrParts: (product.manufacturerParts || []).join(" "),
                         inputs: product.reviewGrade === "B" ? CatalogMatch.identifiers(product.connectivity || "").split(/[ /]+/).join(" ") : "unknown",
                         magnetic: product.reviewGrade === 'B' && CatalogMatch.token(product.switch_type || '', 'he'),
@@ -12903,7 +12904,8 @@ const filtered = topProducts.filter(p => p.layout === 'TKL' ||
                         rapidTrigger: product.rapidTrigger === true
                     };
                     card.hidden = !CatalogMatch.sameTitle(product.name, query.value) &&
-                        !words.every(word => ProductQuarantine.switchMatch(product, word) ??
+                        !words.every(word => word === "hotswap" ? product.hot_swap === true || (!!product.magneticSwap && /\bmagnetic\b/i.test(query.value)) :
+                            ProductQuarantine.switchMatch(product, word) ??
                             CatalogMatch.localToken(labels[index], word, flags));
                     if (!card.hidden) matches++;
                 });

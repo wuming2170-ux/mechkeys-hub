@@ -10,6 +10,9 @@ window.CatalogMatch = (() => {
         return text.toLowerCase()
             .replace(/[\u200e\u200f]/g, '')
             .replace(/[‐‑‒–—−]/g, '-')
+            .replace(/\brz03[ -]?(\d{8})[ -]?(r3[a-z]\d)\b/g, 'rz03$1$2')
+            .replace(/\bdkon2161st[ -]?([a-z0-9]{12})\b/g, 'dkon2161st$1')
+            .replace(/\bch[ -]?(\d{6}[a-z])[ -]?([a-z]{2})\b/g, 'ch$1$2')
             .replace(/\b920[ -]?(\d{6})\b/g, '920$1')
             .replace(/\bhx[ -]?kb7rdx[ -]?([a-z]{2})\b/g, 'hxkb7rdx$1')
             .replace(/\b4p5p3aa(?:\s*#\s*|[ -])([a-z]{3})\b/g,
@@ -20,7 +23,7 @@ window.CatalogMatch = (() => {
     }
 
     function partMatch(term, numbers) {
-        if (!/^(?:920\d{6}|hxkb7rdx[a-z]{2}|4p5p3aa(?:[a-z]{3})?)$/.test(term)) return null;
+        if (!/^(?:rz03\d{8}r3[a-z]\d|dkon2161st[a-z0-9]{12}|ch\d{6}[a-z][a-z]{2}|920\d{6}|hxkb7rdx[a-z]{2}|4p5p3aa(?:[a-z]{3})?)$/.test(term)) return null;
         return Array.isArray(numbers) && numbers.some(number => identifiers(number) === term);
     }
 
@@ -52,13 +55,20 @@ window.CatalogMatch = (() => {
         return parts.includes(word);
     }
 
+    // Interpret retailer labels only when the query identifies their model.
+    function variantQuery(text) {
+        return text.replace(/\bblackwidow v3 tkl silent(?: switch(?:es)?)?\b/g, 'blackwidow v3 tkl yellow')
+            .replace(/\b(nebula|magnetic|double[ -]rail) switch(?:es)?\b/g, '$1');
+    }
+
     function localQuery(value) {
-        return features(models(value)).replace(/bluetooth 2\.4ghz wired/g, 'trimode');
+        return features(variantQuery(models(value))).replace(/bluetooth 2\.4ghz wired/g, 'trimode');
     }
 
     function localToken(text, word, flags) {
         const part = partMatch(word, (flags.mfrParts || '').split(' '));
         if (part !== null) return part;
+        if (flags.keyCount && /^\d{1,3}key$/.test(word)) return word === flags.keyCount + "key";
         if (flags.inputs && ['bolt','usbc','2.4ghz','wired','bluetooth','lightspeed'].includes(word)) {
             return flags.inputs.split(' ').includes(word);
         }
@@ -68,5 +78,5 @@ window.CatalogMatch = (() => {
         return token(text, word);
     }
 
-    return Object.freeze({identifiers, partMatch, sameTitle, models, features, token, localQuery, localToken});
+    return Object.freeze({variantQuery, identifiers, partMatch, sameTitle, models, features, token, localQuery, localToken});
 })();

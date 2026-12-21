@@ -41,7 +41,7 @@ window.KeyCounts = (() => {
         if (card.dataset.checkVersion || card.dataset.hybrid) return false;
         const id = card.querySelector('a[href*="/dp/"]')?.href.match(/\/dp\/([A-Z0-9]{10})/)?.[1];
         const text = Array.from(card.querySelectorAll('h3, span.text-xs'), node => node.textContent).join(' ');
-        return resolve(id, text) === parseInt(term, 10);
+        return resolve(id, text, Number(card.dataset.keyCount) || null) === parseInt(term, 10);
     }
     return Object.freeze({modelTerms, normalize, isCount, forListing, matchesCard});
 })();

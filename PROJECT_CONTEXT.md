@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AU 首批三款候选规格和料号搜索（Production）
+Current Phase: R3-D1-AW 第二批候选规格与精准搜索（Preview）
+
+### R3-D1-AW（2026-12-21）
+
+- 基于 6e2c8d3 和 AV 的美国站选项及交叉证据，6 款补物理键数，4 款登记完整制造商料号。K70 PRO TKL 的 84 键中仅 61 键支持快速触发。
+- Gradient Blue 按配色识别。F75/99 Pro-DE 不用作唯一料号，不推定地区。K8 HE Nebula 与 Lime 分开，保留磁轴兼容限制。
+- 六款维持 B 级和原购买权限。证据及限制见 docs/R3-D1-AW.md。运行 node tests/r3-d1-as.cjs。
 
 ### R3-D1-AU（2026-12-21）
 

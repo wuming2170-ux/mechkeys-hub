@@ -6,6 +6,16 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AW second candidate batch
+
+Type: Catalog and search correction
+Completed items:
+- Recorded six physical key counts and four exact manufacturer numbers with region checks.
+- Separated Gradient Blue keycaps from Blue switches. Restricted the Silent Switches label to BlackWidow V3 TKL.
+- Added USB-C input details, Nebula compatibility and the 84-key Corsair layout with 61 adjustable keys. Removed the disputed Aura White keycap badge.
+- Verified directory and comparison records, purchase restrictions and regression queries against 6e2c8d3. No changes to recommendation grants.
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AU production release
 
 Type: Approved production release

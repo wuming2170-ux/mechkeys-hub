@@ -300,7 +300,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/product-quarantine.js?v=r3d1au"></script>
+    <script src="/product-quarantine.js?v=r3d1aw"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
@@ -12827,7 +12827,7 @@
                     if (spec.key === 'rapidTrigger') val = val === true ? p.rapidTriggerScope : 'Not verified';
                     if (spec.key === 'brand' && p.reviewGrade === 'C' && val === 'Other') val = 'Check listing';
                     if (spec.key === 'layout' && p.reviewGrade && ProductQuarantine.listingTargets(p)[0] === 'B0F1CGBP44') val = '99 keys with number pad';
-                    if (spec.key === 'layout' && p.manufacturerParts && p.keyCount) val += ' · ' + p.keyCount + ' keys';
+                    if (spec.key === 'layout' && (p.manufacturerParts || p.colorway || p.magneticSwap) && p.keyCount && !/\b\d+[ -]*keys?\b/i.test(p.name + " " + val)) val += ' · ' + p.keyCount + ' keys';
                     if (spec.key === 'layout' && p.macroKeys) val += ' · ' + p.standardKeys + ' standard keys + ' + p.macroKeys + ' macro keys';
                     if (spec.key === 'layout' && p.shortcutKeys) val += ' · ' + p.keyCount + ' total (' + p.standardKeys + ' standard + ' + p.shortcutKeys + ' shortcuts)';
                     if (spec.key === 'switch_type' && p.barebones) {

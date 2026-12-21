@@ -50,6 +50,36 @@ for (const [suffix, expected] of [['%23ABA',[core]],['#ABA',[core]],['#ABB',[]]]
     context.location = new URL('https://mechkeyshub.com/search.html?q=4P5P3AA' + suffix);
     assert.deepEqual(ids(undefined), expected);
 }
+// AW: physical counts, switch zones, regional identity and input modes.
+const [mini, widow, aura, gradient, nebula, k70] = ["B0F2GVF5HC","B09698GFZJ","B0BSP4RDYL","B0D83KCLPR","B0DY17T591","B0D83TJ5RB"];
+for (const [id, count, part, probes] of [
+    [mini, 61, 'RZ03-03393200-R3U1', ['Huntsman Mini USB-C','Huntsman Mini 61 keys']],
+    [widow, 87, 'RZ03-03491800-R3M1', ['BlackWidow V3 TKL Silent Switches','BlackWidow V3 TKL 87 keys']],
+    [aura, 61, 'DKON2161ST-SUSPDAWWWWC1', ['Ducky One 3 Mini USB-C','Ducky 61 keys']],
+    [gradient, 81, null, ['AULA F75 Pro Gradient Blue','F75 Pro 81 keys','Gradient Blue linear switches']],
+    [nebula, 87, null, ['K8 HE Nebula','K8 HE Double-Rail magnetic switches','K8 HE USB-C','K8 HE magnetic hot swap','K8 HE 87 keys']],
+    [k70, 84, 'CH-911911G-NA', ['K70 PRO TKL USB-C','K70 PRO TKL 84 keys','K70 PRO TKL Rapid Trigger']]
+]) {
+    const row = rows.find(p => p.searchAsin === id);
+    assert.equal(row.reviewGrade, 'B');
+    assert.equal(row.keyCount, count);
+    if (part) {
+        for (const q of [part, part.toLowerCase().replaceAll('-', ''), part.replaceAll('-', ' '), part.replaceAll('-', '‑')]) {
+            assert.deepEqual(ids(q), [id], q);
+        }
+    } else assert.equal(row.manufacturerParts, undefined);
+    for (const q of probes) assert(ids(q).includes(id), q);
+}
+for (const q of ['RZ03-03393200-R3J1','RZ03-03491800-R3U1','DKON2161ST-SUSPDAWWWWC2','CH-911911G-UK',
+    'F75/99 Pro-DE','920-010547 CH-911911G-NA','CH-911911G-NA 61 keys']) assert.deepEqual(ids(q), [], q);
+for (const [id, negatives] of [
+    [mini, ['Huntsman Mini Analog','Huntsman Mini Clicky','Huntsman Mini Micro USB']],
+    [widow, ['BlackWidow V3 TKL Green','BlackWidow V3 TKL USB-C']],
+    [gradient, ['Blue switches','Gradient Blue switches','F75 Pro Reaper','F75 Pro ANSI','F75 Pro DE']],
+    [nebula, ['K8 Max','K8 HE Lime','K8 HE MX','K8 HE hot swap','hot swap']],
+    [k70, ['K70 PRO TKL 61 keys','K70 PRO TKL hot swap']]
+]) for (const q of negatives) assert(!ids(q).includes(id), q);
+assert.match(rows.find(p => p.searchAsin === k70).rapidTriggerScope, /61 MGX.*23 MLX/);
 const tri = ids('tri-mode');
 assert.equal(tri.length, 125);
 for (const q of ['3 mode', '3-mode', 'trimode', 'tri mode', 'three modes']) assert.deepEqual(ids(q), tri);
@@ -114,4 +144,4 @@ for (const change of [{approved:false},{available:false},{market:'UK'},{selectio
     Object.assign(grant, backup);
 }
 assert.equal(check(), true);
-console.log('AS/AU regression passed: catalog, search, purchase holds and isolated recommendation fixture.');
+console.log('AS/AU/AW regression passed: catalog, search, purchase holds and isolated recommendation fixture.');

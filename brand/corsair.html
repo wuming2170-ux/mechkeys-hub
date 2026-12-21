@@ -655,7 +655,7 @@
                 </a>
             </div>
         </article>
-        <article data-rapid-trigger="true" data-magnetic="true" data-family="K70" data-layout="TKL" id="listing-15" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-red-500/50 transition card-hover flex flex-col">
+        <article data-key-count="84" data-inputs="usbc wired" data-mfr-parts="CH-911911G-NA" data-rapid-trigger="true" data-magnetic="true" data-family="K70" data-layout="TKL" id="listing-15" tabindex="-1" class="bg-slate-800/50 rounded-2xl overflow-hidden border border-white/10 hover:border-red-500/50 transition card-hover flex flex-col">
             <div class="p-5 flex flex-1 flex-col">
                 <div class="flex items-start gap-3 mb-3">
                     <img src="https://m.media-amazon.com/images/I/8113Zj6ES8L._AC_UY218_.jpg" alt="Corsair K70 PRO TKL – Black, North American layout" class="w-20 h-20 object-contain rounded-lg bg-white/5" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23333%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2212%22>No Image</text></svg>'">
@@ -669,7 +669,7 @@
                 </div>
                 <div class="flex flex-wrap gap-1 mb-2"><span class="bg-indigo-600/30 px-2 py-1 rounded text-xs">RGB backlight</span></div>
                 <div class="flex flex-wrap gap-1 mb-3"><span class="bg-slate-700/50 px-2 py-1 rounded text-xs">Compact TKL Layout</span><span class="bg-slate-700/50 px-2 py-1 rounded text-xs">Rapid Trigger</span></div>
-                <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Variant check.</strong> On the ANSI layout, 61 MGX magnetic keys have adjustable actuation and 23 MLX mechanical keys have fixed actuation.</p>
+                <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Variant check.</strong> Check CH-911911G-NA for the black US model with 84 keys and a USB-C to USB-A cable. Rapid Trigger applies to the 61 adjustable MGX keys. The 23 MLX keys have fixed actuation.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B0D83TJ5RB/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
                     Check Price on Amazon →
                 </a>
@@ -708,8 +708,8 @@
             <details><summary>Is the K65 a 60% or 75% keyboard?</summary><p>The K65 RGB MINI is a 60% board with arrows and F-keys on a function layer. The K65 PLUS Wireless is a 75% board with dedicated arrows and an F-row. The PLUS is easier to use for stepping through code with F10 and F11.</p></details>
             <details><summary>How do VANGUARD 96 and VANGUARD PRO 96 differ?</summary><p>Both fit a number pad into a compact layout. The wired VANGUARD 96 examples here use MLX Plasma linear or MLX Fusion tactile switches. Look for PRO 96 and MGX Hyperdrive if adjustable magnetic actuation is the feature you need.</p></details>
         </section>
-        <script src="/catalog-match.js?v=r3d1as"></script>
-    <script src="/key-counts.js?v=r3d1ac"></script>
+        <script src="/catalog-match.js?v=r3d1aw"></script>
+    <script src="/key-counts.js?v=r3d1aw"></script>
     <script>
         (() => {
             const input = document.getElementById('cs-search');
@@ -717,7 +717,7 @@
             const layout = document.getElementById('cs-layout');
             const cards = [...document.querySelectorAll('#models article')];
             function filter() {
-                const tokens = KeyCounts.normalize(CatalogMatch.localQuery(input.value).toLowerCase()).split(/[^a-z0-9%]+/).filter(Boolean);
+                const tokens = KeyCounts.normalize(CatalogMatch.localQuery(CatalogMatch.identifiers(input.value)).toLowerCase()).split(/[^a-z0-9%]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
                 let count = 0;
                 cards.forEach(card => {
