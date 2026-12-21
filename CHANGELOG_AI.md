@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AQ production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview d488dbc on ac7cbbd for catalog search, curated lists and C-grade purchase prompts. Release commit changes only the project context and this log.
+- Preview regression covered 467 identifiers and titles, 437 comparison pairs and 27 purchase holds. Desktop preview checks included RK, FC750R BT and Keychron filter reset. Phone and tablet widths were not tested.
+
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AQ catalog search and recommendation controls
 
 Type: Search correctness and purchase safeguards

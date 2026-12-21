@@ -1,14 +1,14 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AQ 搜索、选品和 C 级购买提示（Preview）
+Current Phase: R3-D1-AQ 搜索、选品和 C 级购买提示（Production）
 
 ### R3-D1-AQ（2026-12-21）
 
 - 基线 ac7cbbd。目录 467，指南专属 5，对比 437。保持 27 个暂停购买编号和所有分级，未调整已有搜索及对比直购权限。
 - 型号按词匹配，完整标题允许定位原商品。HE 等技术词使用已核验字段。5 个品牌页和 2 个配列页同步收紧本地搜索。
 - Best Value 与 75% 仅用人工清单，缺位不补。移除两个已失效的选品引用。C 级入口统一提示核对版本。
-- 详见 docs/R3-D1-AQ.md。待 Preview 验收和用户批准。
+- 详见 docs/R3-D1-AQ.md。已批准发布预览 d488dbc。
 
 ### R3-D1-AO（2026-12-21）
 
