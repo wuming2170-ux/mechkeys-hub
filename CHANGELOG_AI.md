@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AK production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview 43c5673 on baseline 8862b54. Checked search and comparison logic for all 24 ASINs against the AJ report, including six purchase pauses.
+- Added 14 B and 10 C listings. Search has 427 graded records of 467. Compare retains 437. No new automatic recommendations. US child variants remain unconfirmed.
+
+Preview or Production: Production
+
 ### 2026-12-19 - R3-D1-AK eighteenth catalog review
 
 Type: Product trust, search and comparison

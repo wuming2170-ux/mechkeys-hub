@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
-Last Updated: 2026-12-19
-Current Phase: R3-D1-AK 第十八批纠偏、系列与代际搜索、局部热插拔和联名识别（Preview）
+Last Updated: 2026-12-21
+Current Phase: R3-D1-AK 第十八批纠偏、系列与代际搜索、局部热插拔和联名识别（Production）
 
 ### R3-D1-AK（2026-12-19）
 
