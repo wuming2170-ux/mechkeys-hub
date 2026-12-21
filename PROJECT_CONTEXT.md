@@ -1,7 +1,7 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-D1-AM 第十九批商品纠偏、分词搜索与物理键数（Preview）
+Current Phase: R3-D1-AM 第十九批商品纠偏、分词搜索与物理键数（Production）
 
 ### R3-D1-AM（2026-12-21）
 

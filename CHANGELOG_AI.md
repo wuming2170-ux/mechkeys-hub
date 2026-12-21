@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AM production release
+
+Type: Approved production release
+Completed items:
+- Released approved Preview 3422018 on c911ae6. Checked 20 Preview files, all 24 ASINs and 24 comparison pairs. Desktop browser checks included T68 E and two paused purchase links. Mobile and tablet visual checks remain outstanding.
+- Added 16 B and 8 C records, bringing graded search listings to 451/467. Compare retains 437. Paused B0F6N6X2MQ and B0CT4SP53Y. US child selections remain unverified.
+
+Preview or Production: Production
+
 ### 2026-12-21 - R3-D1-AM nineteenth catalog review
 
 Type: Product trust, search and comparison
