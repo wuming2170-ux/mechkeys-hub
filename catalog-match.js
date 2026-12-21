@@ -16,7 +16,9 @@ window.CatalogMatch = (() => {
 
     function features(text) {
         return text.replace(/\bhall[\s‐‑–—-]*effect\b|\bmagnetic\b/g, 'he')
-            .replace(/\b(?:tri|3|three)[\s‐‑–—-]*modes?\b/g, 'bluetooth 2.4ghz wired');
+            .replace(/\b(?:tri|3|three)[\s‐‑–—-]*modes?\b/g, 'trimode')
+            .replace(/\brapid[\s_‐‑–—-]*trigger(?:s|[ -]+mode)?\b/g, 'rapidtrigger')
+            .replace(/\brt\b/g, (word, pos, input) => /\ba80[ -]+$/.test(input.slice(0, pos)) ? word : 'rapidtrigger');
     }
 
     function token(text, word) {
@@ -35,6 +37,7 @@ window.CatalogMatch = (() => {
 
     function localToken(text, word, flags) {
         if (word === 'he') return !!flags.magnetic;
+        if (word === 'rapidtrigger') return !!flags.rapidTrigger;
         if (word === 'trimode') return !!flags.trimode;
         return token(text, word);
     }

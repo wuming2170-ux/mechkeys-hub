@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AS reviewed capabilities and recommendation admission
+
+Type: Catalog matching and recommendation safeguards
+Completed items:
+- Added two verified LIGHTSPEED tri-mode models, preserved existing kit queries, and scoped Rapid Trigger to 25 reviewed records with switch and key-zone notes.
+- Updated directory and local filters, comparison, switch guide and evidence documentation.
+- Required scoped approval, purchase eligibility, source checks and UTC freshness. The registry remains empty. No grade upgrades or new purchase links.
+- Added an offline regression suite with isolated approval fixtures.
+
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AQ production release
 
 Type: Approved production release

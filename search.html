@@ -185,9 +185,9 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
-    <script src="/catalog-match.js?v=r3d1aq"></script>
+    <script src="/catalog-match.js?v=r3d1as"></script>
     <script src="/key-counts.js?v=r3d1ae"></script>
-    <script src="/product-quarantine.js?v=r3d1ao"></script>
+    <script src="/product-quarantine.js?v=r3d1as"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
@@ -391,6 +391,8 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        if (term === 'trimode') return product.triMode === true;
+        if (term === 'rapidtrigger') return product.rapidTrigger === true;
         if (term === 'rk') return product.brand === 'RK Royal Kludge';
         if (term === 'he') return product.reviewGrade !== 'C' && !product.barebones &&
             /\b(?:hypermagnetic|magnetic|hall[ -]+effect)\b/i.test(product.switch_type || '');
@@ -601,6 +603,7 @@
                 product.layout === 'Custom / Stream Deck' && 'No traditional number pad', product.connectivity,
                 product.barebones ? 'Barebones kit — no switches included' : product.switch_type,
                 product.swapScope,
+                product.rapidTrigger === true && 'Rapid Trigger — ' + product.rapidTriggerScope,
                 product.sameTitle && 'ASIN ' + product.searchAsin].filter(Boolean);
             if (labels.length) brand.textContent = labels.join(' · ');
             else brand.remove();

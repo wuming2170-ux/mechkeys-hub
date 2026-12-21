@@ -1621,9 +1621,91 @@
         return review;
     }
 
-    // Positive eligibility only. Unreviewed rows have no automatic recommendation permission.
-    function canRecommend(product) {
-        return !product?.hybrid && !product?.barebones && !product?.purchasePaused && !product?.condition && reviewFor(product)?.grade === 'A';
+    // R3-D1-AS. Evidence and approval belong to a reviewed child ASIN, never to
+    // imported catalog data. Intentionally empty until a separate approval.
+    const recommendationGrants = new Map([]);
+    const dayMs = 86400000;
+    function utcTime(value) {
+        if (typeof value !== 'string' || !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(value)) return NaN;
+        const ms = Date.parse(value);
+        return Number.isFinite(ms) && new Date(ms).toISOString() === value.replace('Z', '.000Z') ? ms : NaN;
+    }
+    function evidenceHost(value) {
+        try {
+            const url = new URL(value);
+            if (url.protocol !== 'https:' || url.username || url.password || url.pathname === '/') return '';
+            return url.hostname.replace(/^www\./, '');
+        } catch { return ''; }
+    }
+    function canRecommend(product, surface, scenario) {
+        if (!product || !['layout-fit', 'gaming', 'office', 'portable', 'quiet'].includes(scenario) ||
+            product.reviewGrade !== 'A' || product.hybrid || product.referenceOnly ||
+            product.barebones || product.purchasePaused || product.condition ||
+            !['search', 'compare'].includes(surface) || reviewFor(product)?.grade !== 'A') return false;
+        const target = purchaseUrl(product, surface);
+        if (!target) return false;
+        const asin = listingTargets(product)[0];
+        const grant = recommendationGrants.get(asin);
+        if (!grant || grant.asin !== asin || grant.target !== target || grant.market !== 'US' ||
+            grant.approved !== true || grant.available !== true || grant.surface !== surface ||
+            !scenario || grant.scenario !== scenario || grant.name !== product.name ||
+            grant.name !== reviewFor(product).name || grant.switchType !== product.switch_type ||
+            grant.layout !== product.layout || grant.connectivity !== product.connectivity) return false;
+        const text = value => typeof value === 'string' && value.trim().length > 0;
+        if (![grant.partNumber, grant.variant, grant.reviewer, grant.fit, grant.limit,
+            grant.alternative, grant.selectionProof, grant.scenario, grant.switchType, grant.layout, grant.connectivity].every(text)) return false;
+        const maker = evidenceHost(grant.manufacturer);
+        const independent = evidenceHost(grant.independent);
+        if (!maker || !independent || maker === independent ||
+            maker.endsWith('.' + independent) || independent.endsWith('.' + maker)) return false;
+        // Reviewers certify independent provenance, physical count, switch and socket
+        // scope, input modes, condition, scenario and cross-page checks in the record.
+        if (!['identity', 'sources', 'specs', 'purchase', 'fit', 'consistency']
+            .every(key => grant.checks?.[key] === true)) return false;
+        const now = Date.now();
+        const selected = utcTime(grant.selectedAt);
+        const approved = utcTime(grant.approvedAt);
+        const expires = utcTime(grant.expiresAt);
+        return selected <= approved && approved - selected <= dayMs && approved <= now &&
+            now < expires && expires <= selected + 30 * dayMs;
+    }
+
+    // Do not infer support from an HE label, adjustable actuation or a seller title.
+    // Sources and key-zone restrictions are recorded in docs/R3-D1-AS.md.
+    const rapidScopes = new Map([
+        ['B0D83TJ5RB', '61 MGX keys on ANSI only. The 23 MLX keys have fixed actuation.'],
+        ['B0FKHPRZ45', 'MGX keys only. Check the key map in iCUE.'],
+        ['B0DY1BYPHH B0DY17T591 B0DY1DXBW4', 'Supported magnetic keys in Keychron Launcher.'],
+        ['B0DCVPGB9N B0DCVQBMVP B0DCVSBSQG B0DXZ97PCG B0DXZPH1GN B0DXZF4D4S', 'Supported magnetic keys in Keychron Launcher.'],
+        ['B0D4YKXSPD', 'Supported magnetic keys in Keychron Launcher.'],
+        ['B0G5F43GXK', 'Supported magnetic keys in Keychron Launcher.'],
+        ['B08QTXDBJ8', 'Analog optical keys. Keep the latest Razer Synapse running.'],
+        ['B0CG7BWG7J B0CG7FQML2', 'Gen-2 analog optical keys on the V3 Pro.'],
+        ['B0FRPGVP9G', 'Gen-2 analog optical keys on the TKL 8KHz edition.'],
+        ['B0B16JFF54', 'OmniPoint keys only. Check firmware in SteelSeries GG.'],
+        ['B0D4RKYZJ5 B0DGZLHN8G', 'OmniPoint 3.0 keys only. Check the key map in SteelSeries GG.'],
+        ['B0DP42TFQL', 'Magnetic keys on the HE edition.'],
+        ['B0FQBTRTFY', 'Magnetic keys on the HE edition.'],
+        ['B0G1SJCCP9', 'Magnetic keys on the HE edition.'],
+        ['B0DT43NNNF', 'Magnetic keys on the HE edition. Check the version before tuning.'],
+        ['B0DCH5GHVR', 'Compatible magnetic switches only. Mechanical MX switches cannot use this feature.']
+    ].flatMap(([ids, scope]) => ids.split(' ').map(id => [id, scope])));
+    const lightspeedTriMode = new Set(['B0D1DN9GR2', 'B0DB1WY5L9']);
+    function applyCapabilities(item, asin, conflict) {
+        item.rapidTrigger = null;
+        item.rapidTriggerScope = null;
+        item.triMode = false;
+        if (conflict || !['A', 'B'].includes(item.reviewGrade) || item.hybrid ||
+            item.referenceOnly || item.purchasePaused || item.condition || !reviewFor(item)) return;
+        const modes = item.connectivity || '';
+        item.triMode = /\bBluetooth\b/i.test(modes) && /\bwired\b/i.test(modes) &&
+            (/\b2\.4\s*GHz\b/i.test(modes) || (lightspeedTriMode.has(asin) && /\bLIGHTSPEED\b/i.test(modes)));
+        if (item.barebones) return;
+        const scope = rapidScopes.get(asin);
+        if (scope) {
+            item.rapidTrigger = true;
+            item.rapidTriggerScope = scope;
+        }
     }
 
     function applyReview(product) {
@@ -1696,6 +1778,7 @@
             });
         }
         if (!conflict) applyReview(result);
+        applyCapabilities(result, targets[0], conflict);
         // Hold unidentified special sockets out of general MX results. Preserve
         // explicit dual compatibility (e.g. GMMK 3 HE) and all original inputs.
         if (result.hot_swap === true && !result.swapScope &&
