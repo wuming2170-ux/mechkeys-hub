@@ -12820,7 +12820,7 @@ const topProducts = [
             ${p.tagline ? `<p class="text-gray-400 text-sm mb-4">${p.tagline}</p>` : ''}
             ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
             <a rel="nofollow noopener" href="${p.url}" target="_blank" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition">
-                Check Price on Amazon →
+                ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
             </a>
             ` : `
             <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">

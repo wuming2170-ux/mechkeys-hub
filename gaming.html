@@ -333,7 +333,7 @@
                         <article id="best-budget-gaming" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
                             <div class="inline-flex self-start items-center px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-sm font-semibold mb-4">Check the K552 revision</div>
                             <div class="featured-image bg-slate-900/80 rounded-lg mb-4 flex items-center justify-center overflow-hidden border border-white/5"><img loading="lazy" src="https://m.media-amazon.com/images/I/71FSIp+tDNL._AC_UY218_.jpg" alt="Redragon K552 Kumara" class="product-image"></div>
-                            <h3 class="text-xl font-bold mb-3">Redragon K552 Kumara</h3><p class="text-gray-300 text-sm leading-relaxed mb-4">Check the revision and socket before buying replacement switches. Some K552 versions accept only selected Outemu switches.</p><p class="text-gray-300 text-sm leading-relaxed mb-4">The wired TKL layout leaves mouse space while retaining a separate function row.</p><a href="https://www.amazon.com/dp/B016MAK38U/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                            <h3 class="text-xl font-bold mb-3">Redragon K552 Kumara</h3><p class="text-gray-300 text-sm leading-relaxed mb-4">Check the revision and socket before buying replacement switches. Some K552 versions accept only selected Outemu switches.</p><p class="text-gray-300 text-sm leading-relaxed mb-4">The wired TKL layout leaves mouse space while retaining a separate function row.</p><a href="https://www.amazon.com/dp/B016MAK38U/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check version on Amazon →</a>
                         </article>
 
                         <article id="best-all-around-gaming" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
@@ -369,7 +369,7 @@
                             <h3 class="text-xl font-bold mb-3">WIN60 HE listing</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">A compact layout gives the mouse more room. Verify Rapid Trigger support on the exact variant before relying on it for direction changes.</p>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">The listing names CORBOBO as the brand and AULA as the manufacturer. Check the box and driver source before installing software. Use compatible magnetic switches only.</p>
-                            <a href="https://www.amazon.com/dp/B0DSMWJD6M/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                            <a href="https://www.amazon.com/dp/B0DSMWJD6M/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check version on Amazon →</a>
                         </article>
                     </div>
                 </div>
@@ -15608,7 +15608,6 @@ document.addEventListener('click', function(e) {
         { asin: "B0D2XPQ9KB", name: "Akko MU01", note: "Wireless 65% alternative with hot-swap flexibility and a distinctive wood case." },
         { asin: "B0FLD91DCH", name: "YUNZII B75 PRO", note: "Wireless 75% alternative with hot-swap support and a familiar compact layout." },
         { asin: "B0F2GVF5HC", name: "Razer Huntsman Mini", note: "Compact optical-switch option for players already comfortable with a 60% layout." },
-        { asin: "B0FCMLLNPD", name: "TMKB T68", note: "Lower-cost wireless 60% alternative with linear switches and three connection modes." }
     ];
 
     function getProductAsin(product) {
@@ -15631,7 +15630,8 @@ document.addEventListener('click', function(e) {
         const productsByAsin = new Map(topProducts.map(product => [getProductAsin(product), product]));
         const selected = morePickMeta
             .map(meta => ({ meta, product: productsByAsin.get(meta.asin) }))
-            .filter(item => item.product && item.product.image);
+            .filter(({ product, meta }) => product?.image && !product.purchasePaused &&
+                product.url === 'https://www.amazon.com/dp/' + meta.asin + '/');
 
         grid.innerHTML = selected.map(({ meta, product }) => `
             <article class="h-full flex flex-col bg-white/[0.03] rounded-lg p-5 border border-white/5 hover:border-white/15 transition">
@@ -15640,7 +15640,7 @@ document.addEventListener('click', function(e) {
                 </div>
                 <h3 class="break-words text-lg font-bold mb-2">${escapeHtml(meta.name)}</h3>
                 <p class="text-gray-400 text-sm mb-5">${escapeHtml(product.reviewGrade ? product.tagline : meta.note)}</p>
-                <a href="https://www.amazon.com/dp/${meta.asin}/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                <a href="${product.url}" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">${product.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →</a>
             </article>
         `).join('');
     }

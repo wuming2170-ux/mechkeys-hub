@@ -12763,7 +12763,7 @@ const topProducts = [
         function getAmazonProductUrl(product) {
             if (product.purchasePaused) return null;
             const asin = getProductAsin(product);
-            return asin ? `https://www.amazon.com/dp/${asin}/` : null;
+            return asin && product.url === `https://www.amazon.com/dp/${asin}/` ? product.url : null;
         }
 </script>
     <script>
@@ -12828,11 +12828,8 @@ const topProducts = [
                 reason: "We could not confirm Silent Red for this listing. Check the switch option and box label before buying for a quiet desk."
             }
         ];
-
-        const MORE_PRODUCTS_LIMIT = 10;
         const morePickAsins = [
             "B0GMR9V158",
-            "B0DSYD662Z",
             "B0BSP4RDYL",
             "B0F9YFY3BF",
             "B0CD31TDHZ",
@@ -12860,7 +12857,7 @@ const topProducts = [
         function renderAmazonCta(product) {
             const amazonUrl = getAmazonProductUrl(product);
             return amazonUrl
-                ? `<a rel="nofollow noopener" href="${amazonUrl}" class="block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>`
+                ? `<a rel="nofollow noopener" href="${amazonUrl}" class="block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">${product.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →</a>`
                 : `<div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">No purchase link available</div>`;
         }
 
@@ -12890,19 +12887,9 @@ const topProducts = [
             </article>
             `).join('');
 
-            const reservedAsins = new Set([
-                ...featuredPickMeta.map(meta => meta.asin),
-                ...morePickAsins
-            ]);
-            const selectedMoreProducts = morePickAsins
-                .map(findProductByAsin)
-                .filter(Boolean);
-            const fallbackMoreProducts = topProducts.filter(product => {
-                const asin = getProductAsin(product);
-                return asin && !reservedAsins.has(asin) && getAmazonProductUrl(product) && product.image && product.name && !product.purchasePaused;
-            });
-            const moreProducts = [...selectedMoreProducts, ...fallbackMoreProducts]
-                .slice(0, MORE_PRODUCTS_LIMIT);
+            // Curated only. A missing listing leaves a vacancy.
+            const moreProducts = morePickAsins.map(findProductByAsin)
+                .filter(product => product && !product.purchasePaused && product.image && getAmazonProductUrl(product));
 
             moreContainer.innerHTML = moreProducts.map(product => {
                 const pros = Array.isArray(product.pros) ? product.pros : [];

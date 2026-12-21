@@ -566,7 +566,7 @@
                             <h3 class="text-xl font-bold mb-3">RK ROYAL KLUDGE RK61</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">The white Red switch listing is wired. Arrow shortcuts can vary by revision, so check the Fn legends if you edit text often.</p>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">Look for the wired 61-key version. Check the label before installing firmware or ordering replacement switches.</p>
-                            <a href="https://www.amazon.com/dp/B089GN2KBT/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                            <a href="https://www.amazon.com/dp/B089GN2KBT/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check version on Amazon →</a>
                         </article>
 
                         <article id="best-60-competitive-gaming" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
@@ -575,7 +575,7 @@
                             <h3 class="text-xl font-bold mb-3">WIN60 HE listing</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">For FPS play, verify that the selected revision supports adjustable actuation and Rapid Trigger. Check the arrow shortcuts if you also use the board for work.</p>
                             <p class="text-gray-300 text-sm leading-relaxed mb-4">The listing names CORBOBO as the brand and AULA as the manufacturer. Check the box and driver source before installing software. Use compatible magnetic switches only.</p>
-                            <a href="https://www.amazon.com/dp/B0DSMWJD6M/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check Price on Amazon →</a>
+                            <a href="https://www.amazon.com/dp/B0DSMWJD6M/" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">Check version on Amazon →</a>
                         </article>
 
                         <article id="best-budget-60-hot-swap" class="featured-card h-full flex flex-col bg-white/5 rounded-lg p-6 border border-white/10 hover:border-amber-500/50 transition">
@@ -12947,7 +12947,7 @@ const topProducts = [
             if (product.purchasePaused) return null;
             const sourceUrl = product.url || product.link || '';
             const asin = product.amazon_asin || (sourceUrl.match(/\/dp\/([A-Z0-9]{10})(?:[/?]|$)/i) || [])[1];
-            return asin ? `https://www.amazon.com/dp/${asin.toUpperCase()}/` : null;
+            return asin && product.url === 'https://www.amazon.com/dp/' + asin.toUpperCase() + '/' ? product.url : null;
         }
 </script>
     <script>
@@ -12983,7 +12983,7 @@ const topProducts = [
                 </div>
                 ${amazonUrl ? `
                 <a href="${amazonUrl}" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">
-                    Check Price on Amazon →
+                    ${product.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
                 </a>
                 ` : `
                 <div class="mt-auto block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">

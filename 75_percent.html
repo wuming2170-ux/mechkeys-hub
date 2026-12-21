@@ -12939,9 +12939,7 @@ const eligibleMoreProducts = topProducts.filter(p => {
 const preferredMoreProducts = preferredMoreAsins
     .map(asin => eligibleMoreProducts.find(p => p.amazon_asin === asin))
     .filter(Boolean);
-const fallbackMoreProducts = eligibleMoreProducts
-    .filter(p => !preferredMoreAsins.includes(p.amazon_asin) && !p.reviewGrade && !p.purchasePaused && p.url && p.image && p.name);
-const filtered = [...preferredMoreProducts, ...fallbackMoreProducts].slice(0, 8);
+const filtered = preferredMoreProducts.filter(p => !p.purchasePaused && p.image && p.url).slice(0, 8);
 
         const productsHtml = filtered.map(p => `
             <article class="h-full flex flex-col bg-white/5 rounded-lg p-5 border border-white/10 hover:border-amber-500/50 transition">
@@ -12962,7 +12960,7 @@ const filtered = [...preferredMoreProducts, ...fallbackMoreProducts].slice(0, 8)
                 </div>
                 ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="nofollow noopener" class="mt-auto block w-full py-3 bg-amber-600 hover:bg-amber-700 rounded-xl text-center font-semibold transition">
-                    Check Price on Amazon →
+                    ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
                 </a>
                 ` : `
                 <div class="mt-auto block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300">

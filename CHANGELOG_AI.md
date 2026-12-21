@@ -6,6 +6,17 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-21 - R3-D1-AQ catalog search and recommendation controls
+
+Type: Search correctness and purchase safeguards
+Completed items:
+- Matched complete model tokens and normalized Leopold Bluetooth codes, magnetic switches and three-mode queries. Restored full-title lookup without assigning disputed features.
+- Applied local filter updates across five brands and two layouts. Updated C-grade purchase prompts on directory, catalog and editorial surfaces.
+- Removed stale gaming and value pick references and disabled unreviewed backfill on Best Value and 75%. Kept the 27 purchase holds and unchanged Search and Compare destinations.
+- Replayed all 467 ASIN and title queries, 437 adjacent comparison pairs and audited static and generated purchase links. See docs/R3-D1-AQ.md.
+
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-D1-AO production release
 
 Type: Approved production release

@@ -185,6 +185,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
+    <script src="/catalog-match.js?v=r3d1aq"></script>
     <script src="/key-counts.js?v=r3d1ae"></script>
     <script src="/product-quarantine.js?v=r3d1ao"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
@@ -390,6 +391,10 @@
 
     function matchesTerm(product, term) {
         if (term === product.searchAsin.toLowerCase()) return true;
+        if (term === 'rk') return product.brand === 'RK Royal Kludge';
+        if (term === 'he') return product.reviewGrade !== 'C' && !product.barebones &&
+            /\b(?:hypermagnetic|magnetic|hall[ -]+effect)\b/i.test(product.switch_type || '');
+        if (/^fc\d{3}$/.test(term)) return product.modelTerms.some(word => word.startsWith(term));
         // Keep short series names and generations independent of colors, counts and switch codes.
         if (['origin', 'origins'].includes(term)) return product.modelTerms.includes(term);
         if (product.brand === 'Ducky' && (term === '2' || term === '3')) return product.modelTerms.includes(term);
@@ -436,7 +441,7 @@
             // Match the original listing name without asserting its disputed brand.
             const alias = product.searchAsin === 'B0F1C924S2' ? 'AULA LEOBOG' :
                 product.searchAsin === 'B0DSMWJD6M' ? 'AULA CORBOBO' : product.brand;
-            return normalizeTerms(product.name + ' ' + (product.searchAlias || alias)).includes(term);
+            return CatalogMatch.token(normalizeTerms([product.name, product.searchAlias, alias].filter(Boolean).join(' ')), term);
         }
         if (product.searchAsin === 'B0F1CGBP44' && term.endsWith('%')) return false;
         // Match transport queries against reviewed input modes, not charging ports.
@@ -452,7 +457,7 @@
         if (term === 'tkl' || term === '80%') return ['TKL', '80%'].includes(product.layout);
         if (term === 'fullsize' || term === '100%') return product.layout === 'Full Size';
         if (/^\d{1,3}%$/.test(term)) return product.layout === term;
-        return product.terms.includes(term);
+        return CatalogMatch.token(product.terms, term);
     }
 
     function toggleMobileMenu() {
@@ -516,9 +521,8 @@
         // Fold only known model suffixes. A lone E otherwise matches nearly any title.
         // Join a Leopold part number before BT becomes a transport filter.
         // Standalone BT and the full word Bluetooth retain their usual meaning.
-        const modelQuery = query.replace(/\bfc[\s‐‑–—-]*(630|650|660)[\s‐‑–—-]*(mds|m)(?:[\s‐‑–—-]*(bt))?\b/g,
-            (_, series, base, suffix) => 'fc' + series + base + (suffix || ''));
-        const tokens = normalizeTerms(modelQuery)
+        const modelQuery = CatalogMatch.models(query);
+        const tokens = CatalogMatch.features(normalizeTerms(modelQuery))
             .replace(/\bleopold\s+[x×]\s+mk\b/g, 'leopold mk')
             .replace(/\bi\s+rocks\b/g, 'irocks')
             .replace(/\bt\s*68\s*(se|e)\b/g, 't68$1')
@@ -532,7 +536,6 @@
             .replace(/\bpower color\b/g, 'powercolor')
             .replace(/\b(fc\d{3}r(?:bt)?)pd\b/g, '$1 pd')
             .replace(/\b([1248])\s*k(?:hz)?\b/g, '$1k')
-            .replace(/\btri\s*mode\b/g, 'bluetooth 2.4ghz wired')
             .replace(/\b(\d{1,2})\s*macros?(?:\s+keys?)?\b/g, '$1macro')
             .replace(/\bmacro keys?\b/g, 'macro')
             .split(' ').filter(Boolean);
@@ -540,6 +543,13 @@
             !tokens.some(w => w === 'silent' || w === 'nonsilent' || ProductQuarantine.isSwitchWord(w)));
         const guideCount = showGuidePicks(terms);
         const results = terms.length ? searchIndex.filter(p => {
+            // Identity lookup never adds disputed attributes to the feature index.
+            if (CatalogMatch.sameTitle(p.name, visibleQuery)) return true;
+            // An explicit HE model remains discoverable by name, even on a reference listing.
+            if (p.reviewGrade === 'C' && p.modelTerms.includes('he') && /\bhe\b/.test(modelQuery) &&
+                (terms.some(t => /[a-z]\d/.test(t) && p.modelTerms.includes(t)) || terms.includes('hero') && terms.includes('68')) &&
+                terms.every(t => p.modelTerms.includes(t))) return true;
+            if (terms.length === 1 && terms[0] === 'cherry') return p.brand === 'Cherry' && !p.referenceOnly && !p.hybrid;
             // Hybrid Blue is a model identifier here. A generic Blue or Clicky search stays mechanical.
             if (p.hybrid) {
                 const explicit = terms.includes('apex') && terms.includes('5') ||
@@ -619,6 +629,7 @@
             const amazonUrl = getAmazonProductUrl(product);
             if (amazonUrl) {
                 link.href = amazonUrl;
+                if (product.reviewGrade === 'C') link.textContent = 'Check version on Amazon →';
                 notice.remove();
             } else {
                 link.parentElement.remove();

@@ -360,7 +360,7 @@
                 <p class="mb-2 text-sm text-cyan-200">Hybrid membrane actuation. Standard MX switches will not fit.</p>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300">Hybrid Blue combines a mechanical click with membrane actuation. Check the regional layout.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B07ZGDD6B1/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -379,7 +379,7 @@
                 </div>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Listing check.</strong> Listings disagree on the layout. Model 64636 has a number pad. Confirm the box and key layout before choosing a case.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B07RWDX9TW/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -438,7 +438,7 @@
                 <p class="mb-2 text-sm text-cyan-200">Verify the OmniPoint generation before ordering parts.</p>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300">Verify 64626 and the hardware generation. Firmware features alone cannot identify the edition.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B07SVJJCP3/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -457,7 +457,7 @@
                 <p class="mb-2 text-sm text-cyan-200">Check the Blue mechanical switch version.</p>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300">Sources cite 64774 and 64621. Confirm the US layout and model number on the box.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B07SRCSML4/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -496,7 +496,7 @@
                 <p class="mb-2 text-sm text-cyan-200">Check the Red switch variant before ordering parts.</p>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300">Sources cite 64636 and 64623 and disagree on key count. Verify the number pad and regional label.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B07SWNSXQN/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -571,7 +571,8 @@
             <details><summary>Is the Apex 9 TKL the same size as the Apex 9 Mini?</summary><p>No. The TKL keeps a dedicated function row, navigation block and arrows. The Mini uses a 60% layout. Check for the physical arrow cluster in the product photo if the seller uses both names.</p></details>
             <details><summary>Which Apex Pro should I choose for work and gaming?</summary><p>Choose full-size for daily number entry, TKL for dedicated arrows and F-keys with more mouse room, or Mini Wireless if you use those keys rarely. Check the generation separately. The Mini Wireless listing here uses OmniPoint 2.0, while the two Gen 3 examples use OmniPoint 3.0.</p></details>
         </section>
-        <script src="/key-counts.js?v=r3d1ac"></script>
+        <script src="/catalog-match.js?v=r3d1aq"></script>
+    <script src="/key-counts.js?v=r3d1ac"></script>
     <script>
         (() => {
             const input = document.getElementById('ss-search');
@@ -579,16 +580,16 @@
             const layout = document.getElementById('ss-layout');
             const cards = [...document.querySelectorAll('#hybrid-models article, #models article')];
             function filter() {
-                const tokens = KeyCounts.normalize(input.value.toLowerCase()).split(/[^a-z0-9%]+/).filter(Boolean);
+                const tokens = KeyCounts.normalize(CatalogMatch.localQuery(input.value).toLowerCase()).split(/[^a-z0-9%]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
                 let count = 0;
                 cards.forEach(card => {
                     const title = ((card.querySelector('h3').textContent + ' ' + Array.from(card.querySelectorAll('span.text-xs'), el => el.textContent).join(' ')) + ' ' + card.dataset.layout + ' ' + card.dataset.switch).toLowerCase();
-                    card.hidden = (series.value && series.value !== card.dataset.family) || (layout.value && layout.value !== card.dataset.layout) || !words.every(word =>
+                    card.hidden = (series.value && series.value !== card.dataset.family) || (layout.value && layout.value !== card.dataset.layout) || !(CatalogMatch.sameTitle(card.querySelector('h3').textContent, input.value) || words.every(word =>
                     KeyCounts.isCount(word) ? KeyCounts.matchesCard(card, word) :
                     /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(word)
                         ? (card.dataset.hybrid && word === 'blue' && words.includes('hybrid')) || (card.dataset.switchTerms || '').split(' ').includes(word)
-                        : title.split(/[^a-z0-9%]+/).some(token => token.startsWith(word)));
+                        : CatalogMatch.localToken(title, word, card.dataset)));
                     if (!card.hidden) count++;
                 });
                 document.getElementById('hybrid-models').hidden = document.getElementById('listing-1').hidden;

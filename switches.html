@@ -12853,7 +12853,7 @@
                     ${p.description && p.description[0] ? `<p class="text-gray-400 text-sm mb-3 ${p.condition ? "text-amber-200" : "line-clamp-3"}">${p.description[0]}</p>` : ''}
                     ${p.url && p.url.startsWith("https://www.amazon.com/") ? `
                     <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-2 bg-indigo-600 hover:bg-indigo-700 rounded-lg text-center text-sm font-semibold transition">
-                        Check Price on Amazon →
+                        ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
                     </a>
                     ` : `
                     <div class="block w-full py-2 bg-slate-700/60 rounded-lg text-center text-sm font-semibold text-slate-300">

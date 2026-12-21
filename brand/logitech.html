@@ -333,7 +333,7 @@
                 </div>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Condition check.</strong> Use Bluetooth for typing and USB-C for charging. Confirm the Mac key layout, included accessories and warranty.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B0CN1MS518/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -667,7 +667,7 @@
                 </div>
                 <p class="mb-4 text-sm leading-relaxed text-slate-300"><strong>Listing check.</strong> Confirm the condition, seller warranty and whether a Bolt receiver is included before ordering this bulk pack.</p>
                 <a rel="nofollow noopener" href="https://www.amazon.com/dp/B0FZMMNZ95/" target="_blank" class="mt-auto block w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center text-sm font-semibold transition">
-                    Check Price on Amazon →
+                    Check version on Amazon →
                 </a>
             </div>
         </article>
@@ -722,7 +722,8 @@
             <details><summary>Is MX Mechanical Mini quiet enough for shared desks?</summary><p>The Mini name describes the layout. Look for Tactile Quiet if a colleague sits nearby. The Clicky option makes an audible click, and even quieter switches can make noise when the keys bottom out.</p></details>
             <details><summary>Do all Logitech keyboards with a USB cable work over USB?</summary><p>A charging cable alone does not establish wired typing support. The G515 LIGHTSPEED TKL explicitly supports USB data. For MX Mechanical, plan on Bluetooth or Logi Bolt.</p></details>
         </section>
-        <script src="/key-counts.js?v=r3d1ac"></script>
+        <script src="/catalog-match.js?v=r3d1aq"></script>
+    <script src="/key-counts.js?v=r3d1ac"></script>
     <script>
         (() => {
             const input = document.getElementById('lg-search');
@@ -730,16 +731,16 @@
             const panel = document.getElementById('renewed');
             const cards = [...document.querySelectorAll('#models article, #renewed article')];
             function filter() {
-                const tokens = KeyCounts.normalize(input.value.trim().toLowerCase()).split(/\s+/);
+                const tokens = KeyCounts.normalize(CatalogMatch.localQuery(input.value).trim().toLowerCase()).split(/\s+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(w => /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(w)));
                 let count = 0, renewedCount = 0;
                 cards.forEach(card => {
                     const title = (card.querySelector('h3').textContent + ' ' + Array.from(card.querySelectorAll('span.text-xs'), el => el.textContent).join(' ')).toLowerCase();
-                    card.hidden = (series.value && series.value !== card.dataset.family) || !words.every(word =>
+                    card.hidden = (series.value && series.value !== card.dataset.family) || !(CatalogMatch.sameTitle(card.querySelector('h3').textContent, input.value) || words.every(word =>
                     KeyCounts.isCount(word) ? KeyCounts.matchesCard(card, word) :
                     /^(?:red|blue|brown|orange|yellow|green|purple|silver|linear|tactile|clicky)$/.test(word)
                         ? (card.dataset.switchTerms || '').split(' ').includes(word)
-                        : title.includes(word));
+                        : CatalogMatch.localToken(title, word, card.dataset)));
                     if (!card.hidden) {
                         count++;
                         if (panel.contains(card)) renewedCount++;

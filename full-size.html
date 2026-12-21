@@ -330,6 +330,7 @@
     });
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
+    <script src="/catalog-match.js?v=r3d1aq"></script>
     <script src="/product-quarantine.js?v=r3d1ao"></script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
 </head>
@@ -12847,7 +12848,7 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
                 </div>
                 ${p.amazon_asin === 'B0C8QYB8W6' ? '<a class="text-indigo-300 underline" href="/brand/razer.html">Compare Razer layouts</a>' : p.url && p.url.startsWith("https://www.amazon.com/") ? `
                 <a href="${p.url}" target="_blank" rel="nofollow noopener" class="block w-full py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl text-center font-semibold transition mb-2">
-                    Check Price on Amazon →
+                    ${p.reviewGrade === 'C' ? 'Check version on Amazon' : 'Check Price on Amazon'} →
                 </a>
                 ` : `
                 <div class="block w-full py-3 bg-slate-700/60 rounded-xl text-center font-semibold text-slate-300 mb-2">
@@ -12885,11 +12886,19 @@ const filtered = topProducts.filter(p => p.layout === 'Full Size' &&
             const labels = cards.map(card => Array.from(card.querySelectorAll('h3, span.text-xs'))
                 .map(el => el.textContent).join(' ').toLowerCase());
             function filterCatalog() {
-                const tokens = query.value.toLowerCase().trim().split(/\s+/);
+                const tokens = CatalogMatch.localQuery(query.value).trim().split(/[\s,–—/()|_-]+/).filter(Boolean);
                 const words = tokens.filter(t => !/^switch(es)?$/.test(t) || !tokens.some(ProductQuarantine.isSwitchWord));
                 let matches = 0;
                 cards.forEach((card, index) => {
-                    card.hidden = !words.every(word => ProductQuarantine.switchMatch(cardProducts.get(card), word) ?? labels[index].includes(word));
+                    const product = cardProducts.get(card);
+                    const flags = {
+                        magnetic: product.reviewGrade === 'B' && CatalogMatch.token(product.switch_type || '', 'he'),
+                        trimode: product.reviewGrade === 'B' && /bluetooth/i.test(product.connectivity) &&
+                            /2\.4/i.test(product.connectivity) && /wired/i.test(product.connectivity)
+                    };
+                    card.hidden = !CatalogMatch.sameTitle(product.name, query.value) &&
+                        !words.every(word => ProductQuarantine.switchMatch(product, word) ??
+                            CatalogMatch.localToken(labels[index], word, flags));
                     if (!card.hidden) matches++;
                 });
                 document.getElementById('catalog-status').textContent = matches
