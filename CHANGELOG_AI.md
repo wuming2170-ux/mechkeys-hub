@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-E12 production release
+
+Type: Approved production release
+Completed items:
+- Approved preview b73aa55 against main bd6016c after desktop and mobile checks. Preserved both preview pages and sitemap without changes.
+- Release scope covers the hot-swap buying guide and TKL vs 75% comparison at their existing URLs.
+Preview or Production: Production
+
 ### 2026-12-22 - R3-E12 switch compatibility and layout fit
 
 Type: Buying guide and comparison update
