@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-E6 production release
+
+Type: Approved production release
+Completed items:
+- Approved preview 4b587d8 for the silent switch comparison, Leopold, the 60% layout and the homepage.
+- Verified the release base against production 9c153a9. Kept the preview HTML, canonical paths and sitemap unchanged.
+Preview or Production: Production
+
 ### 2026-12-22 - R3-E6 search snippet audit
 
 Type: Search titles and descriptions
