@@ -1,7 +1,13 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-21
-Current Phase: R3-E4 新手、轴体和预算指南（Production）
+Current Phase: R3-E5 紧凑配列决策对比与长尾词（Preview）
+
+### R3-E5（2026-12-21）
+
+- 基于 fd86fdc。新增 60% vs 65%（方向键、选词、鼠标空间）和 65% vs 75%（F 行、调试与桌面纵深）。两页使用厂商铝框版规格，计算器为本地尺寸比较。Sitemap 48 → 50。
+- 仅把 K vs V vs Q 导向 /brand/keychron.html#series，不新增重复页。现有布局页继续承接单配列选购，/compare.html 保留商品对比功能。
+- 12 月 13–19 日 60%、65%、75% 页面曝光分别为 89、17、25，不能当作精确对比词的搜索量。上线后先查新页是否被抓取，再看同组 URL 的总点击和查询分布。
 
 ### R3-E4（2026-12-21）
 

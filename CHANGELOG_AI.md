@@ -6,6 +6,23 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-E5 production release
+
+Type: Approved production release
+Completed items:
+- Approved Preview fdd519e for release with the 60% vs 65% and 65% vs 75% comparisons, contextual links and 50 sitemap entries.
+- Verified both pages at 320px and 390px in Chrome, including table widths, desk fit limits and navigation between pages.
+Preview or Production: Production
+
+### 2026-12-21 - R3-E5 compact layout comparisons
+
+Type: Search content and internal links
+Completed items:
+- Added two static comparisons covering arrow layers, F keys, selection shortcuts, mouse clearance and desk depth. Included model-specific outlines, a local fit calculator, source links, visible FAQs and matching structured data.
+- Linked the guides from existing comparison, layout, buying guide and brand pages. Reused the Keychron series section and preserved the product comparison tool.
+- Added two canonical URLs to the sitemap without changing existing paths, purchase permissions or analytics.
+Preview or Production: Preview
+
 ### 2026-12-21 - R3-E4 production release
 
 Type: Approved production release
