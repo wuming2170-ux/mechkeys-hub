@@ -356,7 +356,9 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/product-quarantine.js?v=r3d1aw"></script>
-    <script defer src="/site-analytics.js?v=r3a2"></script>
+    <link rel="stylesheet" href="/decision-tools.css">
+    <script defer src="/decision-tools.js"></script>
+    <script defer src="/site-analytics.js?v=decision1"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -447,6 +449,7 @@
                     <h1 class="text-3xl md:text-5xl font-bold mb-4">Best 60% Mechanical Keyboards</h1>
                     <p class="text-xl text-gray-300 max-w-3xl mx-auto">A 60% keyboard leaves more room for your mouse by dropping the separate arrow keys and function row on most models. If you edit text as often as you play, try the arrow shortcuts below before choosing a board.</p>
                     <nav aria-label="On this page" class="flex flex-wrap justify-center gap-x-5 mt-5 text-cyan-200 font-semibold">
+                        <a class="py-3 hover:underline" href="#shortcut-lookup">Shortcut lookup</a>
                         <a class="py-3 hover:underline" href="#layout">Layout &amp; Fn map</a>
                         <a class="py-3 hover:underline" href="#arrow-keys">Arrow keys</a>
                         <a class="py-3 hover:underline" href="#picks">Four picks</a>
@@ -454,6 +457,33 @@
                     </nav>
                 </div>
 
+                
+<section class="mkh-choice" id="shortcut-lookup" aria-labelledby="lookup-heading">
+<span class="eyebrow">60% KEYBOARDS　/　QUICK LOOKUP</span>
+<h2 id="lookup-heading">Find arrow keys, Delete and Fn shortcuts</h2>
+<p>Pick the exact version. A 60% layout tells you which keys are missing, but the firmware decides how to reach them.</p>
+<form id="decision-form" data-tool="shortcut_lookup" hidden>
+<div class="controls">
+<label>Keyboard version<select name="device">
+<option value="rk61">RK61 · standard legends</option>
+<option value="k617">K617 Fizz · wired mechanical</option>
+<option value="k617he">K617 HE · magnetic with strap</option>
+<option value="mini">Apex Pro Mini Wireless</option>
+</select></label>
+<label>Command<select name="command"><option value="Up">Up arrow</option><option value="Left">Left arrow</option><option value="Down">Down arrow</option><option value="Right">Right arrow</option><option value="arrowsOn">Enable arrow mode</option><option value="arrowsOff">Disable arrow mode</option><option value="Delete">Delete</option><option value="?">Question mark (?)</option><option value="Home">Home</option><option value="End">End</option><option value="Insert">Insert</option><option value="PageUp">Page Up</option><option value="PageDown">Page Down</option><option value="PrintScreen">Print Screen</option><option value="ScrollLock">Scroll Lock</option><option value="Pause">Pause</option><option value="secondary">Secondary functions</option><option value="F1">F1</option><option value="F2">F2</option><option value="F3">F3</option><option value="F4">F4</option><option value="F5">F5</option><option value="F6">F6</option><option value="F7">F7</option><option value="F8">F8</option><option value="F9">F9</option><option value="F10">F10</option><option value="F11">F11</option><option value="F12">F12</option></select></label>
+</div>
+<button type="submit">Show shortcut →</button>
+</form>
+<div class="answer" id="decision-output" role="region" aria-label="Shortcut result" tabindex="-1"></div>
+<details><summary>Quick reference by model and mode</summary>
+<h3>RK61: why does slash move the cursor?</h3>
+<p>Use Fn + Enter to switch arrow mode. In arrow mode, / moves up and Fn + Right Shift + / types a question mark. With arrow mode off, use Shift + /. For Delete, try Fn + N or Fn + Backspace on the revision shown in the <a href="https://rkgamingstore.com/blogs/community/rk61-key-combinations" target="_blank" rel="noopener noreferrer">RK61 chart</a>.</p>
+<h3>Redragon K617 Fizz: arrows and F1–F12</h3>
+<p>On the wired mechanical version, hold Fn and use W, A, S or D for up, left, down or right. Fn with 1 through 0 gives F1 through F10. Use Fn with minus for F11 or equals for F12. See the <a href="https://media.s-bol.com/m05BEOKGYEA3/original.pdf" target="_blank" rel="noopener noreferrer">wired manual copy</a>. The <a href="https://redragonshop.com/blogs/product-download/fizz-k617-magnetic-switch" target="_blank" rel="noopener noreferrer">K617 magnetic version</a> has separate downloads.</p>
+<h3>Apex Pro Mini Wireless: using arrows in GG</h3>
+<p>Hold the SteelSeries key for side legends. With the <a href="https://steelseries.com/ja-jp/blog/how-to-enable-arrow-keys-on-apex-pro-mini" target="_blank" rel="noopener noreferrer">Mini Arrow Key profile</a> active, Right Shift moves up, Right Control moves right, SteelSeries Meta moves down and Right Windows moves left. Switch profiles to get those modifiers back.</p></details>
+<p class="minor">Need arrows while holding Shift to select text? <a href="/compare/60-vs-65-keyboard.html">Compare 60% and 65% keyboards →</a></p>
+</section>
                 <section class="layout-guide" id="layout" aria-labelledby="layout-title">
                     <h2 id="layout-title" class="text-3xl font-bold mb-3">60% keyboard layout explained</h2>
                     <p>On a typical 61-key US layout, the number row sits directly above QWERTY. There’s no separate F-row, arrow cluster, navigation block or number pad. Hold Fn to give selected keys a second job.</p>

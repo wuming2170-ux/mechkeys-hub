@@ -121,6 +121,25 @@
     bind([...costs,'limit','kit','assembled'], 'budget', () =>
       valid(costs) && text('total').startsWith('Total ') && 'calculated', true);
     bind(['daily'], 'layout_picker', () => text('layout-result') && 'recommendation');
+    const decisionId = path === '/60_percent.html' ? 'shortcut_lookup' :
+      path === '/silent-linear-vs-silent-tactile.html' ? 'silent_version' : null;
+    if (decisionId) {
+      const form = get('decision-form');
+      const output = get('decision-output');
+      document.addEventListener('change', ev => {
+        if (!ev.isTrusted || !form || ev.target.form !== form) return;
+        if (pending) settle();
+        last = null;
+        emit('tool_start', decisionId);
+      });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== form || !output) return;
+        const outcome = output.dataset.outcome;
+        if (outcome === 'empty' || outcome === (decisionId === 'shortcut_lookup' ? 'shortcut' : 'version')) {
+          use(decisionId, () => outcome);
+        }
+      });
+    }
     bind(['fn-map','map-zoom','compare-60','spaced75','pad-switch','kc-frame'], 'layout_map', () => 'diagram');
     bind(['position12','tech12','holes12','part12'], 'switch_fit', () => {
       if (!text('verdict12')) return;

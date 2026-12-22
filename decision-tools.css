@@ -1,0 +1,24 @@
+.mkh-choice{--accent:#7ce7dd;scroll-margin-top:105px;color:#edf5ff;background:linear-gradient(120deg,#12263c,#10192f 65%);border:1px solid #36516c;border-radius:20px;padding:clamp(15px,3vw,30px);margin:26px 0 40px;text-align:left;overflow-wrap:anywhere;font-size:16px;line-height:1.55}
+.mkh-choice *{box-sizing:border-box;min-width:0}
+.mkh-choice .eyebrow{font-size:12px;letter-spacing:.13em;font-weight:750;color:var(--accent)}
+.mkh-choice h2{margin:7px 0 10px;color:white;font-size:clamp(23px,3vw,32px);font-weight:750;line-height:1.2}
+.mkh-choice p{color:#c4d5e8;margin:8px 0 12px;line-height:1.55}
+.mkh-choice .controls,.mkh-choice .versions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px;margin:18px 0}
+.mkh-choice label{font-weight:650;font-size:14px;display:block}
+.mkh-choice select,.mkh-choice button{display:block;min-height:48px;width:100%;font-size:16px;border-radius:10px;padding:10px;cursor:pointer;background:#10192d;border:1px solid #53708d;margin-top:6px;color:#fff}
+.mkh-choice option{background:#10192d;color:white}
+.mkh-choice button{background:var(--accent);color:#0b2234;font-weight:750;border:0;width:auto;padding-inline:22px}
+.mkh-choice button:hover{background:#b4fff6}
+.mkh-choice :focus-visible{outline:3px solid #facc7c;outline-offset:3px}
+.mkh-choice .answer,.mkh-choice .versions>div{border:1px solid #3a5873;border-radius:14px;background:#0b1629;padding:16px;margin-top:16px}
+.mkh-choice .answer:empty{display:none}
+.mkh-choice .versions>div{margin:0}
+.mkh-choice h3{font-size:18px;font-weight:700;color:#fff;margin:0 0 8px}
+.mkh-choice kbd{background:#d4f7ef;color:#122035;border:1px solid #b7ede0;border-bottom:4px solid #75b2ab;font:bold 16px system-ui;padding:5px 10px;border-radius:8px;display:inline-block;margin:4px 0}
+.mkh-choice a{color:#90eaff;text-decoration:underline;text-underline-offset:3px}
+.mkh-choice .minor{color:#b1c7de;font-size:14px}
+.mkh-choice summary{padding:13px 0;cursor:pointer;font-weight:650}
+.mkh-choice details{margin-top:18px;border-top:1px solid #354761}
+.mkh-choice .sku{color:#ffcb85;font:bold 18px ui-monospace,monospace}
+.mkh-choice .answer:focus{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:640px){.mkh-choice button{width:100%}.mkh-choice .controls{grid-template-columns:1fr}.mkh-choice .answer{padding:12px}}

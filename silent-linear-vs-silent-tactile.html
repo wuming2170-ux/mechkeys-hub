@@ -266,7 +266,9 @@
         ]
     }
     </script>
-    <script defer src="/site-analytics.js?v=r3a2"></script>
+    <link rel="stylesheet" href="/decision-tools.css">
+    <script defer src="/decision-tools.js"></script>
+    <script defer src="/site-analytics.js?v=decision1"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-40 bg-slate-950 border-b border-white/10">
@@ -333,7 +335,7 @@
                         <strong class="text-white">Which is quieter?</strong> Neither type is always quieter. Silent linear switches give you a smooth press. Silent tactile switches add a bump without a deliberate click. If noise is your priority, compare how the keys sound when you release them, especially the spacebar.
                     </p>
                     <p class="text-gray-400 max-w-3xl mx-auto mt-4">
-                        <a class="text-cyan-300 underline underline-offset-4" href="#key-differences">Compare the feel</a> · <a class="text-cyan-300 underline underline-offset-4" href="#sound-examples">Hear a sound test</a> · <a class="text-amber-300 underline underline-offset-4" href="/silent.html">Find a quiet keyboard</a>
+                        <a class="text-cyan-300 underline underline-offset-4" href="#silent-versions">Find your version</a> · <a class="text-cyan-300 underline underline-offset-4" href="#key-differences">Compare the feel</a> · <a class="text-cyan-300 underline underline-offset-4" href="#sound-examples">Hear a sound test</a> · <a class="text-amber-300 underline underline-offset-4" href="/silent.html">Find a quiet keyboard</a>
                     </p>
                 </div>
 
@@ -370,6 +372,25 @@
                         </div>
                     </section>
 
+                    
+<section class="mkh-choice" id="silent-versions" aria-labelledby="versions-heading">
+<span class="eyebrow">VERSION CHECK　/　BE QUIET!</span>
+<h2 id="versions-heading">DARK MOUNT or LIGHT MOUNT: which silent switch version?</h2>
+<p>Choose smooth travel or a tactile bump, then check the article number. Orange and Black describe the switches here. A black case alone cannot identify the feel.</p>
+<form id="decision-form" data-tool="silent_version" hidden>
+<div class="controls">
+<label>Keyboard family<select name="board"><option value="both">Both families</option><option>DARK MOUNT</option><option>LIGHT MOUNT</option></select></label>
+<label>Switch feel<select name="feel"><option value="both">Compare both</option><option value="linear">Smooth · linear</option><option value="tactile">Bump · tactile</option></select></label>
+<label>Regional layout<select name="region"><option value="us">US ANSI</option><option value="other">Other or unsure</option></select></label></div>
+<button type="submit">Find my version →</button>
+</form>
+<div class="answer" id="decision-output" role="region" aria-label="Version result" tabindex="-1"></div>
+<details><summary>US ANSI article numbers and desk fit</summary>
+<h3>DARK MOUNT</h3><p><a href="https://www.bequiet.com/en-us/products/dark-mount-silent-linear-us-ansi" target="_blank" rel="noopener noreferrer">BT001US</a> is silent linear. <a href="https://www.bequiet.com/en-us/products/dark-mount-silent-tactile-us-ansi" target="_blank" rel="noopener noreferrer">BT002US</a> is silent tactile. Allow 456 mm of width and 256 mm of depth with the palm rest.</p>
+<h3>LIGHT MOUNT</h3><p><a href="https://www.bequiet.com/en-us/products/light-mount-silent-linear-us-ansi" target="_blank" rel="noopener noreferrer">BT003US</a> is silent linear. <a href="https://www.bequiet.com/en-us/products/light-mount-silent-tactile-us-ansi" target="_blank" rel="noopener noreferrer">BT004US</a> is silent tactile. Allow 461 mm of width and 212 mm of depth with the palm rest.</p>
+<p>With 230 mm of desk depth, only LIGHT MOUNT fits with its palm rest. Leave extra space for the cable. Confirm the regional suffix before comparing prices.</p></details>
+<p class="minor">Choosing for a shared room? <a href="/silent.html">Explore quiet keyboards →</a>　Replacing switches? <a href="/guide-hot-swap.html">Check socket compatibility →</a></p>
+</section>
                     <section id="how-silent-switches-reduce-noise" class="content-panel p-6 md:p-8">
                         <h2>How Silent Switches Reduce Noise</h2>
                         <p>

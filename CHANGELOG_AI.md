@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - 60% shortcut lookup and silent version selector (Preview)
+Type: Tools, SEO and analytics
+Completed items:
+- Integrated version-specific keyboard shortcuts and US ANSI silent switch selection in the two existing pages. Four contextual links. Static references remain available without JS.
+- Consent-gated shortcut_lookup and silent_version milestones. Unknown mappings and regional mismatch remain empty outcomes. No affiliate, metadata or sitemap changes.
+Preview or Production: Preview only, pending scheduled review.
+
 ### 2026-12-22 - R3-F1-A production release
 
 Type: Approved production release
