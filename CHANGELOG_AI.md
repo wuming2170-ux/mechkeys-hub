@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-F1-A tool measurement
+
+Type: Analytics and consent
+Completed items:
+- Added consent-gated tool starts, first results, empty matches, next actions and three-product comparison depth to the shared script. Expanded the isolated preview counter.
+- Documented coverage, consent renewal, pending GA4 dimensions and production verification in PROJECT_CONTEXT.md.
+Preview or Production: Preview
+
 ### 2026-12-22 - R3-E12 production release
 
 Type: Approved production release

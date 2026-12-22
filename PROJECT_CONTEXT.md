@@ -1,7 +1,15 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-22
-Current Phase: R3-E6 搜索标题与描述测试（Preview）
+Current Phase: R3-F1-A 工具行为统计（Preview）
+
+### R3-F1-A（2026-12-22，Preview）
+
+- 数据流 16575543359，G-0F2Y8C8SJN 与生产一致。12/22 检查时 GA4 显示过去 48 小时未收到数据。已注册事件维度 asin、page_type，未修改后台。发布前需单独确认注册事件范围的 tool_id、result_type、next_type。生产发布后再核验授权会话的实时报告与后续标准报告，空白不等于无人使用。
+- 访问预览路径加 #analytics-test 模拟，不加载 Google 代码。正式站保留原拒绝，扩大用途前重新获取旧版同意。依旧尊重 DNT、GPC、撤回和跨标签页停用。新参数只传固定分类，不含输入文本、型号选择、金额或宽高。授权变更前后单独观察覆盖率。
+- 每次文档加载按工具各记录一次 tool_start（主动操作）、tool_result（首次有效反馈）、tool_empty（首次无匹配）、tool_next（最近有效工具结果之后首次内容链接点击）、compare_three（首次生成三款对比）。同页工具重复计算不增加分母，重载后需重新操作。空结果可纠正，不算完成。两款生成对比即完成，三款额外计深度。站内搜索只统计当前页主动输入/提交，初始 q 和预填值不计。内部跳转按目标页类型归类，Amazon 意向独立保留，点击不保证到达、购买或订单。
+- 报告按相同日期、页面路径与 tool_id 的事件次数计算。完成率 = tool_result / tool_start，后续行动率 = tool_next / tool_result，空结果触达率 = tool_empty / tool_start，三款比较率 = compare_three / compare 的 tool_result。分母为零留空。多工具页面不可只按 URL 归因。result_type 是当前事件的结果类别，不是会话 ID。仅支持同页阶段统计，跨页分析用 GA4 路径探索。
+- 覆盖 layout_picker、layout_map、desk_fit、budget、switch_fit、brand_directory、brand_filter、catalog_filter、search、switch_filter、compare。将来新增工具在 trackTools 内映射固定 ID 和结果枚举。修改表单、结果提示、比较表或筛选器时同步回归。
 
 ### R3-E6（2026-12-22）
 
