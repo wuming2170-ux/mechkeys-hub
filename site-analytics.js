@@ -9,7 +9,7 @@
   if (window.mkhAnalyticsLoaded || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   window.mkhAnalyticsLoaded = true;
 
-  const key = 'mkh-analytics-v1';
+  const key = 'mkh-analytics-v1'; // Keep previous declines. Renew opt-in for expanded measurement.
   const path = location.pathname === '/index.html' ? '/' : location.pathname;
   const title = path === '/search.html' ? 'Search Results | MechKeys Hub' : document.title;
   let referrer = '';
@@ -22,7 +22,7 @@
   const panel = document.createElement('section');
   panel.setAttribute('aria-label', 'Analytics preferences');
   panel.style.cssText = 'position:fixed;bottom:12px;left:12px;z-index:9999;background:#111b30;color:white;padding:16px;max-width:min(430px,100% - 24px);box-sizing:border-box;border:1px solid #536682;border-radius:14px;box-shadow:0 5px 24px #0005;font:14px/1.5 system-ui;max-height:80vh;overflow:auto';
-  panel.innerHTML = '<strong>Allow optional analytics?</strong><p style="margin:6px 0 12px">We use Google Analytics cookies to measure visits, referral sites and which Amazon links you see and click. You can change your choice below in Analytics settings.</p>';
+  panel.innerHTML = '<strong>Allow optional analytics?</strong><p style="margin:6px 0 12px">We use Google Analytics cookies to measure visits, referral sites, tool use, comparisons, next steps and which Amazon links you see and click. Tool events omit search text and entered measurements. You can change your choice below in Analytics settings.</p>';
   const settings = document.createElement('button');
   settings.type = 'button';
   settings.style.cssText = 'display:block;margin:12px auto;color:#bfdbfe;text-decoration:underline;font:14px system-ui;background:#111b30;padding:8px;border-radius:6px';
@@ -30,24 +30,181 @@
   (document.querySelector('footer') || document.body).append(settings);
   const status = document.createElement('output');
   if (test) {
-    status.style.cssText = 'position:fixed;top:0;left:0;background:#111b30;color:white;padding:6px;font:12px system-ui;z-index:9998;pointer-events:none';
+    status.style.cssText = 'position:fixed;top:0;left:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;background:#111b30;color:white;padding:6px;font:12px system-ui;z-index:9998;pointer-events:none';
     status.textContent = 'Local test · no data sent';
     document.body.append(status);
   }
   document.body.append(panel);
   settings.onclick = () => { panel.hidden = false; panel.querySelector('button').focus(); };
 
-  const counts = { page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0 };
+  const counts = { page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0,
+    tool_start: 0, tool_result: 0, tool_next: 0, tool_empty: 0, compare_three: 0 };
   function tag() {
     if (test) {
       if (arguments[0] === 'event') {
         counts[arguments[1]]++;
         status.textContent = 'Test only · Views ' + counts.page_view + ' · Seen ' + counts.amazon_impression +
-          ' · First ' + counts.amazon_first_click + ' · Clicks ' + counts.amazon_click + ' ' + (arguments[2].asin || '');
+          ' · First ' + counts.amazon_first_click + ' · Clicks ' + counts.amazon_click + ' ' + (arguments[2].asin || '') +
+          ' · Start ' + counts.tool_start + ' · Result ' + counts.tool_result + ' · Next ' + counts.tool_next +
+          ' · Empty ' + counts.tool_empty + ' · Three ' + counts.compare_three +
+          ' · ' + [arguments[2].tool_id, arguments[2].result_type, arguments[2].next_type].filter(Boolean).join(' / ');
       }
       return;
     }
     (window.dataLayer ||= []).push(arguments);
+  }
+
+  // First milestones per tool per document. Only fixed categories leave the page.
+  function trackTools() {
+    const get = id => document.getElementById(id);
+    const sent = new Set();
+    let last = null, timer, pending;
+    function emit(name, tool, result, next) {
+      const key = name + ':' + tool;
+      if (!active || sent.has(key)) return;
+      sent.add(key);
+      const params = { ...page, page_type: type, tool_id: tool };
+      if (result) params.result_type = result;
+      if (next) params.next_type = next;
+      tag('event', name, params);
+    }
+    function settle() {
+      clearTimeout(timer);
+      const task = pending;
+      pending = null;
+      if (!task || !active) return;
+      const { tool, read } = task;
+      const result = read();
+      if (!result) return;
+      if (result === 'empty') {
+        emit('tool_empty', tool, result);
+        return;
+      }
+      last = { tool, result };
+      emit('tool_result', tool, result);
+      if (result === 'three_boards') emit('compare_three', tool, result);
+    }
+    function use(tool, read, delay = 0) {
+      if (!active) return;
+      if (pending && pending.tool !== tool) settle();
+      clearTimeout(timer);
+      last = null;
+      emit('tool_start', tool);
+      pending = { tool, read };
+      if (delay) timer = setTimeout(settle, delay);
+      else settle();
+    }
+    const value = id => get(id)?.value?.trim();
+    const text = id => get(id)?.textContent?.trim() || '';
+    const valid = ids => ids.every(id => value(id) && get(id).validity.valid &&
+      get(id).getAttribute('aria-invalid') !== 'true');
+    function bind(ids, tool, read, debounce = false) {
+      for (const id of ids) {
+        const el = get(id);
+        if (!el) continue;
+        const typing = el.tagName === 'INPUT' && el.type !== 'checkbox';
+        const eventName = el.tagName === 'BUTTON' ? 'click' : typing ? 'input' : 'change';
+        // Bubble after the page's own renderer, even when the renderer was bound later.
+        document.addEventListener(eventName, ev => {
+          if (!ev.isTrusted || ev.isComposing || !el.contains(ev.target)) return;
+          use(tool, read, typing && debounce ? 450 : 0);
+        });
+      }
+    }
+    function calculator(ids, out, tool) {
+      bind(ids, tool, () => valid(ids) && text(out) && 'calculated', true);
+    }
+    calculator(['width-clear','width-case','width-mouse'], 'fit', 'desk_fit');
+    calculator(['width-mm','depth-mm'], 'answer', 'desk_fit');
+    calculator(['wide12','deep12'], 'room12', 'desk_fit');
+    const costs = ['board','packs','caps','fees'];
+    bind([...costs,'limit','kit','assembled'], 'budget', () =>
+      valid(costs) && text('total').startsWith('Total ') && 'calculated', true);
+    bind(['daily'], 'layout_picker', () => text('layout-result') && 'recommendation');
+    bind(['fn-map','map-zoom','compare-60','spaced75','pad-switch','kc-frame'], 'layout_map', () => 'diagram');
+    bind(['position12','tech12','holes12','part12'], 'switch_fit', () => {
+      if (!text('verdict12')) return;
+      if (value('position12') === 'fixed') return 'fixed';
+      if (value('position12') !== 'socket') return;
+      if (value('tech12') === 'special') return 'check_maker';
+      if (value('tech12') !== 'mx') return;
+      const part = value('part12'), board = value('holes12');
+      if (part === 'other') return 'mismatch';
+      if (!part || !board) return;
+      return board === '3' && part === '5' ? 'mismatch' : 'pin_pattern';
+    });
+    function filter(ids, output, tool) {
+      bind(ids, tool, () => {
+        if (!ids.some(value)) return;
+        const summary = text(output);
+        if (/^No matches/.test(summary)) return 'empty';
+        if (/^(Showing )?[1-9]\d* of /.test(summary)) return 'matches';
+      }, true);
+    }
+    filter(['catalog-query'], 'catalog-status', 'catalog_filter');
+    filter(['brand-query'], 'brand-status', 'brand_directory');
+    for (const prefix of ['kc','lg','rz','cs','ss']) {
+      const ids = ['query','search','series-filter','series','switch','layout']
+        .map(suffix => prefix + '-' + suffix).filter(get);
+      if (ids.length) filter(ids, prefix + '-count', 'brand_filter');
+    }
+    if (path === '/search.html') {
+      // Ignore initial q, unrendered results and errors. Never send the term.
+      function searchResult() {
+        if (!value('search-input')) return;
+        const match = /^Found (\d+) catalog results?(?: and (\d+) guide picks?)? for /.exec(text('search-summary'));
+        if (match) return Number(match[1]) ? 'matches' : Number(match[2]) ? 'guides' : 'empty';
+      }
+      bind(['search-input'], 'search', searchResult, true);
+      document.addEventListener('submit', ev => {
+        if (ev.isTrusted && ev.target.id === 'search-page-form' && value('search-input')) use('search', searchResult);
+      });
+    }
+    function comparison() {
+      const count = document.querySelectorAll('#compareHead th').length - 1;
+      if (!get('compareSection')?.classList.contains('hidden') && get('compareBody')?.rows.length) {
+        if (count === 2) return 'two_boards';
+        if (count === 3) return 'three_boards';
+      }
+    }
+    function follow(ev) {
+      if (!active || !ev.isTrusted || ev.defaultPrevented || ev.button !== (ev.type === 'click' ? 0 : 1)) return;
+      const target = ev.target;
+      if (path === '/compare.html' && target.closest('.product-select-btn')) {
+        use('compare', comparison);
+        return;
+      }
+      if (target.closest('#brand-reset,#kc-clear,#lg-clear,#rz-clear,#cs-clear,#ss-clear,button[onclick="clearComparison()"]')) {
+        clearTimeout(timer);
+        pending = last = null;
+        return;
+      }
+      const link = target.closest('a[href]');
+      if (!link || link.closest('header,footer,nav') || link.getAttribute('aria-disabled') === 'true') return;
+      const url = new URL(link.href, location.href);
+      if (path === '/switches.html' && link.matches('[data-filter],a[href="#renewed"]')) {
+        if (ev.type !== 'click' || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+        use('switch_filter', () => {
+          if (location.hash !== url.hash) return;
+          if (get('no-products') && !get('no-products').classList.contains('hidden')) return 'empty';
+          if (get('keyboard-grid')?.childElementCount) return 'matches';
+        }, 150);
+        return;
+      }
+      if (pending && pending.tool !== 'search') settle();
+      if (!last) return;
+      let next;
+      if (/^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\/$/.test(link.href)) next = 'amazon';
+      else if (url.origin === location.origin && url.pathname !== path) {
+        const to = url.pathname;
+        next = to === '/compare.html' ? 'compare' : to.startsWith('/compare/') ? 'comparison' :
+          to.startsWith('/guide') ? 'guide' : to.startsWith('/brand/') ? 'brand' :
+          to === '/search.html' ? 'search' : to === '/' ? 'home' : 'catalog';
+      }
+      if (next) emit('tool_next', last.tool, last.result, next);
+    }
+    document.addEventListener('click', follow);
+    document.addEventListener('auxclick', follow);
   }
 
   function start() {
@@ -67,6 +224,7 @@
       script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
       document.head.append(script);
     }
+    trackTools();
     const seen = new Set(), clicked = new Set();
     const selector = 'a[href^="https://www.amazon.com/dp/"]';
     function record(link, click) {
@@ -125,7 +283,7 @@
   function choose(allow) {
     panel.hidden = true;
     if (!test) {
-      try { localStorage.setItem(key, allow ? 'yes' : 'no'); } catch {}
+      try { localStorage.setItem(key, allow ? 'yes-tools' : 'no'); } catch {}
     }
     if (allow) start();
     else if (active) {
@@ -154,15 +312,15 @@
   }
   if (!test) {
     window.addEventListener('storage', event => {
-      if (active && (event.key === key || event.key === null) && event.newValue !== 'yes') choose(false);
+      if (active && (event.key === key || event.key === null) && event.newValue !== 'yes-tools') choose(false);
     });
   }
   let saved;
   if (!test) {
     try { saved = localStorage.getItem(key); } catch {}
   }
-  if (saved === 'yes' || saved === 'no') {
+  if (saved === 'yes-tools' || saved === 'no') {
     panel.hidden = true;
-    if (saved === 'yes') start();
+    if (saved === 'yes-tools') start();
   }
 })();
