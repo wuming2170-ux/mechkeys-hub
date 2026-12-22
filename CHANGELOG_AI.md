@@ -6,6 +6,23 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-E6 production release
+
+Type: Approved production release
+Completed items:
+- Approved preview 4b587d8 for the silent switch comparison, Leopold, the 60% layout and the homepage.
+- Verified the release base against production 9c153a9. Kept the preview HTML, canonical paths and sitemap unchanged.
+Preview or Production: Production
+
+### 2026-12-22 - R3-E6 search snippet audit
+
+Type: Search titles and descriptions
+Completed items:
+- Audited 50 sitemap entries against GSC web results through December 20. Recorded page baselines and query limitations in PROJECT_CONTEXT.md.
+- Revised titles, descriptions and social metadata for silent switches, Leopold, the 60% layout and home. Aligned homepage structured descriptions and removed obsolete review keywords.
+- Kept URLs, canonicals, visible copy, analytics and product logic intact. Left the recently rebuilt brand directory and guides unchanged.
+Preview or Production: Preview
+
 ### 2026-12-22 - R3-E5 production release
 
 Type: Approved production release
