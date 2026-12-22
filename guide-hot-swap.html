@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hot-Swap vs Soldered Keyboards: Should You Buy Hot-Swappable? | MechKeysHub</title>
-    <meta name="description" content="Learn how hot-swappable mechanical keyboards work, when you might want one and what to check before changing switches without soldering.">
+    <title>Hot-Swap vs Soldered Keyboards: 3-Pin and 5-Pin Fit</title>
+    <meta name="description" content="Is a hot-swappable keyboard worth it? Check 3-pin vs 5-pin switch fit, partial hot-swap and magnetic switch compatibility before buying a replacement.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="guide: hot swap, mechanical keyboard, review">
@@ -13,8 +13,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/guide-hot-swap.html">
-    <meta property="og:title" content="Hot-Swap vs Soldered Keyboards: Should You Buy Hot-Swappable? | MechKeysHub">
-    <meta property="og:description" content="Learn how hot-swappable mechanical keyboards work, when you might want one and what to check before changing switches without soldering.">
+    <meta property="og:title" content="Hot-Swap vs Soldered Keyboards: 3-Pin and 5-Pin Fit">
+    <meta property="og:description" content="Is a hot-swappable keyboard worth it? Check 3-pin vs 5-pin switch fit, partial hot-swap and magnetic switch compatibility before buying a replacement.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/guide-hot-swap.html">
-    <meta name="twitter:title" content="Hot-Swap vs Soldered Keyboards: Should You Buy Hot-Swappable? | MechKeysHub">
-    <meta name="twitter:description" content="Learn how hot-swappable mechanical keyboards work, when you might want one and what to check before changing switches without soldering.">
+    <meta name="twitter:title" content="Hot-Swap vs Soldered Keyboards: 3-Pin and 5-Pin Fit">
+    <meta name="twitter:description" content="Is a hot-swappable keyboard worth it? Check 3-pin vs 5-pin switch fit, partial hot-swap and magnetic switch compatibility before buying a replacement.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -277,7 +277,7 @@
         {
             "@type": "ListItem",
             "position": 2,
-            "name": "Guide Hot Swap",
+            "name": "Hot-Swap vs Soldered",
             "item": "https://mechkeyshub.com/guide-hot-swap.html"
         }
     ]
@@ -298,6 +298,46 @@
 }
     </script>
     <script defer src="/site-analytics.js?v=r3a2"></script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Can I change switches on a soldered keyboard?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with desoldering and resoldering skills or a repair service. A switch puller alone can damage a soldered board."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does hot-swap change the sound of a keyboard?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The socket alone does not tell you how loud the board will be. Compare the switches, plate, case, keycaps and stabilizers on the exact builds."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Do all hot-swappable keyboards take any switch?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Check the position, technology, socket family and PCB holes. Even switches with the same pin count can have different footprints."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is hot-swap worth it for gaming?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It helps if you want to experiment with the feel of movement keys. The socket alone does not determine input latency or add rapid trigger."
+            }
+        }
+    ]
+}
+    </script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -349,7 +389,7 @@
                 <ol class="flex items-center gap-2 text-base text-gray-400">
                     <li><a href="/" class="hover:text-white transition">Home</a></li>
                     <li><i class="fas fa-chevron-right text-xs md:text-xs"></i></li>
-                    <li class="text-white" id="breadcrumb-current">Guide: hot swap</li>
+                    <li class="text-white" id="breadcrumb-current">Hot-Swap vs Soldered</li>
                 </ol>
             </nav>
 
@@ -381,125 +421,115 @@
         });
     </script>
 <style>
-    </style>
+.fit12{--a:#67e8f9;--b:#334155;color:#e2e8f0;line-height:1.7;scroll-margin-top:7rem;min-width:0;overflow-wrap:anywhere}
+.fit12 :is(h2,h3,section){scroll-margin-top:7rem}
+.fit12 a{color:var(--a);text-decoration:underline;text-underline-offset:.2em}
+.fit12 .panel12{background:#101c30;border:1px solid var(--b);border-radius:16px;padding:clamp(15px,3vw,24px);margin:1rem 0}
+.fit12 .row12{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;margin:1rem 0}
+.fit12 .row12 .panel12{margin:0}
+.fit12 h3,.fit12 strong,.fit12 label{font-weight:700;color:#f8fafc}
+.fit12 h3{font-size:1.16rem;margin:1.3rem 0 .5rem}
+.fit12 .panel12 h3:first-child{margin-top:0}
+.fit12 .panel12 p:last-child{margin-bottom:0}
+.fit12 :is(select,input){display:block;width:100%;min-width:0;margin-top:6px;padding:.65rem;border:1px solid #64748b;border-radius:9px;background:#0b1220;color:white;font:inherit;font-size:1rem}
+.fit12 output{display:block;color:#99f6e4;font-weight:600}
+.fit12 :focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+.fit12 [hidden]{display:none!important}
+.fit12 .lines12{margin:1rem 0;border-block:1px solid var(--b)}
+.fit12 .lines12>div{display:grid;grid-template-columns:1fr 2fr;gap:1em;padding:14px 0}
+.fit12 .lines12>div+div{border-top:1px solid var(--b)}
+@media(max-width:580px){.fit12 .lines12>div{grid-template-columns:1fr;gap:3px}.fit12 h1{font-size:2rem!important}}
+</style>
 
 <main class="max-w-4xl mx-auto px-4 py-10">
-        <article class="guide-content">
-            <header class="mb-8">
-                <span class="text-pink-400 text-sm font-semibold uppercase tracking-wider">Modding</span>
-                <h1 class="text-4xl font-bold mt-2 mb-4">Hot-Swap vs Soldered: Future-Proof Your Board</h1>
-                <p class="text-slate-300 text-lg">Hot-swappable keyboards let you change switches without soldering. For beginners and enthusiasts alike, this feature is incredibly valuable.</p>
+        <article class="guide-content fit12">
+            <header>
+                <span class="text-teal-300 text-sm font-bold uppercase tracking-wider">Buying guide · Switch compatibility</span>
+                <h1 class="text-4xl font-bold mt-2 mb-4">Hot-Swap vs Soldered Keyboards: Is Hot-Swap Worth It?</h1>
+                <p>Choose hot-swap if you want to try a quieter switch or replace a worn key without soldering. Choose a soldered board if you already like its switches and the price or layout suits you better. Before paying extra, check whether the keys you want to change actually accept the switches you want to buy.</p>
+                <p><a href="#fit-check">Check switch fit</a> · <a href="#pins">3-pin vs 5-pin</a> · <a href="#swap">Changing a switch</a> · <a href="#questions">FAQ</a></p>
             </header>
-
-<section>
-                <h2>What is Hot-Swapping?</h2>
-                <p>Normally, switches are soldered directly to the keyboard's circuit board. To change switches, you'd need to desolder the old ones and solder new ones — a process requiring specialized tools and skills.</p>
-                <p>Hot-swappable keyboards use special sockets (like Millmax or Kailh sockets) that hold the switches in place WITHOUT soldering. You can pull a switch out and push a new one in with just your fingers.</p>
-            </section>
-
-            <div class="grid md:grid-cols-2 gap-6 my-8">
-                <div class="bg-green-900/30 rounded-xl p-5 border border-green-500/30">
-                    <h2 class="!mt-0 text-xl font-bold mb-3 text-green-300">✅ Hot-Swap Advantages</h2>
-                    <ul class="text-slate-300 text-sm space-y-2">
-                        <li>🔧 <strong>Easy switch changes</strong> — No tools needed</li>
-                        <li>🧪 <strong>Try before you commit</strong> — Test different switches</li>
-                        <li>🔋 <strong>Easy replacement</strong> — Swap broken switches instantly</li>
-                        <li>📈 <strong>Resale value</strong> — More versatile, sells easier</li>
-                        <li>🎨 <strong>Experimentation</strong> — Mix different switches per key</li>
-                    </ul>
-                </div>
-                <div class="bg-amber-900/30 rounded-xl p-5 border border-amber-500/30">
-                    <h2 class="!mt-0 text-xl font-bold mb-3 text-amber-300">⚠️ Hot-Swap Trade-offs</h2>
-                    <ul class="text-slate-300 text-sm space-y-2">
-                        <li>💰 <strong>Usually costs more</strong> — Sockets add to manufacturing cost</li>
-                        <li>⚡ <strong>Slightly less stable</strong> — Sockets can loosen over time</li>
-                        <li>🎯 <strong>Fewer socket options</strong> — May limit some premium switches</li>
-                        <li>🔌 <strong>Not all boards offer it</strong> — Choice is more limited</li>
-                    </ul>
-                </div>
-            </div>
-
             <section>
-                <h2>Do You Actually Need Hot-Swap?</h2>
-
-                <h3>You Probably Want Hot-Swap If:</h3>
-                <ul>
-                    <li>🤔 You're new to mechanical keyboards and don't know which switches you like</li>
-                    <li>💡 You want to experiment with different switch types over time</li>
-                    <li>🔧 You might want to replace switches if they break</li>
-                    <li>🎮 You're a gamer who wants different switches for different games</li>
-                    <li>🌟 You like customizing your setup</li>
-                </ul>
-
-                <h3>You Might Not Need Hot-Swap If:</h3>
-                <ul>
-                    <li>✅ You've used mechanical keyboards for years and know exactly what you want</li>
-                    <li>💰 You're on an extremely tight budget and every dollar counts</li>
-                    <li>🔒 You buy a board with switches you'll be happy with for years</li>
-                    <li>🛠️ You're comfortable with soldering and want the most stable connection</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>Types of Hot-Swap Sockets</h2>
-            <p>Before ordering a replacement set, <a class="text-teal-300 underline" href="/guide-switches.html#compatibility">match the switch technology and socket</a>. A similar stem shape alone cannot confirm compatibility.</p>
-
-                <h3>Kailh/Similar MX-Style Sockets</h3>
-                <p>The most common type. Works with 3-pin and 5-pin MX-compatible switches. Added stability over soldered. Most budget hot-swap boards use these.</p>
-
-                <h3>Millmax Sockets</h3>
-                <p>Premium spring-loaded sockets. Used in higher-end boards. Provides the best contact and long-term reliability. Allows 3-pin switches to fit perfectly without trimming.</p>
-
-                <h3>Integrated (Board-Specific)</h3>
-                <p>Some boards have proprietary hot-swap systems designed specifically for that board. These can offer excellent stability but limit your switch choices.</p>
-            </section>
-
-            <section>
-                <h2>Switch Pin Compatibility</h2>
-                <div class="bg-slate-800/50 rounded-xl p-5 border border-white/10 overflow-x-auto">
-                    <table class="w-full text-sm">
-                        <thead>
-                            <tr class="text-left text-slate-400 border-b border-white/10">
-                                <th class="pb-3">Socket Type</th>
-                                <th class="pb-3">3-Pin Switches</th>
-                                <th class="pb-3">5-Pin Switches</th>
-                            </tr>
-                        </thead>
-                        <tbody class="text-slate-300">
-                            <tr class="border-b border-white/5">
-                                <td class="py-2">Kailh Socket</td>
-                                <td class="text-green-400">✅ Works (may need trimming)</td>
-                                <td class="text-green-400">✅ Works directly</td>
-                            </tr>
-                            <tr class="border-b border-white/5">
-                                <td class="py-2">Millmax</td>
-                                <td class="text-green-400">✅ Works perfectly</td>
-                                <td class="text-green-400">✅ Works perfectly</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                <h2>What does hot-swappable mean?</h2>
+                <p>On a conventional mechanical keyboard, the switch has two metal contacts. A hot-swap socket grips them so you can remove the switch with a puller. A soldered board uses solder joints that must be desoldered first. A removable keycap tells you nothing about the connection underneath.</p>
+                <div class="row12">
+                    <div class="panel12"><h3>First keyboard</h3><p>Unsure about linear versus tactile? A compatible hot-swap board lets you test a few switches on the letter keys before paying for a whole set. Start with a <a href="/guide-switches.html">switch feel comparison</a>.</p></div>
+                    <div class="panel12"><h3>Shared office</h3><p>If the spacebar rattles, a new switch may leave the stabilizer noise unchanged. Try the <a href="/silent-linear-vs-silent-tactile.html">silent switch sound samples</a> before budgeting for a full swap.</p></div>
+                    <div class="panel12"><h3>Fixed budget</h3><p>Compare the board plus switches, shipping and tools with a soldered board that already has your preferred switch. If the total forces you to give up the layout you need, keep the layout.</p></div>
                 </div>
             </section>
-
-            <section>
-                <h2>Popular Hot-Swap Boards</h2>
-                <p>Most modern boards above $40 offer hot-swap. Some standout options:</p>
-                <ul>
-                    <li>🔴 <strong>AULA F99 / F75</strong> — Affordable, quality hot-swap</li>
-                    <li>🔴 <strong>Redragon K668 / K689</strong> — Budget hot-swap options</li>
-                    <li>🔴 <strong>SOLAKAKA A75</strong> — Great value gasket mount with hot-swap</li>
-                    <li>🔴 <strong>RK ROYAL KLUDGE RK98</strong> — Popular tri-mode with hot-swap</li>
-                </ul>
-            </section>
-
-            <section class="mt-8">
-                <div class="bg-indigo-900/30 rounded-xl p-6 border border-indigo-500/30">
-                    <h2 class="!mt-0 text-indigo-300">Our Recommendation</h2>
-                    <p class="mb-3"><strong>Get a hot-swappable board if you can afford it.</strong> The ability to change switches is invaluable, especially for your first mechanical keyboard. You don't have to commit to one switch type forever.</p>
-                    <p class="mb-0">Most boards in our <a href="best-value.html" class="text-indigo-400 hover:underline">Best Value</a> section are hot-swappable. <a href="compare.html" class="text-indigo-400 hover:underline">Compare them here →</a></p>
+            <section id="fit-check">
+                <h2>How do I know if my keyboard is hot-swappable?</h2>
+                <p>Look up the model code and revision on the underside label. Match them to the maker’s manual and the exact order option. Look for “hot-swappable” and a list of supported switches. A listing that only says “mechanical” or “replaceable keycaps” leaves the switch attachment unknown. Never test it by pulling on a switch.</p>
+                <p>Check the socket map, too. A board with swappable WASD keys alone will not let you replace a failing Enter switch. For partial hot-swap, check each intended position separately.</p>
+                <div class="panel12" id="switch-check" hidden>
+                    <h3>Can I swap this key?</h3>
+                    <p>Use the manufacturer’s specifications for one key position. This check identifies the next step, not a verified match for a particular model.</p>
+                    <div class="row12">
+                        <label>Target position<select id="position12"><option value="">Not confirmed</option><option value="fixed">Soldered or fixed</option><option value="socket">Confirmed swappable</option></select></label>
+                        <label>Board technology<select id="tech12"><option value="">Not confirmed</option><option value="mx">Standard MX mechanical</option><option value="special">Optical, magnetic or low-profile</option></select></label>
+                        <label>MX board support<select id="holes12"><option value="">Not confirmed</option><option value="3">3-pin only</option><option value="5">3-pin and 5-pin</option></select></label>
+                        <label>Replacement switch<select id="part12"><option value="">Not confirmed</option><option value="3">3-pin standard MX</option><option value="5">5-pin standard MX</option><option value="other">Other technology</option></select></label>
+                    </div>
+                    <output for="position12 tech12 holes12 part12" aria-live="polite" id="verdict12"></output>
                 </div>
             </section>
+            <section id="pins">
+                <h2>3-pin vs 5-pin switches: which will fit?</h2>
+                <p>For standard MX-style mechanical switches, count the center plastic post and two metal contacts. A 5-pin switch adds two plastic locating posts. The printed circuit board (PCB) needs holes for those posts. The socket brand alone cannot tell you which holes are present.</p>
+                <div class="lines12">
+                    <div><strong>3-pin switch → 5-pin PCB</strong><span>Usually fits a matching MX hot-swap socket with plate support. The extra holes stay empty. Check that the plate holds the switch securely, especially on a plateless build.</span></div>
+                    <div><strong>5-pin switch → 3-pin PCB</strong><span>The two extra plastic posts block installation. Choose a compatible 3-pin version to avoid permanent modification. Never cut the metal contacts or force the switch.</span></div>
+                    <div><strong>Matching pin counts</strong><span>Still check the supported switch family, contact thickness, plate cutout and any housing clearance restrictions in the manual.</span></div>
+                </div>
+                <h3>Can I put mechanical switches in a magnetic keyboard?</h3>
+                <p>Do not assume so. Hall effect boards use a sensor and a magnet. For example, the <a href="https://www.keychron.com/products/keychron-k8-he-wireless-magnetic-switch-custom-keyboard">Keychron K8 HE in the Gateron Double-Rail version</a> accepts only Gateron Double-Rail magnetic switches. Even another magnetic switch with a similar stem can be incompatible.</p>
+                <p>For optical boards, match the optical system. For low-profile boards, check the exact switch series and footprint. A cross-shaped stem concerns keycap mounting. Check <a href="/guide-switches.html#compatibility">switch families and fit</a> separately.</p>
+            </section>
+            <section id="swap">
+                <h2>How to change a hot-swap switch without soldering</h2>
+                <ol style="list-style:decimal;padding-left:1.4em">
+                    <li>Confirm support for this key. Disconnect the cable, turn off wireless power and follow the maker’s instructions. Start with one ordinary letter key.</li>
+                    <li>Remove the keycap with a keycap puller. Release the switch clips with a switch puller and lift straight up. Stop if it resists.</li>
+                    <li>Check the replacement contacts for bends and align them with the socket. Follow the board’s support instructions. Stop at resistance to avoid pushing the socket off the PCB.</li>
+                    <li>Refit the cap, reconnect and test the key before changing the rest. If the position fails with a known-good switch, disconnect and seek support for a possible socket or PCB fault.</li>
+                </ol>
+            </section>
+            <section id="questions"><h2>Hot-swap keyboard FAQ</h2>
+                <h3>Can I change switches on a soldered keyboard?</h3><p>Yes, with desoldering and resoldering skills or a repair service. A switch puller alone can damage a soldered board.</p>
+                <h3>Does hot-swap change the sound of a keyboard?</h3><p>The socket alone does not tell you how loud the board will be. Compare the switches, plate, case, keycaps and stabilizers on the exact builds.</p>
+                <h3>Do all hot-swappable keyboards take any switch?</h3><p>No. Check the position, technology, socket family and PCB holes. Even switches with the same pin count can have different footprints.</p>
+                <h3>Is hot-swap worth it for gaming?</h3><p>It helps if you want to experiment with the feel of movement keys. The socket alone does not determine input latency or add rapid trigger.</p>
+            </section>
+            <aside class="panel12"><h3>Ready to compare boards?</h3>
+                <p><a href="/hot-swap.html">Browse hot-swappable keyboards</a> and verify the exact version before checkout. Use the <a href="/guide-budget.html">budget guide</a> to include replacement switches in your total.</p>
+                <p>Manufacturer references · <a href="https://www.keychron.com/blogs/news/switch-keycap-compatibility-check">Switch and keycap compatibility</a> · <a href="https://www.keychron.com/blogs/news/hot-swappable">Hot-swap tools and procedure</a></p>
+            </aside>
         </article>
+        <script>
+        (() => {
+            const box = document.getElementById('switch-check');
+            const [position, tech, holes, part] = box.querySelectorAll('select');
+            const result = document.getElementById('verdict12');
+            function advice() {
+                if (!position.value) return 'Confirm that the exact key has a socket before pulling it.';
+                if (position.value === 'fixed') return 'Stop. This position cannot be swapped with a puller.';
+                if (!tech.value) return 'Identify the board technology in the manual.';
+                if (tech.value === 'special') return 'Use the manufacturer’s exact supported switch list. The standard MX pin check does not apply.';
+                if (part.value === 'other') return 'Do not install a different switch technology in a standard MX socket.';
+                if (!part.value || !holes.value) return 'Check both the PCB hole pattern and the replacement switch.';
+                if (holes.value === '3' && part.value === '5') return 'No direct fit. Choose a compatible 3-pin switch. Never cut the metal contacts.';
+                return 'The hole pattern allows this pin count. Verify socket contact fit, plate support and housing clearance before buying.';
+            }
+            function update() {
+                holes.disabled = tech.value !== 'mx' || position.value !== 'socket';
+                result.textContent = advice();
+            }
+            box.addEventListener('change', update);
+            update();
+            box.hidden = false;
+        })();
+        </script>
 
         <footer class="mt-12 pt-8 border-t border-white/10">
             <a href="best-value.html" class="px-5 py-3 bg-indigo-600 hover:bg-indigo-700 rounded-xl font-semibold transition">Browse Best Value →</a>
