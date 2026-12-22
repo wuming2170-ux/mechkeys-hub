@@ -6,6 +6,11 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-F2 Keyboard Finder (Preview)
+- Added the static /keyboard-finder.html landing page, sitemap entry, home, guide and comparison links, evidence-based filters, opt-in relaxation and exact shortlist transfer. No Finder affiliate links or price ranking.
+- Reused consent-gated tool_start, tool_empty, tool_result and tool_next with keyboard_finder. Preview simulation only. Production release pending explicit approval.
+- Catalog snapshot derived from R3-F1-M, rechecked against product quarantine and Compare. Refresh alongside future catalog changes.
+
 ### 2026-12-22 - R3-F1-A production release
 
 Type: Approved production release
