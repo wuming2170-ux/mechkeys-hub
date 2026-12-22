@@ -6,6 +6,15 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-E12 switch compatibility and layout fit
+
+Type: Buying guide and comparison update
+Completed items:
+- Rebuilt the hot-swap guide around socket coverage, 3-pin and 5-pin fit, switch families and a single-position checker.
+- Compared K8 HE, K2 HE and Q1 Ultra 8K dimensions, added a desk calculator and corrected shortcut and keycap guidance.
+- Updated both pages’ search and social metadata, matching FAQ markup and two sitemap modification dates. Tested 108 switch combinations and calculator boundaries.
+Preview or Production: Preview
+
 ### 2026-12-22 - R3-E6 production release
 
 Type: Approved production release
