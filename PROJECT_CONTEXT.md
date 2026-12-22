@@ -1,7 +1,9 @@
 # PROJECT_CONTEXT.md
 
 Last Updated: 2026-12-22
-Current Phase: R3-F1-A 工具行为统计（Preview）
+Current Phase: R3-F1-A 工具行为统计（生产发布）
+
+2026-12-22 已批准发布 482e56a。GA4 已注册 tool_id、result_type、next_type 三个事件维度，保留 asin 和 page_type。发布验证使用的工具事件应从自然行为分析中单独标记。
 
 ### R3-F1-A（2026-12-22，Preview）
 

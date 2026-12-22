@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-22 - R3-F1-A production release
+
+Type: Approved production release
+Completed items:
+- Approved the shared analytics script from preview 482e56a without code changes.
+- Registered event-scoped tool_id, result_type and next_type in the MechKeysHub GA4 property. Exclude controlled release checks from organic performance analysis.
+Preview or Production: Production
+
 ### 2026-12-22 - R3-F1-A tool measurement
 
 Type: Analytics and consent
