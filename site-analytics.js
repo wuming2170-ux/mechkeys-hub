@@ -141,6 +141,10 @@
         if (/^(Showing )?[1-9]\d* of /.test(summary)) return 'matches';
       }, true);
     }
+    if (path === '/guide-layouts.html') {
+      bind(['lv-first', 'lv-second', 'lv-scene', 'lv-unit', 'lv-swap'], 'layout_visualizer',
+        () => get('lv-result')?.dataset?.ready === 'yes' && text('lv-summary') ? 'comparison' : undefined);
+    }
     filter(['catalog-query'], 'catalog-status', 'catalog_filter');
     filter(['brand-query'], 'brand-status', 'brand_directory');
     for (const prefix of ['kc','lg','rz','cs','ss']) {
