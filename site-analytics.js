@@ -111,6 +111,25 @@
         });
       }
     }
+    if (path === '/desk-space-calculator.html' && get('desk-form')) {
+      const form = get('desk-form');
+      const id = 'desk_space';
+      document.addEventListener('input', ev => {
+        if (!ev.isTrusted || !form.contains(ev.target)) return;
+        last = null;
+        emit('tool_start', id);
+      });
+      document.addEventListener('reset', ev => {
+        if (ev.target === form) last = null;
+      });
+      document.addEventListener('submit', ev => {
+        if (ev.target !== form || !ev.isTrusted) return;
+        const result = form.getAttribute('data-fit');
+        if (['fits','exact','width_short','depth_short','both_short'].includes(result)) {
+          use(id, () => result);
+        }
+      });
+    }
     function calculator(ids, out, tool) {
       bind(ids, tool, () => valid(ids) && text(out) && 'calculated', true);
     }
