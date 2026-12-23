@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mechanical Keyboard Switches: Linear, Tactile, and Clicky Picks | MechKeysHub</title>
-    <meta name="description" content="Compare mechanical keyboard switches by feel, sound, and use case. Find linear, tactile, clicky, and silent switch options for your typing style.">
+    <title>Mechanical Keyboard Switch Finder &amp; Comparison | MechKeysHub</title>
+    <meta name="description" content="Compare CHERRY MX2A and Akko keyboard switches by feel, actuation force, travel and sound. Find a switch for gaming, typing or quiet work and check socket fit.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="mechanical keyboard switches, cherry mx, gateron switch, linear switch, tactile switch, clicky switch">
@@ -13,8 +13,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/switches.html">
-    <meta property="og:title" content="Mechanical Keyboard Switches: Linear, Tactile, and Clicky Picks | MechKeysHub">
-    <meta property="og:description" content="Find switch options by feel and sound, from smooth linear switches to tactile bumps, clicky feedback, and quieter choices for shared spaces.">
+    <meta property="og:title" content="Mechanical Keyboard Switch Finder &amp; Comparison | MechKeysHub">
+    <meta property="og:description" content="Compare CHERRY MX2A and Akko keyboard switches by feel, actuation force, travel and sound. Find a switch for gaming, typing or quiet work and check socket fit.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/switches.html">
-    <meta name="twitter:title" content="Mechanical Keyboard Switches: Linear, Tactile, and Clicky Picks | MechKeysHub">
-    <meta name="twitter:description" content="Find switch options by feel and sound, from smooth linear switches to tactile bumps, clicky feedback, and quieter choices for shared spaces.">
+    <meta name="twitter:title" content="Mechanical Keyboard Switch Finder &amp; Comparison | MechKeysHub">
+    <meta name="twitter:description" content="Compare CHERRY MX2A and Akko keyboard switches by feel, actuation force, travel and sound. Find a switch for gaming, typing or quiet work and check socket fit.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -274,7 +274,9 @@
     document.addEventListener('DOMContentLoaded', function () { setTimeout(function () { ProductTrust.notice(); }, 0); });
     </script>
     <script src="/product-quarantine.js?v=r3d1aw"></script>
-    <script defer src="/site-analytics.js?v=r3a2"></script>
+    <script defer src="/site-analytics.js?v=r3f5"></script>
+<link rel="stylesheet" href="/switch-finder.css">
+<script defer src="/switch-finder.js"></script>
 </head>
 <body class="gradient-bg text-white min-h-screen">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -360,13 +362,39 @@
 <section class="py-12 px-4">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-8">
-                <h1 class="text-3xl md:text-5xl font-bold mb-4">🔴 Mechanical Keyboard Switches Guide</h1>
-                <p class="text-xl text-gray-400">
-                    <a class="text-teal-300 underline underline-offset-4" href="/guide-switches.html#feel">Compare switch feel, sound and actuation</a> before filtering boards.<br>
-                <a href="/silent-linear-vs-silent-tactile.html" class="inline-block mt-3 text-base text-cyan-300 underline underline-offset-4">Need less noise? Compare silent linear vs silent tactile switches</a>
-                </p>
+                <h1 class="text-3xl md:text-5xl font-bold mb-4">Mechanical Keyboard Switch Finder</h1>
+                <p class="text-gray-300">Compare eight switches by feel, force, travel and sound. Check your board before you buy.</p>
             </div>
-
+<section id="switch-finder" aria-label="Switch Finder">
+<div id="sf-controls" hidden>
+<form id="sf-form">
+<div class="sf-line"><strong>01 &nbsp; / &nbsp; Your preferences</strong><button type="reset">Reset</button></div>
+<div class="sf-grid"><label>Use case<select><option value="mixed">Everyday mix</option><option value="office">Shared office</option><option value="game">FPS gaming</option><option value="code">Coding & writing</option></select></label>
+<label>Feel<select><option value="">Any feel</option><option value="Linear">Linear · smooth</option><option value="Tactile">Tactile · bump</option><option value="Clicky">Clicky · bump + click</option></select></label>
+<label>Actuation force<select><option value="">Any force</option><option value="light">Up to 45 cN</option><option value="mid">Over 45 to 50 cN</option><option value="heavy">Over 50 cN</option></select></label>
+<label>Sound<select><option value="">Any sound</option><option value="Damped">Damped only</option><option value="noclick">No click mechanism</option><option value="Click">Audible click</option></select></label>
+<label>Pre-travel<select><option value="">Any distance</option><option value="short">Below 2 mm</option><option value="normal">2 mm or more</option></select></label>
+<label>Board socket<select><option value="unknown">Not sure / exploring</option><option value="five">MX hot-swap · 5-pin</option><option value="three">MX hot-swap · 3-pin</option><option value="blocked">Other / partial / soldered</option></select></label>
+</div>
+<button type="submit">Find my switches →</button>
+</form>
+<div id="sf-result" role="status" tabindex="-1"></div>
+<div id="sf-pair">
+<strong>02 &nbsp; / &nbsp; Compare any two</strong>
+<p>These selectors are independent of your filters. Only the shortlist above reflects your choices.</p>
+<div class="sf-grid sf-two"><label>Switch A<select id="sf-first"></select></label><label>Switch B<select id="sf-second"></select></label></div>
+<div class="sf-grid sf-two" id="sf-cards"></div>
+<p id="sf-diff" aria-live="polite"></p>
+</div></div>
+<noscript>Enable JavaScript to match switches. The comparison notes below work without scripts.</noscript>
+<details><summary>Red vs Brown vs Blue · What does actuation force mean?</summary>
+<p>MX2A Red is smooth. Brown adds a bump at the same nominal 45 cN actuation force. Blue adds a click and actuates at 50 cN. We use CHERRY’s technical table for the electrical trigger, separate from the headline operating forces of 55 cN for Brown and 60 cN for Blue.</p>
+<p>For gaming, Speed Silver triggers at 1.2 mm versus Red at 2 mm. Test light taps and accidental presses before swapping the whole board. Total travel measures the full stroke. Force at the bottom can differ from the trigger.</p>
+<p>We filter by nominal values, converting 1 gf to 0.980665 cN. Akko lists operating force in gf. Tolerances can overlap. Standard means no added click or damping here. These categories cannot predict loudness in your case.</p></details>
+<p><a href="/guide-switches.html#feel">Switch guide</a> · <a href="/silent-linear-vs-silent-tactile.html#sound-examples">Listen to silent switch examples</a> · <a href="/guide-hot-swap.html">3-pin vs 5-pin fit</a></p>
+</section>
+<h2 class="text-center text-2xl font-bold mb-4">Browse keyboards by switch family</h2>
+<p class="text-center text-gray-300 mb-5">Separate catalog filters. Check the exact switch option on each listing.</p>
             <!-- Switch Type Filter Buttons -->
             <div class="flex flex-wrap justify-center gap-4 mb-10">
                 <a href="switches.html" class="filter-btn px-6 py-3 rounded-xl font-semibold transition bg-indigo-600" data-filter="">
@@ -429,13 +457,13 @@
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Cherry MX Red</span>
-                                    <span class="text-gray-400 text-sm">45g actuation</span>
+                                    <span class="text-gray-400 text-sm">45 cN actuation</span>
                                 </div>
                             </div>
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Gateron Yellow</span>
-                                    <span class="text-gray-400 text-sm">50g actuation</span>
+                                    <span class="text-gray-400 text-sm">Check version</span>
                                 </div>
                             </div>
                         </div>
@@ -471,13 +499,13 @@
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Cherry MX Brown</span>
-                                    <span class="text-gray-400 text-sm">45g actuation</span>
+                                    <span class="text-gray-400 text-sm">45 cN actuation</span>
                                 </div>
                             </div>
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Gateron Brown</span>
-                                    <span class="text-gray-400 text-sm">55g actuation</span>
+                                    <span class="text-gray-400 text-sm">Check version</span>
                                 </div>
                             </div>
                         </div>
@@ -513,13 +541,13 @@
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Cherry MX Blue</span>
-                                    <span class="text-gray-400 text-sm">50g actuation</span>
+                                    <span class="text-gray-400 text-sm">50 cN actuation</span>
                                 </div>
                             </div>
                             <div class="bg-black/30 rounded-lg p-3">
                                 <div class="flex justify-between items-center">
                                     <span class="font-semibold">Kailh Box White</span>
-                                    <span class="text-gray-400 text-sm">45g actuation</span>
+                                    <span class="text-gray-400 text-sm">Check version</span>
                                 </div>
                             </div>
                         </div>
@@ -12801,7 +12829,7 @@
         const hash = window.location.hash || '';
         document.querySelectorAll('.filter-btn').forEach(btn => {
             const filter = btn.getAttribute('data-filter');
-            if ((!hash || hash === '#') && filter === '') {
+            if ((!hash || hash === '#' || hash === '#switch-finder') && filter === '') {
                 btn.classList.add('bg-indigo-600');
                 btn.classList.remove('bg-slate-700', 'hover:bg-slate-600');
             } else if (hash === '#' + filter) {
