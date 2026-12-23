@@ -55,8 +55,8 @@
     output.innerHTML = html;
     const link=document.createElement('a');
     const shortcut=form.dataset.tool==='shortcut_lookup';
-    link.href=shortcut?'/compare/60-vs-65-keyboard.html':'/silent.html';
-    link.textContent=shortcut?'Need dedicated arrows? Compare 60% and 65% →':'Browse quiet keyboards →';
+    link.href=shortcut?'/compare/60-vs-65-keyboard.html':'/keyboard-finder.html#quiet-'+form.elements.feel.value;
+    link.textContent=shortcut?'Need dedicated arrows? Compare 60% and 65% →':'Find quiet keyboards by feel · verify your region separately →';
     if(shortcut||outcome==='version')output.append(link);
 
     output.dataset.outcome = outcome;

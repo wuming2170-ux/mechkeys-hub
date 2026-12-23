@@ -391,6 +391,7 @@
         <div class="text-center mb-8">
             <h1 class="text-4xl font-bold mb-3">Compare Mechanical Keyboards</h1>
             <p class="text-slate-300 text-lg">Select up to 3 keyboards to compare layouts, switches and features side by side</p>
+            <a href="/keyboard-finder.html" style="display:inline-block;padding:12px 0;color:#67e8f9;font-weight:600;text-decoration:underline">Need a shortlist? Use the Keyboard Finder →</a>
         </div>
 
         <section class="bg-cyan-500/10 border border-cyan-400/30 rounded-xl p-5 mb-8">
@@ -12879,6 +12880,32 @@
     }
 
     renderProductSelector();
+    // Only hand off exact, unique catalog identities. Never select a nearby variant.
+    if (location.hash === '#finder') {
+        const key = 'mkh-finder-picks-v1';
+        const note = document.createElement('p');
+        note.setAttribute('role','status');
+        document.getElementById('productSelector').before(note);
+        try {
+            const data = JSON.parse(sessionStorage.getItem(key));
+            sessionStorage.removeItem(key);
+            const ids = data?.ids;
+            const age = Date.now() - data?.at;
+            if (!(age >= 0 && age < 600000) || !Array.isArray(ids) ||
+                ![2,3].includes(ids.length) || new Set(ids).size !== ids.length) throw Error();
+            const picks = ids.map(id => {
+                const matches = topProducts.filter(p => ProductQuarantine.listingTargets(p)[0] === id);
+                if (matches.length !== 1 || !ProductTrust.allowed(matches[0]) ||
+                    !document.getElementById('btn-' + matches[0].compareKey)) throw Error();
+                return matches[0];
+            });
+            for (const p of picks) toggleProduct(p.compareKey);
+            note.textContent = 'Loaded your Keyboard Finder shortlist.';
+            document.getElementById('compareSection').scrollIntoView();
+        } catch {
+            note.textContent = 'Shortlist unavailable or expired. Please select two or three boards below.';
+        }
+    }
     </script>
 
     <!-- Related Links -->

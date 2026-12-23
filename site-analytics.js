@@ -15,7 +15,7 @@
   let referrer = '';
   try { referrer = new URL(document.referrer).origin + '/'; } catch {}
   const page = { page_location: location.origin + path, page_title: title, page_referrer: referrer };
-  const type = path === '/' ? 'home' : path.startsWith('/brand/') ? 'brand' :
+  const type = path === '/keyboard-finder.html' ? 'finder' : path === '/' ? 'home' : path.startsWith('/brand/') ? 'brand' :
     path === '/search.html' ? 'search' : path === '/compare.html' ? 'compare' :
     path.startsWith('/compare/') ? 'comparison' : path.startsWith('/guide') ? 'guide' : 'catalog';
   let active = false;
@@ -183,6 +183,22 @@
         if (ev.isTrusted && ev.target.id === 'search-page-form' && value('search-input')) use('search', searchResult);
       });
     }
+    if (path === '/keyboard-finder.html') {
+      const form = get('finder');
+      const id = 'keyboard_finder';
+      document.addEventListener('input', ev => {
+        if (ev.isTrusted && ev.target.form === form) {
+          last = null;
+          emit('tool_start', id);
+        }
+      });
+      document.addEventListener('reset', ev => { if (ev.target === form) last = null; });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== form) return;
+        const outcome = form.dataset.outcome;
+        if (outcome === 'matches' || outcome === 'empty') use(id, () => outcome);
+      });
+    }
     function comparison() {
       const count = document.querySelectorAll('#compareHead th').length - 1;
       if (!get('compareSection')?.classList.contains('hidden') && get('compareBody')?.rows.length) {
@@ -195,6 +211,7 @@
       if (url.origin !== location.origin) return;
       const p = url.pathname, h = url.hash;
       if (p === '/guides.html' && h === '#tools') return 'tools_hub';
+      if (p === '/keyboard-finder.html') return 'finder';
       if (p === '/60_percent.html' && h === '#shortcut-lookup') return 'shortcut_lookup';
       if (p === '/silent-linear-vs-silent-tactile.html' && /^#silent-versions(?:-linear|-tactile)?$/.test(h)) return 'silent_version';
     }
