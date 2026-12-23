@@ -188,7 +188,9 @@ function apply(){
  const intro='<div class="box">'+(filters.width||filters.depth?'<p class="meta">Case coverage · '+sized+' / '+total+'. Unknown measurements are excluded.</p>':'')+'<h2>'+a.count+' match'+(a.count===1?'':'es')+'</h2><p>'+a.conflicts+' conflict with a requirement · '+a.unknownOnly+' lack enough data.</p>'
  if(!a.count){
   const reason=filters.withRest&&!rested?'The combined depth is unverified for every supplied rest. This is a data gap.':filters.width||filters.depth?'Only '+sized+' keyboards have confirmed case dimensions. Unknown sizes may still fit.':''
-  show(intro+'<h3>No confirmed match</h3><p>'+reason+'</p><p>Only the filters you choose to drop will change.</p><div class="row">'+a.relax.filter(x=>x.count).slice(0,5).map(x=>'<button data-drop="'+x.remove.join(',')+'">Drop '+x.remove.map(k=>names[k]).join(' + ')+' · '+x.count+' matches</button>').join('')+'<button data-clear>Reset filters</button></div></div>')
+  const quietHelp=filters.silent&&['linear','tactile'].includes(filters.feel)?
+    '<p>The shortlist only includes verified catalog matches. <a href="/silent-linear-vs-silent-tactile.html#silent-versions-'+filters.feel+'">Check US ANSI silent '+filters.feel+' versions separately →</a></p>':''
+  show(intro+'<h3>No confirmed match</h3>'+quietHelp+'<p>'+reason+'</p><p>Only the filters you choose to drop will change.</p><div class="row">'+a.relax.filter(x=>x.count).slice(0,5).map(x=>'<button data-drop="'+x.remove.join(',')+'">Drop '+x.remove.map(k=>names[k]).join(' + ')+' · '+x.count+' matches</button>').join('')+'<button data-clear>Reset filters</button></div></div>')
   form.dataset.outcome='empty'
   return
  }
