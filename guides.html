@@ -250,8 +250,20 @@
     }
 }
     </script>
-    <script defer src="/site-analytics.js?v=r3a2"></script>
-</head>
+    <script defer src="/site-analytics.js?v=tools8"></script>
+<style>
+#tools{scroll-margin-top:94px;margin:0 0 44px}
+.hub-top{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:16px}
+.hub-top h2{font-size:1.72rem;font-weight:750}
+.hub-top span,.hub-grid p{color:#c3d1e5}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,286px),1fr));gap:14px}
+.hub-grid a{display:block;border:1px solid #384c69;border-radius:18px;padding:22px;background:linear-gradient(135deg,#123144,#111d33)}
+.hub-grid a:nth-child(n+4){background:linear-gradient(135deg,#2b2851,#111d33)}
+.hub-grid a:hover,.hub-grid a:focus-visible{border-color:#71ead8;outline:2px solid #71ead8}
+.hub-grid span{font-size:.87rem;font-weight:650;color:#7ce6d2}
+.hub-grid a:nth-child(n+4) span{color:#cfbdff}
+.hub-grid strong{font-size:1.23rem;display:block;margin:14px 0 6px}
+</style></head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 py-4">
@@ -340,9 +352,19 @@
         <div class="text-center mb-12">
             <h1 class="text-4xl font-bold mb-3">Mechanical Keyboard Buying Guides</h1>
             <p class="text-slate-300 text-lg max-w-2xl mx-auto">Start with the keys you use, compare switch feel, then price the complete board.</p>
+
         </div>
 
-        <!-- Featured Guide -->
+        <section id="tools" aria-labelledby="tools-title">
+<div class="hub-top"><h2 id="tools-title">Keyboard tools</h2><span>Choose a task</span></div>
+<div class="hub-grid"><a href="/keyboard-finder.html"><span>01　/　Keyboard Finder</span><strong>Build a shortlist ↗</strong><p>Filter by the keys, connection and switch feel you need.</p></a>
+<a href="/guide-layouts.html#layout-visualizer"><span>02　/　Layout Visualizer</span><strong>Compare two layouts ↗</strong><p>See which keys you keep and how much width you save.</p></a>
+<a href="/desk-space-calculator.html"><span>03　/　Desk Space Calculator</span><strong>Check your desk ↗</strong><p>Reserve room for mouse movement and a wrist rest.</p></a>
+<a href="/switches.html#switch-finder"><span>04　/　Switch Finder</span><strong>Compare switches ↗</strong><p>Match feel, force and travel to your routine.</p></a>
+<a href="/silent-linear-vs-silent-tactile.html#silent-versions"><span>05　/　Silent Switch Selector</span><strong>Check a quiet version ↗</strong><p>Verify a US ANSI model and its silent switch option.</p></a>
+<a href="/60_percent.html#shortcut-lookup"><span>06　/　60% Shortcut Lookup</span><strong>Find a missing key ↗</strong><p>Look up arrows and Fn commands by keyboard version.</p></a>
+</div></section>
+<!-- Featured Guide -->
         <div class="bg-gradient-to-r from-indigo-900/50 to-purple-900/50 rounded-2xl p-8 mb-10 border border-indigo-500/30">
             <div class="flex flex-col sm:flex-row items-start gap-6">
                 <div class="text-6xl">🎯</div>
@@ -359,6 +381,7 @@
 
         <section class="bg-slate-800/60 border border-white/10 rounded-2xl p-6 mb-8">
             <h2 class="font-bold text-xl mb-3">Compare before you choose</h2>
+<p class="my-4"><a class="text-cyan-300 underline underline-offset-4" href="/desk-space-calculator.html">Desk Space Calculator · keyboard, wrist rest and mouse →</a></p>
             <div class="grid md:grid-cols-3 gap-5 text-slate-300">
                 <p><a href="/compare/60-vs-65-keyboard.html" class="text-cyan-300 underline underline-offset-4">60% vs 65%</a><br>What do you gain with dedicated arrows?</p>
                 <p><a href="/compare/65-vs-75-keyboard.html" class="text-cyan-300 underline underline-offset-4">65% vs 75%</a><br>Does a function row take more mouse space?</p>

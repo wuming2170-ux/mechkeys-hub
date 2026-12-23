@@ -15,7 +15,7 @@
   let referrer = '';
   try { referrer = new URL(document.referrer).origin + '/'; } catch {}
   const page = { page_location: location.origin + path, page_title: title, page_referrer: referrer };
-  const type = path === '/' ? 'home' : path.startsWith('/brand/') ? 'brand' :
+  const type = path === '/keyboard-finder.html' ? 'finder' : path === '/' ? 'home' : path.startsWith('/brand/') ? 'brand' :
     path === '/search.html' ? 'search' : path === '/compare.html' ? 'compare' :
     path.startsWith('/compare/') ? 'comparison' : path.startsWith('/guide') ? 'guide' : 'catalog';
   let active = false;
@@ -37,7 +37,7 @@
   document.body.append(panel);
   settings.onclick = () => { panel.hidden = false; panel.querySelector('button').focus(); };
 
-  const counts = { page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0,
+  const counts = { tool_open: 0, tool_check: 0, page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0,
     tool_start: 0, tool_result: 0, tool_next: 0, tool_empty: 0, compare_three: 0 };
   function tag() {
     if (test) {
@@ -46,7 +46,7 @@
         status.textContent = 'Test only · Views ' + counts.page_view + ' · Seen ' + counts.amazon_impression +
           ' · First ' + counts.amazon_first_click + ' · Clicks ' + counts.amazon_click + ' ' + (arguments[2].asin || '') +
           ' · Start ' + counts.tool_start + ' · Result ' + counts.tool_result + ' · Next ' + counts.tool_next +
-          ' · Empty ' + counts.tool_empty + ' · Three ' + counts.compare_three +
+          ' · Empty ' + counts.tool_empty + ' · Open ' + counts.tool_open + ' · Check ' + counts.tool_check + ' · Three ' + counts.compare_three +
           ' · ' + [arguments[2].tool_id, arguments[2].result_type, arguments[2].next_type].filter(Boolean).join(' / ');
       }
       return;
@@ -60,7 +60,7 @@
     const sent = new Set();
     let last = null, timer, pending;
     function emit(name, tool, result, next) {
-      const key = name + ':' + tool;
+      const key = name + ':' + tool + (name === 'tool_next' || name === 'tool_open' ? ':' + next : '');
       if (!active || sent.has(key)) return;
       sent.add(key);
       const params = { ...page, page_type: type, tool_id: tool };
@@ -76,6 +76,10 @@
       const { tool, read } = task;
       const result = read();
       if (!result) return;
+      if (tool === 'switch_finder' && result === 'check_fit') {
+        emit('tool_check', tool, result);
+        return;
+      }
       if (result === 'empty') {
         emit('tool_empty', tool, result);
         return;
@@ -111,6 +115,25 @@
         });
       }
     }
+    if (path === '/desk-space-calculator.html' && get('desk-form')) {
+      const form = get('desk-form');
+      const id = 'desk_space';
+      document.addEventListener('input', ev => {
+        if (!ev.isTrusted || !form.contains(ev.target)) return;
+        last = null;
+        emit('tool_start', id);
+      });
+      document.addEventListener('reset', ev => {
+        if (ev.target === form) last = null;
+      });
+      document.addEventListener('submit', ev => {
+        if (ev.target !== form || !ev.isTrusted) return;
+        const result = form.getAttribute('data-fit');
+        if (['fits','exact','width_short','depth_short','both_short'].includes(result)) {
+          use(id, () => result);
+        }
+      });
+    }
     function calculator(ids, out, tool) {
       bind(ids, tool, () => valid(ids) && text(out) && 'calculated', true);
     }
@@ -121,6 +144,25 @@
     bind([...costs,'limit','kit','assembled'], 'budget', () =>
       valid(costs) && text('total').startsWith('Total ') && 'calculated', true);
     bind(['daily'], 'layout_picker', () => text('layout-result') && 'recommendation');
+    const decisionId = path === '/60_percent.html' ? 'shortcut_lookup' :
+      path === '/silent-linear-vs-silent-tactile.html' ? 'silent_version' : null;
+    if (decisionId) {
+      const form = get('decision-form');
+      const output = get('decision-output');
+      document.addEventListener('change', ev => {
+        if (!ev.isTrusted || !form || ev.target.form !== form) return;
+        if (pending) settle();
+        last = null;
+        emit('tool_start', decisionId);
+      });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== form || !output) return;
+        const outcome = output.dataset.outcome;
+        if (outcome === 'empty' || outcome === (decisionId === 'shortcut_lookup' ? 'shortcut' : 'version')) {
+          use(decisionId, () => outcome);
+        }
+      });
+    }
     bind(['fn-map','map-zoom','compare-60','spaced75','pad-switch','kc-frame'], 'layout_map', () => 'diagram');
     bind(['position12','tech12','holes12','part12'], 'switch_fit', () => {
       if (!text('verdict12')) return;
@@ -141,6 +183,10 @@
         if (/^(Showing )?[1-9]\d* of /.test(summary)) return 'matches';
       }, true);
     }
+    if (path === '/guide-layouts.html') {
+      bind(['lv-first', 'lv-second', 'lv-scene', 'lv-unit', 'lv-swap'], 'layout_visualizer',
+        () => get('lv-result')?.dataset?.ready === 'yes' && text('lv-summary') ? 'comparison' : undefined);
+    }
     filter(['catalog-query'], 'catalog-status', 'catalog_filter');
     filter(['brand-query'], 'brand-status', 'brand_directory');
     for (const prefix of ['kc','lg','rz','cs','ss']) {
@@ -160,12 +206,63 @@
         if (ev.isTrusted && ev.target.id === 'search-page-form' && value('search-input')) use('search', searchResult);
       });
     }
+    if (path === '/keyboard-finder.html') {
+      const form = get('finder');
+      const id = 'keyboard_finder';
+      document.addEventListener('input', ev => {
+        if (ev.isTrusted && ev.target.form === form) {
+          last = null;
+          emit('tool_start', id);
+        }
+      });
+      document.addEventListener('reset', ev => { if (ev.target === form) last = null; });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== form) return;
+        const outcome = form.dataset.outcome;
+        if (outcome === 'matches' || outcome === 'empty') use(id, () => outcome);
+      });
+    }
+    if (path === '/switches.html' && get('sf-form')) {
+      const finder = get('sf-form');
+      document.addEventListener('change', ev => {
+        if (!ev.isTrusted) return;
+        if (finder.contains(ev.target)) {
+          settle();
+          last = null;
+          emit('tool_start', 'switch_finder');
+        } else if (ev.target === get('sf-first') || ev.target === get('sf-second')) {
+          use('switch_compare', () => 'pair');
+        }
+      });
+      document.addEventListener('reset', ev => {
+        if (ev.target === finder) last = null;
+      });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== finder) return;
+        const outcome = finder.getAttribute('data-outcome');
+        if (['matches', 'empty', 'check_fit'].includes(outcome)) {
+          use('switch_finder', () => outcome);
+        }
+      });
+    }
     function comparison() {
       const count = document.querySelectorAll('#compareHead th').length - 1;
       if (!get('compareSection')?.classList.contains('hidden') && get('compareBody')?.rows.length) {
         if (count === 2) return 'two_boards';
         if (count === 3) return 'three_boards';
       }
+    }
+    // Only fixed destinations. Never include a fragment, profile or measurement in GA4.
+    function destination(url) {
+      if (url.origin !== location.origin) return;
+      const p = url.pathname, h = url.hash;
+      if (p === '/guides.html' && h === '#tools') return 'tools_hub';
+      if (p === '/keyboard-finder.html') return 'finder';
+      if (p === '/desk-space-calculator.html') return 'desk_space';
+      if (p === '/switches.html' && h === '#switch-finder') return 'switch_finder';
+      if (p === '/60_percent.html' && h === '#shortcut-lookup') return 'shortcut_lookup';
+      if (p === '/silent-linear-vs-silent-tactile.html' && /^#silent-versions(?:-linear|-tactile)?$/.test(h)) return 'silent_version';
+      if (p === '/guide-layouts.html' && (h === '#layout-visualizer' || h.startsWith('#sizes-'))) return 'layout_visualizer';
     }
     function follow(ev) {
       if (!active || !ev.isTrusted || ev.defaultPrevented || ev.button !== (ev.type === 'click' ? 0 : 1)) return;
@@ -192,14 +289,19 @@
         return;
       }
       if (pending && pending.tool !== 'search') settle();
+      const dest = destination(url);
+      if (dest && (link.closest('#tools') || dest === 'tools_hub')) {
+        emit('tool_open', dest === 'tools_hub' ? 'home' : 'tools_hub', null, dest);
+        return;
+      }
       if (!last) return;
       let next;
       if (/^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\/$/.test(link.href)) next = 'amazon';
       else if (url.origin === location.origin && url.pathname !== path) {
         const to = url.pathname;
-        next = to === '/compare.html' ? 'compare' : to.startsWith('/compare/') ? 'comparison' :
+        next = dest || (to === '/compare.html' ? 'compare' : to.startsWith('/compare/') ? 'comparison' :
           to.startsWith('/guide') ? 'guide' : to.startsWith('/brand/') ? 'brand' :
-          to === '/search.html' ? 'search' : to === '/' ? 'home' : 'catalog';
+          to === '/search.html' ? 'search' : to === '/' ? 'home' : 'catalog');
       }
       if (next) emit('tool_next', last.tool, last.result, next);
     }

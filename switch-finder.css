@@ -1,0 +1,25 @@
+#switch-finder{scroll-margin-top:96px;background:linear-gradient(125deg,#10273a,#101729 58%);border:1px solid #31506a;border-radius:24px;padding:clamp(14px,3vw,32px);color:#cbd9eb;line-height:1.55;margin-bottom:40px;font-size:16px}
+#switch-finder :is(strong,h3,summary){color:#fff;font-weight:700}
+#switch-finder p{margin:.6em 0}
+#switch-finder :is(a,button[type=reset],article>b){color:#70ead8}
+#switch-finder :is(a,button[type=reset]){text-decoration:underline;text-underline-offset:4px}
+#switch-finder :focus-visible{outline:3px solid #ffcd76;outline-offset:3px}
+#switch-finder :is(button,select,summary){cursor:pointer;min-height:44px}
+#switch-finder select{display:block;background:#091427;color:white;border:1px solid #445875;border-radius:10px;padding:9px;width:100%;margin-top:5px;font-size:16px;color-scheme:dark}
+#switch-finder button[type=submit]{background:#63e4d2;color:#071629;padding:12px 24px;font-weight:750;border-radius:12px;margin-top:20px}
+#switch-finder button:hover{filter:brightness(1.12)}
+.sf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.sf-grid>*{min-width:0}
+.sf-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sf-line,.sf-meter{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+#sf-result{margin:22px 0;border-left:3px solid #64dcca;background:#1b3047;padding:14px;border-radius:0 12px 12px 0}
+#sf-cards article{padding:clamp(12px,2vw,22px);background:#16263c;border:1px solid #35516a;border-radius:16px}
+#sf-cards h3{font-size:1.25rem}
+.sf-meter{margin-top:12px;font-size:.925rem}
+.sf-track{height:6px;margin:6px 0;border-radius:5px;background:#314761}
+.sf-track i{display:block;background:#57dfc8;height:100%;border-radius:inherit}
+#sf-cards article+article :is(i){background:#b59af7}
+#sf-cards article+article>b{color:#d0bcff}
+#switch-finder details{margin-top:18px;padding-top:14px;border-top:1px solid #3f526b}
+@media(max-width:780px){.sf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sf-grid{grid-template-columns:minmax(0,1fr);gap:10px}#switch-finder button[type=submit]{width:100%}}

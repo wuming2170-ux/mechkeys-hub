@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keyboard Layout Guide: 60% vs 65% vs 75% vs TKL vs Full Size | MechKeysHub</title>
-    <meta name="description" content="Compare keyboard layouts from 60% to full-size. See which layout keeps which keys, and which size fits your desk space, gaming setup, and daily workflow.">
+    <title>Keyboard Size Comparison: 60% to Full Size | MechKeys Hub</title>
+    <meta name="description" content="Compare 60%, 65%, 75%, TKL, 96% and full-size keyboards to scale. See real widths and depths, check missing keys and find a layout for your desk.">
 
     <!-- SEO Meta Tags -->
     <meta name="keywords" content="guide: layouts, mechanical keyboard, review">
@@ -13,8 +13,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mechkeyshub.com/guide-layouts.html">
-    <meta property="og:title" content="Keyboard Layout Guide: 60% vs 65% vs 75% vs TKL vs Full Size | MechKeysHub">
-    <meta property="og:description" content="Full layout breakdown: which keys each size keeps, who each layout is best for, and how to choose between 60%, 65%, 75%, TKL, and full-size keyboards.">
+    <meta property="og:title" content="Keyboard Size Comparison: 60% to Full Size | MechKeys Hub">
+    <meta property="og:description" content="Compare 60%, 65%, 75%, TKL, 96% and full-size keyboards to scale. See real widths and depths, check missing keys and find a layout for your desk.">
     <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mechkeyshub.com/guide-layouts.html">
-    <meta name="twitter:title" content="Keyboard Layout Guide: 60% vs 65% vs 75% vs TKL vs Full Size | MechKeysHub">
-    <meta name="twitter:description" content="Full layout breakdown: which keys each size keeps, who each layout is best for, and how to choose between 60%, 65%, 75%, TKL, and full-size keyboards.">
+    <meta name="twitter:title" content="Keyboard Size Comparison: 60% to Full Size | MechKeys Hub">
+    <meta name="twitter:description" content="Compare 60%, 65%, 75%, TKL, 96% and full-size keyboards to scale. See real widths and depths, check missing keys and find a layout for your desk.">
     <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
     <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
 
@@ -298,7 +298,9 @@
     }
 }
     </script>
-    <script defer src="/site-analytics.js?v=r3a2"></script>
+    <link rel="stylesheet" href="/layout-visualizer.css">
+    <script defer src="/layout-visualizer.js"></script>
+    <script defer src="/site-analytics.js?v=layout4"></script>
 </head>
 <body class="gradient-bg min-h-screen text-white">
     <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
@@ -388,9 +390,49 @@
         <article class="guide-content">
             <header class="mb-8">
                 <span class="text-purple-400 text-sm font-semibold uppercase tracking-wider">Layout Guide</span>
-                <h1 class="text-4xl font-bold mt-2 mb-4">60% vs 65% vs 75% vs TKL vs Full Size: Which Layout is Right for You?</h1>
-                <p class="text-slate-300 text-lg">A detailed breakdown of every keyboard form factor, from ultra-compact 60% boards to full-size behemoths with numpads.</p>
+                <h1 class="text-4xl font-bold mt-2 mb-4">Keyboard Size Comparison &amp; Layout Visualizer</h1>
+                <p class="text-slate-300 text-lg">See how 60%, 65%, 75%, TKL, 96% and full-size keyboards change your mouse space, shortcuts and number pad access.</p>
             </header>
+
+<section id="layout-visualizer" aria-labelledby="lv-title" hidden>
+<h2 id="lv-title">Compare two keyboard sizes</h2>
+<div class="lv-controls">
+<label>First layout<select id="lv-first"><option value="60">60%</option><option value="65">65%</option><option value="75" selected>75%</option><option value="tkl">TKL</option><option value="96">96%</option><option value="full">Full size</option></select></label>
+<label>Second layout<select id="lv-second"><option value="60">60%</option><option value="65">65%</option><option value="75">75%</option><option value="tkl" selected>TKL</option><option value="96">96%</option><option value="full">Full size</option></select></label>
+<label>Use case<select id="lv-scene"><option value="custom">My own pair</option><option value="code" selected>Programming</option><option value="fps">FPS gaming</option><option value="edit">Study &amp; writing</option><option value="data">Spreadsheets</option><option value="desk">Shared office</option></select></label>
+<label>Units<select id="lv-unit"><option value="mm">mm</option><option value="in">in</option></select></label>
+</div>
+<p class="lv-note">Pick a use case to load a pair, or choose your own. Selecting the other board swaps the order.</p>
+<div id="lv-summary" role="status"></div>
+<div id="lv-result">
+<div id="lv-pictures"></div>
+<div><table id="lv-diff" aria-label="Dedicated keys by layout"></table>
+<p id="lv-advice"></p><div id="lv-next"></div></div>
+</div>
+<p class="lv-note">Cases share a scale within each pair. Keycaps illustrate typical US layouts. Positions and extras vary by model. Amber marks editing keys, including compact clusters. Dimensions are width × depth.</p>
+<div class="lv-buttons"><button type="button" id="lv-swap">Swap layouts</button><button type="button" id="lv-copy">Copy comparison link</button></div>
+<span id="lv-message" role="status"></span><input type="text" readonly id="lv-share" aria-label="Comparison link" hidden>
+</section>
+<section id="size-reference">
+<h2>Keyboard size chart in millimeters</h2>
+<p>One example per size. The percentage describes a layout family, not the case width. Select a model name to check its specifications.</p>
+<table aria-label="Example keyboard dimensions in millimeters"><thead><tr><th scope="col">Layout</th><th scope="col">Model</th><th scope="col">Keys</th><th scope="col">Width (mm)</th><th scope="col">Depth (mm)</th></tr></thead><tbody>
+<tr data-layout="60"><th scope="row">60%</th><td><a target="_blank" rel="noopener noreferrer" href="https://redragonshop.com/products/small-mechanical-keyboard">Redragon K617 Fizz (wired)</a></td><td data-name="Keys">61</td><td data-name="Width (mm)">292.1</td><td data-name="Depth (mm)">99.06</td></tr>
+<tr data-layout="65"><th scope="row">65%</th><td><a target="_blank" rel="noopener noreferrer" href="https://redragonshop.com/products/nova-k709-pro?variant=45842362269918">Redragon NOVA K709 PRO</a></td><td data-name="Keys">68</td><td data-name="Width (mm)">336.042</td><td data-name="Depth (mm)">119.126</td></tr>
+<tr data-layout="75"><th scope="row">75%</th><td><a target="_blank" rel="noopener noreferrer" href="https://www.yunzii.com/products/yunzii-b75-pro-green-wireless-mechanical-keyboard">YUNZII B75 PRO (Matcha Green)</a></td><td data-name="Keys">82</td><td data-name="Width (mm)">334.4</td><td data-name="Depth (mm)">143.6</td></tr>
+<tr data-layout="tkl"><th scope="row">TKL</th><td><a target="_blank" rel="noopener noreferrer" href="https://hyperx.com/products/hyperx-alloy-origins-core-mechanical-gaming-keyboard">HyperX Alloy Origins Core</a></td><td data-name="Keys">87</td><td data-name="Width (mm)">360</td><td data-name="Depth (mm)">132.5</td></tr>
+<tr data-layout="96"><th scope="row">96%</th><td><a target="_blank" rel="noopener noreferrer" href="https://epomaker.com/products/epomaker-galaxy100-lite">EPOMAKER Galaxy100 Lite</a></td><td data-name="Keys">100</td><td data-name="Width (mm)">405</td><td data-name="Depth (mm)">137.8</td></tr>
+<tr data-layout="full"><th scope="row">Full size</th><td><a target="_blank" rel="noopener noreferrer" href="https://ducky.global/products/one-3-matcha">Ducky One 3 Matcha (100%)</a></td><td data-name="Keys">108</td><td data-name="Width (mm)">450</td><td data-name="Depth (mm)">140</td></tr>
+</tbody></table>
+<p class="text-sm mt-3">Redragon dimensions are converted from inches (25.4 mm per inch). Extra decimal places reflect conversion. Leave clearance for cables, a wrist rest and measurement tolerances. Counts exclude knobs. See also the <a href="https://phonefinity.net/products/hyperx-alloy-origins-core/">87-key Core</a> and <a href="https://mechanicalkeyboards.com/products/Ducky-One-3-Matcha">108-key Matcha</a> listings.</p>
+<h3>Is a 65% keyboard always smaller than a 75%?</h3>
+<p>The NOVA K709 PRO is about 1.6 mm wider than the B75 PRO, but takes about 24.5 mm less depth. On a shallow tray, depth could matter more than the extra function row. <a href="/compare/65-vs-75-keyboard.html">Compare 65% and 75% shortcuts</a>.</p>
+<h3>How much space does a TKL save?</h3>
+<p>The Alloy Origins Core saves 90 mm of width compared with the full-size Matcha. The B75 PRO saves another 25.6 mm, but moves editing keys away from the familiar two-by-three block. <a href="/compare/tkl-vs-75-keyboard.html">Check your navigation habits</a>.</p>
+<h3 id="compact-number-pad">96% vs full size: do you lose the number pad?</h3>
+<p>Both examples keep it. The Galaxy100 Lite saves 45 mm of width over the Matcha, with only 2.2 mm less depth. If you use Insert, Delete or Home by touch, check a photo of the navigation keys. A condensed number pad may also change how you reach zero.</p>
+<p><a href="/guide-beginners.html#layouts">Choose your first layout</a> · <a href="/compare.html">Compare individual keyboards</a></p>
+</section>
 
 <div class="bg-slate-800/50 rounded-xl p-6 mb-8 border border-white/10">
                 <h2 class="!mt-0">Quick Layout Comparison</h2>
@@ -417,7 +459,8 @@
                                 <td>Office, accounting</td>
                             </tr>
                             <tr class="border-b border-white/5">
-                                <td class="py-3 font-medium text-white">TKL (80%)</td>
+                                <td class="py-3 font-medium text-white">96%</td><td>e.g. 100</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Compact data entry</td></tr>
+                            <tr class="border-b border-white/5"><td class="py-3 font-medium text-white">TKL (80%)</td>
                                 <td>87-88</td>
                                 <td>✅ Yes</td>
                                 <td>✅ Yes</td>
@@ -434,7 +477,7 @@
                             </tr>
                             <tr class="border-b border-white/5">
                                 <td class="py-3 font-medium text-white">65%</td>
-                                <td>68-68</td>
+                                <td>e.g. 66 or 68</td>
                                 <td>❌ No</td>
                                 <td>✅ Yes</td>
                                 <td>❌ No</td>
@@ -541,6 +584,7 @@
 
             <section>
                 <h2>60% — A smaller footprint</h2>
+<a href="/60_percent.html#shortcut-lookup" style="display:inline-block;color:#8feaff;text-decoration:underline;padding:12px 0;font-weight:600">Look up 60% arrow keys and Delete by model →</a>
                 <p>A typical 61-key board keeps the letter and number rows. Arrows and F keys usually move to a layer. Check the printed legends and manual before trying to use Shift with an arrow shortcut.</p>
                 <p><strong>Best for:</strong> players who need mouse space or people who already use a navigation layer. Compare the case width before buying. A wide bezel can erase part of the saving.</p>
 
@@ -551,8 +595,7 @@
 
             <section>
                 <h2>Other Sizes Worth Knowing</h2>
-                <h3>75%+ Numpad (96%, 98%, 100%)</h3>
-                <p>These layouts (like the AULA F99) keep a compact main section but add a column or condensed numpad on the right. They offer nearly full functionality in a smaller footprint than traditional full-size.</p>
+                <h3>Compact layouts with a number pad</h3><p>Compare the <a class="underline" href="#compact-number-pad">96% and full-size measurements</a> above before choosing a compact numeric cluster.</p>
 
                 <h3>Split Keyboards</h3>
                 <p>Split keyboards split the main layout into two halves. They're ergonomic and can reduce strain, but have a steep learning curve and take up more horizontal desk space.</p>
@@ -564,6 +607,7 @@
             <section class="mt-8">
                 <div class="bg-green-900/30 rounded-xl p-6 border border-green-500/30">
                     <h2 class="!mt-0 text-green-300">Our Recommendation</h2>
+<p class="my-4"><a class="text-cyan-300 underline underline-offset-4" href="/desk-space-calculator.html">Compare six keyboard footprints on your own desk →</a></p>
                     <p class="mb-3"><strong>For most people, we recommend TKL or 65%.</strong> TKL gives you everything you need without the numpad bulk. If you're a gamer wanting maximum mouse space, 65% is the sweet spot.</p>
                     <p class="mb-0">Not sure? Start with our <a href="best-value.html" class="text-green-400 hover:underline">best value keyboards</a> — both TKL and 65% options are available.</p>
                 </div>
