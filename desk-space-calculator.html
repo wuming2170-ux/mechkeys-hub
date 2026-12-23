@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Desk Space Calculator | Mouse &amp; Wrist Rest Fit</title>
+    <meta name="description" content="Will your keyboard fit? Measure mouse room and wrist rest depth in inches or mm. Compare six real keyboards from 60% to full size, or enter your own dimensions.">
+
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="keyboard desk space calculator, keyboard dimensions, mouse space">
+    <link rel="canonical" href="https://mechkeyshub.com/desk-space-calculator.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mechkeyshub.com/desk-space-calculator.html">
+    <meta property="og:title" content="Keyboard Desk Space Calculator | Mouse &amp; Wrist Rest Fit">
+    <meta property="og:description" content="Will your keyboard fit? Measure mouse room and wrist rest depth in inches or mm. Compare six real keyboards from 60% to full size, or enter your own dimensions.">
+    <meta property="og:image" content="https://mechkeyshub.com/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
+    <meta property="og:site_name" content="MechKeysHub">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://mechkeyshub.com/desk-space-calculator.html">
+    <meta name="twitter:title" content="Keyboard Desk Space Calculator | Mouse &amp; Wrist Rest Fit">
+    <meta name="twitter:description" content="Will your keyboard fit? Measure mouse room and wrist rest depth in inches or mm. Compare six real keyboards from 60% to full size, or enter your own dimensions.">
+    <meta name="twitter:image" content="https://mechkeyshub.com/og-image.jpg">
+    <meta name="twitter:image:alt" content="MechKeysHub mechanical keyboard guides, picks and comparisons, with a compact keyboard and mint WASD keys.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%); }
+        .guide-content h2 { font-size: 1.5rem; font-weight: 700; margin-top: 2rem; margin-bottom: 1rem; color: #818cf8; }
+        .guide-content h3 { font-size: 1.25rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.75rem; color: #a5b4fc; }
+        .guide-content p { margin-bottom: 1rem; line-height: 1.75; color: #cbd5e1; }
+        .guide-content ul { margin-bottom: 1rem; padding-left: 1.5rem; }
+        .guide-content li { margin-bottom: 0.5rem; color: #cbd5e1; }
+
+        #search-input::placeholder { color: #9ca3af; }
+        #search-input:focus { width: 200px; }
+        #search-results { scrollbar-width: thin; scrollbar-color: #4f46e5 #1e293b; }
+        #search-results::-webkit-scrollbar { width: 6px; }
+        #search-results::-webkit-scrollbar-track { background: #1e293b; }
+        #search-results::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 3px; }
+        .search-result-item { padding: 0.75rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); cursor: pointer; transition: background 0.2s; }
+        .search-result-item:hover { background: rgba(99, 102, 241, 0.2); }
+        .search-result-item:last-child { border-bottom: none; }
+
+        /* Mobile Navigation */
+        .mobile-menu-btn { display: none; }
+        .mobile-nav { display: none; }
+
+
+        @media (min-width: 1280px) and (max-width: 1399px) {
+            .desktop-nav { gap: 0; }
+            .desktop-nav .nav-link {
+                gap: 0.35rem;
+                padding: 0.45rem 0.55rem;
+                font-size: 0.875rem;
+            }
+        }
+        @media (max-width: 1279px) {
+            .mobile-menu-btn { display: flex; }
+            .desktop-nav { display: none !important; }
+            .mobile-nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgb(15 23 42 / 0.98);
+                backdrop-filter: blur(12px);
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+                padding: 1rem;
+                flex-direction: column;
+                gap: 0.25rem;
+                z-index: 100;
+            }
+            .mobile-nav.active { display: flex; }
+            .mobile-nav button,
+            .mobile-nav .nav-link {
+                padding: 0.75rem 1rem;
+            min-height: 44px;
+            min-width: 44px;
+                font-size: 1rem;
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+            }
+            .mobile-nav .nav-link i { width: 20px; text-align: center; }
+        }
+
+        /* Touch-friendly product cards on mobile */
+        @media (max-width: 640px) {
+            .product-grid { grid-template-columns: 1fr !important; }
+            .product-card { padding: 1rem; }
+            h1, h2 { font-size: 1.75rem !important; }
+            .hero-section { padding: 2rem 0.5rem !important; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr) !important; }
+            .container { padding-left: 0.75rem !important; padding-right: 0.75rem !important; }
+            .grid { grid-template-columns: 1fr !important; }
+            .filters { flex-direction: column !important; gap: 0.5rem !important; }
+            .filter-btn { width: 100% !important; text-align: center !important; }
+        }
+
+        /* Unified MechKeysHub navigation */
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.5rem;
+            color: #d1d5db;
+            font-size: 0.9375rem;
+            font-weight: 500;
+            line-height: 1.25;
+            transition: all 0.2s;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+        .nav-link:hover { color: white; background: rgba(255, 255, 255, 0.1); }
+        .mobile-menu-btn { display: none; }
+        .mobile-nav { display: none; }
+        @media (max-width: 1279px) {
+            .mobile-menu-btn { display: flex; }
+            .desktop-nav { display: none !important; }
+            .mobile-nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgb(15 23 42 / 0.98);
+                backdrop-filter: blur(12px);
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+                padding: 1rem;
+                flex-direction: column;
+                gap: 0.25rem;
+                z-index: 100;
+            }
+            .mobile-nav.active { display: flex; }
+            .mobile-nav .nav-link {
+                padding: 0.75rem 1rem;
+                min-height: 44px;
+                min-width: 44px;
+                font-size: 1rem;
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+            }
+            .mobile-nav .nav-link i { width: 20px; text-align: center; }
+        }
+    </style>
+
+<style>
+.nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    color: #e5e7eb;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.nav-btn:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+}
+.nav-btn i {
+    font-size: 0.875rem;
+}
+.nav-btn-primary {
+    background: rgba(99, 102, 241, 0.2);
+    color: #a5b4fc;
+    border: 1px solid rgba(99, 102, 241, 0.4);
+}
+.nav-btn-primary:hover {
+    background: rgba(99, 102, 241, 0.35);
+    color: white;
+}
+.mobile-nav-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    color: #d1d5db;
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+.mobile-nav-btn:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+}
+.mobile-nav-btn i {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+</style>
+
+
+<style>
+.nav-link {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    color: #d1d5db;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.nav-link:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+}
+.nav-link-primary {
+    background: rgba(99, 102, 241, 0.2);
+    color: #a5b4fc;
+    border: 1px solid rgba(99, 102, 241, 0.4);
+}
+.nav-link-primary:hover {
+    background: rgba(99, 102, 241, 0.35);
+    color: white;
+}
+.mobile-nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    color: #d1d5db;
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+.mobile-nav-link:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.15);
+}
+.mobile-nav-link i {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+</style>
+
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Keyboard Desk Space Calculator", "url": "https://mechkeyshub.com/desk-space-calculator.html", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true}</script>
+<link rel="stylesheet" href="/desk-space.css">
+<script defer src="/desk-space.js"></script>
+<script defer src="/site-analytics.js?v=r3f6"></script>
+</head>
+<body class="gradient-bg min-h-screen text-white">
+    <header class="sticky top-0 z-50 bg-slate-950/92 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="/" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-cyan-500/20 border border-cyan-300/30 flex items-center justify-center text-cyan-200">
+                        <i class="fas fa-keyboard"></i>
+                    </div>
+                    <span class="font-bold text-xl">MechKeys Hub</span>
+                </a>
+                <button class="mobile-menu-btn p-2 rounded-lg hover:bg-white/10 transition" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fas fa-bars text-xl" id="menu-icon"></i>
+                </button>
+                <nav class="desktop-nav flex items-center gap-1" aria-label="Primary navigation">
+                    <a href="/" class="nav-link"><i class="fas fa-home text-cyan-400"></i><span>Home</span></a>
+                    <a href="/60_percent.html" class="nav-link"><i class="fas fa-th-large text-cyan-400"></i><span>60%</span></a>
+                    <a href="/65_percent.html" class="nav-link"><i class="fas fa-th-large text-cyan-400"></i><span>65%</span></a>
+                    <a href="/75_percent.html" class="nav-link"><i class="fas fa-th text-cyan-400"></i><span>75%</span></a>
+                    <a href="/tkl.html" class="nav-link"><i class="fas fa-th text-cyan-400"></i><span>TKL</span></a>
+                    <a href="/full-size.html" class="nav-link"><i class="fas fa-keyboard text-cyan-400"></i><span>Full Size</span></a>
+                    <a href="/brand/" class="nav-link"><i class="fas fa-tags text-amber-400"></i><span>Brands</span></a>
+                    <a href="/best-value.html" class="nav-link"><i class="fas fa-fire text-orange-400"></i><span>Best Value</span></a>
+                    <a href="/switches.html" class="nav-link"><i class="fas fa-toggle-on text-emerald-400"></i><span>Switches</span></a>
+                    <a href="/compare.html" class="nav-link"><i class="fas fa-balance-scale text-blue-400"></i><span>Compare</span></a>
+                    <a href="/guides.html" class="nav-link"><i class="fas fa-book text-green-400"></i><span>Guides</span></a>
+                    <a href="/search.html" class="nav-link"><i class="fas fa-search text-cyan-400"></i><span>Search</span></a>
+                </nav>
+            </div>
+            <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+                <a href="/" class="nav-link"><i class="fas fa-home text-cyan-400"></i><span>Home</span></a>
+                <a href="/60_percent.html" class="nav-link"><i class="fas fa-th-large text-cyan-400"></i><span>60%</span></a>
+                <a href="/65_percent.html" class="nav-link"><i class="fas fa-th-large text-cyan-400"></i><span>65%</span></a>
+                <a href="/75_percent.html" class="nav-link"><i class="fas fa-th text-cyan-400"></i><span>75%</span></a>
+                <a href="/tkl.html" class="nav-link"><i class="fas fa-th text-cyan-400"></i><span>TKL</span></a>
+                <a href="/full-size.html" class="nav-link"><i class="fas fa-keyboard text-cyan-400"></i><span>Full Size</span></a>
+                <a href="/brand/" class="nav-link"><i class="fas fa-tags text-amber-400"></i><span>Brands</span></a>
+                <a href="/best-value.html" class="nav-link"><i class="fas fa-fire text-orange-400"></i><span>Best Value</span></a>
+                <a href="/switches.html" class="nav-link"><i class="fas fa-toggle-on text-emerald-400"></i><span>Switches</span></a>
+                <a href="/compare.html" class="nav-link"><i class="fas fa-balance-scale text-blue-400"></i><span>Compare</span></a>
+                <a href="/guides.html" class="nav-link"><i class="fas fa-book text-green-400"></i><span>Guides</span></a>
+                <a href="/search.html" class="nav-link"><i class="fas fa-search text-cyan-400"></i><span>Search</span></a>
+            </nav>
+        </div>
+    </header>
+
+            <!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="max-w-7xl mx-auto px-4 py-3">
+                <ol class="flex items-center gap-2 text-base text-gray-400">
+                    <li><a href="/" class="hover:text-white transition">Home</a></li>
+                    <li><i class="fas fa-chevron-right text-xs md:text-xs"></i></li>
+                    <li class="text-white" id="breadcrumb-current">Desk Space Calculator</li>
+                </ol>
+            </nav>
+
+
+    <script>
+        function toggleMobileMenu() {
+            const nav = document.getElementById('mobile-nav');
+            const icon = document.getElementById('menu-icon');
+            nav.classList.toggle('active');
+            if (nav.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+        document.addEventListener('click', function(e) {
+            const nav = document.getElementById('mobile-nav');
+            const btn = document.querySelector('.mobile-menu-btn');
+            if (nav && btn && !nav.contains(e.target) && !btn.contains(e.target) && nav.classList.contains('active')) {
+                nav.classList.remove('active');
+                const icon = document.getElementById('menu-icon');
+                if (icon) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            }
+        });
+    </script>
+<style>
+    </style>
+
+<main id="desk">
+<div class="dc-kicker">MECHKEYS HUB &nbsp; / &nbsp; SETUP TOOLS</div>
+<h1>Keyboard Desk Space Calculator</h1>
+<p>Will your keyboard fit with room to move your mouse? Measure the clear rectangle in front of your monitor, excluding cables, stands and anything you want to keep in place.</p>
+<noscript>Enable JavaScript for the interactive plan, or use the dimensions and formula below.</noscript>
+<div id="workspace" hidden>
+<form id="desk-form" novalidate>
+<div class="dc-line"><h2>Your setup</h2><button type="reset">Reset</button></div>
+<label>Keyboard<select id="model"><option value="own">Custom dimensions</option></select></label>
+<div class="dc-split" id="custom" hidden>
+<label>Case width<input id="kw" inputmode="decimal" value="360"></label>
+<label>Case depth<input id="kd" inputmode="decimal" value="132.5"></label></div>
+<div class="dc-split">
+<label>Units<select id="unit"><option value="mm">Millimeters</option><option value="in">Inches</option></select></label>
+<label>Use case<select id="scene"><option value="work">Office</option><option value="play">FPS gaming</option><option value="code">Coding</option><option value="numbers">Data entry</option></select></label>
+<label>Clear width<input inputmode="decimal" id="w" value="750"></label>
+<label>Usable depth<input inputmode="decimal" id="d" value="300"></label>
+<label>Mouse width<input inputmode="decimal" id="mw" value="320"></label>
+<label>Mouse depth<input inputmode="decimal" id="md" value="250"></label>
+</div>
+<p>Reserve the whole mouse sweep or pad, including the gap. Set both mouse values to zero to omit it.</p>
+<label class="dc-check"><input type="checkbox" id="rest"> Include a wrist rest</label>
+<div id="extra" hidden><div class="dc-split">
+<label>Rest width<input inputmode="decimal" id="rw" value="360"></label>
+<label>Added depth<input inputmode="decimal" id="rd" value="80"></label></div>
+<p>Measure the extra depth beyond the front edge, including any gap. Replace the example values with your measurements.</p></div>
+<div id="error" role="alert"></div>
+<button class="dc-primary" type="submit">Check desk fit →</button>
+</form>
+<section id="plan" aria-label="Desk fit result" tabindex="-1">
+<div id="status" role="status"></div>
+<div id="drawing"></div>
+<div id="advice"></div>
+</section></div>
+<section class="dc-box">
+<h2>Keyboard dimensions by layout</h2>
+<p>Manufacturer specifications in millimeters. Each row represents one model. Choose a model to try it with the same mouse and wrist rest.</p>
+<table><thead><tr><th>Size</th><th>Model &amp; source</th><th>Width</th><th>Depth</th></tr></thead><tbody id="sizes"><tr><th scope="row">60%</th><td><a href="https://redragonshop.com/products/small-mechanical-keyboard">Redragon K617 Fizz (wired) ↗</a></td><td>292.1</td><td>99.06</td></tr>
+<tr><th scope="row">65%</th><td><a href="https://redragonshop.com/products/nova-k709-pro?variant=45842362269918">Redragon NOVA K709 PRO ↗</a></td><td>336.042</td><td>119.126</td></tr>
+<tr><th scope="row">75%</th><td><a href="https://www.yunzii.com/products/yunzii-b75-pro-green-wireless-mechanical-keyboard">YUNZII B75 PRO (Matcha Green) ↗</a></td><td>334.4</td><td>143.6</td></tr>
+<tr><th scope="row">TKL</th><td><a href="https://hyperx.com/products/hyperx-alloy-origins-core-mechanical-gaming-keyboard">HyperX Alloy Origins Core ↗</a></td><td>360</td><td>132.5</td></tr>
+<tr><th scope="row">96%</th><td><a href="https://epomaker.com/products/epomaker-galaxy100-lite">EPOMAKER Galaxy100 Lite ↗</a></td><td>405</td><td>137.8</td></tr>
+<tr><th scope="row">Full size</th><td><a href="https://ducky.global/products/one-3-matcha">Ducky One 3 Matcha (100%) ↗</a></td><td>450</td><td>140</td></tr>
+</tbody></table>
+<p>Redragon lists inches. We use 25.4 mm per inch. Extra decimal places reflect conversion precision. Allow a margin for case tolerances, plugs and cable bends.</p>
+</section>
+<section class="dc-box">
+<h2>How much desk space do a keyboard and mouse need?</h2>
+<p>Use the wider of the keyboard and wrist rest, then add your mouse area width. For depth, compare the keyboard plus added wrist rest depth against the mouse area depth. The larger value determines the minimum.</p>
+<p>For example, a 360 × 132.5 mm TKL with a 380 mm wide rest adding 80 mm and a 320 × 250 mm mouse zone needs 700 × 250 mm. On a 750 × 300 mm surface that leaves 50 mm in each direction.</p>
+<h3>Does a smaller keyboard always leave more mouse room?</h3>
+<p>A wide wrist rest can use up all the space you gain by switching keyboards. Measure a full swipe while playing, or a long spreadsheet drag at your usual pointer speed. Check the position of the letter keys before ordering.</p>
+<h3>Will a full-size keyboard fit on a shallow tray?</h3>
+<p>Measure from the front lip to the rear stop with the tray extended. Trace the outline with tape and check vertical clearance separately. The diagram assumes straight, side-by-side zones with the rest in front and no overlap.</p>
+<p><a href="/guide-layouts.html">Compare layouts</a> · <a href="/compare/tkl-vs-75-keyboard.html">TKL vs 75%</a> · <a href="/full-size.html#desk">Full-size desk guide</a></p>
+</section></main>
+<footer class="border-t border-white/10 mt-16 py-8 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 text-center text-slate-400">
+            <p>&copy; 2026 MechKeys Hub.</p>
+        </div>
+    </footer>
+</body>
+</html>

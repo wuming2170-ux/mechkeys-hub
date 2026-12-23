@@ -115,6 +115,25 @@
         });
       }
     }
+    if (path === '/desk-space-calculator.html' && get('desk-form')) {
+      const form = get('desk-form');
+      const id = 'desk_space';
+      document.addEventListener('input', ev => {
+        if (!ev.isTrusted || !form.contains(ev.target)) return;
+        last = null;
+        emit('tool_start', id);
+      });
+      document.addEventListener('reset', ev => {
+        if (ev.target === form) last = null;
+      });
+      document.addEventListener('submit', ev => {
+        if (ev.target !== form || !ev.isTrusted) return;
+        const result = form.getAttribute('data-fit');
+        if (['fits','exact','width_short','depth_short','both_short'].includes(result)) {
+          use(id, () => result);
+        }
+      });
+    }
     function calculator(ids, out, tool) {
       bind(ids, tool, () => valid(ids) && text(out) && 'calculated', true);
     }
@@ -239,6 +258,7 @@
       const p = url.pathname, h = url.hash;
       if (p === '/guides.html' && h === '#tools') return 'tools_hub';
       if (p === '/keyboard-finder.html') return 'finder';
+      if (p === '/desk-space-calculator.html') return 'desk_space';
       if (p === '/switches.html' && h === '#switch-finder') return 'switch_finder';
       if (p === '/60_percent.html' && h === '#shortcut-lookup') return 'shortcut_lookup';
       if (p === '/silent-linear-vs-silent-tactile.html' && /^#silent-versions(?:-linear|-tactile)?$/.test(h)) return 'silent_version';

@@ -85,7 +85,7 @@
       features.map((name,i)=>'<tr class="'+(first[i]!==second[i]?'lv-change':'')+'"><th scope="row"><i style="background:'+colors[i]+'"></i>'+name+'</th><td>'+(first[i]?'Yes':'No')+'</td><td>'+(second[i]?'Yes':'No')+'</td></tr>').join('');
     const profile=profiles[scene.value];
     get('advice').textContent=profile?profile[3]:'Try your most-used shortcut first. If you need a missing group every few minutes, test its Fn combination before trading it for mouse room.';
-    get('next').innerHTML=[one,two].map(m=>'<a href="/'+paths[m.id]+'">'+m.size+' guide →</a>').join('');
+    get('next').innerHTML=[one,two].map(m=>'<a href="/'+paths[m.id]+'">'+m.size+' guide →</a><a href="/desk-space-calculator.html#case-'+m.id+'">Check '+m.size+' desk fit →</a>').join('');
     get('share').hidden=true;
     get('message').textContent='';
     get('result').dataset.ready='yes';

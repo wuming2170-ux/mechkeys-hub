@@ -116,6 +116,19 @@ get('rest-info').textContent=rested?'Verified combined depths: '+rested+'.':'No 
 function acceptHandoff(){
  const status=get('handoff'),inputs=form.elements
  const note=msg=>{status.textContent=msg;status.hidden=false}
+ if(location.hash==='#desk-fit'){
+   try{
+     const key='mkh-desk-limits'
+     const data=JSON.parse(sessionStorage.getItem(key))
+     sessionStorage.removeItem(key)
+     if(!data||!Number.isFinite(data.at)||Date.now()-data.at>600000||data.at>Date.now()||
+        typeof data.rest!=='boolean'||![data.width,data.depth].every(n=>Number.isSafeInteger(n)&&n>0&&n<=10000000))throw Error()
+     inputs.width.value=data.width/1000
+     inputs.depth.value=data.depth/1000
+     get('extra').open=true
+     note('Desk limits applied in mm. Mouse space is already reserved.'+(data.rest?' Your separate rest is already included. Leave the supplied-rest filter off.':'')+' Review, then find keyboards.')
+   }catch{note('Desk limits unavailable. Recalculate or enter the case limits manually.')}
+ }
  const pref=/^#(quiet|feel)-(linear|tactile|clicky|both)$/.exec(location.hash)
  if(pref){
    if(pref[2]!=='both')inputs.feel.value=pref[2]
