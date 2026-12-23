@@ -106,7 +106,16 @@
     by('advice').replaceChildren();
   });
   form.onsubmit=e=>{ e.preventDefault();render(false); };
-  form.onreset=()=>queueMicrotask(()=>{reset();render(true)});
+  form.onreset=event=>{
+    event.preventDefault();
+    model.value="3";
+    unit.value="mm";
+    by("scene").value="work";
+    rest.checked=false;
+    for (const id of fields) by(id).value=by(id).defaultValue;
+    reset();
+    render(true);
+  };
   reset();
   render(true);
   by('workspace').hidden=false;
