@@ -37,7 +37,7 @@
   document.body.append(panel);
   settings.onclick = () => { panel.hidden = false; panel.querySelector('button').focus(); };
 
-  const counts = { page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0,
+  const counts = { tool_open: 0, tool_check: 0, page_view: 0, amazon_impression: 0, amazon_first_click: 0, amazon_click: 0,
     tool_start: 0, tool_result: 0, tool_next: 0, tool_empty: 0, compare_three: 0 };
   function tag() {
     if (test) {
@@ -46,7 +46,7 @@
         status.textContent = 'Test only · Views ' + counts.page_view + ' · Seen ' + counts.amazon_impression +
           ' · First ' + counts.amazon_first_click + ' · Clicks ' + counts.amazon_click + ' ' + (arguments[2].asin || '') +
           ' · Start ' + counts.tool_start + ' · Result ' + counts.tool_result + ' · Next ' + counts.tool_next +
-          ' · Empty ' + counts.tool_empty + ' · Three ' + counts.compare_three +
+          ' · Empty ' + counts.tool_empty + ' · Open ' + counts.tool_open + ' · Check ' + counts.tool_check + ' · Three ' + counts.compare_three +
           ' · ' + [arguments[2].tool_id, arguments[2].result_type, arguments[2].next_type].filter(Boolean).join(' / ');
       }
       return;
@@ -60,7 +60,7 @@
     const sent = new Set();
     let last = null, timer, pending;
     function emit(name, tool, result, next) {
-      const key = name + ':' + tool;
+      const key = name + ':' + tool + (name === 'tool_next' || name === 'tool_open' ? ':' + next : '');
       if (!active || sent.has(key)) return;
       sent.add(key);
       const params = { ...page, page_type: type, tool_id: tool };
@@ -76,6 +76,10 @@
       const { tool, read } = task;
       const result = read();
       if (!result) return;
+      if (tool === 'switch_finder' && result === 'check_fit') {
+        emit('tool_check', tool, result);
+        return;
+      }
       if (result === 'empty') {
         emit('tool_empty', tool, result);
         return;
@@ -121,6 +125,25 @@
     bind([...costs,'limit','kit','assembled'], 'budget', () =>
       valid(costs) && text('total').startsWith('Total ') && 'calculated', true);
     bind(['daily'], 'layout_picker', () => text('layout-result') && 'recommendation');
+    const decisionId = path === '/60_percent.html' ? 'shortcut_lookup' :
+      path === '/silent-linear-vs-silent-tactile.html' ? 'silent_version' : null;
+    if (decisionId) {
+      const form = get('decision-form');
+      const output = get('decision-output');
+      document.addEventListener('change', ev => {
+        if (!ev.isTrusted || !form || ev.target.form !== form) return;
+        if (pending) settle();
+        last = null;
+        emit('tool_start', decisionId);
+      });
+      document.addEventListener('submit', ev => {
+        if (!ev.isTrusted || ev.target !== form || !output) return;
+        const outcome = output.dataset.outcome;
+        if (outcome === 'empty' || outcome === (decisionId === 'shortcut_lookup' ? 'shortcut' : 'version')) {
+          use(decisionId, () => outcome);
+        }
+      });
+    }
     bind(['fn-map','map-zoom','compare-60','spaced75','pad-switch','kc-frame'], 'layout_map', () => 'diagram');
     bind(['position12','tech12','holes12','part12'], 'switch_fit', () => {
       if (!text('verdict12')) return;
@@ -167,6 +190,14 @@
         if (count === 3) return 'three_boards';
       }
     }
+    // Only fixed destinations. Never include a fragment, profile or measurement in GA4.
+    function destination(url) {
+      if (url.origin !== location.origin) return;
+      const p = url.pathname, h = url.hash;
+      if (p === '/guides.html' && h === '#tools') return 'tools_hub';
+      if (p === '/60_percent.html' && h === '#shortcut-lookup') return 'shortcut_lookup';
+      if (p === '/silent-linear-vs-silent-tactile.html' && /^#silent-versions(?:-linear|-tactile)?$/.test(h)) return 'silent_version';
+    }
     function follow(ev) {
       if (!active || !ev.isTrusted || ev.defaultPrevented || ev.button !== (ev.type === 'click' ? 0 : 1)) return;
       const target = ev.target;
@@ -192,14 +223,19 @@
         return;
       }
       if (pending && pending.tool !== 'search') settle();
+      const dest = destination(url);
+      if (dest && (link.closest('#tools') || dest === 'tools_hub')) {
+        emit('tool_open', dest === 'tools_hub' ? 'home' : 'tools_hub', null, dest);
+        return;
+      }
       if (!last) return;
       let next;
       if (/^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\/$/.test(link.href)) next = 'amazon';
       else if (url.origin === location.origin && url.pathname !== path) {
         const to = url.pathname;
-        next = to === '/compare.html' ? 'compare' : to.startsWith('/compare/') ? 'comparison' :
+        next = dest || (to === '/compare.html' ? 'compare' : to.startsWith('/compare/') ? 'comparison' :
           to.startsWith('/guide') ? 'guide' : to.startsWith('/brand/') ? 'brand' :
-          to === '/search.html' ? 'search' : to === '/' ? 'home' : 'catalog';
+          to === '/search.html' ? 'search' : to === '/' ? 'home' : 'catalog');
       }
       if (next) emit('tool_next', last.tool, last.result, next);
     }
