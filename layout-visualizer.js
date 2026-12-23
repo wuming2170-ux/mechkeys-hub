@@ -50,7 +50,7 @@
       if(m.id==='75')key(15,0,1,1,2);
       if(narrow)for(let i=0;i<6;i++)key(14+i,0,1,1,i<2?2:-1);
     }
-    if(nav)for(let i=0;i<6;i++)key(15.5+i%3,y0+Math.floor(i/3),1,1,2,['Ins','Ho','Pg','Del','End','Pg'][i]);
+    if(nav)for(let i=0;i<6;i++)key(15.5+i%3,y0+Math.floor(i/3),1,1,2,['Ins','Hm','Pg↑','Del','End','Pg↓'][i]);
     if(compact&&!narrow)for(let i=0;i<4;i++)key(15,y0+i,1,1,2);
     if(arrows){
       const left=nav?15.5:13;
@@ -106,8 +106,16 @@
   get('swap').addEventListener('click',()=>{const left=a.value;a.value=b.value;b.value=left;update()});
   get('copy').addEventListener('click',async()=>{
     const url=location.origin+location.pathname+linkState();
-    try{await navigator.clipboard.writeText(url);get('message').textContent='Comparison link copied.'}
-    catch{get('share').hidden=false;get('share').value=url;get('share').select();get('message').textContent='Copy the selected link.'}
+    const field=get('share');
+    field.value=url;
+    field.hidden=false;
+    field.select();
+    try{
+      await navigator.clipboard.writeText(url);
+      if (!field.hidden && field.value===url) get('message').textContent='Share this comparison link:';
+    } catch {
+      if (!field.hidden && field.value===url) get('message').textContent='Copy the selected link:';
+    }
   });
   function restore(){
     const [,x,y,p,u]=location.hash.split('-');
