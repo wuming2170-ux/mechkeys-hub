@@ -6,6 +6,13 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-28 - R3-A4 / F2 Keychron pair decisions
+Type: Brand guide and navigation
+Completed items:
+- Added three keyboard-accessible, no-script pair comparisons to the existing K/V/Q section. Scoped to the US Max configurations already documented on this page. Linked to existing size, version and sound guidance.
+- Preserved the page title, canonical, structured data, product links, filters and the sitemap. No tracking, index submission or later F9 stage included.
+Preview or Production: Preview only, pending acceptance.
+
 ### 2026-12-22 - 60% shortcut lookup and silent version selector (Preview)
 Type: Tools, SEO and analytics
 Completed items:
