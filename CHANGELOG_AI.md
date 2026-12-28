@@ -6,6 +6,14 @@ Update Rule: Do not rewrite or remove historical entries. Add new entries at the
 
 ## Append-Only Log
 
+### 2026-12-28 - R3-A4 F2 / R3-F9 stage 1 production release
+Type: Approved production release
+Completed items:
+- Fast-forwarded main from eba47e15dc9cf4a205250efd33fa0d4254feb173 to approved 80b89f77d3a75343ba0c6c4bbbc56853b71a2c89. Vercel dpl_3KB8jrwCgz8rznfGkFQGuYRiJZkg READY on mechkeyshub.com.
+- Released the 60% shortcut lookup, US ANSI silent version selector and Keychron pair decisions. The Guides tools section has two entries. No subsequent F9 stages included.
+- All 18 checked production URLs returned HTTP 200 with matching content, including the unchanged sitemap. Replayed production resources in Chromium at 390x844, 768x1024 and 1440x900 with analytics disabled. Checked normal and unsupported selections, next links, expanded comparisons and filter reset. The existing desktop nav extends about 6 px beyond the right edge at 1440 px, also seen on the previous main.
+Preview or Production: Production
+
 ### 2026-12-28 - R3-A4 / F2 Keychron pair decisions
 Type: Brand guide and navigation
 Completed items:
